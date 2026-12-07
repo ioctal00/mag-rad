@@ -1,0 +1,14 @@
+---
+- name: Check topology inputs
+  ansible.builtin.import_playbook: infra-guard.yml
+- name: Deploy Citracer central API on the GAC analytics node
+  hosts: analytics_clients
+  become: true
+  vars_files:
+    - "{{ lookup('env', 'INFRA_GROUP_VARS_FILE') | default(playbook_dir ~ '/../group_vars/all.yml', true) }}"
+  roles:
+    - role: citracer_controller
+      citracer_controller_enabled: true
+      tags:
+        - citracer_controller
+

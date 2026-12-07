@@ -1,0 +1,54 @@
+{
+  "training_states": 494,
+  "traces": 45,
+  "states": 9,
+  "primary_counts_by_volume": {
+    "100000": {
+      "absolute": 3,
+      "normalized": 3
+    },
+    "400000": {
+      "absolute": 3,
+      "normalized": 3
+    }
+  },
+  "decision": "no_demonstrated_advantage",
+  "totals": {
+    "primary": {
+      "absolute": {
+        "correct": 6,
+        "incorrect": 0,
+        "unresolved": 0
+      },
+      "normalized": {
+        "correct": 6,
+        "incorrect": 0,
+        "unresolved": 0
+      }
+    },
+    "all_reference_volumes": {
+      "absolute": {
+        "correct": 18,
+        "incorrect": 0,
+        "unresolved": 0
+      },
+      "normalized": {
+        "correct": 18,
+        "incorrect": 0,
+        "unresolved": 0
+      }
+    },
+    "repeat_sensitivity": {
+      "absolute": {
+        "correct": 90,
+        "incorrect": 0,
+        "unresolved": 0
+      },
+      "normalized": {
+        "correct": 90,
+        "incorrect": 0,
+        "unresolved": 0
+      }
+    }
+  }
+}

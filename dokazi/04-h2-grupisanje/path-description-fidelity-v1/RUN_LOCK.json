@@ -1,0 +1,17 @@
+{
+  "code_sha256": {
+    "analyze.py": "d8a429b12c2e45926d0e5b5c96c5c280d81131a795e526fd2bcc2929448739d8",
+    "test_analyze.py": "2519e3f91b4ff9c58b38d8e84ebac2fec7963ffda8dfbf4fef5f744b1e3ce7fd"
+  },
+  "numpy": "2.4.6",
+  "protocol": {
+    "analysis_status": "post_hoc_existing_known_corpus",
+    "review": "read_only_method_review_applied_before_lock",
+    "sha256": "9e56b71228beb9c7a9bf37d49067a2710c359dad6fc754c5fb017a0aab4a13ba",
+    "status": "locked_before_new_outcome_computation"
+  },
+  "source_manifests": {
+    "path-clustering-v2": "986d96ee15d5f05ba8ac11055e28b22262d4c9272b47513ece2993b96ea7bad2",
+    "path-features-freeze-v2": "f8effcbff7898fa899e97bf9b1c1bccb430cd9d8f1dfb4c80ef8b60e0de84027"
+  }
+}

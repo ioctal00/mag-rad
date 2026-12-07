@@ -1,0 +1,29 @@
+{
+  "apac-coord-1": {
+    "events": 200000,
+    "global_users": 320000,
+    "max_event": "2026-06-30T23:59:43+00:00",
+    "min_event": "2026-05-31T00:00:13+00:00",
+    "shards": 97,
+    "tenants": 800,
+    "users": 80000
+  },
+  "eu-coord-1": {
+    "events": 6400000,
+    "global_users": 400000,
+    "max_event": "2000-01-01T00:00:00+00:00",
+    "min_event": "1999-12-01T00:00:01+00:00",
+    "shards": 260,
+    "tenants": 500,
+    "users": 100000
+  },
+  "us-coord-1": {
+    "events": 200000,
+    "global_users": 320000,
+    "max_event": "2026-06-30T23:59:50+00:00",
+    "min_event": "2026-05-31T00:00:13+00:00",
+    "shards": 260,
+    "tenants": 800,
+    "users": 80000
+  }
+}

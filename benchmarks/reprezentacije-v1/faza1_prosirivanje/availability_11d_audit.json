@@ -1,0 +1,685 @@
+{
+  "note": "Phase 1 read-only 11D candidate extension availability audit. Zero frozen artifacts modified.",
+  "offline_all": {
+    "label": "offline_archive_3947",
+    "level_1_raw_paths": {
+      "n_raw_paths": 3947,
+      "n_unique_traces": 1958,
+      "p_core_8d_status": {
+        "observed": 3923,
+        "undefined_zero_denominator": 8,
+        "missing": 16
+      },
+      "p_cand_11d_status": {
+        "observed": 3923,
+        "undefined_zero_denominator": 8,
+        "missing": 16
+      },
+      "B_over_W_status": {
+        "observed": 3923,
+        "undefined_zero_denominator": 8,
+        "missing": 16
+      },
+      "A_w_status": {
+        "observed": 3923,
+        "undefined_zero_denominator": 8,
+        "missing": 16
+      },
+      "J_status": {
+        "observed": 3923,
+        "undefined_zero_denominator": 8,
+        "missing": 16
+      },
+      "coord_join_paths": 0,
+      "max_worker_join_loops": 2.0,
+      "max_coord_join_loops": 0.0,
+      "scan_types_total_nodes": {
+        "Seq Scan": 130750,
+        "Index Only Scan": 3174,
+        "Index Scan": 5934,
+        "Bitmap Heap Scan": 35296
+      },
+      "join_types_total_nodes": {
+        "Hash Join": 16606,
+        "Nested Loop": 5462,
+        "Merge Join": 1480
+      }
+    },
+    "level_2_repetitions": {
+      "repetition_count_distribution_over_state_paths": {
+        "1": 291,
+        "2": 1460,
+        "3": 162,
+        "5": 50
+      },
+      "state_paths_with_partial_11d_rep_availability": 0
+    },
+    "level_3_canonical_state_paths": {
+      "n_state_paths": 1963,
+      "p_core_8d_all_reps_observed": 1951,
+      "p_cand_11d_all_reps_observed": 1951,
+      "statuses": {
+        "B_over_W": {
+          "observed": 1951,
+          "undefined_zero_denominator": 4,
+          "missing": 8
+        },
+        "A_w_over_W": {
+          "observed": 1951,
+          "undefined_zero_denominator": 4,
+          "missing": 8
+        },
+        "J_agg_over_W": {
+          "observed": 1951,
+          "undefined_zero_denominator": 4,
+          "missing": 8
+        },
+        "p_core_8d": {
+          "observed": 1951,
+          "undefined_zero_denominator": 4,
+          "missing": 8
+        },
+        "p_cand_11d": {
+          "observed": 1951,
+          "undefined_zero_denominator": 4,
+          "missing": 8
+        }
+      },
+      "by_campaign": {
+        "corpus": {
+          "n_sp": 1040,
+          "p8_obs": 1036,
+          "p11_obs": 1036,
+          "aw_obs": 1036,
+          "j_obs": 1036,
+          "bw_obs": 1036,
+          "coord_join": 0
+        },
+        "diff_loc": {
+          "n_sp": 8,
+          "p8_obs": 8,
+          "p11_obs": 8,
+          "aw_obs": 8,
+          "j_obs": 8,
+          "bw_obs": 8,
+          "coord_join": 0
+        },
+        "formula": {
+          "n_sp": 72,
+          "p8_obs": 72,
+          "p11_obs": 72,
+          "aw_obs": 72,
+          "j_obs": 72,
+          "bw_obs": 72,
+          "coord_join": 0
+        },
+        "h1_macro": {
+          "n_sp": 32,
+          "p8_obs": 32,
+          "p11_obs": 32,
+          "aw_obs": 32,
+          "j_obs": 32,
+          "bw_obs": 32,
+          "coord_join": 0
+        },
+        "h1_physical": {
+          "n_sp": 72,
+          "p8_obs": 72,
+          "p11_obs": 72,
+          "aw_obs": 72,
+          "j_obs": 72,
+          "bw_obs": 72,
+          "coord_join": 0
+        },
+        "h3_panel": {
+          "n_sp": 42,
+          "p8_obs": 42,
+          "p11_obs": 42,
+          "aw_obs": 42,
+          "j_obs": 42,
+          "bw_obs": 42,
+          "coord_join": 0
+        },
+        "logistika": {
+          "n_sp": 72,
+          "p8_obs": 72,
+          "p11_obs": 72,
+          "aw_obs": 72,
+          "j_obs": 72,
+          "bw_obs": 72,
+          "coord_join": 0
+        },
+        "mixture": {
+          "n_sp": 240,
+          "p8_obs": 240,
+          "p11_obs": 240,
+          "aw_obs": 240,
+          "j_obs": 240,
+          "bw_obs": 240,
+          "coord_join": 0
+        },
+        "regime_sig_blind": {
+          "n_sp": 144,
+          "p8_obs": 144,
+          "p11_obs": 144,
+          "aw_obs": 144,
+          "j_obs": 144,
+          "bw_obs": 144,
+          "coord_join": 0
+        },
+        "topology": {
+          "n_sp": 241,
+          "p8_obs": 233,
+          "p11_obs": 233,
+          "aw_obs": 233,
+          "j_obs": 233,
+          "bw_obs": 233,
+          "coord_join": 0
+        }
+      }
+    },
+    "distributions_raw_observed": {
+      "B_over_W": {
+        "n": 3923,
+        "n_gt_zero": 3923,
+        "min": 1.671146199619786e-05,
+        "p10": 0.004185185185185185,
+        "median": 32.42790776527408,
+        "p90": 70.4932861860552,
+        "p99": 160.5432875,
+        "max": 545.5772875
+      },
+      "A_w_over_W": {
+        "n": 3923,
+        "n_gt_zero": 3923,
+        "min": 0.0066382222222222224,
+        "p10": 0.008643333333333333,
+        "median": 0.01562,
+        "p90": 0.337413402093883,
+        "p99": 5.48580022488744,
+        "max": 9.108108108108109
+      },
+      "J_agg_over_W": {
+        "n": 3923,
+        "n_gt_zero": 883,
+        "min": 0.0,
+        "p10": 0.0,
+        "median": 0.0,
+        "p90": 0.5,
+        "p99": 0.9949060808659662,
+        "max": 0.9987216363055289
+      },
+      "J_max_single_over_W": {
+        "n": 3923,
+        "n_gt_zero": 883,
+        "min": 0.0,
+        "p10": 0.0,
+        "median": 0.0,
+        "p90": 0.03482142857142857,
+        "p99": 0.07772703756765362,
+        "max": 0.5
+      }
+    }
+  },
+  "offline_D1_dev": {
+    "label": "offline_D1_dev",
+    "level_1_raw_paths": {
+      "n_raw_paths": 2512,
+      "n_unique_traces": 1212,
+      "p_core_8d_status": {
+        "observed": 2504,
+        "undefined_zero_denominator": 8
+      },
+      "p_cand_11d_status": {
+        "observed": 2504,
+        "undefined_zero_denominator": 8
+      },
+      "B_over_W_status": {
+        "observed": 2504,
+        "undefined_zero_denominator": 8
+      },
+      "A_w_status": {
+        "observed": 2504,
+        "undefined_zero_denominator": 8
+      },
+      "J_status": {
+        "observed": 2504,
+        "undefined_zero_denominator": 8
+      },
+      "coord_join_paths": 0,
+      "max_worker_join_loops": 2.0,
+      "max_coord_join_loops": 0.0,
+      "scan_types_total_nodes": {
+        "Seq Scan": 86260,
+        "Index Only Scan": 2598,
+        "Index Scan": 3818,
+        "Bitmap Heap Scan": 33284
+      },
+      "join_types_total_nodes": {
+        "Hash Join": 7104,
+        "Nested Loop": 4388,
+        "Merge Join": 1184
+      }
+    },
+    "level_2_repetitions": {
+      "repetition_count_distribution_over_state_paths": {
+        "2": 1040,
+        "3": 144
+      },
+      "state_paths_with_partial_11d_rep_availability": 0
+    },
+    "level_3_canonical_state_paths": {
+      "n_state_paths": 1184,
+      "p_core_8d_all_reps_observed": 1180,
+      "p_cand_11d_all_reps_observed": 1180,
+      "statuses": {
+        "B_over_W": {
+          "observed": 1180,
+          "undefined_zero_denominator": 4
+        },
+        "A_w_over_W": {
+          "observed": 1180,
+          "undefined_zero_denominator": 4
+        },
+        "J_agg_over_W": {
+          "observed": 1180,
+          "undefined_zero_denominator": 4
+        },
+        "p_core_8d": {
+          "observed": 1180,
+          "undefined_zero_denominator": 4
+        },
+        "p_cand_11d": {
+          "observed": 1180,
+          "undefined_zero_denominator": 4
+        }
+      },
+      "by_campaign": {
+        "corpus": {
+          "n_sp": 1040,
+          "p8_obs": 1036,
+          "p11_obs": 1036,
+          "aw_obs": 1036,
+          "j_obs": 1036,
+          "bw_obs": 1036,
+          "coord_join": 0
+        },
+        "formula": {
+          "n_sp": 72,
+          "p8_obs": 72,
+          "p11_obs": 72,
+          "aw_obs": 72,
+          "j_obs": 72,
+          "bw_obs": 72,
+          "coord_join": 0
+        },
+        "h1_physical": {
+          "n_sp": 72,
+          "p8_obs": 72,
+          "p11_obs": 72,
+          "aw_obs": 72,
+          "j_obs": 72,
+          "bw_obs": 72,
+          "coord_join": 0
+        }
+      }
+    },
+    "distributions_raw_observed": {
+      "B_over_W": {
+        "n": 2504,
+        "n_gt_zero": 2504,
+        "min": 0.0006137099073855958,
+        "p10": 0.05749,
+        "median": 43.0668225,
+        "p90": 73.59319730004738,
+        "p99": 145.37211375,
+        "max": 145.37522
+      },
+      "A_w_over_W": {
+        "n": 2504,
+        "n_gt_zero": 2504,
+        "min": 0.008385,
+        "p10": 0.008487,
+        "median": 0.02253846153846154,
+        "p90": 0.33801855471780073,
+        "p99": 1.566392339954103,
+        "max": 4.281907894736842
+      },
+      "J_agg_over_W": {
+        "n": 2504,
+        "n_gt_zero": 450,
+        "min": 0.0,
+        "p10": 0.0,
+        "median": 0.0,
+        "p90": 0.5,
+        "p99": 0.9949060808659662,
+        "max": 0.9987216363055289
+      },
+      "J_max_single_over_W": {
+        "n": 2504,
+        "n_gt_zero": 450,
+        "min": 0.0,
+        "p10": 0.0,
+        "median": 0.0,
+        "p90": 0.032,
+        "p99": 0.07802512783636945,
+        "max": 0.5
+      }
+    }
+  },
+  "offline_D2_retro": {
+    "label": "offline_D2_retro",
+    "level_1_raw_paths": {
+      "n_raw_paths": 1435,
+      "n_unique_traces": 746,
+      "p_core_8d_status": {
+        "observed": 1419,
+        "missing": 16
+      },
+      "p_cand_11d_status": {
+        "observed": 1419,
+        "missing": 16
+      },
+      "B_over_W_status": {
+        "observed": 1419,
+        "missing": 16
+      },
+      "A_w_status": {
+        "observed": 1419,
+        "missing": 16
+      },
+      "J_status": {
+        "observed": 1419,
+        "missing": 16
+      },
+      "coord_join_paths": 0,
+      "max_worker_join_loops": 1.0,
+      "max_coord_join_loops": 0.0,
+      "scan_types_total_nodes": {
+        "Seq Scan": 44490,
+        "Index Scan": 2116,
+        "Bitmap Heap Scan": 2012,
+        "Index Only Scan": 576
+      },
+      "join_types_total_nodes": {
+        "Hash Join": 9502,
+        "Merge Join": 296,
+        "Nested Loop": 1074
+      }
+    },
+    "level_2_repetitions": {
+      "repetition_count_distribution_over_state_paths": {
+        "1": 291,
+        "2": 420,
+        "3": 18,
+        "5": 50
+      },
+      "state_paths_with_partial_11d_rep_availability": 0
+    },
+    "level_3_canonical_state_paths": {
+      "n_state_paths": 779,
+      "p_core_8d_all_reps_observed": 771,
+      "p_cand_11d_all_reps_observed": 771,
+      "statuses": {
+        "B_over_W": {
+          "observed": 771,
+          "missing": 8
+        },
+        "A_w_over_W": {
+          "observed": 771,
+          "missing": 8
+        },
+        "J_agg_over_W": {
+          "observed": 771,
+          "missing": 8
+        },
+        "p_core_8d": {
+          "observed": 771,
+          "missing": 8
+        },
+        "p_cand_11d": {
+          "observed": 771,
+          "missing": 8
+        }
+      },
+      "by_campaign": {
+        "diff_loc": {
+          "n_sp": 8,
+          "p8_obs": 8,
+          "p11_obs": 8,
+          "aw_obs": 8,
+          "j_obs": 8,
+          "bw_obs": 8,
+          "coord_join": 0
+        },
+        "h1_macro": {
+          "n_sp": 32,
+          "p8_obs": 32,
+          "p11_obs": 32,
+          "aw_obs": 32,
+          "j_obs": 32,
+          "bw_obs": 32,
+          "coord_join": 0
+        },
+        "h3_panel": {
+          "n_sp": 42,
+          "p8_obs": 42,
+          "p11_obs": 42,
+          "aw_obs": 42,
+          "j_obs": 42,
+          "bw_obs": 42,
+          "coord_join": 0
+        },
+        "logistika": {
+          "n_sp": 72,
+          "p8_obs": 72,
+          "p11_obs": 72,
+          "aw_obs": 72,
+          "j_obs": 72,
+          "bw_obs": 72,
+          "coord_join": 0
+        },
+        "mixture": {
+          "n_sp": 240,
+          "p8_obs": 240,
+          "p11_obs": 240,
+          "aw_obs": 240,
+          "j_obs": 240,
+          "bw_obs": 240,
+          "coord_join": 0
+        },
+        "regime_sig_blind": {
+          "n_sp": 144,
+          "p8_obs": 144,
+          "p11_obs": 144,
+          "aw_obs": 144,
+          "j_obs": 144,
+          "bw_obs": 144,
+          "coord_join": 0
+        },
+        "topology": {
+          "n_sp": 241,
+          "p8_obs": 233,
+          "p11_obs": 233,
+          "aw_obs": 233,
+          "j_obs": 233,
+          "bw_obs": 233,
+          "coord_join": 0
+        }
+      }
+    },
+    "distributions_raw_observed": {
+      "B_over_W": {
+        "n": 1419,
+        "n_gt_zero": 1419,
+        "min": 1.671146199619786e-05,
+        "p10": 0.000508795446151621,
+        "median": 17.913356246503078,
+        "p90": 67.42762620650522,
+        "p99": 160.55015,
+        "max": 545.5772875
+      },
+      "A_w_over_W": {
+        "n": 1419,
+        "n_gt_zero": 1419,
+        "min": 0.0066382222222222224,
+        "p10": 0.0086608480090895,
+        "median": 0.011683429848623387,
+        "p90": 0.16824952514245725,
+        "p99": 8.173913043478262,
+        "max": 9.108108108108109
+      },
+      "J_agg_over_W": {
+        "n": 1419,
+        "n_gt_zero": 433,
+        "min": 0.0,
+        "p10": 0.0,
+        "median": 0.0,
+        "p90": 0.5,
+        "p99": 0.939332959216174,
+        "max": 0.9841102216719415
+      },
+      "J_max_single_over_W": {
+        "n": 1419,
+        "n_gt_zero": 433,
+        "min": 0.0,
+        "p10": 0.0,
+        "median": 0.0,
+        "p90": 0.0431886915505134,
+        "p99": 0.06687181669394433,
+        "max": 0.0685576923076923
+      }
+    }
+  },
+  "live_L1_L2_L3": {
+    "label": "live_prospective_L1_L2_L3",
+    "level_1_raw_paths": {
+      "n_raw_paths": 972,
+      "n_unique_traces": 324,
+      "p_core_8d_status": {
+        "observed": 972
+      },
+      "p_cand_11d_status": {
+        "observed": 972
+      },
+      "B_over_W_status": {
+        "observed": 972
+      },
+      "A_w_status": {
+        "observed": 972
+      },
+      "J_status": {
+        "observed": 972
+      },
+      "coord_join_paths": 0,
+      "max_worker_join_loops": 1.0,
+      "max_coord_join_loops": 0.0,
+      "scan_types_total_nodes": {
+        "Seq Scan": 36264
+      },
+      "join_types_total_nodes": {
+        "Merge Join": 2592,
+        "Hash Join": 4608
+      }
+    },
+    "level_2_repetitions": {
+      "repetition_count_distribution_over_state_paths": {
+        "3": 324
+      },
+      "state_paths_with_partial_11d_rep_availability": 0
+    },
+    "level_3_canonical_state_paths": {
+      "n_state_paths": 324,
+      "p_core_8d_all_reps_observed": 324,
+      "p_cand_11d_all_reps_observed": 324,
+      "statuses": {
+        "B_over_W": {
+          "observed": 324
+        },
+        "A_w_over_W": {
+          "observed": 324
+        },
+        "J_agg_over_W": {
+          "observed": 324
+        },
+        "p_core_8d": {
+          "observed": 324
+        },
+        "p_cand_11d": {
+          "observed": 324
+        }
+      },
+      "by_campaign": {
+        "L1": {
+          "n_sp": 60,
+          "p8_obs": 60,
+          "p11_obs": 60,
+          "aw_obs": 60,
+          "j_obs": 60,
+          "bw_obs": 60,
+          "coord_join": 0
+        },
+        "L2": {
+          "n_sp": 144,
+          "p8_obs": 144,
+          "p11_obs": 144,
+          "aw_obs": 144,
+          "j_obs": 144,
+          "bw_obs": 144,
+          "coord_join": 0
+        },
+        "L3": {
+          "n_sp": 120,
+          "p8_obs": 120,
+          "p11_obs": 120,
+          "aw_obs": 120,
+          "j_obs": 120,
+          "bw_obs": 120,
+          "coord_join": 0
+        }
+      }
+    },
+    "distributions_raw_observed": {
+      "B_over_W": {
+        "n": 972,
+        "n_gt_zero": 972,
+        "min": 0.002172222222222222,
+        "p10": 0.03334,
+        "median": 1.7492680625511663,
+        "p90": 23.510622001854315,
+        "p99": 24.0896,
+        "max": 24.0896
+      },
+      "A_w_over_W": {
+        "n": 972,
+        "n_gt_zero": 972,
+        "min": 0.006608888888888889,
+        "p10": 0.0071805555555555555,
+        "median": 0.0075199465759414105,
+        "p90": 0.01863333333333333,
+        "p99": 0.025192864030858245,
+        "max": 0.025253134040501446
+      },
+      "J_agg_over_W": {
+        "n": 972,
+        "n_gt_zero": 576,
+        "min": 0.0,
+        "p10": 0.0,
+        "median": 0.26408231198175874,
+        "p90": 0.6666666666666666,
+        "p99": 0.7777777777777778,
+        "max": 0.7777777777777778
+      },
+      "J_max_single_over_W": {
+        "n": 972,
+        "n_gt_zero": 576,
+        "min": 0.0,
+        "p10": 0.0,
+        "median": 0.025905729231708502,
+        "p90": 0.06952,
+        "p99": 0.07116666666666667,
+        "max": 0.07116666666666667
+      }
+    }
+  }
+}

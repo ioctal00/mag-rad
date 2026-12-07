@@ -1,0 +1,643 @@
+[
+  {
+    "foreign_scans": 3,
+    "operators": {
+      "Aggregate": 4,
+      "Foreign Scan": 3,
+      "Merge Append": 1
+    },
+    "place": "global",
+    "plan_sha256": "01f61f9ca9d14296bee7c56d5d4b281ee5d3ba2ddc047da396dcc6bb57d16907",
+    "q": 1,
+    "root": "Aggregate",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 1,
+      "Seq Scan": 1,
+      "Sort": 1
+    },
+    "place": "reference",
+    "plan_sha256": "ef46a225561204159cd3493f85875a9d56643b44154aebc420fc73142ec1ee91",
+    "q": 1,
+    "root": "Sort",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 9,
+    "operators": {
+      "Aggregate": 1,
+      "Append": 1,
+      "Foreign Scan": 9,
+      "Limit": 1,
+      "Materialize": 1,
+      "Merge Append": 1,
+      "Merge Join": 3,
+      "Nested Loop": 1,
+      "Sort": 4
+    },
+    "place": "global",
+    "plan_sha256": "7a3ab0a9dbe77db18156cd3068eaa0eb0aa820f283016eee3f1e58b819c7e4ee",
+    "q": 3,
+    "root": "Limit",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 1,
+      "Hash": 2,
+      "Hash Join": 2,
+      "Limit": 1,
+      "Seq Scan": 3,
+      "Sort": 1
+    },
+    "place": "reference",
+    "plan_sha256": "ed576fc040cd51f5e11c64b97f592fa8b188c8e475c53f6dde5005bfd22ac8f1",
+    "q": 3,
+    "root": "Limit",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 6,
+    "operators": {
+      "Aggregate": 4,
+      "Foreign Scan": 6,
+      "Hash": 3,
+      "Hash Join": 3,
+      "Merge Append": 1,
+      "Sort": 3
+    },
+    "place": "global",
+    "plan_sha256": "738c909dd362eada5a89849a3c6e406f61e555b4f0eeff3a090bb0e0b70eb703",
+    "q": 4,
+    "root": "Aggregate",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 1,
+      "Index Scan": 1,
+      "Nested Loop": 1,
+      "Seq Scan": 1,
+      "Sort": 1
+    },
+    "place": "reference",
+    "plan_sha256": "aff52bdf56e8cc96c4d173cd7cdc1c35e10f83c69e41078fa2b83f71c24a932d",
+    "q": 4,
+    "root": "Aggregate",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 18,
+    "operators": {
+      "Aggregate": 1,
+      "Append": 5,
+      "Foreign Scan": 18,
+      "Hash": 4,
+      "Hash Join": 4,
+      "Materialize": 1,
+      "Merge Join": 2,
+      "Nested Loop": 1,
+      "Sort": 5
+    },
+    "place": "global",
+    "plan_sha256": "80bd72d174d59b2044f82d4e3b49c62bb68e069be7a721389373df3de1fe43f4",
+    "q": 5,
+    "root": "Sort",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 1,
+      "Hash": 2,
+      "Hash Join": 2,
+      "Index Scan": 3,
+      "Materialize": 1,
+      "Memoize": 1,
+      "Nested Loop": 3,
+      "Seq Scan": 3,
+      "Sort": 2
+    },
+    "place": "reference",
+    "plan_sha256": "1ec4eaf4dd9704250a5cf386b0716dcbad2f2527cb26f3939aa37b459c7ce2c1",
+    "q": 5,
+    "root": "Sort",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 3,
+    "operators": {
+      "Aggregate": 4,
+      "Append": 1,
+      "Foreign Scan": 3
+    },
+    "place": "global",
+    "plan_sha256": "473e28a7cd5d76635ff5ce6a68bcf537397ca8a518382c9d7ec479fd04072e34",
+    "q": 6,
+    "root": "Aggregate",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 1,
+      "Seq Scan": 1
+    },
+    "place": "reference",
+    "plan_sha256": "2ae3457aa93546e2a871a048a7c0a0e30166b8a87082f1d83d530052c2c85137",
+    "q": 6,
+    "root": "Aggregate",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 18,
+    "operators": {
+      "Aggregate": 1,
+      "Append": 5,
+      "Foreign Scan": 18,
+      "Hash": 4,
+      "Hash Join": 4,
+      "Materialize": 2,
+      "Merge Join": 2,
+      "Nested Loop": 1,
+      "Sort": 5
+    },
+    "place": "global",
+    "plan_sha256": "199439b970a13bb5a0e1318601936d59406b366b71b2591e21e2bc4198929786",
+    "q": 7,
+    "root": "Sort",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 1,
+      "Hash": 2,
+      "Hash Join": 2,
+      "Index Scan": 4,
+      "Memoize": 1,
+      "Nested Loop": 3,
+      "Seq Scan": 2,
+      "Sort": 1
+    },
+    "place": "reference",
+    "plan_sha256": "576b15f120f709f1e50ad957164cd06af752ab479e1cfc41c716626029e4bd6f",
+    "q": 7,
+    "root": "Aggregate",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 24,
+    "operators": {
+      "Aggregate": 1,
+      "Append": 8,
+      "Foreign Scan": 24,
+      "Hash": 4,
+      "Hash Join": 4,
+      "Materialize": 2,
+      "Merge Join": 2,
+      "Nested Loop": 1,
+      "Sort": 5
+    },
+    "place": "global",
+    "plan_sha256": "04243c82c0794a3d6b080ed7be0b17db6c0b40f3fef2c6e9c50969fcc02a0bbf",
+    "q": 8,
+    "root": "Sort",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 1,
+      "Index Scan": 5,
+      "Materialize": 1,
+      "Memoize": 1,
+      "Nested Loop": 7,
+      "Seq Scan": 3,
+      "Sort": 1
+    },
+    "place": "reference",
+    "plan_sha256": "8766fcf832f4198056af629366f527c30a46fbc6c2390814b6b848babc545cc6",
+    "q": 8,
+    "root": "Aggregate",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 18,
+    "operators": {
+      "Aggregate": 1,
+      "Append": 4,
+      "Foreign Scan": 18,
+      "Hash": 7,
+      "Hash Join": 7,
+      "Incremental Sort": 1,
+      "Materialize": 1,
+      "Merge Join": 2,
+      "Sort": 4
+    },
+    "place": "global",
+    "plan_sha256": "ba88bf365d7eaf5162b47d9e92c57b754e390868e4a439234f55f6a5f2c3404d",
+    "q": 9,
+    "root": "Sort",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 1,
+      "Hash": 2,
+      "Hash Join": 2,
+      "Index Scan": 3,
+      "Nested Loop": 3,
+      "Seq Scan": 3,
+      "Sort": 1
+    },
+    "place": "reference",
+    "plan_sha256": "c4e48b1993ec9213ce1a78abc8ec2936f38ad4d2cd0160ecc5f4a36454fe04ad",
+    "q": 9,
+    "root": "Aggregate",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 12,
+    "operators": {
+      "Aggregate": 1,
+      "Append": 3,
+      "Foreign Scan": 12,
+      "Hash": 4,
+      "Hash Join": 4,
+      "Limit": 1,
+      "Merge Join": 1,
+      "Sort": 3
+    },
+    "place": "global",
+    "plan_sha256": "a115089b0278ab8f1f91426791a7391b915b2724c91309f8045d838140f3aea5",
+    "q": 10,
+    "root": "Limit",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 1,
+      "Hash": 2,
+      "Hash Join": 2,
+      "Index Scan": 1,
+      "Limit": 1,
+      "Memoize": 1,
+      "Nested Loop": 1,
+      "Seq Scan": 3,
+      "Sort": 1
+    },
+    "place": "reference",
+    "plan_sha256": "b7d3028b97004bee6b4abb0a51dc81b6fc725ec2b309f0b8db2f0c43bb6609bc",
+    "q": 10,
+    "root": "Limit",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 18,
+    "operators": {
+      "Aggregate": 2,
+      "Append": 6,
+      "Foreign Scan": 18,
+      "Hash": 4,
+      "Hash Join": 4,
+      "Sort": 1
+    },
+    "place": "global",
+    "plan_sha256": "cd107d33e800b891bdf8469cc8634838343b7f442410edc3c9c9bfc2c1067420",
+    "q": 11,
+    "root": "Sort",
+    "subplans": [
+      "InitPlan 1"
+    ]
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 2,
+      "Hash": 2,
+      "Hash Join": 2,
+      "Index Scan": 2,
+      "Nested Loop": 2,
+      "Seq Scan": 4,
+      "Sort": 1
+    },
+    "place": "reference",
+    "plan_sha256": "4c09bc256a6b701249f0bfcfd18f7f1399628bfaf5ec86612aa62aac164203b7",
+    "q": 11,
+    "root": "Sort",
+    "subplans": [
+      "InitPlan 1"
+    ]
+  },
+  {
+    "foreign_scans": 6,
+    "operators": {
+      "Aggregate": 4,
+      "Foreign Scan": 6,
+      "Hash": 3,
+      "Hash Join": 3,
+      "Merge Append": 1,
+      "Sort": 3
+    },
+    "place": "global",
+    "plan_sha256": "8344a1c5c8d14fb1829f1ba465800ba99a06743711cb85a5db67b9b5c7911651",
+    "q": 12,
+    "root": "Aggregate",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 1,
+      "Hash": 1,
+      "Hash Join": 1,
+      "Seq Scan": 2,
+      "Sort": 1
+    },
+    "place": "reference",
+    "plan_sha256": "27ea3beceae5e15ccf54def47720e4e900bd1cca83f986b1854023cb87e6fd80",
+    "q": 12,
+    "root": "Aggregate",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 6,
+    "operators": {
+      "Aggregate": 2,
+      "Append": 2,
+      "Foreign Scan": 6,
+      "Merge Join": 1,
+      "Sort": 3,
+      "Subquery Scan": 1
+    },
+    "place": "global",
+    "plan_sha256": "644ec6c4ed8dd6177307035d1d77b3b8160fb3e7cff8248d7f2ccdd8a08d7a2f",
+    "q": 13,
+    "root": "Sort",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 2,
+      "Hash": 1,
+      "Hash Join": 1,
+      "Index Only Scan": 1,
+      "Seq Scan": 1,
+      "Sort": 1
+    },
+    "place": "reference",
+    "plan_sha256": "78cf6506b595bd52ad3ec77974b76a078b6ed5157fd5e8ca119347cd3942dfc8",
+    "q": 13,
+    "root": "Sort",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 6,
+    "operators": {
+      "Aggregate": 1,
+      "Append": 2,
+      "Foreign Scan": 6,
+      "Merge Join": 1,
+      "Sort": 2
+    },
+    "place": "global",
+    "plan_sha256": "66bcba6d85d22eeee0fa1d55d41ea0d11073384d8f8c326f18753186ecdff3ab",
+    "q": 14,
+    "root": "Aggregate",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 1,
+      "Hash": 1,
+      "Hash Join": 1,
+      "Seq Scan": 2
+    },
+    "place": "reference",
+    "plan_sha256": "05826a6097e132ba9a005c5b3a3efcebee5a586e4f20a4490fc12f8f9ae122b0",
+    "q": 14,
+    "root": "Aggregate",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 6,
+    "operators": {
+      "Aggregate": 5,
+      "Append": 2,
+      "CTE Scan": 2,
+      "Foreign Scan": 6,
+      "Materialize": 1,
+      "Merge Join": 1,
+      "Sort": 1
+    },
+    "place": "global",
+    "plan_sha256": "5a7be7fb412f955b0b640f78fe816effd43d3122a35568c13e86a2be53a385cb",
+    "q": 15,
+    "root": "Merge Join",
+    "subplans": [
+      "CTE revenue0",
+      "InitPlan 2"
+    ]
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 2,
+      "CTE Scan": 2,
+      "Index Scan": 1,
+      "Nested Loop": 1,
+      "Seq Scan": 1,
+      "Sort": 1
+    },
+    "place": "reference",
+    "plan_sha256": "8acba5c474a34f056c180e7efc617294be0753165a253c0a46b08cedac5c869e",
+    "q": 15,
+    "root": "Sort",
+    "subplans": [
+      "CTE revenue0",
+      "InitPlan 2"
+    ]
+  },
+  {
+    "foreign_scans": 9,
+    "operators": {
+      "Aggregate": 5,
+      "Append": 3,
+      "Foreign Scan": 9,
+      "Hash": 1,
+      "Hash Join": 1
+    },
+    "place": "global",
+    "plan_sha256": "e0c543fbec9100f596147fc36711b89d9027ca0a813bad28c42eaa7c198b0f4f",
+    "q": 17,
+    "root": "Aggregate",
+    "subplans": [
+      "SubPlan 1"
+    ]
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 2,
+      "Bitmap Heap Scan": 1,
+      "Bitmap Index Scan": 1,
+      "Hash": 1,
+      "Hash Join": 1,
+      "Seq Scan": 2
+    },
+    "place": "reference",
+    "plan_sha256": "28178fefedfd2ebee63c2efe6123812915f0ad9f669531326edd57ede33a1f02",
+    "q": 17,
+    "root": "Aggregate",
+    "subplans": [
+      "SubPlan 1"
+    ]
+  },
+  {
+    "foreign_scans": 12,
+    "operators": {
+      "Aggregate": 1,
+      "Append": 3,
+      "Foreign Scan": 12,
+      "Hash": 4,
+      "Hash Join": 4,
+      "Limit": 1,
+      "Materialize": 1,
+      "Merge Join": 1,
+      "Sort": 3
+    },
+    "place": "global",
+    "plan_sha256": "a30f6629936f4f806d74461eed5caa64dab40f136cc0e5e701e3d1dd44dd2464",
+    "q": 18,
+    "root": "Limit",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 2,
+      "Hash": 2,
+      "Hash Join": 2,
+      "Index Scan": 1,
+      "Limit": 1,
+      "Nested Loop": 1,
+      "Seq Scan": 3,
+      "Sort": 1
+    },
+    "place": "reference",
+    "plan_sha256": "bf11d565c505ed2defd2d4b2ecf25ee7d8f1f46077fbad31bef1f6534ce28723",
+    "q": 18,
+    "root": "Limit",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 6,
+    "operators": {
+      "Aggregate": 1,
+      "Append": 2,
+      "Foreign Scan": 6,
+      "Hash": 1,
+      "Hash Join": 1
+    },
+    "place": "global",
+    "plan_sha256": "4487fc36ad6303acc6a186c54db27af694f1f9fdb71e0d4d67dbca443f02fc7f",
+    "q": 19,
+    "root": "Aggregate",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 1,
+      "Index Scan": 1,
+      "Nested Loop": 1,
+      "Seq Scan": 1
+    },
+    "place": "reference",
+    "plan_sha256": "13fc6580649899dcab0f2462d0f697315b8043088acd85c37646603533a27076",
+    "q": 19,
+    "root": "Aggregate",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 18,
+    "operators": {
+      "Aggregate": 1,
+      "Append": 2,
+      "Foreign Scan": 18,
+      "Hash": 3,
+      "Hash Join": 3,
+      "Limit": 1,
+      "Materialize": 2,
+      "Merge Append": 1,
+      "Nested Loop": 8,
+      "Sort": 1
+    },
+    "place": "global",
+    "plan_sha256": "f7e3059fb6b1dac8714d15101ecf75b40f1ab65166922b56fecfa4bcd7a510c6",
+    "q": 21,
+    "root": "Limit",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 1,
+      "Index Scan": 4,
+      "Limit": 1,
+      "Nested Loop": 5,
+      "Seq Scan": 2,
+      "Sort": 2
+    },
+    "place": "reference",
+    "plan_sha256": "ba297dda39c5847d5797e920c268bc6acd720a9f34e50f326fb402e467eacdb5",
+    "q": 21,
+    "root": "Limit",
+    "subplans": []
+  },
+  {
+    "foreign_scans": 9,
+    "operators": {
+      "Aggregate": 5,
+      "Append": 3,
+      "Foreign Scan": 9,
+      "Hash": 1,
+      "Hash Join": 1,
+      "Sort": 1
+    },
+    "place": "global",
+    "plan_sha256": "348d15387d3a9d95db4df2d61a12950b262a734ea9598790bd21c7d00d34fc04",
+    "q": 22,
+    "root": "Aggregate",
+    "subplans": [
+      "InitPlan 1"
+    ]
+  },
+  {
+    "foreign_scans": 0,
+    "operators": {
+      "Aggregate": 2,
+      "Index Only Scan": 1,
+      "Nested Loop": 1,
+      "Seq Scan": 2,
+      "Sort": 1
+    },
+    "place": "reference",
+    "plan_sha256": "8bd2377875dcdc11018bf3653a4c9a605bb9c6b119103536a4ee4307078a6bdb",
+    "q": 22,
+    "root": "Aggregate",
+    "subplans": [
+      "InitPlan 1"
+    ]
+  }
+]

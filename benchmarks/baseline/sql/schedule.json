@@ -1,0 +1,1682 @@
+[
+  {
+    "block": 0,
+    "clean": true,
+    "items": [
+      {
+        "arm": "clean",
+        "block": 0,
+        "query": "regional_pushdown",
+        "rep": -1,
+        "source": "three-region-count.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 0,
+        "query": "regional_pushdown",
+        "rep": 0,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 0,
+        "query": "regional_pushdown",
+        "rep": 1,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 0,
+        "query": "fdw_flow",
+        "rep": -1,
+        "source": "large-fdw-flow.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 0,
+        "query": "fdw_flow",
+        "rep": 0,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 0,
+        "query": "fdw_flow",
+        "rep": 1,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 0,
+        "query": "gac_finalize",
+        "rep": -1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": true,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "clean",
+        "block": 0,
+        "query": "gac_finalize",
+        "rep": 0,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "clean",
+        "block": 0,
+        "query": "gac_finalize",
+        "rep": 1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "clean",
+        "block": 0,
+        "query": "repartition",
+        "rep": -1,
+        "source": "reshuffle-join.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 0,
+        "query": "repartition",
+        "rep": 0,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 0,
+        "query": "repartition",
+        "rep": 1,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      }
+    ]
+  },
+  {
+    "block": 0,
+    "clean": false,
+    "items": [
+      {
+        "arm": "idle",
+        "block": 0,
+        "query": "regional_pushdown",
+        "rep": -1,
+        "source": "three-region-count.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 0,
+        "query": "regional_pushdown",
+        "rep": -1,
+        "source": "three-region-count.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 0,
+        "query": "regional_pushdown",
+        "rep": 0,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 0,
+        "query": "regional_pushdown",
+        "rep": 0,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 0,
+        "query": "regional_pushdown",
+        "rep": 1,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 0,
+        "query": "regional_pushdown",
+        "rep": 1,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 0,
+        "query": "fdw_flow",
+        "rep": -1,
+        "source": "large-fdw-flow.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 0,
+        "query": "fdw_flow",
+        "rep": -1,
+        "source": "large-fdw-flow.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 0,
+        "query": "fdw_flow",
+        "rep": 0,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 0,
+        "query": "fdw_flow",
+        "rep": 0,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 0,
+        "query": "fdw_flow",
+        "rep": 1,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 0,
+        "query": "fdw_flow",
+        "rep": 1,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 0,
+        "query": "gac_finalize",
+        "rep": -1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": true,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "idle",
+        "block": 0,
+        "query": "gac_finalize",
+        "rep": -1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": true,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "full",
+        "block": 0,
+        "query": "gac_finalize",
+        "rep": 0,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "idle",
+        "block": 0,
+        "query": "gac_finalize",
+        "rep": 0,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "idle",
+        "block": 0,
+        "query": "gac_finalize",
+        "rep": 1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "full",
+        "block": 0,
+        "query": "gac_finalize",
+        "rep": 1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "full",
+        "block": 0,
+        "query": "repartition",
+        "rep": -1,
+        "source": "reshuffle-join.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 0,
+        "query": "repartition",
+        "rep": -1,
+        "source": "reshuffle-join.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 0,
+        "query": "repartition",
+        "rep": 0,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 0,
+        "query": "repartition",
+        "rep": 0,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 0,
+        "query": "repartition",
+        "rep": 1,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 0,
+        "query": "repartition",
+        "rep": 1,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      }
+    ]
+  },
+  {
+    "block": 1,
+    "clean": false,
+    "items": [
+      {
+        "arm": "full",
+        "block": 1,
+        "query": "regional_pushdown",
+        "rep": -1,
+        "source": "three-region-count.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 1,
+        "query": "regional_pushdown",
+        "rep": -1,
+        "source": "three-region-count.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 1,
+        "query": "regional_pushdown",
+        "rep": 0,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 1,
+        "query": "regional_pushdown",
+        "rep": 0,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 1,
+        "query": "regional_pushdown",
+        "rep": 1,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 1,
+        "query": "regional_pushdown",
+        "rep": 1,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 1,
+        "query": "fdw_flow",
+        "rep": -1,
+        "source": "large-fdw-flow.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 1,
+        "query": "fdw_flow",
+        "rep": -1,
+        "source": "large-fdw-flow.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 1,
+        "query": "fdw_flow",
+        "rep": 0,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 1,
+        "query": "fdw_flow",
+        "rep": 0,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 1,
+        "query": "fdw_flow",
+        "rep": 1,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 1,
+        "query": "fdw_flow",
+        "rep": 1,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 1,
+        "query": "gac_finalize",
+        "rep": -1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": true,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "full",
+        "block": 1,
+        "query": "gac_finalize",
+        "rep": -1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": true,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "idle",
+        "block": 1,
+        "query": "gac_finalize",
+        "rep": 0,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "full",
+        "block": 1,
+        "query": "gac_finalize",
+        "rep": 0,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "full",
+        "block": 1,
+        "query": "gac_finalize",
+        "rep": 1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "idle",
+        "block": 1,
+        "query": "gac_finalize",
+        "rep": 1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "idle",
+        "block": 1,
+        "query": "repartition",
+        "rep": -1,
+        "source": "reshuffle-join.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 1,
+        "query": "repartition",
+        "rep": -1,
+        "source": "reshuffle-join.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 1,
+        "query": "repartition",
+        "rep": 0,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 1,
+        "query": "repartition",
+        "rep": 0,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 1,
+        "query": "repartition",
+        "rep": 1,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 1,
+        "query": "repartition",
+        "rep": 1,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      }
+    ]
+  },
+  {
+    "block": 1,
+    "clean": true,
+    "items": [
+      {
+        "arm": "clean",
+        "block": 1,
+        "query": "regional_pushdown",
+        "rep": -1,
+        "source": "three-region-count.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 1,
+        "query": "regional_pushdown",
+        "rep": 0,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 1,
+        "query": "regional_pushdown",
+        "rep": 1,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 1,
+        "query": "fdw_flow",
+        "rep": -1,
+        "source": "large-fdw-flow.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 1,
+        "query": "fdw_flow",
+        "rep": 0,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 1,
+        "query": "fdw_flow",
+        "rep": 1,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 1,
+        "query": "gac_finalize",
+        "rep": -1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": true,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "clean",
+        "block": 1,
+        "query": "gac_finalize",
+        "rep": 0,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "clean",
+        "block": 1,
+        "query": "gac_finalize",
+        "rep": 1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "clean",
+        "block": 1,
+        "query": "repartition",
+        "rep": -1,
+        "source": "reshuffle-join.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 1,
+        "query": "repartition",
+        "rep": 0,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 1,
+        "query": "repartition",
+        "rep": 1,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      }
+    ]
+  },
+  {
+    "block": 2,
+    "clean": true,
+    "items": [
+      {
+        "arm": "clean",
+        "block": 2,
+        "query": "regional_pushdown",
+        "rep": -1,
+        "source": "three-region-count.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 2,
+        "query": "regional_pushdown",
+        "rep": 0,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 2,
+        "query": "regional_pushdown",
+        "rep": 1,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 2,
+        "query": "fdw_flow",
+        "rep": -1,
+        "source": "large-fdw-flow.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 2,
+        "query": "fdw_flow",
+        "rep": 0,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 2,
+        "query": "fdw_flow",
+        "rep": 1,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 2,
+        "query": "gac_finalize",
+        "rep": -1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": true,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "clean",
+        "block": 2,
+        "query": "gac_finalize",
+        "rep": 0,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "clean",
+        "block": 2,
+        "query": "gac_finalize",
+        "rep": 1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "clean",
+        "block": 2,
+        "query": "repartition",
+        "rep": -1,
+        "source": "reshuffle-join.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 2,
+        "query": "repartition",
+        "rep": 0,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 2,
+        "query": "repartition",
+        "rep": 1,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      }
+    ]
+  },
+  {
+    "block": 2,
+    "clean": false,
+    "items": [
+      {
+        "arm": "idle",
+        "block": 2,
+        "query": "regional_pushdown",
+        "rep": -1,
+        "source": "three-region-count.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 2,
+        "query": "regional_pushdown",
+        "rep": -1,
+        "source": "three-region-count.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 2,
+        "query": "regional_pushdown",
+        "rep": 0,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 2,
+        "query": "regional_pushdown",
+        "rep": 0,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 2,
+        "query": "regional_pushdown",
+        "rep": 1,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 2,
+        "query": "regional_pushdown",
+        "rep": 1,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 2,
+        "query": "fdw_flow",
+        "rep": -1,
+        "source": "large-fdw-flow.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 2,
+        "query": "fdw_flow",
+        "rep": -1,
+        "source": "large-fdw-flow.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 2,
+        "query": "fdw_flow",
+        "rep": 0,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 2,
+        "query": "fdw_flow",
+        "rep": 0,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 2,
+        "query": "fdw_flow",
+        "rep": 1,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 2,
+        "query": "fdw_flow",
+        "rep": 1,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 2,
+        "query": "gac_finalize",
+        "rep": -1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": true,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "idle",
+        "block": 2,
+        "query": "gac_finalize",
+        "rep": -1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": true,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "idle",
+        "block": 2,
+        "query": "gac_finalize",
+        "rep": 0,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "full",
+        "block": 2,
+        "query": "gac_finalize",
+        "rep": 0,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "full",
+        "block": 2,
+        "query": "gac_finalize",
+        "rep": 1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "idle",
+        "block": 2,
+        "query": "gac_finalize",
+        "rep": 1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "full",
+        "block": 2,
+        "query": "repartition",
+        "rep": -1,
+        "source": "reshuffle-join.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 2,
+        "query": "repartition",
+        "rep": -1,
+        "source": "reshuffle-join.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 2,
+        "query": "repartition",
+        "rep": 0,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 2,
+        "query": "repartition",
+        "rep": 0,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 2,
+        "query": "repartition",
+        "rep": 1,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 2,
+        "query": "repartition",
+        "rep": 1,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "clean": false,
+    "items": [
+      {
+        "arm": "full",
+        "block": 3,
+        "query": "regional_pushdown",
+        "rep": -1,
+        "source": "three-region-count.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 3,
+        "query": "regional_pushdown",
+        "rep": -1,
+        "source": "three-region-count.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 3,
+        "query": "regional_pushdown",
+        "rep": 0,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 3,
+        "query": "regional_pushdown",
+        "rep": 0,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 3,
+        "query": "regional_pushdown",
+        "rep": 1,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 3,
+        "query": "regional_pushdown",
+        "rep": 1,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 3,
+        "query": "fdw_flow",
+        "rep": -1,
+        "source": "large-fdw-flow.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 3,
+        "query": "fdw_flow",
+        "rep": -1,
+        "source": "large-fdw-flow.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 3,
+        "query": "fdw_flow",
+        "rep": 0,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 3,
+        "query": "fdw_flow",
+        "rep": 0,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 3,
+        "query": "fdw_flow",
+        "rep": 1,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 3,
+        "query": "fdw_flow",
+        "rep": 1,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 3,
+        "query": "gac_finalize",
+        "rep": -1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": true,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "full",
+        "block": 3,
+        "query": "gac_finalize",
+        "rep": -1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": true,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "full",
+        "block": 3,
+        "query": "gac_finalize",
+        "rep": 0,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "idle",
+        "block": 3,
+        "query": "gac_finalize",
+        "rep": 0,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "idle",
+        "block": 3,
+        "query": "gac_finalize",
+        "rep": 1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "full",
+        "block": 3,
+        "query": "gac_finalize",
+        "rep": 1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "full",
+        "block": 3,
+        "query": "repartition",
+        "rep": -1,
+        "source": "reshuffle-join.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 3,
+        "query": "repartition",
+        "rep": -1,
+        "source": "reshuffle-join.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 3,
+        "query": "repartition",
+        "rep": 0,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 3,
+        "query": "repartition",
+        "rep": 0,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 3,
+        "query": "repartition",
+        "rep": 1,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 3,
+        "query": "repartition",
+        "rep": 1,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "clean": true,
+    "items": [
+      {
+        "arm": "clean",
+        "block": 3,
+        "query": "regional_pushdown",
+        "rep": -1,
+        "source": "three-region-count.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 3,
+        "query": "regional_pushdown",
+        "rep": 0,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 3,
+        "query": "regional_pushdown",
+        "rep": 1,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 3,
+        "query": "fdw_flow",
+        "rep": -1,
+        "source": "large-fdw-flow.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 3,
+        "query": "fdw_flow",
+        "rep": 0,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 3,
+        "query": "fdw_flow",
+        "rep": 1,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 3,
+        "query": "gac_finalize",
+        "rep": -1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": true,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "clean",
+        "block": 3,
+        "query": "gac_finalize",
+        "rep": 0,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "clean",
+        "block": 3,
+        "query": "gac_finalize",
+        "rep": 1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "clean",
+        "block": 3,
+        "query": "repartition",
+        "rep": -1,
+        "source": "reshuffle-join.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 3,
+        "query": "repartition",
+        "rep": 0,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 3,
+        "query": "repartition",
+        "rep": 1,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      }
+    ]
+  },
+  {
+    "block": 4,
+    "clean": true,
+    "items": [
+      {
+        "arm": "clean",
+        "block": 4,
+        "query": "regional_pushdown",
+        "rep": -1,
+        "source": "three-region-count.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 4,
+        "query": "regional_pushdown",
+        "rep": 0,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 4,
+        "query": "regional_pushdown",
+        "rep": 1,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 4,
+        "query": "fdw_flow",
+        "rep": -1,
+        "source": "large-fdw-flow.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 4,
+        "query": "fdw_flow",
+        "rep": 0,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 4,
+        "query": "fdw_flow",
+        "rep": 1,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 4,
+        "query": "gac_finalize",
+        "rep": -1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": true,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "clean",
+        "block": 4,
+        "query": "gac_finalize",
+        "rep": 0,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "clean",
+        "block": 4,
+        "query": "gac_finalize",
+        "rep": 1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "clean",
+        "block": 4,
+        "query": "repartition",
+        "rep": -1,
+        "source": "reshuffle-join.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 4,
+        "query": "repartition",
+        "rep": 0,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "clean",
+        "block": 4,
+        "query": "repartition",
+        "rep": 1,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      }
+    ]
+  },
+  {
+    "block": 4,
+    "clean": false,
+    "items": [
+      {
+        "arm": "full",
+        "block": 4,
+        "query": "regional_pushdown",
+        "rep": -1,
+        "source": "three-region-count.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 4,
+        "query": "regional_pushdown",
+        "rep": -1,
+        "source": "three-region-count.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 4,
+        "query": "regional_pushdown",
+        "rep": 0,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 4,
+        "query": "regional_pushdown",
+        "rep": 0,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 4,
+        "query": "regional_pushdown",
+        "rep": 1,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 4,
+        "query": "regional_pushdown",
+        "rep": 1,
+        "source": "three-region-count.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 4,
+        "query": "fdw_flow",
+        "rep": -1,
+        "source": "large-fdw-flow.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 4,
+        "query": "fdw_flow",
+        "rep": -1,
+        "source": "large-fdw-flow.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 4,
+        "query": "fdw_flow",
+        "rep": 0,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 4,
+        "query": "fdw_flow",
+        "rep": 0,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 4,
+        "query": "fdw_flow",
+        "rep": 1,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 4,
+        "query": "fdw_flow",
+        "rep": 1,
+        "source": "large-fdw-flow.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 4,
+        "query": "gac_finalize",
+        "rep": -1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": true,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "full",
+        "block": 4,
+        "query": "gac_finalize",
+        "rep": -1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": true,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "idle",
+        "block": 4,
+        "query": "gac_finalize",
+        "rep": 0,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "full",
+        "block": 4,
+        "query": "gac_finalize",
+        "rep": 0,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "full",
+        "block": 4,
+        "query": "gac_finalize",
+        "rep": 1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "idle",
+        "block": 4,
+        "query": "gac_finalize",
+        "rep": 1,
+        "source": "gac-heavy-finalization.sql",
+        "warmup": false,
+        "work_mem": "64kB"
+      },
+      {
+        "arm": "full",
+        "block": 4,
+        "query": "repartition",
+        "rep": -1,
+        "source": "reshuffle-join.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 4,
+        "query": "repartition",
+        "rep": -1,
+        "source": "reshuffle-join.sql",
+        "warmup": true,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 4,
+        "query": "repartition",
+        "rep": 0,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 4,
+        "query": "repartition",
+        "rep": 0,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "full",
+        "block": 4,
+        "query": "repartition",
+        "rep": 1,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      },
+      {
+        "arm": "idle",
+        "block": 4,
+        "query": "repartition",
+        "rep": 1,
+        "source": "reshuffle-join.sql",
+        "warmup": false,
+        "work_mem": "4MB"
+      }
+    ]
+  }
+]

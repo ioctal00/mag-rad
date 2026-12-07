@@ -1,0 +1,15 @@
+cutoff_bytes,category,states,questions
+65536,large:no_temp,29,3
+65536,large:temp,359,14
+65536,small:no_temp,74,8
+65536,small:temp,31,7
+65536,small:variable,1,1
+1048576,large:no_temp,19,1
+1048576,large:temp,300,13
+1048576,small:no_temp,84,9
+1048576,small:temp,90,10
+1048576,small:variable,1,1
+16777216,large:temp,155,12
+16777216,small:no_temp,103,9
+16777216,small:temp,235,12
+16777216,small:variable,1,1

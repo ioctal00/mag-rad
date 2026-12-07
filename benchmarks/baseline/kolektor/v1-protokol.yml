@@ -1,0 +1,26 @@
+schema_version: citracer-overhead-benchmark-v1
+benchmark_id: collector-overhead-v1
+seed: 20260829
+warmup_runs_per_arm: 3
+measured_runs_per_arm: 20
+ambient_repetitions_per_arm: 3
+ambient_duration_seconds: 60
+ambient_clients: 4
+offline_trace_count: 50
+panel: ../citracer/experiments/mechanism-diff-panel-v1/panel.json
+suite: configs/experiments/citracer-edge-suite-v1.yml
+
+# One case per physical shape.  The benchmark reuses the suite's dataset and
+# reversible-state lifecycle; it does not redefine query semantics here.
+queries:
+  - 21-quick-three-region-pushdown
+  - 01-fdw-fetch-small
+  - 03-gac-finalize-low-memory
+  - 05-regional-finalize-low-memory
+  - 11-colocated-join-gac
+  - 14-broadcast-small-side-join
+  - 27-repartition-mechanism
+  - 17-hot-shards-dispersed
+
+ambient_trace_query: 13-remote-distributed-join
+

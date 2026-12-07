@@ -1,0 +1,23 @@
+---
+# Imported first by every playbook. Stops a run whose inventory and group vars
+# come from different topologies: the main one (no marker) or an isolated cell
+# (infra_inventory_cell in the inventory, infra_config_cell in the group vars,
+# INFRA_CELL in the environment set by common-scripts/run_ansible.sh).
+- name: Refuse mixed topology inputs
+  hosts: all
+  gather_facts: false
+  vars_files:
+    - "{{ lookup('env', 'INFRA_GROUP_VARS_FILE') | default(playbook_dir ~ '/../group_vars/all.yml', true) }}"
+  tasks:
+    - name: Inventory, group vars and INFRA_CELL name the same topology
+      ansible.builtin.assert:
+        that:
+          - (infra_inventory_cell | default('main')) == (infra_config_cell | default('main'))
+          - (infra_inventory_cell | default('main')) == (lookup('env', 'INFRA_CELL') | default('main', true))
+        fail_msg: >-
+          Mixed topology inputs: inventory={{ infra_inventory_cell | default('main') }},
+          group vars={{ infra_config_cell | default('main') }},
+          INFRA_CELL={{ lookup('env', 'INFRA_CELL') | default('main', true) }}.
+          Run through common-scripts/run_ansible.sh (main) or make ... CELL=<id> (cell).
+        quiet: true
+      run_once: true

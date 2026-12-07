@@ -1,0 +1,25 @@
+{
+  "analysis_id": "h4-existing-evidence-v1",
+  "design": "retrospective paired audit, not new SQL or preregistered confirmation",
+  "boundary_limit_bytes": 65536,
+  "sensitivity_limits_bytes": [16384, 65536, 262144],
+  "join_before_variant": "repartition_mapmerge_join",
+  "join_after_variants": ["router_colocated_join", "colocated_distributed_join"],
+  "placement_changed_paths": ["runtime.hot_placement"],
+  "required_captures_per_state": 2,
+  "subplan_measure": "one reported Subplan Duration divided by its owning regional hook duration; no sum across plans or hosts",
+  "subplan_prominence_criterion": "greater than one half of the owning regional statement interval in both retained captures; descriptive majority, not a significance test",
+  "subplan_share_threshold": 0.5,
+  "primary_join_example": "shard-010:pair-dfae178e594f57ba4e37d7bf",
+  "primary_placement_example_before": "shard-012:shard-012-batch-120-skew-pilo-70e9784f1fc3",
+  "example_selection": "join example is the smallest observed external flow among eligible declared pairs; placement example is the first small-output top_tenants pair in the prior audit. All eligible pairs are reported, not selected for timing effect.",
+  "source_citus_commit": "5c292aaf0eda3c5e1744d6f47390cf11bffb978d",
+  "limitations": [
+    "Two captures describe observed agreement, not population confidence intervals.",
+    "Declared dataset identity and equal captured results do not prove universal SQL equivalence or identical cache state.",
+    "Placement is redistribution of already hot shards, not an isolated change of regional data volume.",
+    "Join rewrite changes physical relations/access paths as well as repartition; it does not isolate network transfer latency.",
+    "Subplan elapsed includes regional computation, inter-worker communication, materialization and waiting; it is not CPU time or a resource attribution.",
+    "FDW stream bytes, Citus result-field payload and repartition files have different semantics and are never added."
+  ]
+}

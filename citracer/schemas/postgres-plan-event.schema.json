@@ -1,0 +1,350 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://citracer.local/schemas/postgres-plan-event.schema.json",
+  "title": "Citracer PostgreSQL plan event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "source",
+    "backend_pid",
+    "backend_started_at_unix",
+    "query_id",
+    "capture_mode",
+    "trace_propagation_status",
+    "global_pid_source",
+    "citus_backend_global_pid",
+    "global_pid_consistent",
+    "fdw_cursor_number",
+    "backend_statement_sequence",
+    "parent_backend_statement_sequence",
+    "started_at_unix",
+    "finished_at_unix",
+    "duration_ms",
+    "instrumentation",
+    "result_observation",
+    "network_observation",
+    "status",
+    "plan_format",
+    "plan_payload"
+  ],
+  "properties": {
+    "schema_version": {"const": 9},
+    "source": {"const": "postgres_executor_hook"},
+    "node_id": {"type": ["string", "null"]},
+    "node_role": {"type": ["string", "null"]},
+    "logical_region": {"type": ["string", "null"]},
+    "trace_id": {"type": ["string", "null"]},
+    "capture_mode": {
+      "enum": [
+        "exact_session",
+        "exact_fdw_marker",
+        "exact_propagated",
+        "candidate_window",
+        "none"
+      ]
+    },
+    "trace_propagation_status": {
+      "enum": [
+        "not_applicable",
+        "applied",
+        "disabled",
+        "unsupported",
+        "not_in_transaction"
+      ]
+    },
+    "capture_window_id": {"type": ["string", "null"]},
+    "capture_window_generation": {"type": "integer", "minimum": 0},
+    "application_name": {"type": ["string", "null"]},
+    "source_text_sha256": {
+      "type": ["string", "null"],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "correlation_text_sha256": {
+      "type": ["string", "null"],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "statement_kind": {"enum": ["statement", "fdw_cursor"]},
+    "fdw_cursor_number": {"type": ["integer", "null"], "minimum": 1},
+    "database_oid": {"type": "integer", "minimum": 0},
+    "user_oid": {"type": "integer", "minimum": 0},
+    "backend_pid": {"type": "integer", "minimum": 1},
+    "backend_started_at_unix": {"type": "number"},
+    "query_id": {"type": "integer"},
+    "global_pid": {"type": ["integer", "null"], "minimum": 0},
+    "global_pid_source": {
+      "enum": [
+        "unavailable",
+        "citus_internal_application_name",
+        "pg_catalog.citus_backend_gpid"
+      ]
+    },
+    "citus_backend_global_pid": {
+      "type": ["integer", "null"],
+      "minimum": 1
+    },
+    "global_pid_consistent": {"type": ["boolean", "null"]},
+    "nesting_level": {"type": "integer", "minimum": 0},
+    "backend_statement_sequence": {"type": "integer", "minimum": 1},
+    "parent_backend_statement_sequence": {"type": ["integer", "null"], "minimum": 1},
+    "parent_link_status": {"enum": ["explicit_root", "captured_parent", "incomplete"]},
+    "executor_timing": {
+      "type": ["object", "null"],
+      "description": "Opaque opt-in executor segments, independent of legacy interval fields; no timing validation or inference."
+    },
+    "started_at_unix": {"type": "number"},
+    "finished_at_unix": {"type": "number"},
+    "duration_ms": {"type": "number", "minimum": 0},
+    "instrumentation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rows", "timing", "buffers", "wal"],
+      "properties": {
+        "rows": {"type": "boolean"},
+        "timing": {"type": "boolean"},
+        "buffers": {"type": "boolean"},
+        "wal": {"type": "boolean"}
+      }
+    },
+    "settings_snapshot_id": {
+      "type": ["string", "null"],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "effective_settings": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["value", "capture_scope"],
+        "properties": {
+          "value": {"type": "string"},
+          "capture_scope": {"const": "target_backend"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "result_observation": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind", "measurement_kind", "byte_semantics",
+            "bytes_availability", "output_row_count",
+            "dropped_partition_results", "partitions"
+          ],
+          "properties": {
+            "kind": {"const": "citus_partition_producer"},
+            "measurement_kind": {"const": "observed"},
+            "byte_semantics": {
+              "const": "citus_intermediate_file_bytes_when_exposed"
+            },
+            "bytes_availability": {"enum": ["observed", "missing"]},
+            "output_row_count": {"type": "integer", "minimum": 0},
+            "dropped_partition_results": {"type": "integer", "minimum": 0},
+            "partitions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "partition_index", "result_id", "rows_written", "bytes_written"
+                ],
+                "properties": {
+                  "partition_index": {"type": "integer", "minimum": 0},
+                  "result_id": {"type": ["string", "null"]},
+                  "rows_written": {"type": ["integer", "null"], "minimum": 0},
+                  "bytes_written": {"type": ["integer", "null"], "minimum": 0}
+                }
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind", "measurement_kind", "byte_semantics",
+            "output_row_count", "batch_bytes"
+          ],
+          "properties": {
+            "kind": {"const": "citus_intermediate_fetch"},
+            "measurement_kind": {"const": "observed"},
+            "byte_semantics": {"const": "citus_fetch_batch_materialized_bytes"},
+            "output_row_count": {"type": "integer", "minimum": 0},
+            "batch_bytes": {"type": ["integer", "null"], "minimum": 0},
+            "batch_bytes_source": {
+              "enum": ["function_result_scalar", "target_intermediate_file_stat", null]
+            },
+            "result_id_count": {"type": "integer", "minimum": 0},
+            "missing_result_file_count": {"type": "integer", "minimum": 0}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Exact sizes of the target-local Citus broadcast intermediate-result files named by read_intermediate_result('<id>', ...) in this statement. Each file is written by the coordinator's COPY \"<id>\" FROM STDIN WITH (format result) in the same distributed transaction. file_bytes is null, never 0, when the file or the transaction identity was not observed.",
+          "required": [
+            "kind", "measurement_kind", "byte_semantics", "bytes_source",
+            "bytes_availability", "reason_code", "initiator_node_identifier",
+            "transaction_number", "dropped_result_count", "results"
+          ],
+          "properties": {
+            "kind": {"const": "citus_broadcast_read"},
+            "measurement_kind": {"const": "observed"},
+            "byte_semantics": {"const": "citus_broadcast_result_file_bytes_at_reader"},
+            "bytes_source": {"const": "target_intermediate_file_stat"},
+            "bytes_availability": {"enum": ["observed", "partial", "missing"]},
+            "reason_code": {
+              "enum": [
+                null,
+                "distributed_transaction_identity_unobserved",
+                "result_id_unparsed",
+                "result_reference_limit_exceeded",
+                "result_file_missing"
+              ]
+            },
+            "initiator_node_identifier": {"type": ["integer", "null"], "minimum": 0},
+            "transaction_number": {"type": ["integer", "null"], "minimum": 1},
+            "dropped_result_count": {"type": "integer", "minimum": 0},
+            "results": {
+              "type": "array",
+              "maxItems": 64,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["result_id", "file_bytes"],
+                "properties": {
+                  "result_id": {"type": "string", "pattern": "^[A-Za-z0-9_-]+$"},
+                  "file_bytes": {"type": ["integer", "null"], "minimum": 0}
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "network_observation": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind", "measurement_kind", "byte_semantics", "attribution",
+            "availability", "reason_code", "coverage", "total_bytes_received",
+            "total_bytes_acked", "endpoints", "fdw_branches", "reconciliation"
+          ],
+          "properties": {
+            "kind": {"const": "linux_tcp_info_query_delta"},
+            "measurement_kind": {"const": "observed"},
+            "byte_semantics": {
+              "const": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers"
+            },
+            "attribution": {
+              "const": "gac_query_socket_totals_with_postgres_fdw_branch_fetch_deltas"
+            },
+            "availability": {"enum": ["observed", "missing", "unsupported"]},
+            "reason_code": {"type": ["string", "null"]},
+            "coverage": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["status"],
+              "properties": {
+                "status": {"enum": ["complete", "partial", "unavailable"]},
+                "baseline_socket_count": {"type": "integer", "minimum": 0},
+                "final_socket_count": {"type": "integer", "minimum": 0},
+                "measured_socket_count": {"type": "integer", "minimum": 0},
+                "closed_before_final_sample": {"type": "integer", "minimum": 0},
+                "dropped_socket_count": {"type": "integer", "minimum": 0},
+                "sample_error_count": {"type": "integer", "minimum": 0},
+                "dropped_branch_count": {"type": "integer", "minimum": 0}
+              }
+            },
+            "total_bytes_received": {"type": ["integer", "null"], "minimum": 0},
+            "total_bytes_acked": {"type": ["integer", "null"], "minimum": 0},
+            "endpoints": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "socket_cookie", "local_address", "local_port", "remote_address",
+                  "remote_port", "opened_during_query", "bytes_received", "bytes_acked"
+                ],
+                "properties": {
+                  "socket_cookie": {"type": ["integer", "null"], "minimum": 0},
+                  "local_address": {"type": "string"},
+                  "local_port": {"type": "integer", "minimum": 1, "maximum": 65535},
+                  "remote_address": {"type": "string"},
+                  "remote_port": {"type": "integer", "minimum": 1, "maximum": 65535},
+                  "opened_during_query": {"type": "boolean"},
+                  "bytes_received": {"type": "integer", "minimum": 0},
+                  "bytes_acked": {"type": "integer", "minimum": 0}
+                }
+              }
+            },
+            "fdw_branches": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "branch_id", "server_oid", "cursor_number", "async_capable", "fetch_size",
+                  "fetch_batch_count", "rescan_count", "async_handoff_count",
+                  "availability", "reason_code", "coverage", "socket_cookie",
+                  "local_address", "local_port", "remote_address", "remote_port",
+                  "bytes_received"
+                ],
+                "properties": {
+                  "branch_id": {"type": "string", "minLength": 1},
+                  "server_oid": {"type": "integer", "minimum": 1},
+                  "cursor_number": {"type": ["integer", "null"], "minimum": 1},
+                  "async_capable": {"type": "boolean"},
+                  "fetch_size": {"type": "integer", "minimum": 0},
+                  "fetch_batch_count": {"type": "integer", "minimum": 0},
+                  "rescan_count": {"type": "integer", "minimum": 0},
+                  "async_handoff_count": {"type": "integer", "minimum": 0},
+                  "availability": {"enum": ["observed", "missing"]},
+                  "reason_code": {"type": ["string", "null"]},
+                  "coverage": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["status", "sample_error_count", "async_handoff_count"],
+                    "properties": {
+                      "status": {"enum": ["complete", "partial"]},
+                      "sample_error_count": {"type": "integer", "minimum": 0},
+                      "async_handoff_count": {"type": "integer", "minimum": 0}
+                    }
+                  },
+                  "socket_cookie": {"type": ["integer", "null"], "minimum": 0},
+                  "local_address": {"type": "string"},
+                  "local_port": {"type": "integer", "minimum": 0, "maximum": 65535},
+                  "remote_address": {"type": "string"},
+                  "remote_port": {"type": "integer", "minimum": 0, "maximum": 65535},
+                  "bytes_received": {"type": "integer", "minimum": 0}
+                }
+              }
+            },
+            "reconciliation": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "branch_bytes_received", "unattributed_bytes_received",
+                "branch_overage_bytes_received"
+              ],
+              "properties": {
+                "branch_bytes_received": {"type": ["integer", "null"], "minimum": 0},
+                "unattributed_bytes_received": {"type": ["integer", "null"], "minimum": 0},
+                "branch_overage_bytes_received": {"type": ["integer", "null"], "minimum": 0}
+              }
+            }
+          }
+        }
+      ]
+    },
+    "status": {"const": "completed"},
+    "plan_format": {"const": "postgres_explain_json"},
+    "plan_payload": {"type": "string"}
+  }
+}

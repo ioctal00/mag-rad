@@ -1,0 +1,35 @@
+{
+  "conflicting_exact_vector_pairs": 16,
+  "conflicts_with_different_mechanisms": 0,
+  "conflicts_with_disjoint_worker_isf": 16,
+  "controlled_pair_summary": {
+    "skew_only": {
+      "exact_same_vector": 18,
+      "pairs": 20,
+      "same_label": 20,
+      "temp_ranges_disjoint": 1,
+      "worker_isf_disjoint": 18
+    },
+    "work_mem": {
+      "exact_same_vector": 0,
+      "pairs": 5,
+      "same_label": 5,
+      "temp_ranges_disjoint": 5,
+      "worker_isf_disjoint": 0
+    }
+  },
+  "controlled_pairs": 25,
+  "distinct_vectors": 407,
+  "draft_case_questions": 5,
+  "draft_cases": 12,
+  "human_ratings": 0,
+  "logical_questions": 14,
+  "model_refit": false,
+  "new_sql_executions": 0,
+  "raw_traces_verified": 28,
+  "repeated_vector_groups": 63,
+  "roundtrip_captures": 988,
+  "roundtrip_pass": 988,
+  "states": 494,
+  "status": "feasibility_not_hypothesis_verdict"
+}

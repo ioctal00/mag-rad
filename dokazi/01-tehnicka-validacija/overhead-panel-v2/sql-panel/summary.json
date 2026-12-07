@@ -1,0 +1,191 @@
+{
+  "sql": {
+    "regional_pushdown": {
+      "n": 3,
+      "idle_median_ms": 417.0,
+      "full_sql_median_ms": 409.13,
+      "delta_median_ms": -7.87,
+      "overhead_pct": -1.89,
+      "e2e_median_ms": 2166.89,
+      "prep_median_ms": 414.42,
+      "post_sql_median_ms": 922.24,
+      "event_count": 100,
+      "lifecycle_count": 100,
+      "batches_written": 26,
+      "selected_bytes": 759207,
+      "max_seg_calls": 2,
+      "max_seg_dropped": 0,
+      "fdw_total_bytes": 452,
+      "fdw_branch_bytes": 452,
+      "producer_events": 0,
+      "fetch_events": 0,
+      "worker_actual_plans": 96
+    },
+    "fdw_flow": {
+      "n": 3,
+      "idle_median_ms": 1668.71,
+      "full_sql_median_ms": 1850.0,
+      "delta_median_ms": 181.29,
+      "overhead_pct": 10.86,
+      "e2e_median_ms": 3628.8,
+      "prep_median_ms": 408.29,
+      "post_sql_median_ms": 972.14,
+      "event_count": 100,
+      "lifecycle_count": 100,
+      "batches_written": 46,
+      "selected_bytes": 807361,
+      "max_seg_calls": 209,
+      "max_seg_dropped": 0,
+      "fdw_total_bytes": 12410907,
+      "fdw_branch_bytes": 12410907,
+      "producer_events": 0,
+      "fetch_events": 0,
+      "worker_actual_plans": 96
+    },
+    "gac_finalize": {
+      "n": 3,
+      "idle_median_ms": 2878.26,
+      "full_sql_median_ms": 2401.08,
+      "delta_median_ms": 80.22,
+      "overhead_pct": -16.58,
+      "e2e_median_ms": 4135.86,
+      "prep_median_ms": 408.51,
+      "post_sql_median_ms": 979.51,
+      "event_count": 100,
+      "lifecycle_count": 100,
+      "batches_written": 50,
+      "selected_bytes": 809342,
+      "max_seg_calls": 209,
+      "max_seg_dropped": 0,
+      "fdw_total_bytes": 12410907,
+      "fdw_branch_bytes": 12410907,
+      "producer_events": 0,
+      "fetch_events": 0,
+      "worker_actual_plans": 96
+    },
+    "fdw_large": {
+      "n": 3,
+      "idle_median_ms": 16055.9,
+      "full_sql_median_ms": 16634.37,
+      "delta_median_ms": 76.9,
+      "overhead_pct": 3.6,
+      "e2e_median_ms": 18151.87,
+      "prep_median_ms": 393.42,
+      "post_sql_median_ms": 811.84,
+      "event_count": 34,
+      "lifecycle_count": 34,
+      "batches_written": 40,
+      "selected_bytes": 1375897,
+      "max_seg_calls": 6402,
+      "max_seg_dropped": 2306,
+      "fdw_total_bytes": 130514314,
+      "fdw_branch_bytes": 130514314,
+      "producer_events": 0,
+      "fetch_events": 0,
+      "worker_actual_plans": 32
+    },
+    "repartition": {
+      "n": 2,
+      "idle_median_ms": 52077.96,
+      "full_sql_median_ms": 53072.36,
+      "delta_median_ms": 994.4,
+      "overhead_pct": 1.91,
+      "e2e_median_ms": 56296.02,
+      "prep_median_ms": 429.13,
+      "post_sql_median_ms": 2493.65,
+      "event_count": 914,
+      "lifecycle_count": 914,
+      "batches_written": 472,
+      "selected_bytes": 5967236,
+      "max_seg_calls": 2,
+      "max_seg_dropped": 0,
+      "fdw_total_bytes": 227,
+      "fdw_branch_bytes": 227,
+      "producer_events": 64,
+      "fetch_events": 768,
+      "worker_actual_plans": 72
+    }
+  },
+  "pgbench": {
+    "quiet": [
+      {
+        "tps": 6827.040825,
+        "processed": 136092,
+        "failed": 0,
+        "n": 136092,
+        "p50_ms": 0.539,
+        "p95_ms": 0.856,
+        "fg_count": 0,
+        "fg_sql_ms": []
+      },
+      {
+        "tps": 6799.876074,
+        "processed": 135618,
+        "failed": 0,
+        "n": 135618,
+        "p50_ms": 0.544,
+        "p95_ms": 0.843,
+        "fg_count": 0,
+        "fg_sql_ms": []
+      }
+    ],
+    "IL": [
+      {
+        "tps": 5096.560149,
+        "processed": 101655,
+        "failed": 0,
+        "n": 101655,
+        "p50_ms": 0.55,
+        "p95_ms": 1.838,
+        "fg_count": 3,
+        "fg_sql_ms": [
+          3628.92,
+          6039.22,
+          3773.64
+        ]
+      },
+      {
+        "tps": 4578.617434,
+        "processed": 91351,
+        "failed": 0,
+        "n": 91351,
+        "p50_ms": 0.613,
+        "p95_ms": 2.202,
+        "fg_count": 3,
+        "fg_sql_ms": [
+          4730.91,
+          4685.5,
+          4328.06
+        ]
+      }
+    ],
+    "FL": [
+      {
+        "tps": 5041.003449,
+        "processed": 100578,
+        "failed": 0,
+        "n": 100578,
+        "p50_ms": 0.56,
+        "p95_ms": 1.907,
+        "fg_count": 2,
+        "fg_sql_ms": [
+          4197.74,
+          4309.87
+        ]
+      },
+      {
+        "tps": 4921.99718,
+        "processed": 98166,
+        "failed": 0,
+        "n": 98166,
+        "p50_ms": 0.568,
+        "p95_ms": 1.98,
+        "fg_count": 2,
+        "fg_sql_ms": [
+          4413.57,
+          4311.21
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "protocol_sha256": "da226ec2015305fc15a0e03ea2eb95707bf6ada719f2eb74be5c5a018bb66232",
+  "files": {
+    "data/results.json": "8996e7d5c10d529e61ba72592da009fe420cac92b0c5a191c3c71e61875a2c95",
+    "tables/AGGREGATE.csv": "d45718e75c01c331af969eabede4867d46ef7f5b46aa6e660964f8bb511d99fa",
+    "tables/ATTEMPTS.csv": "5370d8744f0db482096bf4acacc58dd8b86cc6285ff31254047105a4cc947b8e",
+    "tables/FAMILIES.csv": "30cc154b46046f6c5ecbfede555e914809a15f799078a691e81b4e068119c6b9",
+    "tables/FOLDS.csv": "fc7ee18e3e0ee315cf2f59e7a8fddf3b19544c6d12b8700f2738c2d34e72b8ab",
+    "tables/PAIRED.csv": "eee7c1fac7c8fafe763f276dc2c66bb4fb6121de6fb9344b47df7e1f00114bd7",
+    "tables/STATES.csv": "c6bdc8a09b8107ccd8a48c1a519c13ea1bfab131e0f67a595ada76206ea73147"
+  },
+  "fit_count": 260,
+  "baseline_max_prediction_difference": 0.0
+}

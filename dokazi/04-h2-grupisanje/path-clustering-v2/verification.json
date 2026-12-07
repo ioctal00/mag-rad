@@ -1,0 +1,8 @@
+{
+  "fdw_capture_paths": 2080,
+  "frozen_cells": 5616,
+  "held_out_paths": 936,
+  "no_new_sql": true,
+  "score_rows": 104,
+  "status": "passed"
+}

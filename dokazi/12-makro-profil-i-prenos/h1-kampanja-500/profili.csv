@@ -1,0 +1,14 @@
+profil,plan,sql_zavrsio,potpun_trag,nepotpun_trag,podudaranje_rezultata,odstupanje_rezultata,neocijenjen_rezultat
+p1,96,96,80,16,96,0,0
+p4,80,80,64,16,80,0,0
+p16,80,80,64,16,80,0,0
+lokalnost-rast,16,16,16,0,16,0,0
+lokalnost-smjena,16,16,16,0,16,0,0
+lokalnost-rub,16,16,16,0,16,0,0
+memorija-m64k,32,32,32,0,32,0,0
+memorija-s1m_h32m,16,16,16,0,16,0,0
+fdw-osnova,30,30,30,0,30,0,0
+fdw-kasnjenje,15,15,15,0,15,0,0
+fdw-propusnost,8,8,8,0,8,0,0
+fdw-obnova,11,11,11,0,11,0,0
+sf1,84,84,84,0,84,0,0

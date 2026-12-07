@@ -1,0 +1,24 @@
+[Unit]
+Description=Citracer central query and trace API
+After=network-online.target postgresql.service citracer-agent.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User={{ citracer_controller_user }}
+Group={{ citracer_controller_group }}
+EnvironmentFile={{ citracer_controller_config_dir }}/controller.env
+ExecStart=/usr/bin/python3 -m citracer.control.cli serve --config {{ citracer_controller_config_dir }}/controller.json
+Restart=on-failure
+RestartSec=2s
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths={{ citracer_controller_data_dir }}
+ReadOnlyPaths={{ citracer_controller_config_dir }} {{ citracer_controller_install_dir }}
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+[Install]
+WantedBy=multi-user.target
+

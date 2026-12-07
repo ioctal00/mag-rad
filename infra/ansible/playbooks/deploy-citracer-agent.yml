@@ -1,0 +1,25 @@
+---
+- name: Check topology inputs
+  ansible.builtin.import_playbook: infra-guard.yml
+- name: Deploy Citracer node agents
+  hosts: db_nodes:analytics_clients
+  become: true
+  vars_files:
+    - "{{ lookup('env', 'INFRA_GROUP_VARS_FILE') | default(playbook_dir ~ '/../group_vars/all.yml', true) }}"
+  roles:
+    - role: citracer_agent
+      citracer_agent_enabled: true
+      citracer_agent_enable_auto_explain_collector: >-
+        {{ lookup('env', 'CITRACER_AGENT_ENABLE_AUTO_EXPLAIN')
+           | default('false', true) | bool }}
+      citracer_agent_enable_hook_collector: >-
+        {{ lookup('env', 'CITRACER_AGENT_ENABLE_HOOK_COLLECTOR')
+           | default('false', true) | bool }}
+      citracer_agent_allow_broad_capture_windows: >-
+        {{ lookup('env', 'CITRACER_AGENT_ALLOW_BROAD_CAPTURE_WINDOWS')
+           | default('false', true) | bool }}
+      citracer_agent_max_broad_capture_seconds: >-
+        {{ lookup('env', 'CITRACER_AGENT_MAX_BROAD_CAPTURE_SECONDS')
+           | default('120', true) | int }}
+      tags:
+        - citracer_agent

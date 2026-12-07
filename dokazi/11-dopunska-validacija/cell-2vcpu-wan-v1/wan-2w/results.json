@@ -1,0 +1,1321 @@
+{
+  "campaign": "wan-2w-eu-us-wan-2c-v1",
+  "reference": "dokazi/11-dopunska-validacija/cell-2vcpu-v1/rezultati.json",
+  "rtt_gac_us_ms": {
+    "before": 74.456,
+    "after": 78.402
+  },
+  "rtt_gac_eu_ms": {
+    "before": 0.391,
+    "after": 0.414
+  },
+  "W1_e2_fetch_size": {
+    "runs": [
+      {
+        "seq": 2,
+        "state": "gac_join_fs5000",
+        "phase": "warmup",
+        "rep": 0,
+        "fetch_size": 5000,
+        "duration_ms": 6255.17201423645,
+        "e2e_ms": 8651.791,
+        "gac_actual_ms": 5195.206957,
+        "gac_temp_blocks": 4171,
+        "time_valid": true,
+        "result_sha256": "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443",
+        "kf_us": 31,
+        "bytes_us": 4637833,
+        "t_ost_us_ms": 3900.617144,
+        "t_reg_us_ms": 190.3458559999999,
+        "kf_eu": 31,
+        "bytes_eu": 4485391,
+        "t_ost_eu_ms": 181.27200399999998,
+        "t_reg_eu_ms": 266.756996,
+        "fdw_bytes_total": 9123224,
+        "unattributed_tcp_bytes": null,
+        "nft_payload_bytes": 4641957,
+        "nft_not_wg0_packets": 0,
+        "tcp_info_us_bytes": 4637833,
+        "nft_minus_tcp_info": 4124
+      },
+      {
+        "seq": 3,
+        "state": "gac_join_fs1000",
+        "phase": "warmup",
+        "rep": 0,
+        "fetch_size": 1000,
+        "duration_ms": 18345.60799598694,
+        "e2e_ms": 20649.776,
+        "gac_actual_ms": 17293.361924,
+        "gac_temp_blocks": 4171,
+        "time_valid": true,
+        "result_sha256": "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443",
+        "kf_us": 147,
+        "bytes_us": 4651739,
+        "t_ost_us_ms": 15974.384936,
+        "t_reg_us_ms": 185.2980640000002,
+        "kf_eu": 147,
+        "bytes_eu": 4499759,
+        "t_ost_eu_ms": 221.43379600000006,
+        "t_reg_eu_ms": 255.65020399999997,
+        "fdw_bytes_total": 9151498,
+        "unattributed_tcp_bytes": null,
+        "nft_payload_bytes": 4655863,
+        "nft_not_wg0_packets": 0,
+        "tcp_info_us_bytes": 4651739,
+        "nft_minus_tcp_info": 4124
+      },
+      {
+        "seq": 4,
+        "state": "gac_join_fs500",
+        "phase": "warmup",
+        "rep": 0,
+        "fetch_size": 500,
+        "duration_ms": 31498.408317565918,
+        "e2e_ms": 33910.044,
+        "gac_actual_ms": 30435.863961,
+        "gac_temp_blocks": 4171,
+        "time_valid": true,
+        "result_sha256": "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443",
+        "kf_us": 292,
+        "bytes_us": 4667704,
+        "t_ost_us_ms": 29088.177925,
+        "t_reg_us_ms": 155.28107500000002,
+        "kf_eu": 292,
+        "bytes_eu": 4515768,
+        "t_ost_eu_ms": 280.0193169999999,
+        "t_reg_eu_ms": 269.14968300000015,
+        "fdw_bytes_total": 9183472,
+        "unattributed_tcp_bytes": null,
+        "nft_payload_bytes": 4671828,
+        "nft_not_wg0_packets": 0,
+        "tcp_info_us_bytes": 4667704,
+        "nft_minus_tcp_info": 4124
+      },
+      {
+        "seq": 5,
+        "state": "pushdown",
+        "phase": "warmup",
+        "rep": 0,
+        "fetch_size": 1000,
+        "duration_ms": 1445.9359645843506,
+        "e2e_ms": 3948.346,
+        "gac_actual_ms": 465.05015,
+        "gac_temp_blocks": 0,
+        "time_valid": true,
+        "result_sha256": "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443",
+        "kf_us": 1,
+        "bytes_us": 792,
+        "t_ost_us_ms": 153.276048,
+        "t_reg_us_ms": 97.918952,
+        "kf_eu": 1,
+        "bytes_eu": 792,
+        "t_ost_eu_ms": 7.9782880000000205,
+        "t_reg_eu_ms": 205.731712,
+        "fdw_bytes_total": 1584,
+        "unattributed_tcp_bytes": null,
+        "nft_payload_bytes": 4870,
+        "nft_not_wg0_packets": 0,
+        "tcp_info_us_bytes": 792,
+        "nft_minus_tcp_info": 4078
+      },
+      {
+        "seq": 6,
+        "state": "pushdown",
+        "phase": "measured",
+        "rep": 1,
+        "fetch_size": 1000,
+        "duration_ms": 1447.256088256836,
+        "e2e_ms": 3925.037,
+        "gac_actual_ms": 459.339262,
+        "gac_temp_blocks": 0,
+        "time_valid": true,
+        "result_sha256": "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443",
+        "kf_us": 1,
+        "bytes_us": 792,
+        "t_ost_us_ms": 152.955976,
+        "t_reg_us_ms": 95.073024,
+        "kf_eu": 1,
+        "bytes_eu": 792,
+        "t_ost_eu_ms": 7.66112099999998,
+        "t_reg_eu_ms": 203.484879,
+        "fdw_bytes_total": 1584,
+        "unattributed_tcp_bytes": null,
+        "nft_payload_bytes": 4870,
+        "nft_not_wg0_packets": 0,
+        "tcp_info_us_bytes": 792,
+        "nft_minus_tcp_info": 4078
+      },
+      {
+        "seq": 7,
+        "state": "gac_join_fs5000",
+        "phase": "measured",
+        "rep": 1,
+        "fetch_size": 5000,
+        "duration_ms": 6153.236389160156,
+        "e2e_ms": 8373.971,
+        "gac_actual_ms": 5101.871864,
+        "gac_temp_blocks": 4171,
+        "time_valid": true,
+        "result_sha256": "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443",
+        "kf_us": 31,
+        "bytes_us": 4637833,
+        "t_ost_us_ms": 3891.384288,
+        "t_reg_us_ms": 148.099712,
+        "kf_eu": 31,
+        "bytes_eu": 4485391,
+        "t_ost_eu_ms": 181.76740700000002,
+        "t_reg_eu_ms": 279.612593,
+        "fdw_bytes_total": 9123224,
+        "unattributed_tcp_bytes": null,
+        "nft_payload_bytes": 4641957,
+        "nft_not_wg0_packets": 0,
+        "tcp_info_us_bytes": 4637833,
+        "nft_minus_tcp_info": 4124
+      },
+      {
+        "seq": 8,
+        "state": "gac_join_fs500",
+        "phase": "measured",
+        "rep": 1,
+        "fetch_size": 500,
+        "duration_ms": 31958.752870559692,
+        "e2e_ms": 34460.901,
+        "gac_actual_ms": 30886.388604,
+        "gac_temp_blocks": 4171,
+        "time_valid": true,
+        "result_sha256": "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443",
+        "kf_us": 292,
+        "bytes_us": 4667704,
+        "t_ost_us_ms": 29365.550062999995,
+        "t_reg_us_ms": 150.60893700000014,
+        "kf_eu": 292,
+        "bytes_eu": 4515768,
+        "t_ost_eu_ms": 307.87451999999996,
+        "t_reg_eu_ms": 373.38348,
+        "fdw_bytes_total": 9183472,
+        "unattributed_tcp_bytes": null,
+        "nft_payload_bytes": 4672033,
+        "nft_not_wg0_packets": 0,
+        "tcp_info_us_bytes": 4667704,
+        "nft_minus_tcp_info": 4329
+      },
+      {
+        "seq": 9,
+        "state": "gac_join_fs1000",
+        "phase": "measured",
+        "rep": 1,
+        "fetch_size": 1000,
+        "duration_ms": 18418.84994506836,
+        "e2e_ms": 20785.267,
+        "gac_actual_ms": 17362.815129,
+        "gac_temp_blocks": 4171,
+        "time_valid": true,
+        "result_sha256": "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443",
+        "kf_us": 147,
+        "bytes_us": 4651739,
+        "t_ost_us_ms": 16046.791927999999,
+        "t_reg_us_ms": 174.6940719999999,
+        "kf_eu": 147,
+        "bytes_eu": 4499781,
+        "t_ost_eu_ms": 224.18265100000002,
+        "t_reg_eu_ms": 254.67334899999997,
+        "fdw_bytes_total": 9151520,
+        "unattributed_tcp_bytes": null,
+        "nft_payload_bytes": 4655863,
+        "nft_not_wg0_packets": 0,
+        "tcp_info_us_bytes": 4651739,
+        "nft_minus_tcp_info": 4124
+      },
+      {
+        "seq": 10,
+        "state": "pushdown",
+        "phase": "measured",
+        "rep": 2,
+        "fetch_size": 1000,
+        "duration_ms": 1453.3543586730957,
+        "e2e_ms": 3927.378,
+        "gac_actual_ms": 477.589891,
+        "gac_temp_blocks": 0,
+        "time_valid": true,
+        "result_sha256": "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443",
+        "kf_us": 1,
+        "bytes_us": 792,
+        "t_ost_us_ms": 153.085137,
+        "t_reg_us_ms": 94.438863,
+        "kf_eu": 1,
+        "bytes_eu": 792,
+        "t_ost_eu_ms": 8.550256000000019,
+        "t_reg_eu_ms": 221.386744,
+        "fdw_bytes_total": 1584,
+        "unattributed_tcp_bytes": null,
+        "nft_payload_bytes": 4870,
+        "nft_not_wg0_packets": 0,
+        "tcp_info_us_bytes": 792,
+        "nft_minus_tcp_info": 4078
+      },
+      {
+        "seq": 11,
+        "state": "gac_join_fs5000",
+        "phase": "measured",
+        "rep": 2,
+        "fetch_size": 5000,
+        "duration_ms": 6522.591114044189,
+        "e2e_ms": 8916.956,
+        "gac_actual_ms": 5411.726984,
+        "gac_temp_blocks": 4170,
+        "time_valid": true,
+        "result_sha256": "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443",
+        "kf_us": 31,
+        "bytes_us": 4637833,
+        "t_ost_us_ms": 4099.908665,
+        "t_reg_us_ms": 215.069335,
+        "kf_eu": 31,
+        "bytes_eu": 4485325,
+        "t_ost_eu_ms": 186.42487300000005,
+        "t_reg_eu_ms": 264.35812699999997,
+        "fdw_bytes_total": 9123158,
+        "unattributed_tcp_bytes": null,
+        "nft_payload_bytes": 4641957,
+        "nft_not_wg0_packets": 0,
+        "tcp_info_us_bytes": 4637833,
+        "nft_minus_tcp_info": 4124
+      },
+      {
+        "seq": 12,
+        "state": "gac_join_fs1000",
+        "phase": "measured",
+        "rep": 2,
+        "fetch_size": 1000,
+        "duration_ms": 19181.05936050415,
+        "e2e_ms": 21569.825,
+        "gac_actual_ms": 18074.755593,
+        "gac_temp_blocks": 4171,
+        "time_valid": true,
+        "result_sha256": "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443",
+        "kf_us": 147,
+        "bytes_us": 4651739,
+        "t_ost_us_ms": 16620.971962,
+        "t_reg_us_ms": 166.08403799999996,
+        "kf_eu": 147,
+        "bytes_eu": 4499781,
+        "t_ost_eu_ms": 236.17697300000017,
+        "t_reg_eu_ms": 320.77502699999985,
+        "fdw_bytes_total": 9151520,
+        "unattributed_tcp_bytes": null,
+        "nft_payload_bytes": 4655863,
+        "nft_not_wg0_packets": 0,
+        "tcp_info_us_bytes": 4651739,
+        "nft_minus_tcp_info": 4124
+      },
+      {
+        "seq": 13,
+        "state": "gac_join_fs500",
+        "phase": "measured",
+        "rep": 2,
+        "fetch_size": 500,
+        "duration_ms": 33145.95627784729,
+        "e2e_ms": 35795.836,
+        "gac_actual_ms": 32025.6019,
+        "gac_temp_blocks": 4171,
+        "time_valid": true,
+        "result_sha256": "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443",
+        "kf_us": 292,
+        "bytes_us": 4667704,
+        "t_ost_us_ms": 30656.459083,
+        "t_reg_us_ms": 167.02291699999978,
+        "kf_eu": 292,
+        "bytes_eu": 4515768,
+        "t_ost_eu_ms": 299.527639,
+        "t_reg_eu_ms": 249.00336099999998,
+        "fdw_bytes_total": 9183472,
+        "unattributed_tcp_bytes": null,
+        "nft_payload_bytes": 4671828,
+        "nft_not_wg0_packets": 0,
+        "tcp_info_us_bytes": 4667704,
+        "nft_minus_tcp_info": 4124
+      },
+      {
+        "seq": 14,
+        "state": "gac_join_fs500",
+        "phase": "measured",
+        "rep": 3,
+        "fetch_size": 500,
+        "duration_ms": 33318.140268325806,
+        "e2e_ms": 35824.371,
+        "gac_actual_ms": 32209.739751,
+        "gac_temp_blocks": 4171,
+        "time_valid": true,
+        "result_sha256": "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443",
+        "kf_us": 292,
+        "bytes_us": 4667704,
+        "t_ost_us_ms": 30777.738931,
+        "t_reg_us_ms": 171.69706900000008,
+        "kf_eu": 292,
+        "bytes_eu": 4515768,
+        "t_ost_eu_ms": 296.5056320000001,
+        "t_reg_eu_ms": 276.68036799999993,
+        "fdw_bytes_total": 9183472,
+        "unattributed_tcp_bytes": null,
+        "nft_payload_bytes": 4671828,
+        "nft_not_wg0_packets": 0,
+        "tcp_info_us_bytes": 4667704,
+        "nft_minus_tcp_info": 4124
+      },
+      {
+        "seq": 15,
+        "state": "gac_join_fs1000",
+        "phase": "measured",
+        "rep": 3,
+        "fetch_size": 1000,
+        "duration_ms": 19135.396718978882,
+        "e2e_ms": 21539.577,
+        "gac_actual_ms": 18020.122992,
+        "gac_temp_blocks": 4171,
+        "time_valid": true,
+        "result_sha256": "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443",
+        "kf_us": 147,
+        "bytes_us": 4651739,
+        "t_ost_us_ms": 16612.541407,
+        "t_reg_us_ms": 157.80859300000014,
+        "kf_eu": 147,
+        "bytes_eu": 4499759,
+        "t_ost_eu_ms": 225.92186799999993,
+        "t_reg_eu_ms": 271.3861320000001,
+        "fdw_bytes_total": 9151498,
+        "unattributed_tcp_bytes": null,
+        "nft_payload_bytes": 4655863,
+        "nft_not_wg0_packets": 0,
+        "tcp_info_us_bytes": 4651739,
+        "nft_minus_tcp_info": 4124
+      },
+      {
+        "seq": 16,
+        "state": "gac_join_fs5000",
+        "phase": "measured",
+        "rep": 3,
+        "fetch_size": 5000,
+        "duration_ms": 6469.238042831421,
+        "e2e_ms": 8744.526,
+        "gac_actual_ms": 5364.353314,
+        "gac_temp_blocks": 4170,
+        "time_valid": true,
+        "result_sha256": "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443",
+        "kf_us": 31,
+        "bytes_us": 4637833,
+        "t_ost_us_ms": 4099.235420999999,
+        "t_reg_us_ms": 182.59857900000003,
+        "kf_eu": 31,
+        "bytes_eu": 4485391,
+        "t_ost_eu_ms": 171.992873,
+        "t_reg_eu_ms": 270.394127,
+        "fdw_bytes_total": 9123224,
+        "unattributed_tcp_bytes": null,
+        "nft_payload_bytes": 4641957,
+        "nft_not_wg0_packets": 0,
+        "tcp_info_us_bytes": 4637833,
+        "nft_minus_tcp_info": 4124
+      },
+      {
+        "seq": 17,
+        "state": "pushdown",
+        "phase": "measured",
+        "rep": 3,
+        "fetch_size": 1000,
+        "duration_ms": 1463.2787704467773,
+        "e2e_ms": 4126.294,
+        "gac_actual_ms": 444.676815,
+        "gac_temp_blocks": 0,
+        "time_valid": true,
+        "result_sha256": "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443",
+        "kf_us": 1,
+        "bytes_us": 792,
+        "t_ost_us_ms": 161.533165,
+        "t_reg_us_ms": 93.989835,
+        "kf_eu": 1,
+        "bytes_eu": 792,
+        "t_ost_eu_ms": 6.597934999999978,
+        "t_reg_eu_ms": 182.424065,
+        "fdw_bytes_total": 1584,
+        "unattributed_tcp_bytes": null,
+        "nft_payload_bytes": 4870,
+        "nft_not_wg0_packets": 0,
+        "tcp_info_us_bytes": 792,
+        "nft_minus_tcp_info": 4078
+      }
+    ],
+    "states": {
+      "gac_join_fs5000": {
+        "gac_actual_ms": {
+          "median": 5364.353314,
+          "min": 5101.871864,
+          "max": 5411.726984,
+          "n": 3
+        },
+        "duration_ms": {
+          "median": 6469.238042831421,
+          "min": 6153.236389160156,
+          "max": 6522.591114044189,
+          "n": 3
+        },
+        "e2e_ms": {
+          "median": 8744.526,
+          "min": 8373.971,
+          "max": 8916.956,
+          "n": 3
+        },
+        "gac_temp_blocks": {
+          "median": 4170,
+          "min": 4170,
+          "max": 4171,
+          "n": 3
+        },
+        "kf_us": {
+          "median": 31,
+          "min": 31,
+          "max": 31,
+          "n": 3
+        },
+        "bytes_us": {
+          "median": 4637833,
+          "min": 4637833,
+          "max": 4637833,
+          "n": 3
+        },
+        "t_ost_us_ms": {
+          "median": 4099.235420999999,
+          "min": 3891.384288,
+          "max": 4099.908665,
+          "n": 3
+        },
+        "t_reg_us_ms": {
+          "median": 182.59857900000003,
+          "min": 148.099712,
+          "max": 215.069335,
+          "n": 3
+        },
+        "kf_eu": {
+          "median": 31,
+          "min": 31,
+          "max": 31,
+          "n": 3
+        },
+        "t_ost_eu_ms": {
+          "median": 181.76740700000002,
+          "min": 171.992873,
+          "max": 186.42487300000005,
+          "n": 3
+        },
+        "fdw_bytes_total": {
+          "median": 9123224,
+          "min": 9123158,
+          "max": 9123224,
+          "n": 3
+        },
+        "nft_minus_tcp_info": {
+          "median": 4124,
+          "min": 4124,
+          "max": 4124,
+          "n": 3
+        },
+        "u_ost_us": {
+          "median": 0.762736578207406,
+          "min": 0.7575970992479025,
+          "max": 0.7641620864721439,
+          "n": 3
+        },
+        "result_hashes": [
+          "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443"
+        ]
+      },
+      "gac_join_fs1000": {
+        "gac_actual_ms": {
+          "median": 18020.122992,
+          "min": 17362.815129,
+          "max": 18074.755593,
+          "n": 3
+        },
+        "duration_ms": {
+          "median": 19135.396718978882,
+          "min": 18418.84994506836,
+          "max": 19181.05936050415,
+          "n": 3
+        },
+        "e2e_ms": {
+          "median": 21539.577,
+          "min": 20785.267,
+          "max": 21569.825,
+          "n": 3
+        },
+        "gac_temp_blocks": {
+          "median": 4171,
+          "min": 4171,
+          "max": 4171,
+          "n": 3
+        },
+        "kf_us": {
+          "median": 147,
+          "min": 147,
+          "max": 147,
+          "n": 3
+        },
+        "bytes_us": {
+          "median": 4651739,
+          "min": 4651739,
+          "max": 4651739,
+          "n": 3
+        },
+        "t_ost_us_ms": {
+          "median": 16612.541407,
+          "min": 16046.791927999999,
+          "max": 16620.971962,
+          "n": 3
+        },
+        "t_reg_us_ms": {
+          "median": 166.08403799999996,
+          "min": 157.80859300000014,
+          "max": 174.6940719999999,
+          "n": 3
+        },
+        "kf_eu": {
+          "median": 147,
+          "min": 147,
+          "max": 147,
+          "n": 3
+        },
+        "t_ost_eu_ms": {
+          "median": 225.92186799999993,
+          "min": 224.18265100000002,
+          "max": 236.17697300000017,
+          "n": 3
+        },
+        "fdw_bytes_total": {
+          "median": 9151520,
+          "min": 9151498,
+          "max": 9151520,
+          "n": 3
+        },
+        "nft_minus_tcp_info": {
+          "median": 4124,
+          "min": 4124,
+          "max": 4124,
+          "n": 3
+        },
+        "u_ost_us": {
+          "median": 0.9218883475087882,
+          "min": 0.919568282762118,
+          "max": 0.9242045030588426,
+          "n": 3
+        },
+        "result_hashes": [
+          "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443"
+        ]
+      },
+      "gac_join_fs500": {
+        "gac_actual_ms": {
+          "median": 32025.6019,
+          "min": 30886.388604,
+          "max": 32209.739751,
+          "n": 3
+        },
+        "duration_ms": {
+          "median": 33145.95627784729,
+          "min": 31958.752870559692,
+          "max": 33318.140268325806,
+          "n": 3
+        },
+        "e2e_ms": {
+          "median": 35795.836,
+          "min": 34460.901,
+          "max": 35824.371,
+          "n": 3
+        },
+        "gac_temp_blocks": {
+          "median": 4171,
+          "min": 4171,
+          "max": 4171,
+          "n": 3
+        },
+        "kf_us": {
+          "median": 292,
+          "min": 292,
+          "max": 292,
+          "n": 3
+        },
+        "bytes_us": {
+          "median": 4667704,
+          "min": 4667704,
+          "max": 4667704,
+          "n": 3
+        },
+        "t_ost_us_ms": {
+          "median": 30656.459083,
+          "min": 29365.550062999995,
+          "max": 30777.738931,
+          "n": 3
+        },
+        "t_reg_us_ms": {
+          "median": 167.02291699999978,
+          "min": 150.60893700000014,
+          "max": 171.69706900000008,
+          "n": 3
+        },
+        "kf_eu": {
+          "median": 292,
+          "min": 292,
+          "max": 292,
+          "n": 3
+        },
+        "t_ost_eu_ms": {
+          "median": 299.527639,
+          "min": 296.5056320000001,
+          "max": 307.87451999999996,
+          "n": 3
+        },
+        "fdw_bytes_total": {
+          "median": 9183472,
+          "min": 9183472,
+          "max": 9183472,
+          "n": 3
+        },
+        "nft_minus_tcp_info": {
+          "median": 4124,
+          "min": 4124,
+          "max": 4329,
+          "n": 3
+        },
+        "u_ost_us": {
+          "median": 0.9555413725453792,
+          "min": 0.950760234208701,
+          "max": 0.9572484907145492,
+          "n": 3
+        },
+        "result_hashes": [
+          "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443"
+        ]
+      },
+      "pushdown": {
+        "gac_actual_ms": {
+          "median": 459.339262,
+          "min": 444.676815,
+          "max": 477.589891,
+          "n": 3
+        },
+        "duration_ms": {
+          "median": 1453.3543586730957,
+          "min": 1447.256088256836,
+          "max": 1463.2787704467773,
+          "n": 3
+        },
+        "e2e_ms": {
+          "median": 3927.378,
+          "min": 3925.037,
+          "max": 4126.294,
+          "n": 3
+        },
+        "gac_temp_blocks": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "kf_us": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 3
+        },
+        "bytes_us": {
+          "median": 792,
+          "min": 792,
+          "max": 792,
+          "n": 3
+        },
+        "t_ost_us_ms": {
+          "median": 153.085137,
+          "min": 152.955976,
+          "max": 161.533165,
+          "n": 3
+        },
+        "t_reg_us_ms": {
+          "median": 94.438863,
+          "min": 93.989835,
+          "max": 95.073024,
+          "n": 3
+        },
+        "kf_eu": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 3
+        },
+        "t_ost_eu_ms": {
+          "median": 7.66112099999998,
+          "min": 6.597934999999978,
+          "max": 8.550256000000019,
+          "n": 3
+        },
+        "fdw_bytes_total": {
+          "median": 1584,
+          "min": 1584,
+          "max": 1584,
+          "n": 3
+        },
+        "nft_minus_tcp_info": {
+          "median": 4078,
+          "min": 4078,
+          "max": 4078,
+          "n": 3
+        },
+        "u_ost_us": {
+          "median": 0.33299129565806634,
+          "min": 0.32053680340566504,
+          "max": 0.3632596968204875,
+          "n": 3
+        },
+        "result_hashes": [
+          "c1ce576f9d803de8a61901afac6c010e508f4095161f6ff31bd15ef071a21443"
+        ]
+      }
+    },
+    "idle_window": {
+      "us_pg_in_wg0_doff8": {
+        "packets": 0,
+        "bytes": 0
+      },
+      "us_pg_in_wg0_other": {
+        "packets": 0,
+        "bytes": 0
+      },
+      "us_pg_in_not_wg0": {
+        "packets": 0,
+        "bytes": 0
+      },
+      "wg_udp_in_from_us": {
+        "packets": 1,
+        "bytes": 120
+      },
+      "gac_pg_out_wg0": {
+        "packets": 0,
+        "bytes": 0
+      },
+      "payload_bytes_doff8": 0,
+      "seconds": 10.843290286953561
+    },
+    "pushdown_speedup_by_state": {
+      "gac_join_fs5000": 11.6784123583148,
+      "gac_join_fs1000": 39.23053063989988,
+      "gac_join_fs500": 69.72102005946097
+    },
+    "lan_pair": {
+      "gac_join_ms": 1556.3,
+      "pushdown_ms": 351.6,
+      "speedup": 4.43,
+      "gac_temp_blocks": 4170,
+      "fdw_bytes_gac_join": 9151520,
+      "fdw_bytes_pushdown": 1584
+    },
+    "wan_minus_lan_ms": {
+      "gac_join_fs1000": 16463.822992,
+      "pushdown": 107.739262
+    },
+    "fit_t_ost_us_all": {
+      "intercept_ms": 609.5336531688208,
+      "slope_ms_per_fetch": 102.84766609198452,
+      "r2": 0.9973316012293572,
+      "n": 12
+    },
+    "per_fetch_between_fetch_sizes": {
+      "gac_join_fs5000->gac_join_fs1000": {
+        "delta_kf": 116,
+        "delta_t_ost_ms": 12513.305986000001,
+        "ms_per_fetch": 107.87332746551725,
+        "rtt_per_fetch": 1.4114188000041508
+      },
+      "gac_join_fs1000->gac_join_fs500": {
+        "delta_kf": 145,
+        "delta_t_ost_ms": 14043.917676000001,
+        "ms_per_fetch": 96.85460466206897,
+        "rtt_per_fetch": 1.2672494035257424
+      },
+      "gac_join_fs5000->gac_join_fs500": {
+        "delta_kf": 261,
+        "delta_t_ost_ms": 26557.223662000004,
+        "ms_per_fetch": 101.75181479693488,
+        "rtt_per_fetch": 1.3313246908494796
+      }
+    },
+    "rtt_us_ms_mean": 76.429,
+    "same_result_all_states": true,
+    "all_time_valid": true,
+    "tcp_info_vs_nft": {
+      "fixed_difference": {
+        "median": 4124.0,
+        "min": 4078,
+        "max": 4329,
+        "n": 16
+      },
+      "contrasts": [
+        {
+          "rep": 1,
+          "contrast": "gac_join_fs5000-pushdown",
+          "delta_kf": 30,
+          "delta_nft_payload": 4637087,
+          "delta_tcp_info": 4637041,
+          "relative_error": -9.920020909678856e-06
+        },
+        {
+          "rep": 1,
+          "contrast": "gac_join_fs1000-pushdown",
+          "delta_kf": 146,
+          "delta_nft_payload": 4650993,
+          "delta_tcp_info": 4650947,
+          "relative_error": -9.890361047630044e-06
+        },
+        {
+          "rep": 1,
+          "contrast": "gac_join_fs500-pushdown",
+          "delta_kf": 291,
+          "delta_nft_payload": 4667163,
+          "delta_tcp_info": 4666912,
+          "relative_error": -5.3779994399167116e-05
+        },
+        {
+          "rep": 2,
+          "contrast": "gac_join_fs5000-pushdown",
+          "delta_kf": 30,
+          "delta_nft_payload": 4637087,
+          "delta_tcp_info": 4637041,
+          "relative_error": -9.920020909678856e-06
+        },
+        {
+          "rep": 2,
+          "contrast": "gac_join_fs1000-pushdown",
+          "delta_kf": 146,
+          "delta_nft_payload": 4650993,
+          "delta_tcp_info": 4650947,
+          "relative_error": -9.890361047630044e-06
+        },
+        {
+          "rep": 2,
+          "contrast": "gac_join_fs500-pushdown",
+          "delta_kf": 291,
+          "delta_nft_payload": 4666958,
+          "delta_tcp_info": 4666912,
+          "relative_error": -9.856527528210024e-06
+        },
+        {
+          "rep": 3,
+          "contrast": "gac_join_fs5000-pushdown",
+          "delta_kf": 30,
+          "delta_nft_payload": 4637087,
+          "delta_tcp_info": 4637041,
+          "relative_error": -9.920020909678856e-06
+        },
+        {
+          "rep": 3,
+          "contrast": "gac_join_fs1000-pushdown",
+          "delta_kf": 146,
+          "delta_nft_payload": 4650993,
+          "delta_tcp_info": 4650947,
+          "relative_error": -9.890361047630044e-06
+        },
+        {
+          "rep": 3,
+          "contrast": "gac_join_fs500-pushdown",
+          "delta_kf": 291,
+          "delta_nft_payload": 4666958,
+          "delta_tcp_info": 4666912,
+          "relative_error": -9.856527528210024e-06
+        }
+      ],
+      "max_abs_relative_error": 5.3779994399167116e-05,
+      "packets_outside_wg0": 0
+    }
+  },
+  "W2_e3_h4_us": {
+    "runs": [
+      {
+        "seq": 20,
+        "variant": "colocated",
+        "rep": 1,
+        "duration_ms": 1257.117509841919,
+        "gac_actual_ms": 256.15311,
+        "rows": 11,
+        "result_sha256": "70b8ee8ded313ab35743b45df13df95cf19e66e59833c03634d79d8360722a34",
+        "fdw_bytes": 838,
+        "kf_us": 1,
+        "t_ost_us_ms": 161.495724,
+        "t_reg_us_ms": 94.629276,
+        "D_rep_bytes": 0,
+        "T_c_blocks": 0,
+        "T_w_blocks": 0,
+        "h_s": null,
+        "unattributed_tcp_bytes": null
+      },
+      {
+        "seq": 21,
+        "variant": "repartition",
+        "rep": 1,
+        "duration_ms": 7208.666563034058,
+        "gac_actual_ms": 6185.460969,
+        "rows": 11,
+        "result_sha256": "70b8ee8ded313ab35743b45df13df95cf19e66e59833c03634d79d8360722a34",
+        "fdw_bytes": 838,
+        "kf_us": 1,
+        "t_ost_us_ms": 167.92773699999998,
+        "t_reg_us_ms": 6017.520263,
+        "D_rep_bytes": 31969228,
+        "T_c_blocks": 4252,
+        "T_w_blocks": 1621,
+        "h_s": 0.9391694683828489,
+        "unattributed_tcp_bytes": null
+      },
+      {
+        "seq": 22,
+        "variant": "colocated",
+        "rep": 2,
+        "duration_ms": 1248.27241897583,
+        "gac_actual_ms": 245.247318,
+        "rows": 11,
+        "result_sha256": "70b8ee8ded313ab35743b45df13df95cf19e66e59833c03634d79d8360722a34",
+        "fdw_bytes": 838,
+        "kf_us": 1,
+        "t_ost_us_ms": 160.98165999999998,
+        "t_reg_us_ms": 84.21334,
+        "D_rep_bytes": 0,
+        "T_c_blocks": 0,
+        "T_w_blocks": 0,
+        "h_s": null,
+        "unattributed_tcp_bytes": null
+      },
+      {
+        "seq": 23,
+        "variant": "repartition",
+        "rep": 2,
+        "duration_ms": 7238.2001876831055,
+        "gac_actual_ms": 6212.541495,
+        "rows": 11,
+        "result_sha256": "70b8ee8ded313ab35743b45df13df95cf19e66e59833c03634d79d8360722a34",
+        "fdw_bytes": 838,
+        "kf_us": 1,
+        "t_ost_us_ms": 168.37018400000034,
+        "t_reg_us_ms": 6044.148816,
+        "D_rep_bytes": 31969228,
+        "T_c_blocks": 4252,
+        "T_w_blocks": 1621,
+        "h_s": 0.938842128086438,
+        "unattributed_tcp_bytes": null
+      },
+      {
+        "seq": 24,
+        "variant": "colocated",
+        "rep": 3,
+        "duration_ms": 1217.994213104248,
+        "gac_actual_ms": 257.363372,
+        "rows": 11,
+        "result_sha256": "70b8ee8ded313ab35743b45df13df95cf19e66e59833c03634d79d8360722a34",
+        "fdw_bytes": 838,
+        "kf_us": 1,
+        "t_ost_us_ms": 153.92481500000002,
+        "t_reg_us_ms": 103.409185,
+        "D_rep_bytes": 0,
+        "T_c_blocks": 0,
+        "T_w_blocks": 0,
+        "h_s": null,
+        "unattributed_tcp_bytes": null
+      },
+      {
+        "seq": 25,
+        "variant": "repartition",
+        "rep": 3,
+        "duration_ms": 7217.90885925293,
+        "gac_actual_ms": 6230.408496,
+        "rows": 11,
+        "result_sha256": "70b8ee8ded313ab35743b45df13df95cf19e66e59833c03634d79d8360722a34",
+        "fdw_bytes": 838,
+        "kf_us": 1,
+        "t_ost_us_ms": 159.95533700000033,
+        "t_reg_us_ms": 6070.433663,
+        "D_rep_bytes": 31969228,
+        "T_c_blocks": 4981,
+        "T_w_blocks": 892,
+        "h_s": 0.9389184031995047,
+        "unattributed_tcp_bytes": null
+      }
+    ],
+    "summary": {
+      "colocated": {
+        "gac_actual_ms": {
+          "median": 256.15311,
+          "min": 245.247318,
+          "max": 257.363372,
+          "n": 3
+        },
+        "duration_ms": {
+          "median": 1248.27241897583,
+          "min": 1217.994213104248,
+          "max": 1257.117509841919,
+          "n": 3
+        },
+        "fdw_bytes": {
+          "median": 838,
+          "min": 838,
+          "max": 838,
+          "n": 3
+        },
+        "kf_us": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 3
+        },
+        "t_ost_us_ms": {
+          "median": 160.98165999999998,
+          "min": 153.92481500000002,
+          "max": 161.495724,
+          "n": 3
+        },
+        "t_reg_us_ms": {
+          "median": 94.629276,
+          "min": 84.21334,
+          "max": 103.409185,
+          "n": 3
+        },
+        "D_rep_bytes": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "T_c_blocks": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "h_s": null,
+        "rows": {
+          "median": 11,
+          "min": 11,
+          "max": 11,
+          "n": 3
+        },
+        "result_hashes": [
+          "70b8ee8ded313ab35743b45df13df95cf19e66e59833c03634d79d8360722a34"
+        ]
+      },
+      "repartition": {
+        "gac_actual_ms": {
+          "median": 6212.541495,
+          "min": 6185.460969,
+          "max": 6230.408496,
+          "n": 3
+        },
+        "duration_ms": {
+          "median": 7217.90885925293,
+          "min": 7208.666563034058,
+          "max": 7238.2001876831055,
+          "n": 3
+        },
+        "fdw_bytes": {
+          "median": 838,
+          "min": 838,
+          "max": 838,
+          "n": 3
+        },
+        "kf_us": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 3
+        },
+        "t_ost_us_ms": {
+          "median": 167.92773699999998,
+          "min": 159.95533700000033,
+          "max": 168.37018400000034,
+          "n": 3
+        },
+        "t_reg_us_ms": {
+          "median": 6044.148816,
+          "min": 6017.520263,
+          "max": 6070.433663,
+          "n": 3
+        },
+        "D_rep_bytes": {
+          "median": 31969228,
+          "min": 31969228,
+          "max": 31969228,
+          "n": 3
+        },
+        "T_c_blocks": {
+          "median": 4252,
+          "min": 4252,
+          "max": 4981,
+          "n": 3
+        },
+        "h_s": {
+          "median": 0.9389184031995047,
+          "min": 0.938842128086438,
+          "max": 0.9391694683828489,
+          "n": 3
+        },
+        "rows": {
+          "median": 11,
+          "min": 11,
+          "max": 11,
+          "n": 3
+        },
+        "result_hashes": [
+          "70b8ee8ded313ab35743b45df13df95cf19e66e59833c03634d79d8360722a34"
+        ]
+      },
+      "slowdown": 24.253234696233044,
+      "D_rep_over_fdw_bytes": 38149.43675417661,
+      "t_ost_share_repartition": 0.027030441106132196,
+      "lan_pair": {
+        "colocated_ms": 145.07,
+        "repartition_ms": 8671.35,
+        "slowdown": 59.77,
+        "fdw_bytes": 838,
+        "repartition_bytes": 31969228,
+        "h_s_pct": 94.19,
+        "region": "eu"
+      }
+    }
+  },
+  "W3_e4_overhead": {
+    "blocks": [
+      {
+        "block": 1,
+        "idle_ms": 29859.998,
+        "full_ms": 29721.1275100708,
+        "full_e2e_ms": 31927.776,
+        "kf_us": 251,
+        "t_ost_us_ms": 26798.530166,
+        "order": "idle_first",
+        "overhead_pct": -0.4650720001026065,
+        "delta_ms": -138.8704899291988
+      },
+      {
+        "block": 2,
+        "full_ms": 29610.056400299072,
+        "full_e2e_ms": 31758.278,
+        "kf_us": 251,
+        "t_ost_us_ms": 26784.194084,
+        "idle_ms": 29606.066,
+        "order": "full_first",
+        "overhead_pct": 0.013478319946580442,
+        "delta_ms": 3.9904002990733716
+      },
+      {
+        "block": 3,
+        "idle_ms": 29565.405,
+        "full_ms": 30607.212781906128,
+        "full_e2e_ms": 32822.729,
+        "kf_us": 251,
+        "t_ost_us_ms": 27542.072073,
+        "order": "idle_first",
+        "overhead_pct": 3.5237392550723667,
+        "delta_ms": 1041.807781906129
+      },
+      {
+        "block": 4,
+        "full_ms": 31102.731466293335,
+        "full_e2e_ms": 33234.193,
+        "kf_us": 251,
+        "t_ost_us_ms": 28011.116687,
+        "idle_ms": 31042.924,
+        "order": "full_first",
+        "overhead_pct": 0.19266054413344946,
+        "delta_ms": 59.80746629333589
+      },
+      {
+        "block": 5,
+        "idle_ms": 31118.89,
+        "full_ms": 31574.515342712402,
+        "full_e2e_ms": 33830.366,
+        "kf_us": 251,
+        "t_ost_us_ms": 28473.786976,
+        "order": "idle_first",
+        "overhead_pct": 1.464143941870688,
+        "delta_ms": 455.6253427124029
+      },
+      {
+        "block": 6,
+        "full_ms": 31210.076332092285,
+        "full_e2e_ms": 33439.114,
+        "kf_us": 251,
+        "t_ost_us_ms": 28250.872076,
+        "idle_ms": 31069.706,
+        "order": "full_first",
+        "overhead_pct": 0.4517916329568328,
+        "delta_ms": 140.37033209228684
+      }
+    ],
+    "median_overhead_pct": 0.3222260885451411,
+    "bootstrap95_pct": [
+      -0.22579684007801304,
+      2.4939415984715274
+    ],
+    "median_delta_ms": 100.08889919281137,
+    "idle_ms": {
+      "median": 30451.461,
+      "min": 29565.405,
+      "max": 31118.89,
+      "n": 6
+    },
+    "full_ms": {
+      "median": 30854.97212409973,
+      "min": 29610.056400299072,
+      "max": 31574.515342712402,
+      "n": 6
+    },
+    "lan_pair": {
+      "idle_median_ms": 2508.16,
+      "full_median_ms": 2673.88,
+      "median_pct": 7.47,
+      "block_pcts": [
+        -3.35,
+        10.83,
+        8.86,
+        13.17,
+        -3.67,
+        6.08
+      ],
+      "median_delta_ms": 165.72000000000025
+    }
+  },
+  "postflight": {
+    "netem_qdiscs": {
+      "eu-analytics-1": 0,
+      "eu-coord-1": 0,
+      "eu-worker-1": 0,
+      "eu-worker-2": 0,
+      "us-coord-1": 0,
+      "us-worker-1": 0,
+      "us-worker-2": 0
+    },
+    "meter_tables_left": 0,
+    "gac_foreign_servers": [
+      "eu_citus=host=10.61.0.7,port=5432,dbname=app,sslmode=verify-ca,sslrootcert=/etc/thesis/analytics-client/ca.crt,async_capable=false,fetch_size=1000",
+      "us_citus=host=10.62.0.6,port=5432,dbname=app,sslmode=verify-ca,sslrootcert=/etc/thesis/analytics-client/ca.crt,async_capable=false,fetch_size=1000"
+    ],
+    "citus_workers": {
+      "eu": [
+        "10.61.0.4",
+        "10.61.0.6"
+      ],
+      "us": [
+        "10.62.0.3",
+        "10.62.0.4"
+      ]
+    },
+    "citracer_pg_same_as_preflight": true
+  },
+  "validation": {
+    "measured_traces": 24,
+    "all_traces_accepted": true,
+    "profiles_time_valid": "31/31"
+  }
+}

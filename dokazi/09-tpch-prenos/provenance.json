@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-11-29T13:35:32.617267+00:00",
+  "lock_sha256": "66a2ed178b6ce0defc6524724dd9e44d8473d37ac3bd1a706bd39f7aaa4e2017",
+  "model_replay_on_logistics": "10 frozen models × 8 held-out SQL families, agrees within 1e-12",
+  "population_rows": 8661245,
+  "reconstruction": "benchmarks/reprezentacije-v1/inventar/build_inventory.py",
+  "run_index": "runs.csv",
+  "scripts": {
+    "analyze.py": "a8c0f1c1856b2f4f8240101f71111a09702374e5170d67929dcd8537aee94643",
+    "audit_archives.py": "b50f155e7610a14b7d239f09896c0a0f3c92fa13d994b9c05e0c768362192ecb",
+    "checkpoint.py": "04756862623d8ecca4efc860e9c933d99b22e319bb4262bae6beeab4c374c6e1",
+    "cleanup.py": "e8d29c9658cc282d927d4c424446308ed30cd88f73e8432423436ded1c0c9257",
+    "collect.py": "843faef287972dd76a4380ac869285804c2918e1eb62732e383686d944b0a787",
+    "common.py": "d1be4827f01459d9e3c7dc2140a9105896cc96f1d651b582b9f0ae20e0569af9",
+    "config_copy.py": "1c2be5eb6c917e746ea85016111081cad73ad957f056047b676abf08a4488f6d",
+    "freeze.py": "b20739b6184fe3cb2de4faa3561e257b764ba17835e5100cbc121a8552b67a72",
+    "incident.py": "6ff937b41046af12be316ecc3e7fa60d22640abd992075431aa9a46c16a878fd",
+    "load.py": "e2880d91591a854a31429f4a07085f564523e76641f0c505f0ba4a073397d106",
+    "oracle.py": "f0314871b4908ffe1b68796c1f683a27bae4b923d9d18995ec68ef19ae92ad86",
+    "package.py": "51b8a410943ca0b24086475c43183b503563f9ea26d1ff96b071da49c3bc9c20",
+    "plan_shapes.py": "de4e3181250491630140a738c85cb0f9dc6b8bce1f4cdd7fe01bbf8f138e2296",
+    "postflight.py": "40f097e529ea9ef117ffd8f93655b37544690a5e2997a1f652dee4903ccc4313",
+    "render.py": "5a089cf5a2bdacf5910b9b9de781641c1a953e00fe04e4884ced2b0768e1024a",
+    "resume.py": "d32a956f33c2b84e955e6c4b72ab331553778e8c382bc0932f96dd5356c3cc48"
+  },
+  "verification": "provjeri.py"
+}

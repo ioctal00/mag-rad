@@ -1,0 +1,409 @@
+{
+ "provjere_reprodukcije": [
+  {
+   "provjera": "FCM K=6 ciljna funkcija J_2",
+   "izracunato": 767.757069858105,
+   "ocekivano": 767.7570844390153,
+   "tol": 0.001,
+   "ok": true
+  },
+  {
+   "provjera": "KM K=6 SSE",
+   "izracunato": 1592.9028544287191,
+   "ocekivano": 1592.9028964975694,
+   "tol": 0.001,
+   "ok": true
+  },
+  {
+   "provjera": "FCM C0 n_dom",
+   "izracunato": 722,
+   "ocekivano": 722,
+   "tol": 0,
+   "ok": true
+  },
+  {
+   "provjera": "FCM C0 sum u",
+   "izracunato": 682.1991917339635,
+   "ocekivano": 682.2,
+   "tol": 0.05,
+   "ok": true
+  },
+  {
+   "provjera": "FCM C1 n_dom",
+   "izracunato": 73,
+   "ocekivano": 73,
+   "tol": 0,
+   "ok": true
+  },
+  {
+   "provjera": "FCM C1 sum u",
+   "izracunato": 79.02764917422027,
+   "ocekivano": 79.03,
+   "tol": 0.05,
+   "ok": true
+  },
+  {
+   "provjera": "FCM C2 n_dom",
+   "izracunato": 73,
+   "ocekivano": 73,
+   "tol": 0,
+   "ok": true
+  },
+  {
+   "provjera": "FCM C2 sum u",
+   "izracunato": 102.25669801532862,
+   "ocekivano": 102.26,
+   "tol": 0.05,
+   "ok": true
+  },
+  {
+   "provjera": "FCM C3 n_dom",
+   "izracunato": 70,
+   "ocekivano": 70,
+   "tol": 0,
+   "ok": true
+  },
+  {
+   "provjera": "FCM C3 sum u",
+   "izracunato": 75.48401827158436,
+   "ocekivano": 75.48,
+   "tol": 0.05,
+   "ok": true
+  },
+  {
+   "provjera": "FCM C4 n_dom",
+   "izracunato": 77,
+   "ocekivano": 77,
+   "tol": 0,
+   "ok": true
+  },
+  {
+   "provjera": "FCM C4 sum u",
+   "izracunato": 91.218407716495,
+   "ocekivano": 91.22,
+   "tol": 0.05,
+   "ok": true
+  },
+  {
+   "provjera": "FCM C5 n_dom",
+   "izracunato": 165,
+   "ocekivano": 165,
+   "tol": 0,
+   "ok": true
+  },
+  {
+   "provjera": "FCM C5 sum u",
+   "izracunato": 149.81403508840816,
+   "ocekivano": 149.81,
+   "tol": 0.05,
+   "ok": true
+  },
+  {
+   "provjera": "KM C0 n_dom",
+   "izracunato": 76,
+   "ocekivano": 76,
+   "tol": 0,
+   "ok": true
+  },
+  {
+   "provjera": "KM C1 n_dom",
+   "izracunato": 72,
+   "ocekivano": 72,
+   "tol": 0,
+   "ok": true
+  },
+  {
+   "provjera": "KM C2 n_dom",
+   "izracunato": 723,
+   "ocekivano": 723,
+   "tol": 0,
+   "ok": true
+  },
+  {
+   "provjera": "KM C3 n_dom",
+   "izracunato": 76,
+   "ocekivano": 76,
+   "tol": 0,
+   "ok": true
+  },
+  {
+   "provjera": "KM C4 n_dom",
+   "izracunato": 70,
+   "ocekivano": 70,
+   "tol": 0,
+   "ok": true
+  },
+  {
+   "provjera": "KM C5 n_dom",
+   "izracunato": 163,
+   "ocekivano": 163,
+   "tol": 0,
+   "ok": true
+  },
+  {
+   "provjera": "KM centri = sredine klastera (max |razlika|)",
+   "izracunato": 1.8433585524668672e-07,
+   "ocekivano": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "provjera": "FCM centri = sum u^2 z / sum u^2 (max |razlika|)",
+   "izracunato": 2.783921155824487e-07,
+   "ocekivano": 0.0,
+   "tol": 0.001,
+   "ok": true
+  },
+  {
+   "provjera": "Tabela 27 KM C2 T_c/W",
+   "izracunato": 48.462119047095044,
+   "ocekivano": 48.5,
+   "tol": 0.051,
+   "ok": true
+  },
+  {
+   "provjera": "Tabela 27 KM C5 DRF=W/R_g",
+   "izracunato": 1341.2923542526855,
+   "ocekivano": 1341,
+   "tol": 0.5,
+   "ok": true
+  },
+  {
+   "provjera": "Tabela 27 KM C0 ISF_W",
+   "izracunato": 0.9941017368421057,
+   "ocekivano": 0.99,
+   "tol": 0.051,
+   "ok": true
+  },
+  {
+   "provjera": "Tabela 27 KM C3 T_w/W",
+   "izracunato": 47.4275723822592,
+   "ocekivano": 47.4,
+   "tol": 0.051,
+   "ok": true
+  },
+  {
+   "provjera": "Tabela 27 KM C1 R_f/C",
+   "izracunato": 0.6988851805555556,
+   "ocekivano": 0.7,
+   "tol": 0.051,
+   "ok": true
+  },
+  {
+   "provjera": "Tabela 27 KM C4 D_rep/W",
+   "izracunato": 53.95047144032949,
+   "ocekivano": 54.0,
+   "tol": 0.051,
+   "ok": true
+  },
+  {
+   "provjera": "Tabela 27 FCM C0 T_c/W",
+   "izracunato": 46.60524086630282,
+   "ocekivano": 46.6,
+   "tol": 0.051,
+   "ok": true
+  },
+  {
+   "provjera": "Tabela 27 FCM C5 DRF=W/R_g",
+   "izracunato": 1094.9477890554585,
+   "ocekivano": 1095,
+   "tol": 0.5,
+   "ok": true
+  },
+  {
+   "provjera": "Tabela 27 FCM C1 ISF_W",
+   "izracunato": 0.9802193646342371,
+   "ocekivano": 0.98,
+   "tol": 0.051,
+   "ok": true
+  },
+  {
+   "provjera": "Tabela 27 FCM C4 T_w/W",
+   "izracunato": 37.39898646324444,
+   "ocekivano": 37.4,
+   "tol": 0.051,
+   "ok": true
+  },
+  {
+   "provjera": "Tabela 27 FCM C2 R_f/C",
+   "izracunato": 0.6171540702958292,
+   "ocekivano": 0.62,
+   "tol": 0.051,
+   "ok": true
+  },
+  {
+   "provjera": "Tabela 27 FCM C3 D_rep/W",
+   "izracunato": 50.43883990151648,
+   "ocekivano": 50.4,
+   "tol": 0.051,
+   "ok": true
+  },
+  {
+   "provjera": "KM K=2 SSE = zakljucani objective",
+   "izracunato": 6654.275896866142,
+   "ocekivano": 6654.275928480945,
+   "tol": 0.001,
+   "ok": true
+  },
+  {
+   "provjera": "FCM K=2 J_2 = zakljucani objective",
+   "izracunato": 4220.40145558501,
+   "ocekivano": 4220.4014616831555,
+   "tol": 0.001,
+   "ok": true
+  },
+  {
+   "provjera": "KM K=4 SSE = zakljucani objective",
+   "izracunato": 2762.2780200806596,
+   "ocekivano": 2762.27806720072,
+   "tol": 0.001,
+   "ok": true
+  },
+  {
+   "provjera": "FCM K=4 J_2 = zakljucani objective",
+   "izracunato": 1525.4456958907217,
+   "ocekivano": 1525.4457146811556,
+   "tol": 0.001,
+   "ok": true
+  },
+  {
+   "provjera": "KM K=6 SSE = zakljucani objective",
+   "izracunato": 1592.9028544287191,
+   "ocekivano": 1592.9028964975694,
+   "tol": 0.001,
+   "ok": true
+  },
+  {
+   "provjera": "FCM K=6 J_2 = zakljucani objective",
+   "izracunato": 767.757069858105,
+   "ocekivano": 767.7570844390153,
+   "tol": 0.001,
+   "ok": true
+  },
+  {
+   "provjera": "KM K=8 SSE = zakljucani objective",
+   "izracunato": 1191.6765436028309,
+   "ocekivano": 1191.6765964188626,
+   "tol": 0.001,
+   "ok": true
+  },
+  {
+   "provjera": "FCM K=8 J_2 = zakljucani objective",
+   "izracunato": 527.5877469784343,
+   "ocekivano": 527.5877567599489,
+   "tol": 0.001,
+   "ok": true
+  },
+  {
+   "provjera": "KM K=12 SSE = zakljucani objective",
+   "izracunato": 705.8311569461133,
+   "ocekivano": 705.8311586408587,
+   "tol": 0.001,
+   "ok": true
+  },
+  {
+   "provjera": "FCM K=12 J_2 = zakljucani objective",
+   "izracunato": 287.9890052253422,
+   "ocekivano": 287.98900852388874,
+   "tol": 0.001,
+   "ok": true
+  },
+  {
+   "provjera": "KM K=16 SSE = zakljucani objective",
+   "izracunato": 449.56385255786154,
+   "ocekivano": 449.56385512297084,
+   "tol": 0.001,
+   "ok": true
+  },
+  {
+   "provjera": "FCM K=16 J_2 = zakljucani objective",
+   "izracunato": 190.7207248101565,
+   "ocekivano": 190.72072789390418,
+   "tol": 0.001,
+   "ok": true
+  }
+ ],
+ "broj_provjera": 46,
+ "vaznost": {
+  "korelacija_pearson_I_vs_abs_v_fcm": 0.990671645591372,
+  "korelacija_spearman_I_vs_abs_v_fcm": 0.8323925314806774,
+  "omjer_I_prema_abs_v_medijan": 0.6943075535804437,
+  "omjer_I_prema_abs_v_raspon": [
+   0.19216857419255004,
+   5.920328366146718
+  ],
+  "top1_isti_kao_abs_v": 6,
+  "top3_skup_isti_kao_abs_v": 4
+ },
+ "silhouette_po_u_max_K6_fcm": [
+  {
+   "u_max": "<0,5",
+   "count": 141,
+   "mean": 0.2989618605610359
+  },
+  {
+   "u_max": "0,5-0,7",
+   "count": 40,
+   "mean": 0.47130286307574104
+  },
+  {
+   "u_max": "0,7-0,9",
+   "count": 214,
+   "mean": 0.6425815253595748
+  },
+  {
+   "u_max": ">=0,9",
+   "count": 785,
+   "mean": 0.7791334578990228
+  }
+ ],
+ "sweep_path_clustering_v2": [
+  {
+   "k": 2,
+   "eligible": true,
+   "fcm_silhouette": 0.5342669341575456,
+   "kmeans_silhouette": 0.5522712972225616,
+   "joint_silhouette": 0.5432691156900535
+  },
+  {
+   "k": 3,
+   "eligible": true,
+   "fcm_silhouette": 0.5272629545077608,
+   "kmeans_silhouette": 0.557378423984562,
+   "joint_silhouette": 0.5423206892461614
+  },
+  {
+   "k": 4,
+   "eligible": true,
+   "fcm_silhouette": 0.5828915730890103,
+   "kmeans_silhouette": 0.6062079449730936,
+   "joint_silhouette": 0.594549759031052
+  },
+  {
+   "k": 5,
+   "eligible": true,
+   "fcm_silhouette": 0.6490305547845684,
+   "kmeans_silhouette": 0.6490305547845684,
+   "joint_silhouette": 0.6490305547845684
+  },
+  {
+   "k": 6,
+   "eligible": false,
+   "fcm_silhouette": 0.6824481451651218,
+   "kmeans_silhouette": 0.6830595468792504,
+   "joint_silhouette": 0.682753846022186
+  }
+ ],
+ "okruzenje": {
+  "python_analiza": "3.12.3",
+  "numpy": "1.26.4",
+  "pandas": "3.0.2",
+  "ulazi_sha256": {
+   "evaluacija/podaci/putanje.csv": "f6a0f36a6b48c0d344d77744e89b008a669c7722a16dae3514b0b00de314d3cb",
+   "evaluacija/podaci/fiksirani_model.json": "bf8a91b154fff5e36dac86527eb868c4556bd3785f46e48c2dec903b51ac1176",
+   "dokazi/06-reprezentacije-v1/modeli/model_freeze_v1_1_zscore.json": "4863ffc6412ee880c5a9a596d53e643ef49b5099543ccba7013a115bdbf5e0fa",
+   "dokazi/06-reprezentacije-v1/modeli/learned_prototypes_k6.json": "6a59734d2a3cb76571c219a92314b5f1645457a4dd5561803822fe27ebb7b131",
+   "dokazi/04-h2-grupisanje/path-clustering-v2/sweep.csv": "65d2d509dd6278f2e5a601506465398de4915c597c97681dc94536d706c5079e"
+  }
+ }
+}

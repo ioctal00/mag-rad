@@ -1,0 +1,84 @@
+{
+  "h2": {
+    "all": {
+      "macro": {
+        "fcm_dominant": 0.11431738094990859,
+        "fcm_membership": 0.10780835271394008,
+        "kmeans": 0.11483033242556874,
+        "questions": 13,
+        "training_prevalence": 0.13923794488838237
+      },
+      "observed_regional_aggregate": {
+        "fcm_dominant": 0.05859330400166685,
+        "fcm_membership": 0.053700358019268236,
+        "kmeans": 0.05859034302694092,
+        "questions": 13,
+        "training_prevalence": 0.054172603501728485
+      },
+      "observed_worker_join": {
+        "fcm_dominant": 0.21202679969940252,
+        "fcm_membership": 0.20715504510688124,
+        "kmeans": 0.21213688185621374,
+        "questions": 13,
+        "training_prevalence": 0.2413983761294727
+      },
+      "regional_operator_spill_present": {
+        "fcm_dominant": 0.11553720974582317,
+        "fcm_membership": 0.09720085374370857,
+        "kmeans": 0.11540570914472778,
+        "questions": 13,
+        "training_prevalence": 0.0917300260435092
+      },
+      "worker_operator_spill_present": {
+        "fcm_dominant": 0.07111221035274186,
+        "fcm_membership": 0.0731771539859022,
+        "kmeans": 0.07318839567439249,
+        "questions": 13,
+        "training_prevalence": 0.16965077387881913
+      }
+    },
+    "coexistence": {
+      "macro": {
+        "fcm_dominant": 0.2606649518513557,
+        "fcm_membership": 0.2291944081032242,
+        "kmeans": 0.2625592824992739,
+        "questions": 6,
+        "training_prevalence": 0.37515054804311315
+      },
+      "observed_regional_aggregate": {
+        "fcm_dominant": 0.05363732764381088,
+        "fcm_membership": 0.050285022262012195,
+        "kmeans": 0.05286644551690787,
+        "questions": 6,
+        "training_prevalence": 0.054391678647207876
+      },
+      "observed_worker_join": {
+        "fcm_dominant": 0.3735728412207247,
+        "fcm_membership": 0.3586893223098196,
+        "kmeans": 0.3763151344948413,
+        "questions": 6,
+        "training_prevalence": 0.4937710827265982
+      },
+      "regional_operator_spill_present": {
+        "fcm_dominant": 0.305806021789857,
+        "fcm_membership": 0.28423192308644724,
+        "kmeans": 0.30742283475412185,
+        "questions": 6,
+        "training_prevalence": 0.270142282949172
+      },
+      "worker_operator_spill_present": {
+        "fcm_dominant": 0.3096436167510299,
+        "fcm_membership": 0.22357136475461778,
+        "kmeans": 0.31363271523122455,
+        "questions": 6,
+        "training_prevalence": 0.6822971478494746
+      }
+    },
+    "membership_advantage_under_protocol": true
+  },
+  "questions": 13,
+  "selected_k": 5,
+  "state_paths": 936,
+  "states": 444,
+  "successful_folds": 13
+}

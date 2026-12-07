@@ -1,0 +1,91 @@
+---
+- name: Configure analytics node
+  when: analytics_node_enabled | bool
+  block:
+    - name: Derive analytics node region from inventory groups
+      ansible.builtin.set_fact:
+        analytics_node_region_effective: >-
+          {{
+            analytics_node_region
+            if analytics_node_region | length > 0
+            else (hostvars[inventory_hostname].logical_region | default('global'))
+          }}
+
+    - name: Ensure analytics node directories exist
+      ansible.builtin.file:
+        path: "{{ item }}"
+        state: directory
+        owner: root
+        group: root
+        mode: "0755"
+      loop:
+        - "{{ analytics_node_repo_dir | dirname }}"
+        - "{{ analytics_node_log_dir }}"
+        - "{{ analytics_node_run_root }}"
+        - "{{ analytics_node_tls_dir }}"
+
+    - name: Install analytics node packages
+      ansible.builtin.apt:
+        name: "{{ analytics_node_extra_packages }}"
+        state: present
+        update_cache: true
+        cache_valid_time: 3600
+
+    - name: Derive private CIDRs allowed to reach temporary iperf listeners
+      ansible.builtin.set_fact:
+        analytics_node_iperf_allowed_cidrs_effective: >-
+          {{
+            (
+              analytics_node_iperf_allowed_cidrs
+              + (
+                  [hostvars[inventory_hostname].vpc_cidr]
+                  if hostvars[inventory_hostname].vpc_cidr is defined
+                  and hostvars[inventory_hostname].vpc_cidr
+                  else []
+                )
+            )
+            | unique
+          }}
+      when: analytics_node_iperf_measurement_enabled | bool
+
+    - name: Check analytics node firewall status
+      ansible.builtin.command: ufw status
+      register: analytics_node_ufw_status
+      changed_when: false
+      when: analytics_node_iperf_measurement_enabled | bool
+
+    - name: Allow temporary iperf listeners only from private experiment CIDRs
+      ansible.builtin.command:
+        cmd: >-
+          ufw allow proto tcp from {{ item }}
+          to any port {{ analytics_node_iperf_port_range }}
+      loop: "{{ analytics_node_iperf_allowed_cidrs_effective }}"
+      register: analytics_node_iperf_ufw_allow
+      changed_when: "'Rule added' in analytics_node_iperf_ufw_allow.stdout"
+      when:
+        - analytics_node_iperf_measurement_enabled | bool
+        - "'Status: active' in analytics_node_ufw_status.stdout"
+
+    - name: Deploy analytics client CA certificate
+      ansible.builtin.copy:
+        src: "{{ analytics_node_tls_ca_src }}"
+        dest: "{{ analytics_node_tls_dir }}/{{ analytics_node_tls_ca_filename }}"
+        owner: root
+        group: root
+        mode: "0644"
+
+    - name: Configure local analytics PostgreSQL
+      ansible.builtin.import_tasks: postgresql.yml
+      when: analytics_node_postgresql_enabled | bool
+
+    - name: Install uv via official installer
+      ansible.builtin.shell: "curl -LsSf {{ analytics_node_uv_installer_url }} | sh"
+      args:
+        creates: "{{ analytics_node_uv_install_dir }}/uv"
+
+    - name: Symlink uv into /usr/local/bin
+      ansible.builtin.file:
+        src: "{{ analytics_node_uv_install_dir }}/uv"
+        dest: /usr/local/bin/uv
+        state: link
+

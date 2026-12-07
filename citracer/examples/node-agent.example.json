@@ -1,0 +1,25 @@
+{
+  "node_id": "eu-worker-1",
+  "logical_region": "eu",
+  "node_role": "worker",
+  "database_endpoint": "10.7.144.4",
+  "bind_host": "10.7.144.4",
+  "port": 8743,
+  "auth_required": true,
+  "spool_dir": "/var/lib/citracer-agent",
+  "allowed_databases": ["app"],
+  "enabled_collectors": [
+    "clock",
+    "postgres_activity",
+    "postgres_hook_events",
+    "postgres_metadata"
+  ],
+  "postgres_command": ["psql", "-U", "citracer_agent"],
+  "postgres_log_sources": {},
+  "postgres_hook_spool_dir": "/var/lib/postgresql/citracer-events",
+  "max_capture_seconds": 3600,
+  "allow_broad_capture_windows": false,
+  "max_broad_capture_seconds": 120,
+  "max_archive_bytes": 67108864,
+  "max_spool_bytes": 1073741824
+}

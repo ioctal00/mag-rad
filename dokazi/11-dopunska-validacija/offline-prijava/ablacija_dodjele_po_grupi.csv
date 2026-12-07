@@ -1,0 +1,43 @@
+uklonjena_grupa,fcm_prototip,arhetip,n_dom,zadrzano_dom,zadrzano_pct
+privremeni upis (spill),C0,prolazni tok,722,659,91.3
+privremeni upis (spill),C1,neravnomjerni workeri,73,73,100.0
+privremeni upis (spill),C2,GAC odbacuje redove,73,71,97.3
+privremeni upis (spill),C3,repartition i dvostruki upis,70,70,100.0
+privremeni upis (spill),C4,dvostruki privremeni upis,77,36,46.8
+privremeni upis (spill),C5,snažna redukcija u regionu,165,161,97.6
+privremeni upis (spill),ukupno,,1180,1070,90.7
+repartition,C0,prolazni tok,722,722,100.0
+repartition,C1,neravnomjerni workeri,73,73,100.0
+repartition,C2,GAC odbacuje redove,73,73,100.0
+repartition,C3,repartition i dvostruki upis,70,69,98.6
+repartition,C4,dvostruki privremeni upis,77,62,80.5
+repartition,C5,snažna redukcija u regionu,165,165,100.0
+repartition,ukupno,,1180,1164,98.6
+neravnomjernost,C0,prolazni tok,722,722,100.0
+neravnomjernost,C1,neravnomjerni workeri,73,54,74.0
+neravnomjernost,C2,GAC odbacuje redove,73,70,95.9
+neravnomjernost,C3,repartition i dvostruki upis,70,70,100.0
+neravnomjernost,C4,dvostruki privremeni upis,77,77,100.0
+neravnomjernost,C5,snažna redukcija u regionu,165,165,100.0
+neravnomjernost,ukupno,,1180,1158,98.1
+GAC filter,C0,prolazni tok,722,440,60.9
+GAC filter,C1,neravnomjerni workeri,73,73,100.0
+GAC filter,C2,GAC odbacuje redove,73,27,37.0
+GAC filter,C3,repartition i dvostruki upis,70,70,100.0
+GAC filter,C4,dvostruki privremeni upis,77,77,100.0
+GAC filter,C5,snažna redukcija u regionu,165,153,92.7
+GAC filter,ukupno,,1180,840,71.2
+regionalna redukcija,C0,prolazni tok,722,722,100.0
+regionalna redukcija,C1,neravnomjerni workeri,73,73,100.0
+regionalna redukcija,C2,GAC odbacuje redove,73,73,100.0
+regionalna redukcija,C3,repartition i dvostruki upis,70,70,100.0
+regionalna redukcija,C4,dvostruki privremeni upis,77,77,100.0
+regionalna redukcija,C5,snažna redukcija u regionu,165,141,85.5
+regionalna redukcija,ukupno,,1180,1156,98.0
+FDW dohvat,C0,prolazni tok,722,711,98.5
+FDW dohvat,C1,neravnomjerni workeri,73,73,100.0
+FDW dohvat,C2,GAC odbacuje redove,73,71,97.3
+FDW dohvat,C3,repartition i dvostruki upis,70,70,100.0
+FDW dohvat,C4,dvostruki privremeni upis,77,77,100.0
+FDW dohvat,C5,snažna redukcija u regionu,165,151,91.5
+FDW dohvat,ukupno,,1180,1153,97.7

@@ -1,0 +1,232 @@
+{
+  "source_commit": "2ef42d7286351af4eccff220066e06deb5348dbc",
+  "archive_hint": "$CITRACER_ARCHIVE_ROOT/citracer",
+  "traces": [
+    {
+      "example_id": "identity-same-sql-same-region",
+      "source_repository": "citracer",
+      "source_path": "examples/traces/identity/same-sql-same-region.json",
+      "sha256": "101b73fc7274e9da04fdff90bc2c9c1032bb52d3f947b100385fe51aa074570f",
+      "bytes": 6886239
+    },
+    {
+      "example_id": "identity-same-sql-two-regions",
+      "source_repository": "citracer",
+      "source_path": "examples/traces/identity/same-sql-two-regions.json",
+      "sha256": "a96b2ce54af0bad0c5efc3c649276e94e7cfaa9498be182a3ee7ae2957c62cf9",
+      "bytes": 7377927
+    },
+    {
+      "example_id": "async-three-regions-baseline",
+      "source_repository": "citracer",
+      "source_path": "examples/traces/readiness/async-fdw-disabled.json",
+      "sha256": "c2265b55d7939c7e3545a7df608fc8ed65226bcaa49b55a838c92f08e63cbb76",
+      "bytes": 8524353
+    },
+    {
+      "example_id": "async-three-regions",
+      "source_repository": "citracer",
+      "source_path": "examples/traces/readiness/async-n3-aggregate.json",
+      "sha256": "bb011169038485956516896b764a164168dc1b8f7db00a324983c5e339b06444",
+      "bytes": 8520712
+    },
+    {
+      "example_id": "quick-three-region-pushdown",
+      "source_repository": "citracer",
+      "source_path": "examples/traces/readiness/quick-n3-pushdown.json",
+      "sha256": "9ec9817c3e518529e3957f70e252a3b89b7ff95a019715b8cd722ca87c8c36a3",
+      "bytes": 5158064
+    },
+    {
+      "example_id": "apac-repartition-join",
+      "source_repository": "citracer",
+      "source_path": "examples/traces/readiness/apac-repartition-join.json",
+      "sha256": "33281d6674e0f440f44a5e529783df2f98d718160f014e08905373c4272673cf",
+      "bytes": 28907677
+    },
+    {
+      "example_id": "join-before-regional-pushdown",
+      "source_repository": "citracer",
+      "source_path": "examples/traces/readiness/join-before-pushdown.json",
+      "sha256": "0132911ed45f38f77e3856f778f1edb41c3435ce42ecaed409354a99e5f31891",
+      "bytes": 12519163
+    },
+    {
+      "example_id": "join-after-regional-pushdown",
+      "source_repository": "citracer",
+      "source_path": "examples/traces/readiness/join-after-pushdown.json",
+      "sha256": "017b2d3dc68e54b5aef739104873f32e80a4d1cc1c1c3f29be84731ef7d6040a",
+      "bytes": 12307184
+    },
+    {
+      "example_id": "topology-r3-w2-fdw-flow",
+      "source_repository": "citracer",
+      "source_path": "examples/traces/topology/r3-w2-fdw-flow.json",
+      "sha256": "27beb71fc4e482d45a7ad54f217392e08e90ce90decdd475a4c423c4c28ea66d",
+      "bytes": 12183906
+    },
+    {
+      "example_id": "topology-r3-w6-fdw-flow",
+      "source_repository": "citracer",
+      "source_path": "examples/traces/topology/r3-w6-fdw-flow.json",
+      "sha256": "958fc4776b4f4d25ac2f6c0903f309060ef6eb8c8bb98bbacecb3d39e24108b9",
+      "bytes": 19236448
+    },
+    {
+      "example_id": "topology-r4-w2-fdw-flow",
+      "source_repository": "citracer",
+      "source_path": "examples/traces/topology/r4-w2-fdw-flow.json",
+      "sha256": "c2ba835baa6ea2affc9d79a24b5c4647be7da657f5fbfa6d02b264a97a5dcffa",
+      "bytes": 16126987
+    }
+  ],
+  "thesis_examples": {
+    "archives": {
+      "accounting-corpus": {
+        "archive_hint": "$CITRACER_ACCOUNTING_CORPUS_DIR (20260825-accounting-large-corpus-v1/campaigns)",
+        "environment_variable": "CITRACER_ACCOUNTING_CORPUS_DIR",
+        "campaign_id": "20260825-accounting-large-corpus-v1"
+      },
+      "tpch-network-panel": {
+        "archive_hint": "local/tpch-sf1-dugi/runs",
+        "environment_variable": "CITRACER_TPCH_NETWORK_RUNS_DIR",
+        "campaign_id": "tpch-sf1-dugi"
+      }
+    },
+    "traces": [
+      {
+        "example_id": "thesis-running-example-gac-join",
+        "archive": "accounting-corpus",
+        "capture_id": "shard-003:shard-003-cond-29fe7abf5f8891b8712b:r01",
+        "source_path": "shard-003/captures/repetition-01/runs/shard-003-cond-29fe7abf5f8891b8712b/trace/trace-document.json.gz",
+        "compression": "gzip",
+        "sha256": "4e63aa6af23929f7446c890aac908f048b29b92e95c5d9334fff568b1674322a",
+        "bytes": 25061323,
+        "sql_path": "shard-003/captures/repetition-01/runs/shard-003-cond-29fe7abf5f8891b8712b/query.sql",
+        "evidence_index": "dokazi/01-tehnicka-validacija/accounting-diff-closed-loop-v1/trace-index.csv"
+      },
+      {
+        "example_id": "thesis-running-example-regional-join",
+        "archive": "accounting-corpus",
+        "capture_id": "shard-003:shard-003-cond-d1ef80721a603707b2de:r01",
+        "source_path": "shard-003/captures/repetition-01/runs/shard-003-cond-d1ef80721a603707b2de/trace/trace-document.json.gz",
+        "compression": "gzip",
+        "sha256": "738fd93bfae7094d0f5ae7f4066fa22ffa34ac8641ed4ad050e251d95fae6402",
+        "bytes": 24727949,
+        "sql_path": "shard-003/captures/repetition-01/runs/shard-003-cond-d1ef80721a603707b2de/query.sql",
+        "evidence_index": "dokazi/01-tehnicka-validacija/accounting-diff-closed-loop-v1/trace-index.csv"
+      },
+      {
+        "example_id": "thesis-work-mem-64kb",
+        "archive": "accounting-corpus",
+        "capture_id": "shard-002:shard-002-cond-4cc7dbd206f14afb26a0:r01",
+        "source_path": "shard-002/captures/repetition-01/runs/shard-002-cond-4cc7dbd206f14afb26a0/trace/trace-document.json.gz",
+        "compression": "gzip",
+        "sha256": "9895c1b77504140216458a2792f7e364aae96850ba96ffbe19d1057a73d1ae93",
+        "bytes": 13200079,
+        "sql_path": "shard-002/captures/repetition-01/runs/shard-002-cond-4cc7dbd206f14afb26a0/query.sql",
+        "evidence_index": "dokazi/01-tehnicka-validacija/accounting-diff-closed-loop-v1/trace-index.csv"
+      },
+      {
+        "example_id": "thesis-work-mem-256mb",
+        "archive": "accounting-corpus",
+        "capture_id": "shard-002:shard-002-cond-1cfea3aa0cb23e37acad:r01",
+        "source_path": "shard-002/captures/repetition-01/runs/shard-002-cond-1cfea3aa0cb23e37acad/trace/trace-document.json.gz",
+        "compression": "gzip",
+        "sha256": "2f92e922c481910e8d3af4980fc07d43eb78f5ba52c50dbe1f1ac42147b11f24",
+        "bytes": 13182200,
+        "sql_path": "shard-002/captures/repetition-01/runs/shard-002-cond-1cfea3aa0cb23e37acad/query.sql",
+        "evidence_index": "dokazi/01-tehnicka-validacija/accounting-diff-closed-loop-v1/trace-index.csv"
+      },
+      {
+        "example_id": "thesis-repeat-control-first",
+        "archive": "accounting-corpus",
+        "capture_id": "shard-008:shard-008-cond-091dd4983ca20cf8b452:r01",
+        "source_path": "shard-008/captures/repetition-01/runs/shard-008-cond-091dd4983ca20cf8b452/trace/trace-document.json.gz",
+        "compression": "gzip",
+        "sha256": "99baa85b3735d3c162c894ada5121f6a5866e1a109ac639724399792b13a7b65",
+        "bytes": 9485062,
+        "sql_path": "shard-008/captures/repetition-01/runs/shard-008-cond-091dd4983ca20cf8b452/query.sql",
+        "evidence_index": "dokazi/01-tehnicka-validacija/accounting-diff-closed-loop-v1/trace-index.csv"
+      },
+      {
+        "example_id": "thesis-repeat-control-second",
+        "archive": "accounting-corpus",
+        "capture_id": "shard-008:shard-008-cond-091dd4983ca20cf8b452:r02",
+        "source_path": "shard-008/captures/repetition-02/runs/shard-008-cond-091dd4983ca20cf8b452/trace/trace-document.json.gz",
+        "compression": "gzip",
+        "sha256": "226d93af250a8a59abfacded449fd7d3438c9d8804d5818853b5430904ebf004",
+        "bytes": 9483105,
+        "sql_path": "shard-008/captures/repetition-02/runs/shard-008-cond-091dd4983ca20cf8b452/query.sql",
+        "evidence_index": "dokazi/01-tehnicka-validacija/accounting-diff-closed-loop-v1/trace-index.csv"
+      },
+      {
+        "example_id": "thesis-h4-join-repartition",
+        "archive": "accounting-corpus",
+        "capture_id": "shard-010:shard-010-cond-6fbb71a4f51b56aec3a7:r01",
+        "source_path": "shard-010/captures/repetition-01/runs/shard-010-cond-6fbb71a4f51b56aec3a7/trace/trace-document.json.gz",
+        "compression": "gzip",
+        "sha256": "f879507c5f16a1dec6afc8fb9edd5f8f9e1493bba0acfd3e4fdfe0824a556e23",
+        "bytes": 40849117,
+        "sql_path": "shard-010/captures/repetition-01/runs/shard-010-cond-6fbb71a4f51b56aec3a7/query.sql",
+        "evidence_index": "dokazi/02-h4-kompaktan-izlaz/h4-existing-evidence-v1/TRACE_INDEX.csv"
+      },
+      {
+        "example_id": "thesis-h4-join-colocated",
+        "archive": "accounting-corpus",
+        "capture_id": "shard-010:shard-010-cond-4965f7a0a780e5f0bacc:r01",
+        "source_path": "shard-010/captures/repetition-01/runs/shard-010-cond-4965f7a0a780e5f0bacc/trace/trace-document.json.gz",
+        "compression": "gzip",
+        "sha256": "386e506750cc7e305ec980540da51be1b38709ff16443820e8eaa4cb623591e6",
+        "bytes": 6943051,
+        "sql_path": "shard-010/captures/repetition-01/runs/shard-010-cond-4965f7a0a780e5f0bacc/query.sql",
+        "evidence_index": "dokazi/02-h4-kompaktan-izlaz/h4-existing-evidence-v1/TRACE_INDEX.csv"
+      },
+      {
+        "example_id": "thesis-h4-placement-concentrated",
+        "archive": "accounting-corpus",
+        "capture_id": "shard-012:shard-012-batch-120-skew-pilo-70e9784f1fc3:r01",
+        "source_path": "shard-012/captures/repetition-01/runs/shard-012-batch-120-skew-pilo-70e9784f1fc3/trace/trace-document.json.gz",
+        "compression": "gzip",
+        "sha256": "b14632f7e99cb1143e2dcd71c29ad2d1b5a360ef96aade8ee428a2460636d725",
+        "bytes": 12224195,
+        "sql_path": "shard-012/captures/repetition-01/runs/shard-012-batch-120-skew-pilo-70e9784f1fc3/query.sql",
+        "evidence_index": "dokazi/02-h4-kompaktan-izlaz/h4-existing-evidence-v1/TRACE_INDEX.csv"
+      },
+      {
+        "example_id": "thesis-h4-placement-balanced",
+        "archive": "accounting-corpus",
+        "capture_id": "shard-012:shard-012-batch-120-skew-pilo-94698becb03f:r01",
+        "source_path": "shard-012/captures/repetition-01/runs/shard-012-batch-120-skew-pilo-94698becb03f/trace/trace-document.json.gz",
+        "compression": "gzip",
+        "sha256": "47d6d244e76135e2ef1f88097272c4620139393309fc996b51b4430af892dffa",
+        "bytes": 12233273,
+        "sql_path": "shard-012/captures/repetition-01/runs/shard-012-batch-120-skew-pilo-94698becb03f/query.sql",
+        "evidence_index": "dokazi/02-h4-kompaktan-izlaz/h4-existing-evidence-v1/TRACE_INDEX.csv"
+      },
+      {
+        "example_id": "thesis-tpch-q8",
+        "archive": "tpch-network-panel",
+        "capture_id": "net-r1-q08",
+        "source_path": "net-r1-q08/exp-f7d35cbd786e4e95-1-1/trace.json",
+        "compression": "none",
+        "sha256": "e93ba0c3f879929248fed6be95464129a4c82c998f36bc4f8fe44d9e0f7167bd",
+        "bytes": 29020193,
+        "sql_json_path": "net-r1-q08/exp-f7d35cbd786e4e95-1-1/request.json",
+        "sql_json_field": "sql",
+        "evidence_index": "dokazi/10-tpch-mreza/citracer-mjere.csv"
+      }
+    ]
+  },
+  "external_live_campaigns": [
+    {
+      "campaign_id": "live-reprezentacije-v1",
+      "archive_hint": "local/live-reprezentacije-v1",
+      "index_path": "dokazi/06-reprezentacije-v1/rezultati_live/LIVE_TRACE_INDEX.csv",
+      "main_archives": 324,
+      "pilot_archives": 29,
+      "total_archives": 353,
+      "total_bytes": 2022073343
+    }
+  ]
+}

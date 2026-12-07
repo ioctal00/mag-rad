@@ -1,0 +1,1703 @@
+[
+  {
+    "capture": "001-A-q01_partial-w",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 282.391,
+    "t_lok_ms": 0.16200000000003456,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 67.478,
+        "t_reg_ms": 63.291506,
+        "t_ost_ms": 4.186493999999996,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2326
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 214.751,
+        "t_reg_ms": 54.77041,
+        "t_ost_ms": 159.98059,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2326
+      }
+    ],
+    "W": 125000,
+    "Rg": 182,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 4652,
+    "subplan_shares": []
+  },
+  {
+    "capture": "002-A-q03_partial-w",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 304.683,
+    "t_lok_ms": 0.07799999999997453,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 82.795,
+        "t_reg_ms": 77.151515,
+        "t_ost_ms": 5.643484999999998,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 751
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 221.81,
+        "t_reg_ms": 61.147187,
+        "t_ost_ms": 160.662813,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 751
+      }
+    ],
+    "W": 562500,
+    "Rg": 58,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 1502,
+    "subplan_shares": []
+  },
+  {
+    "capture": "003-A-q03_detail-w",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 5535.274,
+    "t_lok_ms": 29.996000000001004,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 144.605,
+        "t_reg_ms": 91.44316500000006,
+        "t_ost_ms": 53.161834999999925,
+        "kf": 48,
+        "fetch_size": 1000,
+        "bytes": 852022
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 5360.673,
+        "t_reg_ms": 69.18831699999998,
+        "t_ost_ms": 5291.484683,
+        "kf": 48,
+        "fetch_size": 1000,
+        "bytes": 847402
+      }
+    ],
+    "W": 562500,
+    "Rg": 95517,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 1699424,
+    "subplan_shares": []
+  },
+  {
+    "capture": "004-A-q01_detail-w",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 7280.624,
+    "t_lok_ms": 44.74499999999989,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 166.851,
+        "t_reg_ms": 99.70899699999998,
+        "t_ost_ms": 67.14200300000002,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349656
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 7069.028,
+        "t_reg_ms": 69.21737299999995,
+        "t_ost_ms": 6999.810627000001,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349655
+      }
+    ],
+    "W": 125000,
+    "Rg": 125000,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2699311,
+    "subplan_shares": []
+  },
+  {
+    "capture": "005-A-q01_detail_fs500-w",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 12038.761,
+    "t_lok_ms": 44.23899999999958,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 198.974,
+        "t_reg_ms": 104.42280500000004,
+        "t_ost_ms": 94.55119499999995,
+        "kf": 126,
+        "fetch_size": 500,
+        "bytes": 1355262
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 11795.548,
+        "t_reg_ms": 59.57965600000002,
+        "t_ost_ms": 11735.968344,
+        "kf": 126,
+        "fetch_size": 500,
+        "bytes": 1355261
+      }
+    ],
+    "W": 125000,
+    "Rg": 125000,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2710523,
+    "subplan_shares": []
+  },
+  {
+    "capture": "006-A-q01_detail_fs500-r1",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 12016.985,
+    "t_lok_ms": 53.22400000000016,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 174.022,
+        "t_reg_ms": 75.29548199999998,
+        "t_ost_ms": 98.72651800000001,
+        "kf": 126,
+        "fetch_size": 500,
+        "bytes": 1355262
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 11789.739,
+        "t_reg_ms": 66.56760000000004,
+        "t_ost_ms": 11723.1714,
+        "kf": 126,
+        "fetch_size": 500,
+        "bytes": 1355261
+      }
+    ],
+    "W": 125000,
+    "Rg": 125000,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2710523,
+    "subplan_shares": []
+  },
+  {
+    "capture": "007-A-q01_detail-r1",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 7253.097,
+    "t_lok_ms": 41.34199999999964,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 154.625,
+        "t_reg_ms": 89.10256600000004,
+        "t_ost_ms": 65.52243399999996,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349656
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 7057.13,
+        "t_reg_ms": 62.90519500000002,
+        "t_ost_ms": 6994.224805,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349655
+      }
+    ],
+    "W": 125000,
+    "Rg": 125000,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2699311,
+    "subplan_shares": []
+  },
+  {
+    "capture": "008-A-q03_detail-r1",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 5549.071,
+    "t_lok_ms": 29.807999999999083,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 147.234,
+        "t_reg_ms": 96.05486300000005,
+        "t_ost_ms": 51.179136999999955,
+        "kf": 48,
+        "fetch_size": 1000,
+        "bytes": 852022
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 5372.029,
+        "t_reg_ms": 78.27250599999999,
+        "t_ost_ms": 5293.756494,
+        "kf": 48,
+        "fetch_size": 1000,
+        "bytes": 847402
+      }
+    ],
+    "W": 562500,
+    "Rg": 95517,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 1699424,
+    "subplan_shares": []
+  },
+  {
+    "capture": "009-A-q01_partial-r1",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 285.775,
+    "t_lok_ms": 0.1419999999999959,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 80.908,
+        "t_reg_ms": 74.208538,
+        "t_ost_ms": 6.699461999999997,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2326
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 204.725,
+        "t_reg_ms": 45.228045,
+        "t_ost_ms": 159.49695499999999,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2326
+      }
+    ],
+    "W": 125000,
+    "Rg": 182,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 4652,
+    "subplan_shares": []
+  },
+  {
+    "capture": "010-A-q03_partial-r1",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 318.049,
+    "t_lok_ms": 0.08199999999999363,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 99.416,
+        "t_reg_ms": 93.8841,
+        "t_ost_ms": 5.531899999999993,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 751
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 218.551,
+        "t_reg_ms": 58.212006,
+        "t_ost_ms": 160.33899399999999,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 751
+      }
+    ],
+    "W": 562500,
+    "Rg": 58,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 1502,
+    "subplan_shares": []
+  },
+  {
+    "capture": "011-A-q01_partial-r2",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 282.685,
+    "t_lok_ms": 0.1400000000000432,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 75.922,
+        "t_reg_ms": 70.025912,
+        "t_ost_ms": 5.896087999999992,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2326
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 206.623,
+        "t_reg_ms": 46.76873,
+        "t_ost_ms": 159.85426999999999,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2326
+      }
+    ],
+    "W": 125000,
+    "Rg": 182,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 4652,
+    "subplan_shares": []
+  },
+  {
+    "capture": "012-A-q01_detail-r2",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 7247.097,
+    "t_lok_ms": 40.79500000000007,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 140.802,
+        "t_reg_ms": 78.27597100000004,
+        "t_ost_ms": 62.52602899999995,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349656
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 7065.5,
+        "t_reg_ms": 69.101261,
+        "t_ost_ms": 6996.398739,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349655
+      }
+    ],
+    "W": 125000,
+    "Rg": 125000,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2699311,
+    "subplan_shares": []
+  },
+  {
+    "capture": "013-A-q01_detail_fs500-r2",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 12040.66,
+    "t_lok_ms": 53.73899999999958,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 181.475,
+        "t_reg_ms": 84.00480000000003,
+        "t_ost_ms": 97.47019999999996,
+        "kf": 126,
+        "fetch_size": 500,
+        "bytes": 1355262
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 11805.446,
+        "t_reg_ms": 77.37010299999996,
+        "t_ost_ms": 11728.075897,
+        "kf": 126,
+        "fetch_size": 500,
+        "bytes": 1355261
+      }
+    ],
+    "W": 125000,
+    "Rg": 125000,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2710523,
+    "subplan_shares": []
+  },
+  {
+    "capture": "014-A-q03_detail-r2",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 5529.514,
+    "t_lok_ms": 28.43199999999979,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 149.469,
+        "t_reg_ms": 98.254261,
+        "t_ost_ms": 51.214738999999994,
+        "kf": 48,
+        "fetch_size": 1000,
+        "bytes": 852022
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 5351.613,
+        "t_reg_ms": 60.652000999999984,
+        "t_ost_ms": 5290.960999,
+        "kf": 48,
+        "fetch_size": 1000,
+        "bytes": 847402
+      }
+    ],
+    "W": 562500,
+    "Rg": 95517,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 1699424,
+    "subplan_shares": []
+  },
+  {
+    "capture": "015-A-q03_partial-r2",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 328.248,
+    "t_lok_ms": 0.09899999999998954,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 106.273,
+        "t_reg_ms": 98.846497,
+        "t_ost_ms": 7.426502999999997,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 751
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 221.876,
+        "t_reg_ms": 61.46456,
+        "t_ost_ms": 160.41144,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 751
+      }
+    ],
+    "W": 562500,
+    "Rg": 58,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 1502,
+    "subplan_shares": []
+  },
+  {
+    "capture": "016-A-q03_detail-r3",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 5530.912,
+    "t_lok_ms": 30.913000000000466,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 134.894,
+        "t_reg_ms": 88.03383900000001,
+        "t_ost_ms": 46.86016099999999,
+        "kf": 48,
+        "fetch_size": 1000,
+        "bytes": 852022
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 5365.105,
+        "t_reg_ms": 73.34737699999994,
+        "t_ost_ms": 5291.7576229999995,
+        "kf": 48,
+        "fetch_size": 1000,
+        "bytes": 847402
+      }
+    ],
+    "W": 562500,
+    "Rg": 95517,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 1699424,
+    "subplan_shares": []
+  },
+  {
+    "capture": "017-A-q03_partial-r3",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 317.978,
+    "t_lok_ms": 0.08300000000002683,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 103.383,
+        "t_reg_ms": 95.724118,
+        "t_ost_ms": 7.658881999999991,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 751
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 214.512,
+        "t_reg_ms": 54.045163,
+        "t_ost_ms": 160.466837,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 751
+      }
+    ],
+    "W": 562500,
+    "Rg": 58,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 1502,
+    "subplan_shares": []
+  },
+  {
+    "capture": "018-A-q01_detail-r3",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 7298.504,
+    "t_lok_ms": 42.95300000000043,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 178.508,
+        "t_reg_ms": 105.74591200000009,
+        "t_ost_ms": 72.76208799999992,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349656
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 7077.043,
+        "t_reg_ms": 77.117816,
+        "t_ost_ms": 6999.925184,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349655
+      }
+    ],
+    "W": 125000,
+    "Rg": 125000,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2699311,
+    "subplan_shares": []
+  },
+  {
+    "capture": "019-A-q01_detail_fs500-r3",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 12021.043,
+    "t_lok_ms": 41.28900000000067,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 192.175,
+        "t_reg_ms": 99.65234699999995,
+        "t_ost_ms": 92.52265300000006,
+        "kf": 126,
+        "fetch_size": 500,
+        "bytes": 1355262
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 11787.579,
+        "t_reg_ms": 66.44004300000005,
+        "t_ost_ms": 11721.138957,
+        "kf": 126,
+        "fetch_size": 500,
+        "bytes": 1355261
+      }
+    ],
+    "W": 125000,
+    "Rg": 125000,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2710523,
+    "subplan_shares": []
+  },
+  {
+    "capture": "020-A-q01_partial-r3",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 276.847,
+    "t_lok_ms": 0.14299999999997226,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 72.809,
+        "t_reg_ms": 67.768407,
+        "t_ost_ms": 5.040593000000001,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2326
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 203.895,
+        "t_reg_ms": 44.029924,
+        "t_ost_ms": 159.86507600000002,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2326
+      }
+    ],
+    "W": 125000,
+    "Rg": 182,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 4652,
+    "subplan_shares": []
+  },
+  {
+    "capture": "022-B-short-r1",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 208.802,
+    "t_lok_ms": 0,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 208.802,
+        "t_reg_ms": 48.875726,
+        "t_ost_ms": 159.92627399999998,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2328
+      }
+    ],
+    "W": 62500,
+    "Rg": 91,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2328,
+    "subplan_shares": []
+  },
+  {
+    "capture": "023-B-long-r1",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 196.083,
+    "t_lok_ms": 0,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 196.083,
+        "t_reg_ms": 36.123392,
+        "t_ost_ms": 159.959608,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2328
+      }
+    ],
+    "W": 62500,
+    "Rg": 91,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2328,
+    "subplan_shares": []
+  },
+  {
+    "capture": "024-B-short-r2",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 212.596,
+    "t_lok_ms": 0,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 212.596,
+        "t_reg_ms": 51.261218,
+        "t_ost_ms": 161.33478200000002,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2328
+      }
+    ],
+    "W": 62500,
+    "Rg": 91,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2328,
+    "subplan_shares": []
+  },
+  {
+    "capture": "025-B-long-r2",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 190.373,
+    "t_lok_ms": 0,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 190.373,
+        "t_reg_ms": 30.456813,
+        "t_ost_ms": 159.91618699999998,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2328
+      }
+    ],
+    "W": 62500,
+    "Rg": 91,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2328,
+    "subplan_shares": []
+  },
+  {
+    "capture": "026-B-short-r3",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 204.602,
+    "t_lok_ms": 0,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 204.602,
+        "t_reg_ms": 44.456144,
+        "t_ost_ms": 160.145856,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2328
+      }
+    ],
+    "W": 62500,
+    "Rg": 91,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2328,
+    "subplan_shares": []
+  },
+  {
+    "capture": "027-B-long-r3",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 191.298,
+    "t_lok_ms": 0,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 191.298,
+        "t_reg_ms": 31.475126,
+        "t_ost_ms": 159.822874,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2328
+      }
+    ],
+    "W": 62500,
+    "Rg": 91,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2328,
+    "subplan_shares": []
+  },
+  {
+    "capture": "028-C-colocated-w",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 128.72,
+    "t_lok_ms": 0,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 128.72,
+        "t_reg_ms": 122.679301,
+        "t_ost_ms": 6.040699000000004,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 838
+      }
+    ],
+    "W": 138802,
+    "Rg": 11,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 838,
+    "subplan_shares": []
+  },
+  {
+    "capture": "029-C-repartition-w",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 8732.98,
+    "t_lok_ms": 0,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 8732.98,
+        "t_reg_ms": 8712.3041,
+        "t_ost_ms": 20.675900000000183,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 838
+      }
+    ],
+    "W": 520000,
+    "Rg": 11,
+    "D_rep": 31974604,
+    "T_w": 0,
+    "T_c": 4252,
+    "T_gac": 0,
+    "B_total": 838,
+    "subplan_shares": []
+  },
+  {
+    "capture": "030-C-repartition-r1",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 8506.812,
+    "t_lok_ms": 0,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 8506.812,
+        "t_reg_ms": 8482.848746,
+        "t_ost_ms": 23.963254000000234,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 838
+      }
+    ],
+    "W": 520000,
+    "Rg": 11,
+    "D_rep": 31974604,
+    "T_w": 0,
+    "T_c": 4252,
+    "T_gac": 0,
+    "B_total": 838,
+    "subplan_shares": []
+  },
+  {
+    "capture": "031-C-colocated-r1",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 108.292,
+    "t_lok_ms": 0,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 108.292,
+        "t_reg_ms": 101.563381,
+        "t_ost_ms": 6.728618999999995,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 838
+      }
+    ],
+    "W": 138802,
+    "Rg": 11,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 838,
+    "subplan_shares": []
+  },
+  {
+    "capture": "032-C-colocated-r2",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 145.75,
+    "t_lok_ms": 0,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 145.75,
+        "t_reg_ms": 137.332724,
+        "t_ost_ms": 8.417275999999987,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 838
+      }
+    ],
+    "W": 138802,
+    "Rg": 11,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 838,
+    "subplan_shares": []
+  },
+  {
+    "capture": "033-C-repartition-r2",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 9955.067,
+    "t_lok_ms": 0,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 9955.067,
+        "t_reg_ms": 9936.779897,
+        "t_ost_ms": 18.28710299999875,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 838
+      }
+    ],
+    "W": 520000,
+    "Rg": 11,
+    "D_rep": 31974604,
+    "T_w": 0,
+    "T_c": 4252,
+    "T_gac": 0,
+    "B_total": 838,
+    "subplan_shares": []
+  },
+  {
+    "capture": "034-C-colocated-r3",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 143.732,
+    "t_lok_ms": 0,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 143.732,
+        "t_reg_ms": 135.863606,
+        "t_ost_ms": 7.868393999999995,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 838
+      }
+    ],
+    "W": 138802,
+    "Rg": 11,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 838,
+    "subplan_shares": []
+  },
+  {
+    "capture": "035-C-repartition-r3",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 9115.848,
+    "t_lok_ms": 0,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 9115.848,
+        "t_reg_ms": 9094.855094,
+        "t_ost_ms": 20.992905999999493,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 838
+      }
+    ],
+    "W": 520000,
+    "Rg": 11,
+    "D_rep": 31974604,
+    "T_w": 0,
+    "T_c": 4252,
+    "T_gac": 0,
+    "B_total": 838,
+    "subplan_shares": []
+  },
+  {
+    "capture": "037-D-full-w",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 7271.176,
+    "t_lok_ms": 46.277000000000044,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 178.417,
+        "t_reg_ms": 110.12315799999999,
+        "t_ost_ms": 68.29384200000001,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349656
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 7046.482,
+        "t_reg_ms": 60.424271999999974,
+        "t_ost_ms": 6986.057728,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349655
+      }
+    ],
+    "W": 125000,
+    "Rg": 125000,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2699311,
+    "subplan_shares": []
+  },
+  {
+    "capture": "039-D-full-b1",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 7258.679,
+    "t_lok_ms": 36.86200000000008,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 156.792,
+        "t_reg_ms": 96.843877,
+        "t_ost_ms": 59.948122999999995,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349656
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 7065.025,
+        "t_reg_ms": 78.41458100000001,
+        "t_ost_ms": 6986.610419,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349655
+      }
+    ],
+    "W": 125000,
+    "Rg": 125000,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2699311,
+    "subplan_shares": []
+  },
+  {
+    "capture": "040-D-full-b2",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 7274.564,
+    "t_lok_ms": 47.248999999999796,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 170.493,
+        "t_reg_ms": 101.33981600000006,
+        "t_ost_ms": 69.15318399999994,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349656
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 7056.822,
+        "t_reg_ms": 69.428921,
+        "t_ost_ms": 6987.393079,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349655
+      }
+    ],
+    "W": 125000,
+    "Rg": 125000,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2699311,
+    "subplan_shares": []
+  },
+  {
+    "capture": "043-D-full-b3",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 7295.679,
+    "t_lok_ms": 56.28300000000036,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 180.159,
+        "t_reg_ms": 102.647745,
+        "t_ost_ms": 77.51125499999999,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349656
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 7059.237,
+        "t_reg_ms": 71.80893299999997,
+        "t_ost_ms": 6987.428067,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349655
+      }
+    ],
+    "W": 125000,
+    "Rg": 125000,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2699311,
+    "subplan_shares": []
+  },
+  {
+    "capture": "044-D-full-b4",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 7290.712,
+    "t_lok_ms": 45.6220000000003,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 197.088,
+        "t_reg_ms": 120.75979200000002,
+        "t_ost_ms": 76.32820799999998,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349656
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 7048.002,
+        "t_reg_ms": 61.448457000000005,
+        "t_ost_ms": 6986.553543,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349655
+      }
+    ],
+    "W": 125000,
+    "Rg": 125000,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2699311,
+    "subplan_shares": []
+  },
+  {
+    "capture": "047-D-full-b5",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 7258.591,
+    "t_lok_ms": 47.509000000000924,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 160.891,
+        "t_reg_ms": 93.68189400000001,
+        "t_ost_ms": 67.20910599999998,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349656
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 7050.191,
+        "t_reg_ms": 63.60365499999997,
+        "t_ost_ms": 6986.587345,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349655
+      }
+    ],
+    "W": 125000,
+    "Rg": 125000,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2699311,
+    "subplan_shares": []
+  },
+  {
+    "capture": "048-D-full-b6",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 7269.466,
+    "t_lok_ms": 46.14400000000023,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "eu",
+        "t_fs_ms": 157.961,
+        "t_reg_ms": 94.29199700000001,
+        "t_ost_ms": 63.669003000000004,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349656
+      },
+      {
+        "id": "fdw-branch-2",
+        "region": "us",
+        "t_fs_ms": 7065.361,
+        "t_reg_ms": 82.01288699999998,
+        "t_ost_ms": 6983.348113,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349655
+      }
+    ],
+    "W": 125000,
+    "Rg": 125000,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2699311,
+    "subplan_shares": []
+  },
+  {
+    "capture": "101-B2-short-w",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 214.17,
+    "t_lok_ms": 0.12199999999998568,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 214.048,
+        "t_reg_ms": 53.787385,
+        "t_ost_ms": 160.260615,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2326
+      }
+    ],
+    "W": 62500,
+    "Rg": 91,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2326,
+    "subplan_shares": []
+  },
+  {
+    "capture": "102-B2-long-w",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 7106.763,
+    "t_lok_ms": 19.54699999999957,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 7087.216,
+        "t_reg_ms": 75.67196599999997,
+        "t_ost_ms": 7011.5440340000005,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349655
+      }
+    ],
+    "W": 62500,
+    "Rg": 62500,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 1349655,
+    "subplan_shares": []
+  },
+  {
+    "capture": "103-B2-long500-w",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 11841.885,
+    "t_lok_ms": 21.33300000000054,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 11820.552,
+        "t_reg_ms": 67.37276299999996,
+        "t_ost_ms": 11753.179237,
+        "kf": 126,
+        "fetch_size": 500,
+        "bytes": 1355261
+      }
+    ],
+    "W": 62500,
+    "Rg": 62500,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 1355261,
+    "subplan_shares": []
+  },
+  {
+    "capture": "105-B2-short-r1",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 217.323,
+    "t_lok_ms": 0.11000000000001364,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 217.213,
+        "t_reg_ms": 56.630145,
+        "t_ost_ms": 160.582855,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2326
+      }
+    ],
+    "W": 62500,
+    "Rg": 91,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2326,
+    "subplan_shares": []
+  },
+  {
+    "capture": "106-B2-long500-r1",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 11844.799,
+    "t_lok_ms": 24.09100000000035,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 11820.708,
+        "t_reg_ms": 65.03537200000002,
+        "t_ost_ms": 11755.672628,
+        "kf": 126,
+        "fetch_size": 500,
+        "bytes": 1355261
+      }
+    ],
+    "W": 62500,
+    "Rg": 62500,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 1355261,
+    "subplan_shares": []
+  },
+  {
+    "capture": "107-B2-long-r1",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 7103.463,
+    "t_lok_ms": 20.716999999999643,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 7082.746,
+        "t_reg_ms": 68.401606,
+        "t_ost_ms": 7014.344394,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349655
+      }
+    ],
+    "W": 62500,
+    "Rg": 62500,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 1349655,
+    "subplan_shares": []
+  },
+  {
+    "capture": "108-B2-short-r2",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 209.236,
+    "t_lok_ms": 0.1769999999999925,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 209.059,
+        "t_reg_ms": 48.587377,
+        "t_ost_ms": 160.471623,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2326
+      }
+    ],
+    "W": 62500,
+    "Rg": 91,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2326,
+    "subplan_shares": []
+  },
+  {
+    "capture": "109-B2-long500-r2",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 11840.364,
+    "t_lok_ms": 23.929000000000087,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 11816.435,
+        "t_reg_ms": 63.549072000000045,
+        "t_ost_ms": 11752.885928,
+        "kf": 126,
+        "fetch_size": 500,
+        "bytes": 1355261
+      }
+    ],
+    "W": 62500,
+    "Rg": 62500,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 1355261,
+    "subplan_shares": []
+  },
+  {
+    "capture": "110-B2-long-r2",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 7080.268,
+    "t_lok_ms": 18.079999999999927,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 7062.188,
+        "t_reg_ms": 76.63287500000003,
+        "t_ost_ms": 6985.555125,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349655
+      }
+    ],
+    "W": 62500,
+    "Rg": 62500,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 1349655,
+    "subplan_shares": []
+  },
+  {
+    "capture": "111-B2-short-r3",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 210.572,
+    "t_lok_ms": 0.10800000000000409,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 210.464,
+        "t_reg_ms": 50.738212,
+        "t_ost_ms": 159.725788,
+        "kf": 1,
+        "fetch_size": 1000,
+        "bytes": 2326
+      }
+    ],
+    "W": 62500,
+    "Rg": 91,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 2326,
+    "subplan_shares": []
+  },
+  {
+    "capture": "112-B2-long-r3",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 7068.54,
+    "t_lok_ms": 19.41899999999987,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 7049.121,
+        "t_reg_ms": 60.46652899999997,
+        "t_ost_ms": 6988.654471,
+        "kf": 63,
+        "fetch_size": 1000,
+        "bytes": 1349655
+      }
+    ],
+    "W": 62500,
+    "Rg": 62500,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 1349655,
+    "subplan_shares": []
+  },
+  {
+    "capture": "113-B2-long500-r3",
+    "time_valid": true,
+    "max_overlap_ms": 0,
+    "t_kor_ms": 11799.344,
+    "t_lok_ms": 23.21099999999933,
+    "branches": [
+      {
+        "id": "fdw-branch-1",
+        "region": "us",
+        "t_fs_ms": 11776.133,
+        "t_reg_ms": 63.22144299999997,
+        "t_ost_ms": 11712.911557,
+        "kf": 126,
+        "fetch_size": 500,
+        "bytes": 1355261
+      }
+    ],
+    "W": 62500,
+    "Rg": 62500,
+    "D_rep": 0,
+    "T_w": 0,
+    "T_c": 0,
+    "T_gac": 0,
+    "B_total": 1355261,
+    "subplan_shares": []
+  }
+]

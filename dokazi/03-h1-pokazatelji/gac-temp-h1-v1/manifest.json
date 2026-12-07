@@ -1,0 +1,530 @@
+{
+  "sources": [
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/analysis/existing-contrasts-v1/manifest.json",
+      "sha256": "c33351213e4977d37dc6167fd877e8bf8e5cb9cfc1c4ff9953fdfbd3c31fc475"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/analysis/existing-contrasts-v1/data/inventory.json",
+      "sha256": "80796cf96b0ff79f10a5075151297144570b23ee18a12689c305a4df141189d3"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r1/observation-evidence.json",
+      "sha256": "e666a71fe308dcad11656ad875f319aba7c4650cd959866199446a672c3d89fa"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r1/checksums.json",
+      "sha256": "26ce8442ad546d996a373e8223e2537ae54e547e3f62a0f5efb8949eedac1241"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r1/request.json",
+      "sha256": "67d6504def408c6a71401b8d946f40368338dbd1b549b3e368e47946479a171c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r1/capture/nodes/eu-analytics-1/20261011T025235.209274Z--h1-macro-confirmation-v1-local-gac-fdw-hashagg-n--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "cdf63dcbf34300f8c82520085aa94e3ad179638b8efd578e3d088334c4e51918"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r1/case.json",
+      "sha256": "b0583546d37c966869e73fb44ceacb04ed72e2e9f10a5dcb2ae073227a941ed2"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r1/run.json",
+      "sha256": "538bc11ef974102095daf0cd0264b619f2305f01f9dcd02f8d9c3518c301caf3"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r1/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r1/oracle.json",
+      "sha256": "2c0a427bf2e4907bc54915ac2c494b97699be51c2736d3f5ef99df9084053047"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r1/execution/session.sql.gz",
+      "sha256": "6c477a274ca2f384763bccc85a4c7ed5b4976b8971c6c1ca41dab4602f6d44d0"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r1/observation-evidence.json",
+      "sha256": "fa7e31eca873cb98f3912f4575209c9c0e18f9919c2e30242f1340c011c0b182"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r1/checksums.json",
+      "sha256": "4a8980a372eebf7f8fbcf7f341750b6034fb477758e846f7dd2dba0b18f6138f"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r1/request.json",
+      "sha256": "f33108994a2d98fa900792b03336ce8e4c37ac378243f32aad3f0585ed4411f9"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r1/capture/nodes/eu-analytics-1/20261011T025519.246597Z--h1-macro-confirmation-v1-local-gac-fdw-sort-n200--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "c24a533f572de646b2af288048b0dca208c5fe763a893a4679df5ab63a7fe262"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r1/case.json",
+      "sha256": "4115c975462319e585fb3be60e3e2447cf7395e4baa8d65c7383b51f4aeea913"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r1/run.json",
+      "sha256": "6a2a1cc36e6f7801fcffe969975438743454cba7dc4f73536df3002aad0b258f"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r1/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r1/oracle.json",
+      "sha256": "0b82ed57782326402c34f0fc624ecd5a6dc6e84b644ee7f27999e3fd2ae46f1a"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r1/execution/session.sql.gz",
+      "sha256": "3992e933a0574298c2ce029766a030659f9e84507ce8cd54893f359d7530f81e"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r2/observation-evidence.json",
+      "sha256": "f0543ce9f75198f91387094cd30bb425473bc415e8affcc31ffd4c4ddd0d8485"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r2/checksums.json",
+      "sha256": "a8d334c3ee6782924ded92644e7863eda37ef4ac7e2fcd5cfaf7f7c669647575"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r2/request.json",
+      "sha256": "f4449b4cc6ded722b9ff7cbba988cc332873647cf06f1fa7ae7bb4164e7cbbe3"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r2/capture/nodes/eu-analytics-1/20261011T025753.501257Z--h1-macro-confirmation-v1-local-gac-fdw-sort-n200--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "e70d56df91460c2e88744937ab2eac7e4250b899fd1427f39c9504e319555132"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r2/case.json",
+      "sha256": "4115c975462319e585fb3be60e3e2447cf7395e4baa8d65c7383b51f4aeea913"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r2/run.json",
+      "sha256": "b760ba7b3760896318157d6be3186c842289620cea93c597188aa6f37f3aca0f"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r2/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r2/oracle.json",
+      "sha256": "0b82ed57782326402c34f0fc624ecd5a6dc6e84b644ee7f27999e3fd2ae46f1a"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r2/execution/session.sql.gz",
+      "sha256": "52161478f51257ea4aa3d787d4c62c19b0e4cce3f47ff8f0383d3a04925cd13e"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r2/observation-evidence.json",
+      "sha256": "e62ab9bc8cf8230e9227bba5a96a6cab892a6070a7e8a62fd466a9fda28484b6"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r2/checksums.json",
+      "sha256": "0eb691d1c718061e62a1d8ca8fb9086692ec015c182f6046727c74d5f2879643"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r2/request.json",
+      "sha256": "71b7c6bd26735876e7a6e9590e5ae1b379ec6a5bcbf9ac7cf8bdb5192dbde54f"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r2/capture/nodes/eu-analytics-1/20261011T030037.124890Z--h1-macro-confirmation-v1-local-gac-fdw-hashagg-n--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "04bd99a8ddc4d993b51928098c1029f8e3c02398ce48da4eeda5adf9e39c955c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r2/case.json",
+      "sha256": "b0583546d37c966869e73fb44ceacb04ed72e2e9f10a5dcb2ae073227a941ed2"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r2/run.json",
+      "sha256": "a861079dd41aa105271b9c3b8e05c0cc8525f03bd567dea2a9d52bfdcf05ac99"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r2/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r2/oracle.json",
+      "sha256": "2c0a427bf2e4907bc54915ac2c494b97699be51c2736d3f5ef99df9084053047"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r2/execution/session.sql.gz",
+      "sha256": "083ed09f849d1c2058b3003257b9bfa9960fe3d777ab9bf230bb08982dbb4b8b"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r3/observation-evidence.json",
+      "sha256": "787adad72ddb5f28d62a1f35104951ae2e9de4bb1be0f0d1c6a7192189d66990"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r3/checksums.json",
+      "sha256": "1e3215dd0f09e23f304a739ced5ab048287cf327c89dd293d63c26c7d152d1c5"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r3/request.json",
+      "sha256": "a0cab9537f1c09346431d94ab198749f2c79e86e4a97c3bcd066734c4af1da27"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r3/capture/nodes/eu-analytics-1/20261011T030256.131561Z--h1-macro-confirmation-v1-local-gac-fdw-hashagg-n--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "c79ff5ed607d13f69fda94a56ac4401f7ac792d78f5645158dc5f16b5084a00b"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r3/case.json",
+      "sha256": "b0583546d37c966869e73fb44ceacb04ed72e2e9f10a5dcb2ae073227a941ed2"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r3/run.json",
+      "sha256": "f839e4be483e4c83909e1e10769343fc7b591f94ae59b29cef3ffad29e10ed2e"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r3/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r3/oracle.json",
+      "sha256": "2c0a427bf2e4907bc54915ac2c494b97699be51c2736d3f5ef99df9084053047"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-hashagg-n20000-w128-m64-g2048-r3/execution/session.sql.gz",
+      "sha256": "889b63889c13ba0686628031e52d433eda6e7180aa3b26b7c61993a6d1c9b815"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r3/observation-evidence.json",
+      "sha256": "40a451aa71772816206de3e4c38455d8c73a374b1d8c563dfe06cc8b3ea00ce4"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r3/checksums.json",
+      "sha256": "33ba1a3f02213fed2135e44a8701ad5d2574df7f2ca054f56b18d657d2569046"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r3/request.json",
+      "sha256": "0ed966d878986e179dee3f89bf4934d182620c36143b701dc127a32288b467c1"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r3/capture/nodes/eu-analytics-1/20261011T030521.999389Z--h1-macro-confirmation-v1-local-gac-fdw-sort-n200--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "0144e4c3a07f26c1fe4bc363482b6876655ac429b2ecc8f808c207a1a4f00e5d"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r3/case.json",
+      "sha256": "4115c975462319e585fb3be60e3e2447cf7395e4baa8d65c7383b51f4aeea913"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r3/run.json",
+      "sha256": "14dfb3efe69a2bea14c11d4f06aadcce8c82dba3b540c8e4a30027f45834d898"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r3/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r3/oracle.json",
+      "sha256": "0b82ed57782326402c34f0fc624ecd5a6dc6e84b644ee7f27999e3fd2ae46f1a"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/local-gac_fdw-sort-n20000-w128-m64-r3/execution/session.sql.gz",
+      "sha256": "f15fe9633158cb58febda21a38d15b9615dd343d72308f1f38f9a8aa5929ece8"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r1/observation-evidence.json",
+      "sha256": "b0213fe9dca3e45aeb448be0ab9bebb8c14a4da5ea3fb5998cd14fdbba1b2390"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r1/checksums.json",
+      "sha256": "69698d08519848f0fad396b182b63d0bc2ec1bdc4d927d77532305cdc52278f5"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r1/request.json",
+      "sha256": "d05e36a803bcff402cd054a52d1bd8f821eee572f325837a292520bf8a4afdd1"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r1/capture/nodes/eu-analytics-1/20261011T053047.351224Z--h1-macro-confirmation-v1-local-gac-fdw-hashagg-n--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "9861107958325d15a50764baf3b186ae77b648e3b95bdd82ebb257e3637bd3e9"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r1/case.json",
+      "sha256": "b22273db9eb07150de359b4992a593e712c7ebbb10381413c36f0e2afb7dda31"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r1/run.json",
+      "sha256": "f4796bdeef4fef4b9c650814558f0edb7b53bfbcf6deb3284461fd9a2fdea6d4"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r1/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r1/oracle.json",
+      "sha256": "a1419eef512c70c4278c86b87fe48d97304ce99469f998edb258f009161a58a7"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r1/execution/session.sql.gz",
+      "sha256": "8dc586be8458e28c00161a4704b57a52b78cbb6e0274afd26bcd0d18ccab3588"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r1/observation-evidence.json",
+      "sha256": "57592c7136222eb8fa9a46da238366024affa87a0d58a421067a02f3b0160f10"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r1/checksums.json",
+      "sha256": "900edd54c217d5a5154c95a5ea391c54ba43ccfd8c28501399bcb712799ea4ea"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r1/request.json",
+      "sha256": "ba9636b25673a9c1fc27635d54320de1df76626fa5f9a489de4407bf46a2a0e9"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r1/capture/nodes/eu-analytics-1/20261011T053317.427481Z--h1-macro-confirmation-v1-local-gac-fdw-sort-n800--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "789ae2bfd83bd8f273157977221764003281aaf2e04b7ed741eeadd4489d3311"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r1/case.json",
+      "sha256": "25cea1d0e6f3b0c3ccffe2ed775e10b735ac3b8705a9a073e648dba5e8e7e626"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r1/run.json",
+      "sha256": "0c303bdc9c8518c598d39a785922fcb5899a95d549ac0d59f03180df221a0ee6"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r1/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r1/oracle.json",
+      "sha256": "eec8b8088f1b182dad82ab2887ca5c5fd3d7d8862fea4f2aecc07beb1693d332"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r1/execution/session.sql.gz",
+      "sha256": "2a4bcb856daa38280e807be6b859df6cbc42faebfdf2db2e5f385abfa315c66c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r2/observation-evidence.json",
+      "sha256": "3ac93eb1a0cc001ea718e7620a0259f27b6e159d349d1c852f6269c973e1aebe"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r2/checksums.json",
+      "sha256": "4e7bd28056e59644b6e4be4467e824a41b05d7c6668798304de1042198756241"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r2/request.json",
+      "sha256": "27ce7903eecd311b928c5bbebe72f7b91d142d5d366e14bd2c521ef4c4f7376a"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r2/capture/nodes/eu-analytics-1/20261011T053610.139567Z--h1-macro-confirmation-v1-local-gac-fdw-sort-n800--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "78a6a9a90cab2688fd51c1d0e007b8cfed2654f0c0100f9196b30be951b07862"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r2/case.json",
+      "sha256": "25cea1d0e6f3b0c3ccffe2ed775e10b735ac3b8705a9a073e648dba5e8e7e626"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r2/run.json",
+      "sha256": "66401ce1f9ec4d19f3881cedf1c46351b3f81f6d5939dd57d797d43c0ad803e9"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r2/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r2/oracle.json",
+      "sha256": "eec8b8088f1b182dad82ab2887ca5c5fd3d7d8862fea4f2aecc07beb1693d332"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r2/execution/session.sql.gz",
+      "sha256": "33f7a23baf5945066411e3fbd47cefd08750c9553644501148f98948ba6d4448"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r2/observation-evidence.json",
+      "sha256": "d0345aab1d47ac721704fb07970c07d34dd89eb42354c0a445266a743222d095"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r2/checksums.json",
+      "sha256": "b315e20d54f0cef7dab64c67057e51e4f3d4bd8465b57409df5fc31274e3ce05"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r2/request.json",
+      "sha256": "8cc2206350efe01575fd25a767497ac38449750d75ea15281c83642405d04208"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r2/capture/nodes/eu-analytics-1/20261011T053911.903774Z--h1-macro-confirmation-v1-local-gac-fdw-hashagg-n--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "502fc7659f790dfa662f6e03c392ffe1139bc9ed30507a2aab62b7ce58dd1c27"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r2/case.json",
+      "sha256": "b22273db9eb07150de359b4992a593e712c7ebbb10381413c36f0e2afb7dda31"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r2/run.json",
+      "sha256": "aa67676d4405b9c5e61a72c89d0a83741671bdbaf5203f6de5e1139ec3de5cbe"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r2/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r2/oracle.json",
+      "sha256": "a1419eef512c70c4278c86b87fe48d97304ce99469f998edb258f009161a58a7"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r2/execution/session.sql.gz",
+      "sha256": "b751c5ad7d88df6e6420f118eefff65eaa91ebdf5b8fd84110354a0c11b9d2f5"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r3/observation-evidence.json",
+      "sha256": "c70afc2bfa742cc2fc74e7e338f7de09c4f588de7e4c8f52e15e6acd6d13f1ac"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r3/checksums.json",
+      "sha256": "40b9b18cb292519ec990a775f40ea9762a55e59314277046143c5435a7fd4842"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r3/request.json",
+      "sha256": "3f847d0326622a02c8468656ed406eba342b836f4e6b945c2929274224433f2d"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r3/capture/nodes/eu-analytics-1/20261011T054223.823490Z--h1-macro-confirmation-v1-local-gac-fdw-hashagg-n--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "8ede6a8587afe099b04901239555d6e8fe53a6e2e4a96d2b6d3689572fc8a4e5"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r3/case.json",
+      "sha256": "b22273db9eb07150de359b4992a593e712c7ebbb10381413c36f0e2afb7dda31"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r3/run.json",
+      "sha256": "3ad2e00f76b5bd6396e7ddb9e039f2ce3eadd0ddfe96ed3acfa5c1002b21496f"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r3/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r3/oracle.json",
+      "sha256": "a1419eef512c70c4278c86b87fe48d97304ce99469f998edb258f009161a58a7"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-hashagg-n80000-w128-m64-g2048-r3/execution/session.sql.gz",
+      "sha256": "72f99f316f8f210bbc98c00c3fc60bc71b56642f1be0f5374e0f7abcb2b7409c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r3/observation-evidence.json",
+      "sha256": "8dcb7df48274b975cecd1558d781e0328b45f8466eeee3558ac9eec638032b59"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r3/checksums.json",
+      "sha256": "457fcf770ca2e965ed828b98101c6f41b820e1b64a105a40afa74a31206b947c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r3/request.json",
+      "sha256": "225a6adce35312a1dd6be16db2162cd1191b7fb4c41920be8e1e09605e5e00cd"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r3/capture/nodes/eu-analytics-1/20261011T054538.219126Z--h1-macro-confirmation-v1-local-gac-fdw-sort-n800--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "b16dc44084c0a9b9f0a5b8f87f92fff2daed2afc0dd56875b780d38058852dee"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r3/case.json",
+      "sha256": "25cea1d0e6f3b0c3ccffe2ed775e10b735ac3b8705a9a073e648dba5e8e7e626"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r3/run.json",
+      "sha256": "cfadb14738742ba451714538f4ed176f3c4504446fb3e31a3e4d937bec02c40f"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r3/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r3/oracle.json",
+      "sha256": "eec8b8088f1b182dad82ab2887ca5c5fd3d7d8862fea4f2aecc07beb1693d332"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/local-gac_fdw-sort-n80000-w128-m64-r3/execution/session.sql.gz",
+      "sha256": "e276e47890497735d7003b42387dfba0a88d1c1a98527cb7fa4cac476819af81"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-local-temp-example-v1/provenance.json",
+      "sha256": "a2ccc10a40f6d8f72d13de529d3500bf0d196833ba5942add894f9115a7d06b2"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-candidate-freeze-v1/flow-temp-audit.json",
+      "sha256": "f4eecd41a9e92ceb577b4638dbf0a31138705ecae33bf95a9f07b5c7b4df1d1f"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-physical-transfer-v2/sources/main-attempt-02/captures/014/trace/trace-document.json.gz",
+      "sha256": "293aaa7fe4446ceea544927ebc30a1a7a7abf03826ccc0ccd0f76569e6b8a774"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-physical-transfer-v2/sources/main-attempt-02/captures/014/request.json",
+      "sha256": "9d45c6f38fe72bbcfb137df27892804db844c219c8ce8ecc95c0313ab87e3a5a"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-physical-transfer-v2/sources/main-attempt-02/captures/014/run.json",
+      "sha256": "f1260ab4381ffc3dbba5ea7bcef5cfe37220a22665b6e942629f1495807a7a88"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-physical-transfer-v2/sources/main-attempt-02/captures/013/trace/trace-document.json.gz",
+      "sha256": "adfca03a3c612cbbc6d1eb7a323a6f0af83f7ec90644799f431d810e16d60f95"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-physical-transfer-v2/sources/main-attempt-02/captures/013/request.json",
+      "sha256": "1623b571e46c7bfd7268f44c4865efd6a4b92aadacf60cb0d2f37893ae18528c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-physical-transfer-v2/sources/main-attempt-02/captures/013/run.json",
+      "sha256": "9af1f0fd45425dcad86fd1cab6d4fe3a1964b6b402668bdc546c4e42bfebbeb0"
+    },
+    {
+      "path": "/home/mirna/eldin/citracer/experiments/h1-simplification-v1/temp_example.py",
+      "sha256": "52c1a7b6395af8f4c6a35c9cade0a2d37c25d7827737529a2b143fd04c74e4a9"
+    },
+    {
+      "path": "/home/mirna/eldin/citracer/experiments/h1-simplification-v1/communication.py",
+      "sha256": "6a7caee040d9be610a5634dd279a787d377da4b1c5a8c4d3faaa3bb927afe3f2"
+    },
+    {
+      "path": "/home/mirna/eldin/citracer/experiments/h1-simplification-v1/three_executions.py",
+      "sha256": "7de3657b4f46bfbf8b8c86d478794e3414e02e90405750ac18f3c974d71a0b4c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-physical-transfer-v2/sources/main-attempt-02/h1-setup-eu.sql",
+      "sha256": "765f3e4f875850465dec9cdede7d9e81a71bba16429ec10191192c30ecf6f7c1"
+    },
+    {
+      "path": "/home/mirna/eldin/citracer/experiments/h1-macro-v1/gac_temp_h1_readout.py",
+      "sha256": "2c17c0dec8d85e18a3d931ac5cc3572135d1ee4b30ef5b29603716d0e968fa32"
+    },
+    {
+      "path": "/home/mirna/eldin/citracer/experiments/h1-macro-v1/test_gac_temp_h1_readout.py",
+      "sha256": "01a7188f0d4031ff8fa4f617d6ee6efa15128962e3902c4ce0d83c8b53e28535"
+    },
+    {
+      "path": "/home/mirna/eldin/citracer/experiments/h1-macro-v1/contrast_inventory.py",
+      "sha256": "582188f10dfe25ec80df4afab17ba367b3d3fc26fe59903df7077bb911d9f478"
+    },
+    {
+      "path": "/home/mirna/eldin/citracer/experiments/h1-macro-v1/fdw_h1_readout.py",
+      "sha256": "b919ed7e99333d5aa2a955233689fae89b8bb9552c558625f09fdaa555b48454"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "README.md",
+      "sha256": "ce0f3857b4dd8d3109662232530bfc2e73c06b4cbffbf3a1d2a2bcf42c42a7d0"
+    },
+    {
+      "path": "data/results.json",
+      "sha256": "a104074435c9cc1401cea94a995e54bc894a814cd1399b529b70dc039585673f"
+    },
+    {
+      "path": "tables/PAROVI.csv",
+      "sha256": "23b27967e629f664dbb36dad8e4b15bbcad12ff7fc88c21147869098046ba413"
+    },
+    {
+      "path": "tables/SNIMCI.csv",
+      "sha256": "d77e8e927f668550daf281f9cb51823062234c6f3ff261a47d301cbd0b8323c7"
+    },
+    {
+      "path": "tables/STANJA.csv",
+      "sha256": "20d510cb1f9704d49ade41c2a014059c69d68e4f8c782cfe5ed1fc56c6f351b2"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Generated and machine-specific infrastructure material
+.venv/
+.uv-cache/
+.ansible/
+local/
+generated/
+**/.terraform/
+**/terraform.tfstate*
+**/*.tfvars
+!**/*.tfvars.example
+pki/
+certs/
+ansible/group_vars/all.yml
+ansible/inventory/generated.json
+ansible/inventory/hosts.yml

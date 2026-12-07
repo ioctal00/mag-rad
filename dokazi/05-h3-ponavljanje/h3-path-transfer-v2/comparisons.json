@@ -1,0 +1,722 @@
+[
+  {
+    "baseline": "h3:gac_fanin-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.009852216748768506,
+      "regional_temp_per_output_row": 0.0035523978685612885,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0008624407072022429,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "volume",
+    "family": "h3:gac_fanin",
+    "fcm_tvd": 0.0005636720069860865,
+    "level": 100000,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:gac_fanin-n100000-eu50-delay0"
+  },
+  {
+    "baseline": "h3:gac_fanin-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "delay_ms",
+    "family": "h3:gac_fanin",
+    "fcm_tvd": 0.0,
+    "level": 20,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:gac_fanin-n200000-eu50-delay20"
+  },
+  {
+    "baseline": "h3:gac_fanin-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "delay_ms",
+    "family": "h3:gac_fanin",
+    "fcm_tvd": 0.0,
+    "level": 60,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:gac_fanin-n200000-eu50-delay60"
+  },
+  {
+    "baseline": "h3:gac_fanin-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.002832861189801698,
+      "regional_temp_per_output_row": 0.0010172939979654588,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "eu_share",
+    "family": "h3:gac_fanin",
+    "fcm_tvd": 0.00012602134290979478,
+    "level": 0.7,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:gac_fanin-n200000-eu70-delay0"
+  },
+  {
+    "baseline": "h3:gac_fanin-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0044101433296582365,
+      "regional_temp_per_output_row": 0.001582904629996064,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "eu_share",
+    "family": "h3:gac_fanin",
+    "fcm_tvd": 0.00020090319443832882,
+    "level": 0.9,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:gac_fanin-n200000-eu90-delay0"
+  },
+  {
+    "baseline": "h3:gac_fanin-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0049627791563275755,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.000323223616871998,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "volume",
+    "family": "h3:gac_fanin",
+    "fcm_tvd": 0.00025370438028973416,
+    "level": 400000,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:gac_fanin-n400000-eu50-delay0"
+  },
+  {
+    "baseline": "h3:gac_fanin-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.009852216748768506,
+      "regional_temp_per_output_row": 0.0035523978685612885,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0006464820601222815,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "volume",
+    "family": "h3:gac_fanin",
+    "fcm_tvd": 0.00038944658337019405,
+    "level": 100000,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:gac_fanin-n100000-eu50-delay0"
+  },
+  {
+    "baseline": "h3:gac_fanin-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "delay_ms",
+    "family": "h3:gac_fanin",
+    "fcm_tvd": 0.0,
+    "level": 20,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:gac_fanin-n200000-eu50-delay20"
+  },
+  {
+    "baseline": "h3:gac_fanin-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "delay_ms",
+    "family": "h3:gac_fanin",
+    "fcm_tvd": 0.0,
+    "level": 60,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:gac_fanin-n200000-eu50-delay60"
+  },
+  {
+    "baseline": "h3:gac_fanin-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.006578947368421063,
+      "regional_temp_per_output_row": 0.0023696682464454523,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0001437194596157733,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "eu_share",
+    "family": "h3:gac_fanin",
+    "fcm_tvd": 0.0002858335999143813,
+    "level": 0.7,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:gac_fanin-n200000-eu70-delay0"
+  },
+  {
+    "baseline": "h3:gac_fanin-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.038834951456310725,
+      "regional_temp_per_output_row": 0.014134275618374595,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0008626266982971746,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "eu_share",
+    "family": "h3:gac_fanin",
+    "fcm_tvd": 0.0014991999782735382,
+    "level": 0.9,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:gac_fanin-n200000-eu90-delay0"
+  },
+  {
+    "baseline": "h3:gac_fanin-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0049627791563275755,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0004312203536011209,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "volume",
+    "family": "h3:gac_fanin",
+    "fcm_tvd": 0.00021293309267157723,
+    "level": 400000,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:gac_fanin-n400000-eu50-delay0"
+  },
+  {
+    "baseline": "h3:regional_aggregate-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.6666666666666666,
+      "worker_input_isf_max": 0.0008624407072022429,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "volume",
+    "family": "h3:regional_aggregate",
+    "fcm_tvd": 0.05695383496100248,
+    "level": 100000,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:regional_aggregate-n100000-eu50-delay0"
+  },
+  {
+    "baseline": "h3:regional_aggregate-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "delay_ms",
+    "family": "h3:regional_aggregate",
+    "fcm_tvd": 0.0,
+    "level": 20,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:regional_aggregate-n200000-eu50-delay20"
+  },
+  {
+    "baseline": "h3:regional_aggregate-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "delay_ms",
+    "family": "h3:regional_aggregate",
+    "fcm_tvd": 0.0,
+    "level": 60,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:regional_aggregate-n200000-eu50-delay60"
+  },
+  {
+    "baseline": "h3:regional_aggregate-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.3333333333333333,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "eu_share",
+    "family": "h3:regional_aggregate",
+    "fcm_tvd": 0.027085648000244014,
+    "level": 0.7,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:regional_aggregate-n200000-eu70-delay0"
+  },
+  {
+    "baseline": "h3:regional_aggregate-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.5714285714285714,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "eu_share",
+    "family": "h3:regional_aggregate",
+    "fcm_tvd": 0.04679306002618919,
+    "level": 0.9,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:regional_aggregate-n200000-eu90-delay0"
+  },
+  {
+    "baseline": "h3:regional_aggregate-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.6666666666666666,
+      "worker_input_isf_max": 0.000323223616871998,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "volume",
+    "family": "h3:regional_aggregate",
+    "fcm_tvd": 0.05491241607309784,
+    "level": 400000,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:regional_aggregate-n400000-eu50-delay0"
+  },
+  {
+    "baseline": "h3:regional_aggregate-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.6666666666666666,
+      "worker_input_isf_max": 0.0006464820601222815,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "volume",
+    "family": "h3:regional_aggregate",
+    "fcm_tvd": 0.056806370667231654,
+    "level": 100000,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:regional_aggregate-n100000-eu50-delay0"
+  },
+  {
+    "baseline": "h3:regional_aggregate-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "delay_ms",
+    "family": "h3:regional_aggregate",
+    "fcm_tvd": 0.0,
+    "level": 20,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:regional_aggregate-n200000-eu50-delay20"
+  },
+  {
+    "baseline": "h3:regional_aggregate-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "delay_ms",
+    "family": "h3:regional_aggregate",
+    "fcm_tvd": 0.0,
+    "level": 60,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:regional_aggregate-n200000-eu50-delay60"
+  },
+  {
+    "baseline": "h3:regional_aggregate-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.5,
+      "worker_input_isf_max": 0.0001437194596157733,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "eu_share",
+    "family": "h3:regional_aggregate",
+    "fcm_tvd": 0.04194611157031297,
+    "level": 0.7,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:regional_aggregate-n200000-eu70-delay0"
+  },
+  {
+    "baseline": "h3:regional_aggregate-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 1.3333333333333333,
+      "worker_input_isf_max": 0.0008626266982971746,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "eu_share",
+    "family": "h3:regional_aggregate",
+    "fcm_tvd": 0.1272144309472269,
+    "level": 0.9,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:regional_aggregate-n200000-eu90-delay0"
+  },
+  {
+    "baseline": "h3:regional_aggregate-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.6666666666666666,
+      "worker_input_isf_max": 0.0004312203536011209,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "volume",
+    "family": "h3:regional_aggregate",
+    "fcm_tvd": 0.054871609588936415,
+    "level": 400000,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:regional_aggregate-n400000-eu50-delay0"
+  },
+  {
+    "baseline": "h3:repartition_join-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.6024096385542169,
+      "worker_input_isf_max": 0.0008624407072022429,
+      "worker_temp_per_input_row": 0.049190570860550994
+    },
+    "factor": "volume",
+    "family": "h3:repartition_join",
+    "fcm_tvd": 0.023411440531261964,
+    "level": 100000,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:repartition_join-n100000-eu50-delay0"
+  },
+  {
+    "baseline": "h3:repartition_join-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "delay_ms",
+    "family": "h3:repartition_join",
+    "fcm_tvd": 0.0,
+    "level": 20,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:repartition_join-n200000-eu50-delay20"
+  },
+  {
+    "baseline": "h3:repartition_join-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "delay_ms",
+    "family": "h3:repartition_join",
+    "fcm_tvd": 0.0,
+    "level": 60,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:repartition_join-n200000-eu50-delay60"
+  },
+  {
+    "baseline": "h3:repartition_join-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.3125,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.03416759203895108
+    },
+    "factor": "eu_share",
+    "family": "h3:repartition_join",
+    "fcm_tvd": 0.012776038633156378,
+    "level": 0.7,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:repartition_join-n200000-eu70-delay0"
+  },
+  {
+    "baseline": "h3:repartition_join-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.5405405405405406,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.02486318491993787
+    },
+    "factor": "eu_share",
+    "family": "h3:repartition_join",
+    "fcm_tvd": 0.019783781446850564,
+    "level": 0.9,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:repartition_join-n200000-eu90-delay0"
+  },
+  {
+    "baseline": "h3:repartition_join-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.6329113924050633,
+      "worker_input_isf_max": 0.000323223616871998,
+      "worker_temp_per_input_row": 0.04733156242453518
+    },
+    "factor": "volume",
+    "family": "h3:repartition_join",
+    "fcm_tvd": 0.024705685683595782,
+    "level": 400000,
+    "reason": null,
+    "region": "eu",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:repartition_join-n400000-eu50-delay0"
+  },
+  {
+    "baseline": "h3:repartition_join-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.6024096385542169,
+      "worker_input_isf_max": 0.0006464820601222815,
+      "worker_temp_per_input_row": 0.049190570860550994
+    },
+    "factor": "volume",
+    "family": "h3:repartition_join",
+    "fcm_tvd": 0.023354581744902993,
+    "level": 100000,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:repartition_join-n100000-eu50-delay0"
+  },
+  {
+    "baseline": "h3:repartition_join-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.015948963317384424
+    },
+    "factor": "delay_ms",
+    "family": "h3:repartition_join",
+    "fcm_tvd": 0.0013394504494104592,
+    "level": 20,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:repartition_join-n200000-eu50-delay20"
+  },
+  {
+    "baseline": "h3:repartition_join-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.0,
+      "worker_input_isf_max": 0.0,
+      "worker_temp_per_input_row": 0.0
+    },
+    "factor": "delay_ms",
+    "family": "h3:repartition_join",
+    "fcm_tvd": 0.0,
+    "level": 60,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:repartition_join-n200000-eu50-delay60"
+  },
+  {
+    "baseline": "h3:repartition_join-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.45454545454545453,
+      "worker_input_isf_max": 0.0001437194596157733,
+      "worker_temp_per_input_row": 0.019673383630980715
+    },
+    "factor": "eu_share",
+    "family": "h3:repartition_join",
+    "fcm_tvd": 0.01592661857655895,
+    "level": 0.7,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:repartition_join-n200000-eu70-delay0"
+  },
+  {
+    "baseline": "h3:repartition_join-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 1.1764705882352942,
+      "worker_input_isf_max": 0.0008626266982971746,
+      "worker_temp_per_input_row": 0.1995453397322556
+    },
+    "factor": "eu_share",
+    "family": "h3:repartition_join",
+    "fcm_tvd": 0.058959568698647984,
+    "level": 0.9,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:repartition_join-n200000-eu90-delay0"
+  },
+  {
+    "baseline": "h3:repartition_join-n200000-eu50-delay0",
+    "coordinate_deltas": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.0,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 0.6329113924050633,
+      "worker_input_isf_max": 0.0004312203536011209,
+      "worker_temp_per_input_row": 0.03290253915158889
+    },
+    "factor": "volume",
+    "family": "h3:repartition_join",
+    "fcm_tvd": 0.02364861400917518,
+    "level": 400000,
+    "reason": null,
+    "region": "us",
+    "same_fcm": true,
+    "same_kmeans": true,
+    "variant": "h3:repartition_join-n400000-eu50-delay0"
+  }
+]

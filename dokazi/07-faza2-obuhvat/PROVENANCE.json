@@ -1,0 +1,18 @@
+{
+  "package_id": "07-faza2-obuhvat",
+  "created_at_unix": 1795616655.5053291,
+  "protocol_version": "faza2-v2.0-frozen",
+  "untouched_packages": [
+    "01-tehnicka-validacija",
+    "02-h4-kompaktan-izlaz",
+    "03-h1-pokazatelji",
+    "04-h2-grupisanje",
+    "05-h3-ponavljanje",
+    "06-reprezentacije-v1"
+  ],
+  "n_indexed_raw_archives": 224,
+  "n_main_archives": 168,
+  "n_pilot_archives": 56,
+  "raw_archives_total_bytes": 371402439,
+  "new_11d_prototypes_trained": false
+}

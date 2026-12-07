@@ -1,0 +1,770 @@
+[
+  {
+    "query": "gac_finalize",
+    "rep": -1,
+    "warmup": true,
+    "arm": "idle",
+    "sql_duration_ms": 2420.1321601867676,
+    "exit_code": 0,
+    "status": "complete",
+    "stderr": "",
+    "result_size_bytes": 67,
+    "result_row_count": 1,
+    "result_sha256": "8a4dd22ea53fb2da7da01dceec8cac4339abe8e28234f642323ad67606431db2",
+    "result_semantics": "unordered_multiset"
+  },
+  {
+    "query": "gac_finalize",
+    "rep": -1,
+    "warmup": true,
+    "arm": "full",
+    "run_id": "20261121T161119.247167Z--opt-gac-finalize-full-w-77293",
+    "sql_duration_ms": 2450.5794048309326,
+    "e2e_ms": 4174.2837419733405,
+    "prep_ms": 398.1022834777832,
+    "post_sql_ms": 1033.1473350524902,
+    "phase_times_ms": {
+      "queued": 0.0,
+      "preparing_capture": 334.06717295292765,
+      "executing_sql": 602.9234390007332,
+      "collecting_nodes": 3019.164204946719,
+      "assembling_trace": 3303.315542987548,
+      "building_views": 4031.7023429088295,
+      "complete": 4174.277500947937
+    },
+    "result_sha256": "8a4dd22ea53fb2da7da01dceec8cac4339abe8e28234f642323ad67606431db2",
+    "result_size_bytes": 67,
+    "result_row_count": 1,
+    "result_semantics": "unordered_multiset",
+    "evidence_status": null,
+    "capture_quality": "complete",
+    "event_count": 100,
+    "lifecycle_count": 100,
+    "batches_written": 49,
+    "selected_bytes": 809261,
+    "target_enqueue_waits": 0,
+    "target_enqueue_wait_ms": 0,
+    "loss_observed": false,
+    "max_seg_calls": 209,
+    "max_seg_dropped": 0,
+    "fdw_total_bytes_received": 12410907,
+    "fdw_branch_bytes_received": 12410907,
+    "fdw_branch_count": 3,
+    "producer_event_count": 0,
+    "fetch_event_count": 0,
+    "worker_actual_plans": 96,
+    "regional_plans": 3,
+    "per_node": {
+      "apac-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 29156,
+        "batches": 2,
+        "waits": 0
+      },
+      "apac-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113047,
+        "batches": 4,
+        "waits": 0
+      },
+      "apac-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113051,
+        "batches": 3,
+        "waits": 0
+      },
+      "eu-analytics-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 15432,
+        "batches": 2,
+        "waits": 0
+      },
+      "eu-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 80683,
+        "batches": 2,
+        "waits": 0
+      },
+      "eu-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 101286,
+        "batches": 15,
+        "waits": 0
+      },
+      "eu-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 101295,
+        "batches": 12,
+        "waits": 0
+      },
+      "us-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 29134,
+        "batches": 2,
+        "waits": 0
+      },
+      "us-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113081,
+        "batches": 3,
+        "waits": 0
+      },
+      "us-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113096,
+        "batches": 4,
+        "waits": 0
+      }
+    }
+  },
+  {
+    "query": "gac_finalize",
+    "rep": 0,
+    "warmup": false,
+    "arm": "full",
+    "run_id": "20261121T161124.594118Z--opt-gac-finalize-full-0-82557",
+    "sql_duration_ms": 2199.902296066284,
+    "e2e_ms": 4052.151568001136,
+    "prep_ms": 446.4104175567627,
+    "post_sql_ms": 926.9735813140869,
+    "phase_times_ms": {
+      "queued": 0.0,
+      "preparing_capture": 395.8128719823435,
+      "executing_sql": 637.7856999170035,
+      "collecting_nodes": 2898.2237979071215,
+      "assembling_trace": 3170.3402949497104,
+      "building_views": 3810.7870359672233,
+      "complete": 4052.1474679699168
+    },
+    "result_sha256": "8a4dd22ea53fb2da7da01dceec8cac4339abe8e28234f642323ad67606431db2",
+    "result_size_bytes": 67,
+    "result_row_count": 1,
+    "result_semantics": "unordered_multiset",
+    "evidence_status": null,
+    "capture_quality": "complete",
+    "event_count": 100,
+    "lifecycle_count": 100,
+    "batches_written": 41,
+    "selected_bytes": 809212,
+    "target_enqueue_waits": 0,
+    "target_enqueue_wait_ms": 0,
+    "loss_observed": false,
+    "max_seg_calls": 209,
+    "max_seg_dropped": 0,
+    "fdw_total_bytes_received": 12410907,
+    "fdw_branch_bytes_received": 12410907,
+    "fdw_branch_count": 3,
+    "producer_event_count": 0,
+    "fetch_event_count": 0,
+    "worker_actual_plans": 96,
+    "regional_plans": 3,
+    "per_node": {
+      "apac-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 29154,
+        "batches": 2,
+        "waits": 0
+      },
+      "apac-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113046,
+        "batches": 3,
+        "waits": 0
+      },
+      "apac-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113005,
+        "batches": 3,
+        "waits": 0
+      },
+      "eu-analytics-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 15428,
+        "batches": 2,
+        "waits": 0
+      },
+      "eu-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 80698,
+        "batches": 2,
+        "waits": 0
+      },
+      "eu-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 101303,
+        "batches": 12,
+        "waits": 0
+      },
+      "eu-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 101288,
+        "batches": 9,
+        "waits": 0
+      },
+      "us-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 29126,
+        "batches": 2,
+        "waits": 0
+      },
+      "us-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113106,
+        "batches": 3,
+        "waits": 0
+      },
+      "us-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113058,
+        "batches": 3,
+        "waits": 0
+      }
+    }
+  },
+  {
+    "query": "gac_finalize",
+    "rep": 0,
+    "warmup": false,
+    "arm": "idle",
+    "sql_duration_ms": 2119.431495666504,
+    "exit_code": 0,
+    "status": "complete",
+    "stderr": "",
+    "result_size_bytes": 67,
+    "result_row_count": 1,
+    "result_sha256": "8a4dd22ea53fb2da7da01dceec8cac4339abe8e28234f642323ad67606431db2",
+    "result_semantics": "unordered_multiset"
+  },
+  {
+    "query": "gac_finalize",
+    "rep": 1,
+    "warmup": false,
+    "arm": "idle",
+    "sql_duration_ms": 2269.904375076294,
+    "exit_code": 0,
+    "status": "complete",
+    "stderr": "",
+    "result_size_bytes": 67,
+    "result_row_count": 1,
+    "result_sha256": "8a4dd22ea53fb2da7da01dceec8cac4339abe8e28234f642323ad67606431db2",
+    "result_semantics": "unordered_multiset"
+  },
+  {
+    "query": "gac_finalize",
+    "rep": 1,
+    "warmup": false,
+    "arm": "full",
+    "run_id": "20261121T161136.202246Z--opt-gac-finalize-full-1-94242",
+    "sql_duration_ms": 2434.281587600708,
+    "e2e_ms": 4173.493820009753,
+    "prep_ms": 404.2036533355713,
+    "post_sql_ms": 935.232400894165,
+    "phase_times_ms": {
+      "queued": 0.0,
+      "preparing_capture": 325.0985210761428,
+      "executing_sql": 563.1566200172529,
+      "collecting_nodes": 3014.8610280593857,
+      "assembling_trace": 3269.241797970608,
+      "building_views": 3931.7543850047514,
+      "complete": 4173.488800064661
+    },
+    "result_sha256": "8a4dd22ea53fb2da7da01dceec8cac4339abe8e28234f642323ad67606431db2",
+    "result_size_bytes": 67,
+    "result_row_count": 1,
+    "result_semantics": "unordered_multiset",
+    "evidence_status": null,
+    "capture_quality": "complete",
+    "event_count": 100,
+    "lifecycle_count": 100,
+    "batches_written": 46,
+    "selected_bytes": 809258,
+    "target_enqueue_waits": 0,
+    "target_enqueue_wait_ms": 0,
+    "loss_observed": false,
+    "max_seg_calls": 209,
+    "max_seg_dropped": 0,
+    "fdw_total_bytes_received": 12410907,
+    "fdw_branch_bytes_received": 12410907,
+    "fdw_branch_count": 3,
+    "producer_event_count": 0,
+    "fetch_event_count": 0,
+    "worker_actual_plans": 96,
+    "regional_plans": 3,
+    "per_node": {
+      "apac-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 29153,
+        "batches": 2,
+        "waits": 0
+      },
+      "apac-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113058,
+        "batches": 3,
+        "waits": 0
+      },
+      "apac-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113036,
+        "batches": 3,
+        "waits": 0
+      },
+      "eu-analytics-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 15426,
+        "batches": 2,
+        "waits": 0
+      },
+      "eu-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 80692,
+        "batches": 2,
+        "waits": 0
+      },
+      "eu-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 101301,
+        "batches": 13,
+        "waits": 0
+      },
+      "eu-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 101279,
+        "batches": 12,
+        "waits": 0
+      },
+      "us-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 29123,
+        "batches": 2,
+        "waits": 0
+      },
+      "us-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113095,
+        "batches": 3,
+        "waits": 0
+      },
+      "us-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113095,
+        "batches": 4,
+        "waits": 0
+      }
+    }
+  },
+  {
+    "query": "gac_finalize",
+    "rep": 2,
+    "warmup": false,
+    "arm": "idle",
+    "sql_duration_ms": 2220.661163330078,
+    "exit_code": 0,
+    "status": "complete",
+    "stderr": "",
+    "result_size_bytes": 67,
+    "result_row_count": 1,
+    "result_sha256": "8a4dd22ea53fb2da7da01dceec8cac4339abe8e28234f642323ad67606431db2",
+    "result_semantics": "unordered_multiset"
+  },
+  {
+    "query": "gac_finalize",
+    "rep": 2,
+    "warmup": false,
+    "arm": "full",
+    "run_id": "20261121T161144.752614Z--opt-gac-finalize-full-2-2795",
+    "sql_duration_ms": 2276.9775390625,
+    "e2e_ms": 3972.8313689120114,
+    "prep_ms": 400.5584716796875,
+    "post_sql_ms": 982.9375743865967,
+    "phase_times_ms": {
+      "queued": 0.0,
+      "preparing_capture": 312.04834091477096,
+      "executing_sql": 522.2800029441714,
+      "collecting_nodes": 2852.1555579500273,
+      "assembling_trace": 3112.55988990888,
+      "building_views": 3816.2480239989236,
+      "complete": 3972.8284089360386
+    },
+    "result_sha256": "8a4dd22ea53fb2da7da01dceec8cac4339abe8e28234f642323ad67606431db2",
+    "result_size_bytes": 67,
+    "result_row_count": 1,
+    "result_semantics": "unordered_multiset",
+    "evidence_status": null,
+    "capture_quality": "complete",
+    "event_count": 100,
+    "lifecycle_count": 100,
+    "batches_written": 41,
+    "selected_bytes": 809007,
+    "target_enqueue_waits": 0,
+    "target_enqueue_wait_ms": 0,
+    "loss_observed": false,
+    "max_seg_calls": 209,
+    "max_seg_dropped": 0,
+    "fdw_total_bytes_received": 12410907,
+    "fdw_branch_bytes_received": 12410907,
+    "fdw_branch_count": 3,
+    "producer_event_count": 0,
+    "fetch_event_count": 0,
+    "worker_actual_plans": 96,
+    "regional_plans": 3,
+    "per_node": {
+      "apac-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 29151,
+        "batches": 2,
+        "waits": 0
+      },
+      "apac-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113021,
+        "batches": 2,
+        "waits": 0
+      },
+      "apac-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113001,
+        "batches": 3,
+        "waits": 0
+      },
+      "eu-analytics-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 15421,
+        "batches": 2,
+        "waits": 0
+      },
+      "eu-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 80673,
+        "batches": 2,
+        "waits": 0
+      },
+      "eu-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 101254,
+        "batches": 13,
+        "waits": 0
+      },
+      "eu-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 101235,
+        "batches": 9,
+        "waits": 0
+      },
+      "us-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 29124,
+        "batches": 2,
+        "waits": 0
+      },
+      "us-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113072,
+        "batches": 3,
+        "waits": 0
+      },
+      "us-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113055,
+        "batches": 3,
+        "waits": 0
+      }
+    }
+  },
+  {
+    "query": "gac_finalize",
+    "rep": 3,
+    "warmup": false,
+    "arm": "full",
+    "run_id": "20261121T161149.919180Z--opt-gac-finalize-full-3-7875",
+    "sql_duration_ms": 2406.4159393310547,
+    "e2e_ms": 4313.310838071629,
+    "prep_ms": 456.5918445587158,
+    "post_sql_ms": 1056.6232204437256,
+    "phase_times_ms": {
+      "queued": 0.0,
+      "preparing_capture": 394.31779203005135,
+      "executing_sql": 597.8284439770505,
+      "collecting_nodes": 3121.756804990582,
+      "assembling_trace": 3403.0311150709167,
+      "building_views": 4163.8248229864985,
+      "complete": 4313.308228040114
+    },
+    "result_sha256": "8a4dd22ea53fb2da7da01dceec8cac4339abe8e28234f642323ad67606431db2",
+    "result_size_bytes": 67,
+    "result_row_count": 1,
+    "result_semantics": "unordered_multiset",
+    "evidence_status": null,
+    "capture_quality": "complete",
+    "event_count": 100,
+    "lifecycle_count": 100,
+    "batches_written": 43,
+    "selected_bytes": 809094,
+    "target_enqueue_waits": 0,
+    "target_enqueue_wait_ms": 0,
+    "loss_observed": false,
+    "max_seg_calls": 209,
+    "max_seg_dropped": 0,
+    "fdw_total_bytes_received": 12410907,
+    "fdw_branch_bytes_received": 12410907,
+    "fdw_branch_count": 3,
+    "producer_event_count": 0,
+    "fetch_event_count": 0,
+    "worker_actual_plans": 96,
+    "regional_plans": 3,
+    "per_node": {
+      "apac-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 29149,
+        "batches": 2,
+        "waits": 0
+      },
+      "apac-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113021,
+        "batches": 3,
+        "waits": 0
+      },
+      "apac-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113026,
+        "batches": 3,
+        "waits": 0
+      },
+      "eu-analytics-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 15428,
+        "batches": 2,
+        "waits": 0
+      },
+      "eu-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 80703,
+        "batches": 2,
+        "waits": 0
+      },
+      "eu-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 101271,
+        "batches": 12,
+        "waits": 0
+      },
+      "eu-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 101248,
+        "batches": 12,
+        "waits": 0
+      },
+      "us-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 29127,
+        "batches": 2,
+        "waits": 0
+      },
+      "us-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113080,
+        "batches": 2,
+        "waits": 0
+      },
+      "us-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113041,
+        "batches": 3,
+        "waits": 0
+      }
+    }
+  },
+  {
+    "query": "gac_finalize",
+    "rep": 3,
+    "warmup": false,
+    "arm": "idle",
+    "sql_duration_ms": 2219.424247741699,
+    "exit_code": 0,
+    "status": "complete",
+    "stderr": "",
+    "result_size_bytes": 67,
+    "result_row_count": 1,
+    "result_sha256": "8a4dd22ea53fb2da7da01dceec8cac4339abe8e28234f642323ad67606431db2",
+    "result_semantics": "unordered_multiset"
+  },
+  {
+    "query": "gac_finalize",
+    "rep": 4,
+    "warmup": false,
+    "arm": "idle",
+    "sql_duration_ms": 2269.925355911255,
+    "exit_code": 0,
+    "status": "complete",
+    "stderr": "",
+    "result_size_bytes": 67,
+    "result_row_count": 1,
+    "result_sha256": "8a4dd22ea53fb2da7da01dceec8cac4339abe8e28234f642323ad67606431db2",
+    "result_semantics": "unordered_multiset"
+  },
+  {
+    "query": "gac_finalize",
+    "rep": 4,
+    "warmup": false,
+    "arm": "full",
+    "run_id": "20261121T161201.869235Z--opt-gac-finalize-full-4-19910",
+    "sql_duration_ms": 2482.372760772705,
+    "e2e_ms": 4404.862191993743,
+    "prep_ms": 456.6013813018799,
+    "post_sql_ms": 1064.619541168213,
+    "phase_times_ms": {
+      "queued": 0.0,
+      "preparing_capture": 326.8945040181279,
+      "executing_sql": 582.6477509690449,
+      "collecting_nodes": 3116.4736279752105,
+      "assembling_trace": 3380.4148110793903,
+      "building_views": 4160.795464995317,
+      "complete": 4404.859752045013
+    },
+    "result_sha256": "8a4dd22ea53fb2da7da01dceec8cac4339abe8e28234f642323ad67606431db2",
+    "result_size_bytes": 67,
+    "result_row_count": 1,
+    "result_semantics": "unordered_multiset",
+    "evidence_status": null,
+    "capture_quality": "complete",
+    "event_count": 100,
+    "lifecycle_count": 100,
+    "batches_written": 47,
+    "selected_bytes": 809260,
+    "target_enqueue_waits": 0,
+    "target_enqueue_wait_ms": 0,
+    "loss_observed": false,
+    "max_seg_calls": 209,
+    "max_seg_dropped": 0,
+    "fdw_total_bytes_received": 12410907,
+    "fdw_branch_bytes_received": 12410907,
+    "fdw_branch_count": 3,
+    "producer_event_count": 0,
+    "fetch_event_count": 0,
+    "worker_actual_plans": 96,
+    "regional_plans": 3,
+    "per_node": {
+      "apac-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 29156,
+        "batches": 2,
+        "waits": 0
+      },
+      "apac-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113048,
+        "batches": 3,
+        "waits": 0
+      },
+      "apac-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113032,
+        "batches": 3,
+        "waits": 0
+      },
+      "eu-analytics-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 15429,
+        "batches": 2,
+        "waits": 0
+      },
+      "eu-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 80706,
+        "batches": 2,
+        "waits": 0
+      },
+      "eu-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 101286,
+        "batches": 14,
+        "waits": 0
+      },
+      "eu-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 101286,
+        "batches": 12,
+        "waits": 0
+      },
+      "us-coord-1": {
+        "docs": 1,
+        "life": 1,
+        "bytes": 29132,
+        "batches": 2,
+        "waits": 0
+      },
+      "us-worker-1": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113115,
+        "batches": 3,
+        "waits": 0
+      },
+      "us-worker-2": {
+        "docs": 16,
+        "life": 16,
+        "bytes": 113070,
+        "batches": 4,
+        "waits": 0
+      }
+    }
+  }
+]

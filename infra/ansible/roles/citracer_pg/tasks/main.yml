@@ -1,0 +1,319 @@
+---
+- name: Skip disabled Citracer PostgreSQL role
+  ansible.builtin.meta: end_role
+  when: not (citracer_pg_enabled | bool)
+
+- name: Validate Citracer PostgreSQL deployment inputs
+  ansible.builtin.assert:
+    that:
+      - citracer_pg_install_mode in ['source', 'prebuilt']
+      - >-
+        (citracer_pg_install_mode == 'source' and
+         citracer_pg_source_archive | length > 0) or
+        (citracer_pg_install_mode == 'prebuilt' and
+         citracer_pg_prebuilt_archive | length > 0)
+      - >-
+        ('analytics_clients' in group_names) or
+        (citracer_pg_shared_preload_libraries.split(',') | first == 'citus')
+      - "'citracer_pg' in citracer_pg_shared_preload_libraries.split(',')"
+      - (citracer_pg_queue_slots | int) >= 8
+      - (citracer_pg_queue_slots | int) <= 512
+      - (citracer_pg_queue_event_bytes | int) >= 65536
+      - (citracer_pg_queue_event_bytes | int) <= 4194304
+      - (citracer_pg_flush_coalesce_ms | int) >= 0
+      - (citracer_pg_flush_coalesce_ms | int) <= 100
+      - (citracer_pg_target_enqueue_timeout_ms | int) >= 10
+      - (citracer_pg_target_enqueue_timeout_ms | int) <= 60000
+      - >-
+        (citracer_pg_max_plan_bytes | int) <=
+        ((citracer_pg_queue_slots | int) * (citracer_pg_queue_event_bytes | int))
+    fail_msg: >-
+      Select source or prebuilt installation, provide its archive, and keep
+      Citus first in citracer_pg_shared_preload_libraries. Queue and timing
+      overrides must stay inside the citracer_pg GUC ranges.
+
+- name: Install PostgreSQL server development package
+  ansible.builtin.apt:
+    name: >-
+      postgresql-server-dev-{{ citracer_pg_postgresql_version }}{{
+        ('=' ~ citracer_pg_server_dev_version)
+        if citracer_pg_server_dev_version | length > 0 else ''
+      }}
+    state: present
+    update_cache: true
+  when: citracer_pg_install_mode == 'source'
+
+- name: Recreate Citracer PostgreSQL build directory
+  ansible.builtin.file:
+    path: "{{ citracer_pg_build_dir }}"
+    state: absent
+
+- name: Create Citracer PostgreSQL build directory
+  ansible.builtin.file:
+    path: "{{ citracer_pg_build_dir }}"
+    state: directory
+    owner: root
+    group: root
+    mode: "0755"
+
+- name: Unpack Citracer PostgreSQL source
+  ansible.builtin.unarchive:
+    src: "{{ citracer_pg_source_archive }}"
+    dest: "{{ citracer_pg_build_dir }}"
+    owner: root
+    group: root
+  when: citracer_pg_install_mode == 'source'
+
+- name: Remove packaged Citracer PostgreSQL build artifacts
+  ansible.builtin.command:
+    argv:
+      - make
+      - clean
+      - "PG_CONFIG=/usr/lib/postgresql/{{ citracer_pg_postgresql_version }}/bin/pg_config"
+      - with_llvm=no
+  args:
+    chdir: "{{ citracer_pg_build_dir }}"
+  changed_when: true
+  when: citracer_pg_install_mode == 'source'
+
+- name: Build Citracer PostgreSQL extension
+  ansible.builtin.command:
+    argv:
+      - make
+      - "PG_CONFIG=/usr/lib/postgresql/{{ citracer_pg_postgresql_version }}/bin/pg_config"
+      - with_llvm=no
+  args:
+    chdir: "{{ citracer_pg_build_dir }}"
+  changed_when: true
+  when: citracer_pg_install_mode == 'source'
+
+- name: Install Citracer PostgreSQL extension
+  ansible.builtin.command:
+    argv:
+      - make
+      - install
+      - "PG_CONFIG=/usr/lib/postgresql/{{ citracer_pg_postgresql_version }}/bin/pg_config"
+      - with_llvm=no
+  args:
+    chdir: "{{ citracer_pg_build_dir }}"
+  changed_when: true
+  notify: Restart PostgreSQL for Citracer
+  when: citracer_pg_install_mode == 'source'
+
+- name: Unpack prebuilt Citracer PostgreSQL extension
+  ansible.builtin.unarchive:
+    src: "{{ citracer_pg_prebuilt_archive }}"
+    dest: "{{ citracer_pg_build_dir }}"
+    owner: root
+    group: root
+  when: citracer_pg_install_mode == 'prebuilt'
+
+- name: Validate prebuilt Citracer PostgreSQL module
+  ansible.builtin.stat:
+    path: "{{ citracer_pg_build_dir }}/lib/citracer_pg.so"
+  register: citracer_pg_prebuilt_module
+  when: citracer_pg_install_mode == 'prebuilt'
+
+- name: Validate prebuilt Citracer PostgreSQL control file
+  ansible.builtin.stat:
+    path: "{{ citracer_pg_build_dir }}/share/extension/citracer_pg.control"
+  register: citracer_pg_prebuilt_control
+  when: citracer_pg_install_mode == 'prebuilt'
+
+- name: Find prebuilt Citracer PostgreSQL SQL files
+  ansible.builtin.find:
+    paths: "{{ citracer_pg_build_dir }}/share/extension"
+    patterns: "citracer_pg--*.sql"
+    file_type: file
+  register: citracer_pg_prebuilt_sql
+  when: citracer_pg_install_mode == 'prebuilt'
+
+- name: Assert complete prebuilt Citracer PostgreSQL archive
+  ansible.builtin.assert:
+    that:
+      - citracer_pg_prebuilt_module.stat.exists
+      - citracer_pg_prebuilt_control.stat.exists
+      - citracer_pg_prebuilt_sql.matched | int > 0
+    fail_msg: >-
+      The prebuilt archive must contain lib/citracer_pg.so,
+      share/extension/citracer_pg.control, and at least one versioned SQL file.
+  when: citracer_pg_install_mode == 'prebuilt'
+
+- name: Install prebuilt Citracer PostgreSQL module
+  ansible.builtin.copy:
+    src: "{{ citracer_pg_build_dir }}/lib/citracer_pg.so"
+    dest: "/usr/lib/postgresql/{{ citracer_pg_postgresql_version }}/lib/citracer_pg.so"
+    remote_src: true
+    owner: root
+    group: root
+    mode: "0755"
+  notify: Restart PostgreSQL for Citracer
+  when: citracer_pg_install_mode == 'prebuilt'
+
+- name: Install prebuilt Citracer PostgreSQL control file
+  ansible.builtin.copy:
+    src: "{{ citracer_pg_build_dir }}/share/extension/citracer_pg.control"
+    dest: "/usr/share/postgresql/{{ citracer_pg_postgresql_version }}/extension/citracer_pg.control"
+    remote_src: true
+    owner: root
+    group: root
+    mode: "0644"
+  when: citracer_pg_install_mode == 'prebuilt'
+
+- name: Install prebuilt Citracer PostgreSQL SQL files
+  ansible.builtin.copy:
+    src: "{{ item.path }}"
+    dest: >-
+      /usr/share/postgresql/{{ citracer_pg_postgresql_version }}/extension/{{ item.path | basename }}
+    remote_src: true
+    owner: root
+    group: root
+    mode: "0644"
+  loop: "{{ citracer_pg_prebuilt_sql.files | default([]) }}"
+  loop_control:
+    label: "{{ item.path | basename }}"
+  when: citracer_pg_install_mode == 'prebuilt'
+
+- name: Create protected Citracer event spool
+  ansible.builtin.file:
+    path: "{{ citracer_pg_spool_dir }}"
+    state: directory
+    owner: postgres
+    group: postgres
+    mode: "2770"
+
+- name: Install Citracer PostgreSQL settings
+  ansible.builtin.blockinfile:
+    path: "/etc/postgresql/{{ citracer_pg_postgresql_version }}/main/postgresql.conf"
+    marker: "# {mark} ANSIBLE MANAGED CITRACER PG"
+    block: "{{ lookup('template', 'citracer-pg.conf.j2') }}"
+  notify: Restart PostgreSQL for Citracer
+
+- name: Configure Citracer in shared preload libraries
+  ansible.builtin.lineinfile:
+    path: "/etc/postgresql/{{ citracer_pg_postgresql_version }}/main/postgresql.conf"
+    regexp: "^#?shared_preload_libraries\\s*="
+    line: "shared_preload_libraries = '{{ citracer_pg_shared_preload_libraries }}'"
+  notify: Restart PostgreSQL for Citracer
+
+- name: Apply PostgreSQL restart before verification
+  ansible.builtin.meta: flush_handlers
+
+- name: Install Citracer SQL extension object
+  become_user: postgres
+  ansible.builtin.command:
+    argv:
+      - psql
+      - -X
+      - -v
+      - ON_ERROR_STOP=1
+      - -d
+      - "{{ citracer_pg_database }}"
+      - -c
+      - CREATE EXTENSION IF NOT EXISTS citracer_pg
+  changed_when: false
+  when:
+    - citracer_pg_install_sql_extension | bool
+    - "'analytics_clients' in group_names or 'coordinators' in group_names"
+
+- name: Upgrade Citracer SQL extension object
+  become_user: postgres
+  ansible.builtin.command:
+    argv:
+      - psql
+      - -X
+      - -v
+      - ON_ERROR_STOP=1
+      - -d
+      - "{{ citracer_pg_database }}"
+      - -c
+      - ALTER EXTENSION citracer_pg UPDATE
+  changed_when: false
+  when:
+    - citracer_pg_install_sql_extension | bool
+    - "'analytics_clients' in group_names or 'coordinators' in group_names"
+
+- name: Synchronize Citracer SQL extension object on Citus workers
+  become_user: postgres
+  ansible.builtin.command:
+    argv:
+      - psql
+      - -X
+      - -v
+      - ON_ERROR_STOP=1
+      - -d
+      - "{{ citracer_pg_database }}"
+      - -c
+      - >-
+        SET citus.enable_ddl_propagation TO off;
+        CREATE EXTENSION IF NOT EXISTS citracer_pg;
+        ALTER EXTENSION citracer_pg UPDATE;
+  changed_when: false
+  when:
+    - citracer_pg_install_sql_extension | bool
+    - "'workers' in group_names"
+
+- name: Wait for Citracer background writer status
+  ansible.builtin.wait_for:
+    path: "{{ citracer_pg_spool_dir }}/citracer-status.json"
+    state: present
+    timeout: 10
+
+- name: Verify active Citracer and Citus configuration
+  become_user: postgres
+  ansible.builtin.command:
+    argv:
+      - psql
+      - -X
+      - -v
+      - ON_ERROR_STOP=1
+      - -d
+      - "{{ citracer_pg_database }}"
+      - -Atc
+      - >-
+        SELECT current_setting('shared_preload_libraries');
+        SELECT current_setting('citracer.enabled');
+        SELECT current_setting('citracer.spool_directory');
+        SELECT current_setting('citracer.queue_slots');
+        SELECT pg_size_bytes(current_setting('citracer.queue_event_bytes'));
+        SELECT current_setting('citracer.capture_tcp_info');
+        SELECT current_setting('citracer.tcp_info_remote_ports');
+        SELECT current_setting('citracer.capture_citus_control');
+        SELECT current_setting('citracer.propagate_trace_id');
+        SELECT current_setting('citracer.target_enqueue_timeout')::interval =
+               interval '{{ citracer_pg_target_enqueue_timeout_ms }} milliseconds';
+        SELECT citracer_pg_version();
+        SELECT current_setting('citracer.capture_executor_segments');
+        SELECT current_setting('track_io_timing');
+  register: citracer_pg_verify
+  changed_when: false
+
+- name: Assert Citracer PostgreSQL verification result
+  ansible.builtin.assert:
+    that:
+      - >-
+        ('analytics_clients' in group_names) or
+        (citracer_pg_verify.stdout_lines[0].split(',') | first == 'citus')
+      - "'citracer_pg' in citracer_pg_verify.stdout_lines[0].split(',')"
+      - citracer_pg_verify.stdout_lines[1] == 'on'
+      - citracer_pg_verify.stdout_lines[2] == citracer_pg_spool_dir
+      - citracer_pg_verify.stdout_lines[3] == (citracer_pg_queue_slots | string)
+      - citracer_pg_verify.stdout_lines[4] == (citracer_pg_queue_event_bytes | string)
+      - >-
+        citracer_pg_verify.stdout_lines[5] ==
+        ('on' if citracer_pg_capture_tcp_info else 'off')
+      - citracer_pg_verify.stdout_lines[6] == citracer_pg_tcp_info_remote_ports
+      - >-
+        citracer_pg_verify.stdout_lines[7] ==
+        ('on' if citracer_pg_capture_citus_control else 'off')
+      - >-
+        citracer_pg_verify.stdout_lines[8] ==
+        ('on' if citracer_pg_propagate_trace_id else 'off')
+      - citracer_pg_verify.stdout_lines[9] == 't'
+      - citracer_pg_verify.stdout_lines[10] == '0.10.0'
+      - >-
+        citracer_pg_verify.stdout_lines[11] ==
+        ('on' if citracer_pg_capture_executor_segments | bool else 'off')
+      - >-
+        citracer_pg_verify.stdout_lines[12] ==
+        ('on' if citracer_pg_track_io_timing | bool else 'off')

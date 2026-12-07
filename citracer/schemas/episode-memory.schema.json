@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ioctal00.github.io/citracer/schemas/episode-memory-v1.json",
+  "title": "citracer episode memory",
+  "type": "object",
+  "required": ["schema_version", "memory_id", "entry_count", "entries", "interpretation"],
+  "properties": {
+    "schema_version": {"const": "citracer-episode-memory-v1"},
+    "memory_id": {"type": "string"},
+    "entry_count": {"type": "integer", "minimum": 0},
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "episode_id",
+          "record_id",
+          "pre_state",
+          "action",
+          "post_state",
+          "validation",
+          "measured_transition",
+          "source"
+        ],
+        "properties": {
+          "episode_id": {"type": "string"},
+          "record_id": {"type": "string"},
+          "pre_state": {"$ref": "#/$defs/state"},
+          "action": {"type": "object"},
+          "post_state": {"$ref": "#/$defs/state"},
+          "validation": {"type": "object"},
+          "measured_transition": {"type": "object"},
+          "source": {"type": "object"}
+        }
+      }
+    },
+    "interpretation": {"type": "object"}
+  },
+  "$defs": {
+    "state": {
+      "type": "object",
+      "required": [
+        "state_id",
+        "trace_document_id",
+        "query_identity",
+        "context",
+        "outcomes",
+        "operator_profile",
+        "regime_profile",
+        "evidence_coverage"
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+phase,cfg,arm,node,tps,latency_ms,transactions,failed
+0,V,vanilla,eu-analytics-1,10289.547902,0.389,154226,0
+0,V,vanilla,eu-coord-1,622.868664,6.422,9339,0
+1,L,idle,eu-analytics-1,10699.667388,0.374,160367,0
+1,L,idle,eu-coord-1,658.441033,6.075,9873,0
+2,V,vanilla,eu-analytics-1,10414.141211,0.384,156098,0
+2,V,vanilla,eu-coord-1,529.645157,7.552,7942,0
+3,L,idle,eu-analytics-1,10761.991285,0.372,161295,0
+3,L,idle,eu-coord-1,669.476967,5.975,10036,0
+4,V,vanilla,eu-analytics-1,10696.938577,0.374,160333,0
+4,V,vanilla,eu-coord-1,650.518851,6.149,9754,0
+5,L,idle,eu-analytics-1,9928.845034,0.403,148826,0
+5,L,idle,eu-coord-1,637.99566,6.27,9565,0

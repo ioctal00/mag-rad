@@ -1,0 +1,18 @@
+{
+  "gac": {
+    "machine_id": "gac-1",
+    "host": "gac.internal",
+    "endpoint": "10.0.0.10",
+    "location": "provider-region-a"
+  },
+  "regions": {
+    "eu": {
+      "coordinator": {
+        "machine_id": "eu-coordinator-1",
+        "host": "eu-coordinator.internal",
+        "endpoint": "10.0.1.10",
+        "location": "provider-region-a"
+      }
+    }
+  }
+}

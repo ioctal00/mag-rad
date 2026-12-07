@@ -1,0 +1,709 @@
+{
+  "cases": [
+    {
+      "after": {
+        "captures": [
+          {
+            "capture_id": "shard-003:shard-003-cond-d1ef80721a603707b2de:r01",
+            "distributed_trace_eligible": true,
+            "duration_ms": 1456.005334854126,
+            "result_sha256": "04e73cf542b9b244d21a1f5e7c8111921f5c9ab276100fd51e9df29af623df69",
+            "run_id": "20260826T071258.517327Z--gac-local-join-regional-mitigated-dataset-raw-la",
+            "sql_sha256": "546791c2b35e1628af9ac8aa3aeae6ccb8476c7cff2e806e2a10134e787066a1",
+            "trace_document_ref": "../shard-003/captures/repetition-01/runs/shard-003-cond-d1ef80721a603707b2de/trace/trace-document.json.gz",
+            "trace_sha256": "738fd93bfae7094d0f5ae7f4066fa22ffa34ac8641ed4ad050e251d95fae6402"
+          },
+          {
+            "capture_id": "shard-003:shard-003-cond-d1ef80721a603707b2de:r02",
+            "distributed_trace_eligible": true,
+            "duration_ms": 1305.333137512207,
+            "result_sha256": "04e73cf542b9b244d21a1f5e7c8111921f5c9ab276100fd51e9df29af623df69",
+            "run_id": "20260826T071345.689264Z--gac-local-join-regional-mitigated-dataset-raw-la",
+            "sql_sha256": "546791c2b35e1628af9ac8aa3aeae6ccb8476c7cff2e806e2a10134e787066a1",
+            "trace_document_ref": "../shard-003/captures/repetition-02/runs/shard-003-cond-d1ef80721a603707b2de/trace/trace-document.json.gz",
+            "trace_sha256": "257512918ec4aed1bad8f762a6902479d73e71a0722753c7a6b9b44038a86b9a"
+          }
+        ],
+        "mechanisms": [
+          "citus_task_fanout",
+          "postgres_fdw",
+          "regional_aggregation",
+          "temporary_materialization"
+        ],
+        "query_variant_id": "regional_colocated_join",
+        "required_state": "runtime-default",
+        "runtime_median_ms": 1380.6692361831665,
+        "runtime_range_ms": [
+          1305.333137512207,
+          1456.005334854126
+        ],
+        "state_id": "shard-003:shard-003-cond-d1ef80721a603707b2de"
+      },
+      "before": {
+        "captures": [
+          {
+            "capture_id": "shard-003:shard-003-cond-29fe7abf5f8891b8712b:r01",
+            "distributed_trace_eligible": true,
+            "duration_ms": 4012.87841796875,
+            "result_sha256": "04e73cf542b9b244d21a1f5e7c8111921f5c9ab276100fd51e9df29af623df69",
+            "run_id": "20260826T070811.615060Z--gac-local-join-stressed-dataset-raw-large-balanc",
+            "sql_sha256": "4a3ce320fe306d3b12e9aeeb0310948a7f1938804c78ac51ef52fc653973b836",
+            "trace_document_ref": "../shard-003/captures/repetition-01/runs/shard-003-cond-29fe7abf5f8891b8712b/trace/trace-document.json.gz",
+            "trace_sha256": "4e63aa6af23929f7446c890aac908f048b29b92e95c5d9334fff568b1674322a"
+          },
+          {
+            "capture_id": "shard-003:shard-003-cond-29fe7abf5f8891b8712b:r02",
+            "distributed_trace_eligible": true,
+            "duration_ms": 3762.831211090088,
+            "result_sha256": "04e73cf542b9b244d21a1f5e7c8111921f5c9ab276100fd51e9df29af623df69",
+            "run_id": "20260826T070855.128539Z--gac-local-join-stressed-dataset-raw-large-balanc",
+            "sql_sha256": "4a3ce320fe306d3b12e9aeeb0310948a7f1938804c78ac51ef52fc653973b836",
+            "trace_document_ref": "../shard-003/captures/repetition-02/runs/shard-003-cond-29fe7abf5f8891b8712b/trace/trace-document.json.gz",
+            "trace_sha256": "c1690c3ee69e23725b048670b1a1ad9ea42b3a4a48d76fb3f114d5b5dcd8ee1f"
+          }
+        ],
+        "mechanisms": [
+          "citus_task_fanout",
+          "postgres_fdw",
+          "temporary_materialization"
+        ],
+        "query_variant_id": "gac_local_hash_join",
+        "required_state": "runtime-default",
+        "runtime_median_ms": 3887.854814529419,
+        "runtime_range_ms": [
+          3762.831211090088,
+          4012.87841796875
+        ],
+        "state_id": "shard-003:shard-003-cond-29fe7abf5f8891b8712b"
+      },
+      "case_id": "regional-pushdown",
+      "case_type": "declared_before_after",
+      "change_review_summary": {
+        "repeat_supported_physical_changes": 7,
+        "timing_and_scheduling_context": 3
+      },
+      "comparison_id": "shard-003:pair-bb64a7103c2fac0a6e90e481",
+      "dba_problem": "A large intermediate result reaches GAC before join reduction.",
+      "detected_candidate_change_count": 9,
+      "intervention": "Rewrite the query so the join and partial aggregation execute regionally.",
+      "justified_conclusion": "Reduction moved below the region-to-GAC boundary and the observed flow contracted.",
+      "logical_question_id": "user_segment_topk",
+      "morphology": {
+        "added_mechanisms": [
+          "regional_aggregation"
+        ],
+        "after_mechanisms": [
+          "citus_task_fanout",
+          "postgres_fdw",
+          "regional_aggregation",
+          "temporary_materialization"
+        ],
+        "before_mechanisms": [
+          "citus_task_fanout",
+          "postgres_fdw",
+          "temporary_materialization"
+        ],
+        "changed": true,
+        "presentation_group": "repeat_supported_physical_changes",
+        "removed_mechanisms": [],
+        "repeat_support": "consistent_within_both_states"
+      },
+      "prohibited_conclusion": "The flow contraction caused a specific percentage of the runtime decrease.",
+      "result_contract": "passed",
+      "runtime": {
+        "after_median_ms": 1380.6692361831665,
+        "before_median_ms": 3887.854814529419,
+        "claim_scope": "observed_cohort_runtime_change_not_stable_speedup",
+        "comparison_status": "descriptive",
+        "direction": "decreased",
+        "median_delta_ms": -2507.1855783462524,
+        "median_log2_ratio": -1.4936066071128549,
+        "median_ratio_after_to_before": 0.3551236612600414,
+        "observed_range_overlap": {
+          "after_range_ms": [
+            1305.333137512207,
+            1456.005334854126
+          ],
+          "before_range_ms": [
+            3762.831211090088,
+            4012.87841796875
+          ],
+          "overlap_ms": 0.0,
+          "overlaps": false
+        }
+      },
+      "selected_physical_changes": [
+        {
+          "after": 22.0,
+          "before": 641806.0,
+          "definition": {
+            "aggregation_law": "metric_catalog_definition",
+            "formula_version": "v1",
+            "measurement_kind": "derived",
+            "metric_definition_id": "metric_catalog.region_to_gac_rows.v1",
+            "payload_semantics": null,
+            "scope_semantics": "metric_domain:remote_fdw_path",
+            "unit": "rows"
+          },
+          "metric": "region_to_gac_rows",
+          "observed_range_overlap": {
+            "after_range": [
+              22.0,
+              22.0
+            ],
+            "before_range": [
+              641806.0,
+              641806.0
+            ],
+            "overlap": 0.0,
+            "overlaps": false
+          },
+          "repeat_support": "separated_observed_ranges",
+          "status": "comparable"
+        },
+        {
+          "after": 1676.0,
+          "before": 24924131.0,
+          "definition": {
+            "aggregation_law": "metric_catalog_definition",
+            "formula_version": "v1",
+            "measurement_kind": "observed",
+            "metric_definition_id": "metric_catalog.region_to_gac_payload_bytes.v1",
+            "payload_semantics": "postgres_stream_including_tls_framing",
+            "scope_semantics": "metric_domain:remote_fdw_path",
+            "unit": "bytes"
+          },
+          "metric": "region_to_gac_payload_bytes",
+          "observed_range_overlap": {
+            "after_range": [
+              1676.0,
+              1676.0
+            ],
+            "before_range": [
+              24924131.0,
+              24924131.0
+            ],
+            "overlap": 0.0,
+            "overlaps": false
+          },
+          "repeat_support": "separated_observed_ranges",
+          "status": "comparable"
+        },
+        {
+          "after": 41404.0,
+          "before": 17668096.0,
+          "definition": {
+            "aggregation_law": "metric_catalog_definition",
+            "formula_version": "v1",
+            "measurement_kind": "derived",
+            "metric_definition_id": "metric_catalog.worker_to_region_task_payload_bytes.v1",
+            "payload_semantics": "citus_tuple_data_received_result_field",
+            "scope_semantics": "metric_domain:regional_reduction",
+            "unit": "bytes"
+          },
+          "metric": "worker_to_region_payload_bytes",
+          "observed_range_overlap": {
+            "after_range": [
+              41404.0,
+              41404.0
+            ],
+            "before_range": [
+              17668096.0,
+              17668096.0
+            ],
+            "overlap": 0.0,
+            "overlaps": false
+          },
+          "repeat_support": "separated_observed_ranges",
+          "status": "comparable"
+        }
+      ]
+    },
+    {
+      "after": {
+        "captures": [
+          {
+            "capture_id": "shard-002:shard-002-cond-1cfea3aa0cb23e37acad:r01",
+            "distributed_trace_eligible": true,
+            "duration_ms": 1705.8401107788086,
+            "result_sha256": "e050421a9bb5e4815a8ae8538bf5f33c97ce4986e7314c84a1907f9302342913",
+            "run_id": "20260826T024138.648233Z--regional-positive-mitigated-dataset-raw-large-ba",
+            "sql_sha256": "eb2311ca93be5bfe4c8345a3e177bec3a33a05ebf387b5c62d77aff7d8d23daf",
+            "trace_document_ref": "../shard-002/captures/repetition-01/runs/shard-002-cond-1cfea3aa0cb23e37acad/trace/trace-document.json.gz",
+            "trace_sha256": "2f92e922c481910e8d3af4980fc07d43eb78f5ba52c50dbe1f1ac42147b11f24"
+          },
+          {
+            "capture_id": "shard-002:shard-002-cond-1cfea3aa0cb23e37acad:r02",
+            "distributed_trace_eligible": true,
+            "duration_ms": 1807.1582317352295,
+            "result_sha256": "e050421a9bb5e4815a8ae8538bf5f33c97ce4986e7314c84a1907f9302342913",
+            "run_id": "20260826T024218.004445Z--regional-positive-mitigated-dataset-raw-large-ba",
+            "sql_sha256": "eb2311ca93be5bfe4c8345a3e177bec3a33a05ebf387b5c62d77aff7d8d23daf",
+            "trace_document_ref": "../shard-002/captures/repetition-02/runs/shard-002-cond-1cfea3aa0cb23e37acad/trace/trace-document.json.gz",
+            "trace_sha256": "0fd8344151b8be3d6596a287f26ae7ecfd290ca11d693d6b0252789dde9bd023"
+          }
+        ],
+        "mechanisms": [
+          "citus_task_fanout",
+          "postgres_fdw",
+          "regional_aggregation"
+        ],
+        "query_variant_id": "regional_positive_mitigated__dataset-raw-large-balanced-v1__runtime-pressure_regional_memory_mitigated",
+        "required_state": "runtime-pressure-regional-memory-mitigated",
+        "runtime_median_ms": 1756.499171257019,
+        "runtime_range_ms": [
+          1705.8401107788086,
+          1807.1582317352295
+        ],
+        "state_id": "shard-002:shard-002-cond-1cfea3aa0cb23e37acad"
+      },
+      "before": {
+        "captures": [
+          {
+            "capture_id": "shard-002:shard-002-cond-4cc7dbd206f14afb26a0:r01",
+            "distributed_trace_eligible": true,
+            "duration_ms": 1907.1986675262451,
+            "result_sha256": "e050421a9bb5e4815a8ae8538bf5f33c97ce4986e7314c84a1907f9302342913",
+            "run_id": "20260826T025144.385315Z--regional-positive-stressed-dataset-raw-large-bal",
+            "sql_sha256": "eb2311ca93be5bfe4c8345a3e177bec3a33a05ebf387b5c62d77aff7d8d23daf",
+            "trace_document_ref": "../shard-002/captures/repetition-01/runs/shard-002-cond-4cc7dbd206f14afb26a0/trace/trace-document.json.gz",
+            "trace_sha256": "9895c1b77504140216458a2792f7e364aae96850ba96ffbe19d1057a73d1ae93"
+          },
+          {
+            "capture_id": "shard-002:shard-002-cond-4cc7dbd206f14afb26a0:r02",
+            "distributed_trace_eligible": true,
+            "duration_ms": 2108.0541610717773,
+            "result_sha256": "e050421a9bb5e4815a8ae8538bf5f33c97ce4986e7314c84a1907f9302342913",
+            "run_id": "20260826T025228.347869Z--regional-positive-stressed-dataset-raw-large-bal",
+            "sql_sha256": "eb2311ca93be5bfe4c8345a3e177bec3a33a05ebf387b5c62d77aff7d8d23daf",
+            "trace_document_ref": "../shard-002/captures/repetition-02/runs/shard-002-cond-4cc7dbd206f14afb26a0/trace/trace-document.json.gz",
+            "trace_sha256": "8dafc6ddf574e34c6d8f1b6a943190dbf5039d5a0c3c8b2504d8b90648cc8020"
+          }
+        ],
+        "mechanisms": [
+          "citus_task_fanout",
+          "postgres_fdw",
+          "regional_aggregation",
+          "temporary_materialization"
+        ],
+        "query_variant_id": "regional_positive_stressed__dataset-raw-large-balanced-v1__runtime-pressure_regional_memory_stressed",
+        "required_state": "runtime-pressure-regional-memory-stressed",
+        "runtime_median_ms": 2007.6264142990112,
+        "runtime_range_ms": [
+          1907.1986675262451,
+          2108.0541610717773
+        ],
+        "state_id": "shard-002:shard-002-cond-4cc7dbd206f14afb26a0"
+      },
+      "case_id": "regional-work-mem",
+      "case_type": "declared_before_after",
+      "change_review_summary": {
+        "repeat_supported_physical_changes": 3,
+        "timing_and_scheduling_context": 2
+      },
+      "comparison_id": "shard-002:pair-04282b4ed2a62e0457a63155",
+      "dba_problem": "Regional finalization spills to temporary storage.",
+      "detected_candidate_change_count": 4,
+      "intervention": "Increase regional work_mem from 64 kB to 256 MB.",
+      "justified_conclusion": "The retained runs no longer show temporary-block I/O or operator-level spill evidence; in-memory materialization may remain.",
+      "logical_question_id": "user_value_topk",
+      "morphology": {
+        "added_mechanisms": [],
+        "after_mechanisms": [
+          "citus_task_fanout",
+          "postgres_fdw",
+          "regional_aggregation"
+        ],
+        "before_mechanisms": [
+          "citus_task_fanout",
+          "postgres_fdw",
+          "regional_aggregation",
+          "temporary_materialization"
+        ],
+        "changed": true,
+        "presentation_group": "repeat_supported_physical_changes",
+        "removed_mechanisms": [
+          "temporary_materialization"
+        ],
+        "repeat_support": "consistent_within_both_states"
+      },
+      "prohibited_conclusion": "Removing spill alone explains the observed runtime delta.",
+      "result_contract": "passed",
+      "runtime": {
+        "after_median_ms": 1756.499171257019,
+        "before_median_ms": 2007.6264142990112,
+        "claim_scope": "observed_cohort_runtime_change_not_stable_speedup",
+        "comparison_status": "descriptive",
+        "direction": "decreased",
+        "median_delta_ms": -251.1272430419922,
+        "median_log2_ratio": -0.19278793696858415,
+        "median_ratio_after_to_before": 0.8749133597499131,
+        "observed_range_overlap": {
+          "after_range_ms": [
+            1705.8401107788086,
+            1807.1582317352295
+          ],
+          "before_range_ms": [
+            1907.1986675262451,
+            2108.0541610717773
+          ],
+          "overlap_ms": 0.0,
+          "overlaps": false
+        }
+      },
+      "selected_physical_changes": [
+        {
+          "after": 0.0,
+          "before": 8434.0,
+          "definition": {
+            "aggregation_law": "metric_catalog_definition",
+            "formula_version": "v1",
+            "measurement_kind": "derived",
+            "metric_definition_id": "metric_catalog.statement_temp_written_blocks_max.v1",
+            "payload_semantics": null,
+            "scope_semantics": "metric_domain:disk_spill",
+            "unit": "blocks"
+          },
+          "metric": "max_statement_temp_written_blocks",
+          "observed_range_overlap": {
+            "after_range": [
+              0.0,
+              0.0
+            ],
+            "before_range": [
+              8434.0,
+              8434.0
+            ],
+            "overlap": 0.0,
+            "overlaps": false
+          },
+          "repeat_support": "separated_observed_ranges",
+          "status": "comparable"
+        },
+        {
+          "after": 0.0,
+          "before": 130.0,
+          "definition": {
+            "aggregation_law": "metric_catalog_definition",
+            "formula_version": "v1",
+            "measurement_kind": "derived",
+            "metric_definition_id": "metric_catalog.spill_operator_count.v1",
+            "payload_semantics": null,
+            "scope_semantics": "metric_domain:disk_spill",
+            "unit": "count"
+          },
+          "metric": "spill_operator_count",
+          "observed_range_overlap": {
+            "after_range": [
+              0.0,
+              0.0
+            ],
+            "before_range": [
+              130.0,
+              130.0
+            ],
+            "overlap": 0.0,
+            "overlaps": false
+          },
+          "repeat_support": "separated_observed_ranges",
+          "status": "comparable"
+        }
+      ]
+    },
+    {
+      "after": {
+        "captures": [
+          {
+            "capture_id": "shard-001:shard-001-cond-8131fda14e7d09a08916:r01",
+            "distributed_trace_eligible": true,
+            "duration_ms": 20216.535329818726,
+            "result_sha256": "1d0c9e487bc0098dd512b856b44efb1410d168e9e780cb200e9add24860c304b",
+            "run_id": "20260825T213306.167483Z--n3-summary-colocated-dataset-n3-large-apac-domin",
+            "sql_sha256": "5ae8e161896ac686f6079972f56d215471663ecbbb7dfebe6af55ea47186f687",
+            "trace_document_ref": "../shard-001/captures/repetition-01/runs/shard-001-cond-8131fda14e7d09a08916/trace/trace-document.json.gz",
+            "trace_sha256": "3200a4e23d823f23353f88a29e2a933a4f2f69bb687d557b18da129123a7fffc"
+          },
+          {
+            "capture_id": "shard-001:shard-001-cond-8131fda14e7d09a08916:r02",
+            "distributed_trace_eligible": true,
+            "duration_ms": 19618.270874023438,
+            "result_sha256": "1d0c9e487bc0098dd512b856b44efb1410d168e9e780cb200e9add24860c304b",
+            "run_id": "20260825T213341.626419Z--n3-summary-colocated-dataset-n3-large-apac-domin",
+            "sql_sha256": "5ae8e161896ac686f6079972f56d215471663ecbbb7dfebe6af55ea47186f687",
+            "trace_document_ref": "../shard-001/captures/repetition-02/runs/shard-001-cond-8131fda14e7d09a08916/trace/trace-document.json.gz",
+            "trace_sha256": "33a7ad04614eb2b97efedb899fa43e1b6ba7b2bd7cfb68a57f664e1731fb157d"
+          }
+        ],
+        "mechanisms": [
+          "citus_task_fanout",
+          "postgres_fdw"
+        ],
+        "query_variant_id": "colocated_distributed_join",
+        "required_state": "runtime-gac-force-remote-join",
+        "runtime_median_ms": 19917.40310192108,
+        "runtime_range_ms": [
+          19618.270874023438,
+          20216.535329818726
+        ],
+        "state_id": "shard-001:shard-001-cond-8131fda14e7d09a08916"
+      },
+      "before": {
+        "captures": [
+          {
+            "capture_id": "shard-001:shard-001-cond-990c6ca8aaae6b9b617b:r01",
+            "distributed_trace_eligible": true,
+            "duration_ms": 118289.27111625671,
+            "result_sha256": "1d0c9e487bc0098dd512b856b44efb1410d168e9e780cb200e9add24860c304b",
+            "run_id": "20260825T213417.430524Z--n3-summary-repartition-dataset-n3-large-apac-dom",
+            "sql_sha256": "a378a89d69fad910adb85ff3c298b81b1a19ed410ae396a62d9fb734abc8e6d4",
+            "trace_document_ref": "../shard-001/captures/repetition-01/runs/shard-001-cond-990c6ca8aaae6b9b617b/trace/trace-document.json.gz",
+            "trace_sha256": "ca1f958afaeca5d06165ba17e80638392ad6633845ad1450ee88c1f36465603f"
+          },
+          {
+            "capture_id": "shard-001:shard-001-cond-990c6ca8aaae6b9b617b:r02",
+            "distributed_trace_eligible": true,
+            "duration_ms": 112727.60105133057,
+            "result_sha256": "1d0c9e487bc0098dd512b856b44efb1410d168e9e780cb200e9add24860c304b",
+            "run_id": "20260825T213803.202848Z--n3-summary-repartition-dataset-n3-large-apac-dom",
+            "sql_sha256": "a378a89d69fad910adb85ff3c298b81b1a19ed410ae396a62d9fb734abc8e6d4",
+            "trace_document_ref": "../shard-001/captures/repetition-02/runs/shard-001-cond-990c6ca8aaae6b9b617b/trace/trace-document.json.gz",
+            "trace_sha256": "2935914eb32ee50a33ad145a5c09025cc19ae4f4ef9a7d501eba1b1a38565d2a"
+          }
+        ],
+        "mechanisms": [
+          "citus_repartition",
+          "citus_task_fanout",
+          "postgres_fdw"
+        ],
+        "query_variant_id": "repartition_mapmerge_join",
+        "required_state": "runtime-gac-force-remote-join",
+        "runtime_median_ms": 115508.43608379364,
+        "runtime_range_ms": [
+          112727.60105133057,
+          118289.27111625671
+        ],
+        "state_id": "shard-001:shard-001-cond-990c6ca8aaae6b9b617b"
+      },
+      "case_id": "repartition-to-colocated",
+      "case_type": "declared_before_after",
+      "change_review_summary": {
+        "availability_and_comparability": 1,
+        "repeat_supported_physical_changes": 4,
+        "timing_and_scheduling_context": 3
+      },
+      "comparison_id": "shard-001:pair-124d9899b3c80a5afbf700a2",
+      "dba_problem": "The join requires a Citus repartition artifact flow.",
+      "detected_candidate_change_count": 7,
+      "intervention": "Use a colocated distribution strategy for the same logical result.",
+      "justified_conclusion": "The repartition mechanism and its measured transfer boundary disappeared; comparison remains valid at mechanism and rollup scope.",
+      "logical_question_id": "joined_event_summary",
+      "morphology": {
+        "added_mechanisms": [],
+        "after_mechanisms": [
+          "citus_task_fanout",
+          "postgres_fdw"
+        ],
+        "before_mechanisms": [
+          "citus_repartition",
+          "citus_task_fanout",
+          "postgres_fdw"
+        ],
+        "changed": true,
+        "presentation_group": "repeat_supported_physical_changes",
+        "removed_mechanisms": [
+          "citus_repartition"
+        ],
+        "repeat_support": "consistent_within_both_states"
+      },
+      "prohibited_conclusion": "Non-isomorphic worker plans were matched operator by operator or the runtime reduction was causally allocated.",
+      "result_contract": "passed",
+      "runtime": {
+        "after_median_ms": 19917.40310192108,
+        "before_median_ms": 115508.43608379364,
+        "claim_scope": "observed_cohort_runtime_change_not_stable_speedup",
+        "comparison_status": "descriptive",
+        "direction": "decreased",
+        "median_delta_ms": -95591.03298187256,
+        "median_log2_ratio": -2.535896760443499,
+        "median_ratio_after_to_before": 0.1724324540890878,
+        "observed_range_overlap": {
+          "after_range_ms": [
+            19618.270874023438,
+            20216.535329818726
+          ],
+          "before_range_ms": [
+            112727.60105133057,
+            118289.27111625671
+          ],
+          "overlap_ms": 0.0,
+          "overlaps": false
+        }
+      },
+      "selected_physical_changes": [
+        {
+          "after": null,
+          "before": 300513768.0,
+          "definition": {
+            "aggregation_law": "metric_catalog_definition",
+            "formula_version": "v1",
+            "measurement_kind": "derived",
+            "metric_definition_id": "metric_catalog.repartition_transfer_bytes.v1",
+            "payload_semantics": "citus_fetch_batch_materialized_bytes",
+            "scope_semantics": "metric_domain:repartition_locality",
+            "unit": "bytes"
+          },
+          "metric": "repartition_transfer_bytes",
+          "observed_range_overlap": null,
+          "repeat_support": "one_sided_availability",
+          "status": "only_before"
+        },
+        {
+          "after": 96023552.0,
+          "before": 95420416.0,
+          "definition": {
+            "aggregation_law": "metric_catalog_definition",
+            "formula_version": "v1",
+            "measurement_kind": "derived",
+            "metric_definition_id": "metric_catalog.worker_to_region_task_payload_bytes.v1",
+            "payload_semantics": "citus_tuple_data_received_result_field",
+            "scope_semantics": "metric_domain:regional_reduction",
+            "unit": "bytes"
+          },
+          "metric": "worker_to_region_payload_bytes",
+          "observed_range_overlap": {
+            "after_range": [
+              96023552.0,
+              96023552.0
+            ],
+            "before_range": [
+              95420416.0,
+              95420416.0
+            ],
+            "overlap": 0.0,
+            "overlaps": false
+          },
+          "repeat_support": "separated_observed_ranges",
+          "status": "comparable"
+        },
+        {
+          "after": 14.0,
+          "before": 113.0,
+          "definition": {
+            "aggregation_law": "metric_catalog_definition",
+            "formula_version": "v1",
+            "measurement_kind": "derived",
+            "metric_definition_id": "metric_catalog.spill_operator_count.v1",
+            "payload_semantics": null,
+            "scope_semantics": "metric_domain:disk_spill",
+            "unit": "count"
+          },
+          "metric": "spill_operator_count",
+          "observed_range_overlap": {
+            "after_range": [
+              14.0,
+              14.0
+            ],
+            "before_range": [
+              113.0,
+              113.0
+            ],
+            "overlap": 0.0,
+            "overlaps": false
+          },
+          "repeat_support": "separated_observed_ranges",
+          "status": "comparable"
+        }
+      ]
+    },
+    {
+      "captures": [
+        {
+          "capture_id": "shard-008:shard-008-cond-091dd4983ca20cf8b452:r01",
+          "distributed_trace_eligible": true,
+          "duration_ms": 552.8676509857178,
+          "result_sha256": "baf7aaa965b541cffc394f0d34e247a43dd4d017924b38440281b306debd5d78",
+          "run_id": "20260826T155118.062765Z--regional-positive-mitigated-dataset-raw-small-ba",
+          "sql_sha256": "a590566bccaca04b3a9edbca02a40eb7bc1c001d38c069a608a34d95c2728b92",
+          "trace_document_ref": "../shard-008/captures/repetition-01/runs/shard-008-cond-091dd4983ca20cf8b452/trace/trace-document.json.gz",
+          "trace_sha256": "99baa85b3735d3c162c894ada5121f6a5866e1a109ac639724399792b13a7b65"
+        },
+        {
+          "capture_id": "shard-008:shard-008-cond-091dd4983ca20cf8b452:r02",
+          "distributed_trace_eligible": true,
+          "duration_ms": 452.12483406066895,
+          "result_sha256": "baf7aaa965b541cffc394f0d34e247a43dd4d017924b38440281b306debd5d78",
+          "run_id": "20260826T155149.379282Z--regional-positive-mitigated-dataset-raw-small-ba",
+          "sql_sha256": "a590566bccaca04b3a9edbca02a40eb7bc1c001d38c069a608a34d95c2728b92",
+          "trace_document_ref": "../shard-008/captures/repetition-02/runs/shard-008-cond-091dd4983ca20cf8b452/trace/trace-document.json.gz",
+          "trace_sha256": "226d93af250a8a59abfacded449fd7d3438c9d8804d5818853b5430904ebf004"
+        }
+      ],
+      "case_id": "timing-only-repeat-control",
+      "case_type": "same_state_repeat_control",
+      "dba_problem": "Two executions have visibly different elapsed time without an intervention.",
+      "intervention": "none",
+      "justified_conclusion": "The selected physical account is invariant while elapsed time varies; the difference remains timing context.",
+      "logical_question_id": "user_value_topk",
+      "prohibited_conclusion": "A physical mechanism changed or one observed metric explains why one repeat was slower.",
+      "result_contract": "passed",
+      "runtime": {
+        "capture_1_ms": 552.8676509857178,
+        "capture_2_ms": 452.12483406066895,
+        "direction": "different",
+        "relative_span": 0.20048471689895056
+      },
+      "stable_physical_measurements": [
+        {
+          "metric": "region_to_gac_rows",
+          "relative_span": 0.0,
+          "unit": "rows",
+          "value": 14942
+        },
+        {
+          "metric": "region_to_gac_payload_bytes",
+          "relative_span": 0.0,
+          "unit": "bytes",
+          "value": 1184961
+        },
+        {
+          "metric": "worker_to_region_payload_bytes",
+          "relative_span": 0.0,
+          "unit": "bytes",
+          "value": 835884
+        },
+        {
+          "metric": "max_statement_temp_written_blocks",
+          "relative_span": 0.0,
+          "unit": "blocks",
+          "value": 0
+        },
+        {
+          "metric": "spill_operator_count",
+          "relative_span": 0.0,
+          "unit": "count",
+          "value": 0
+        },
+        {
+          "metric": "worker_input_rows_isf",
+          "relative_span": 0.0,
+          "unit": "ratio",
+          "value": 1.0480031913479013
+        }
+      ],
+      "state_id": "shard-008:shard-008-cond-091dd4983ca20cf8b452"
+    }
+  ],
+  "dataset_id": "628708c881808710965aa38484c03a903e4368ee099601b5ab786ef9a9d806c6",
+  "interpretation": "Physical changes are repeat-supported observations. Runtime remains a descriptive outcome and is not apportioned to those changes.",
+  "schema": "citracer-accounting-diff-evidence-v1",
+  "selection_id": "accounting-diff-closed-loop-v1",
+  "summary": {
+    "all_selected_checks_passed": true,
+    "capture_count": 1000,
+    "dataset_id": "628708c881808710965aa38484c03a903e4368ee099601b5ab786ef9a9d806c6",
+    "declared_comparison_count": 126,
+    "selected_comparison_count": 3,
+    "selected_repeat_control_count": 1,
+    "state_count": 500
+  }
+}

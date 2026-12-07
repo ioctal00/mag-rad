@@ -1,0 +1,107 @@
+{
+  "sql": {
+    "gac_finalize": {
+      "n": 5,
+      "idle_median_ms": 2220.66,
+      "full_sql_median_ms": 2406.42,
+      "delta_median_ms": 164.38,
+      "overhead_pct": 8.36,
+      "e2e_median_ms": 4173.49,
+      "prep_median_ms": 446.41,
+      "post_sql_median_ms": 982.94,
+      "event_count": 100,
+      "lifecycle_count": 100,
+      "batches_written": 47,
+      "selected_bytes": 809260,
+      "max_seg_calls": 209,
+      "max_seg_dropped": 0,
+      "fdw_total_bytes": 12410907,
+      "fdw_branch_bytes": 12410907,
+      "producer_events": 0,
+      "fetch_events": 0,
+      "worker_actual_plans": 96
+    }
+  },
+  "pgbench": {
+    "quiet": [
+      {
+        "tps": 6376.495244,
+        "processed": 127225,
+        "failed": 0,
+        "n": 127225,
+        "p50_ms": 0.565,
+        "p95_ms": 0.952,
+        "fg_count": 0,
+        "fg_sql_ms": []
+      },
+      {
+        "tps": 6121.576877,
+        "processed": 122122,
+        "failed": 0,
+        "n": 122122,
+        "p50_ms": 0.577,
+        "p95_ms": 0.995,
+        "fg_count": 0,
+        "fg_sql_ms": []
+      }
+    ],
+    "IL": [
+      {
+        "tps": 5309.995341,
+        "processed": 105899,
+        "failed": 0,
+        "n": 105899,
+        "p50_ms": 0.573,
+        "p95_ms": 1.514,
+        "fg_count": 3,
+        "fg_sql_ms": [
+          4026.38,
+          4277.07,
+          4032.79
+        ]
+      },
+      {
+        "tps": 5259.050429,
+        "processed": 104882,
+        "failed": 0,
+        "n": 104882,
+        "p50_ms": 0.569,
+        "p95_ms": 1.53,
+        "fg_count": 3,
+        "fg_sql_ms": [
+          4235.79,
+          4129.82,
+          3828.37
+        ]
+      }
+    ],
+    "FL": [
+      {
+        "tps": 5274.797638,
+        "processed": 105255,
+        "failed": 0,
+        "n": 105255,
+        "p50_ms": 0.545,
+        "p95_ms": 1.646,
+        "fg_count": 2,
+        "fg_sql_ms": [
+          4028.66,
+          4247.39
+        ]
+      },
+      {
+        "tps": 5032.136774,
+        "processed": 100407,
+        "failed": 0,
+        "n": 100407,
+        "p50_ms": 0.548,
+        "p95_ms": 1.956,
+        "fg_count": 2,
+        "fg_sql_ms": [
+          4603.27,
+          4178.58
+        ]
+      }
+    ]
+  }
+}

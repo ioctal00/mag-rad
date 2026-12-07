@@ -1,0 +1,35 @@
+{
+  "Plan": {
+    "Node Type": "Append",
+    "Plans": [
+      {
+        "Node Type": "Foreign Scan",
+        "Relations": "Aggregate on (fdw_eu.tenants tenants)",
+        "Remote SQL": "SELECT 'eu'::text, count(*) FROM public.tenants",
+        "Citracer Branch ID": "fdw-branch-1",
+        "Citracer Cursor Number": 1
+      },
+      {
+        "Node Type": "Foreign Scan",
+        "Relations": "Aggregate on (fdw_us.tenants tenants_1)",
+        "Remote SQL": "SELECT 'us'::text, count(*) FROM public.tenants",
+        "Citracer Branch ID": "fdw-branch-2",
+        "Citracer Cursor Number": 2
+      },
+      {
+        "Node Type": "Foreign Scan",
+        "Relations": "Aggregate on (fdw_apac.tenants tenants_2)",
+        "Remote SQL": "SELECT 'apac'::text, count(*) FROM public.tenants",
+        "Citracer Branch ID": "fdw-branch-3",
+        "Citracer Cursor Number": 3
+      },
+      {
+        "Node Type": "Foreign Scan",
+        "Relations": "Aggregate on (fdw_latam.tenants tenants_3)",
+        "Remote SQL": "SELECT 'latam'::text, count(*) FROM public.tenants",
+        "Citracer Branch ID": "fdw-branch-4",
+        "Citracer Cursor Number": 4
+      }
+    ]
+  }
+}

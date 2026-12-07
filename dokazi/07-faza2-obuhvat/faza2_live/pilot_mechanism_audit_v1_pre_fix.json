@@ -1,0 +1,5097 @@
+{
+  "completed_at_unix": 1795615440.6533973,
+  "n_states_piloted": 56,
+  "states_with_any_spill": [
+    "D1_q1_proj_D_late_proj_S2",
+    "D2_q6_proj_D_late_proj_S2",
+    "D3_q12_proj_D_late_proj_S2"
+  ],
+  "states_with_non_observed_11d": [],
+  "states_with_undrained_fdw": [],
+  "audits": [
+    {
+      "state_id": "A1_q6_shipdate_A_idx_S1",
+      "scenario": "A_access",
+      "family_id": "A1_q6_shipdate",
+      "abcd_role": "A",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 264.0,
+          "R_g": 21.0,
+          "C": 21.0,
+          "C_drained": true,
+          "B": 783.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 134.0,
+          "W_spread": 2.0,
+          "ISF_W": 0.015151515151515152,
+          "A_w_blocks": 275.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Index Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 264.0,
+          "R_g": 21.0,
+          "C": 21.0,
+          "C_drained": true,
+          "B": 783.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 132.0,
+          "W_spread": 0.0,
+          "ISF_W": 0.0,
+          "A_w_blocks": 307.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Index Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 264.0,
+          "R_g": 21.0,
+          "C": 21.0,
+          "C_drained": true,
+          "B": 783.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 139.0,
+          "W_spread": 7.0,
+          "ISF_W": 0.05303030303030303,
+          "A_w_blocks": 297.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Index Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "A1_q6_shipdate_B_idx_S2",
+      "scenario": "A_access",
+      "family_id": "A1_q6_shipdate",
+      "abcd_role": "B",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 1056.0,
+          "R_g": 21.0,
+          "C": 21.0,
+          "C_drained": true,
+          "B": 804.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 566.0,
+          "W_spread": 38.0,
+          "ISF_W": 0.07196969696969698,
+          "A_w_blocks": 1297.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Index Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 1056.0,
+          "R_g": 21.0,
+          "C": 21.0,
+          "C_drained": true,
+          "B": 804.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 532.0,
+          "W_spread": 4.0,
+          "ISF_W": 0.007575757575757576,
+          "A_w_blocks": 1342.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Index Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 1056.0,
+          "R_g": 21.0,
+          "C": 21.0,
+          "C_drained": true,
+          "B": 804.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 535.0,
+          "W_spread": 7.0,
+          "ISF_W": 0.013257575757575758,
+          "A_w_blocks": 1284.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Index Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "A1_q6_shipdate_C_seq_S1",
+      "scenario": "A_access",
+      "family_id": "A1_q6_shipdate",
+      "abcd_role": "C",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 264.0,
+          "R_g": 21.0,
+          "C": 21.0,
+          "C_drained": true,
+          "B": 783.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 134.0,
+          "W_spread": 2.0,
+          "ISF_W": 0.015151515151515152,
+          "A_w_blocks": 9256.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 264.0,
+          "R_g": 21.0,
+          "C": 21.0,
+          "C_drained": true,
+          "B": 783.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 139.0,
+          "W_spread": 7.0,
+          "ISF_W": 0.05303030303030303,
+          "A_w_blocks": 9257.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 264.0,
+          "R_g": 21.0,
+          "C": 21.0,
+          "C_drained": true,
+          "B": 783.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 132.0,
+          "W_spread": 0.0,
+          "ISF_W": 0.0,
+          "A_w_blocks": 9259.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "A1_q6_shipdate_D_seq_S2",
+      "scenario": "A_access",
+      "family_id": "A1_q6_shipdate",
+      "abcd_role": "D",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 1056.0,
+          "R_g": 21.0,
+          "C": 21.0,
+          "C_drained": true,
+          "B": 804.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 566.0,
+          "W_spread": 38.0,
+          "ISF_W": 0.07196969696969698,
+          "A_w_blocks": 36955.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 1056.0,
+          "R_g": 21.0,
+          "C": 21.0,
+          "C_drained": true,
+          "B": 804.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 532.0,
+          "W_spread": 4.0,
+          "ISF_W": 0.007575757575757576,
+          "A_w_blocks": 36954.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 1056.0,
+          "R_g": 21.0,
+          "C": 21.0,
+          "C_drained": true,
+          "B": 804.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 535.0,
+          "W_spread": 7.0,
+          "ISF_W": 0.013257575757575758,
+          "A_w_blocks": 36953.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "A2_q12_receipt_A_idx_S1",
+      "scenario": "A_access",
+      "family_id": "A2_q12_receipt",
+      "abcd_role": "A",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 514.0,
+          "R_g": 3.0,
+          "C": 3.0,
+          "C_drained": true,
+          "B": 260.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 274.0,
+          "W_spread": 17.0,
+          "ISF_W": 0.06614785992217899,
+          "A_w_blocks": 392.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Index Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 514.0,
+          "R_g": 3.0,
+          "C": 3.0,
+          "C_drained": true,
+          "B": 260.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 273.0,
+          "W_spread": 16.0,
+          "ISF_W": 0.0622568093385214,
+          "A_w_blocks": 390.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Index Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 514.0,
+          "R_g": 3.0,
+          "C": 3.0,
+          "C_drained": true,
+          "B": 260.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 265.0,
+          "W_spread": 8.0,
+          "ISF_W": 0.0311284046692607,
+          "A_w_blocks": 390.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Index Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "A2_q12_receipt_B_idx_S2",
+      "scenario": "A_access",
+      "family_id": "A2_q12_receipt",
+      "abcd_role": "B",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 2057.0,
+          "R_g": 3.0,
+          "C": 3.0,
+          "C_drained": true,
+          "B": 263.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 1043.0,
+          "W_spread": 14.5,
+          "ISF_W": 0.014098201263976665,
+          "A_w_blocks": 1206.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Index Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 2057.0,
+          "R_g": 3.0,
+          "C": 3.0,
+          "C_drained": true,
+          "B": 263.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 1083.0,
+          "W_spread": 54.5,
+          "ISF_W": 0.052989790957705396,
+          "A_w_blocks": 1197.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Index Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 2057.0,
+          "R_g": 3.0,
+          "C": 3.0,
+          "C_drained": true,
+          "B": 263.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 1072.0,
+          "W_spread": 43.5,
+          "ISF_W": 0.042294603791929994,
+          "A_w_blocks": 1217.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Index Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "A2_q12_receipt_C_seq_S1",
+      "scenario": "A_access",
+      "family_id": "A2_q12_receipt",
+      "abcd_role": "C",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 514.0,
+          "R_g": 3.0,
+          "C": 3.0,
+          "C_drained": true,
+          "B": 260.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 273.0,
+          "W_spread": 16.0,
+          "ISF_W": 0.0622568093385214,
+          "A_w_blocks": 9259.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 514.0,
+          "R_g": 3.0,
+          "C": 3.0,
+          "C_drained": true,
+          "B": 260.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 265.0,
+          "W_spread": 8.0,
+          "ISF_W": 0.0311284046692607,
+          "A_w_blocks": 9259.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 514.0,
+          "R_g": 3.0,
+          "C": 3.0,
+          "C_drained": true,
+          "B": 260.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 274.0,
+          "W_spread": 17.0,
+          "ISF_W": 0.06614785992217899,
+          "A_w_blocks": 9254.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "A2_q12_receipt_D_seq_S2",
+      "scenario": "A_access",
+      "family_id": "A2_q12_receipt",
+      "abcd_role": "D",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 2057.0,
+          "R_g": 3.0,
+          "C": 3.0,
+          "C_drained": true,
+          "B": 263.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 1072.0,
+          "W_spread": 43.5,
+          "ISF_W": 0.042294603791929994,
+          "A_w_blocks": 36955.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 2057.0,
+          "R_g": 3.0,
+          "C": 3.0,
+          "C_drained": true,
+          "B": 263.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 1043.0,
+          "W_spread": 14.5,
+          "ISF_W": 0.014098201263976665,
+          "A_w_blocks": 36954.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 2057.0,
+          "R_g": 3.0,
+          "C": 3.0,
+          "C_drained": true,
+          "B": 263.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 1083.0,
+          "W_spread": 54.5,
+          "ISF_W": 0.052989790957705396,
+          "A_w_blocks": 36953.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "A3_q14_part_A_idx_S1",
+      "scenario": "A_access",
+      "family_id": "A3_q14_part",
+      "abcd_role": "A",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 65200.0,
+          "R_g": 10.0,
+          "C": 10.0,
+          "C_drained": true,
+          "B": 461.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 32620.0,
+          "W_spread": 20.0,
+          "ISF_W": 0.0006134969325153375,
+          "A_w_blocks": 573.0,
+          "J_agg_rows": 1200.0,
+          "scan_types": {
+            "Index Scan": 16,
+            "Seq Scan": 16
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 65200.0,
+          "R_g": 10.0,
+          "C": 10.0,
+          "C_drained": true,
+          "B": 461.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 32616.0,
+          "W_spread": 16.0,
+          "ISF_W": 0.00049079754601227,
+          "A_w_blocks": 605.0,
+          "J_agg_rows": 1200.0,
+          "scan_types": {
+            "Index Scan": 16,
+            "Seq Scan": 16
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 65200.0,
+          "R_g": 10.0,
+          "C": 10.0,
+          "C_drained": true,
+          "B": 461.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 32644.0,
+          "W_spread": 44.0,
+          "ISF_W": 0.0013496932515337423,
+          "A_w_blocks": 612.0,
+          "J_agg_rows": 1200.0,
+          "scan_types": {
+            "Index Scan": 16,
+            "Seq Scan": 16
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "A3_q14_part_B_idx_S2",
+      "scenario": "A_access",
+      "family_id": "A3_q14_part",
+      "abcd_role": "B",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 68800.0,
+          "R_g": 10.0,
+          "C": 10.0,
+          "C_drained": true,
+          "B": 465.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 34416.0,
+          "W_spread": 16.0,
+          "ISF_W": 0.00046511627906976747,
+          "A_w_blocks": 2497.0,
+          "J_agg_rows": 4800.0,
+          "scan_types": {
+            "Index Scan": 16,
+            "Seq Scan": 16
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 68800.0,
+          "R_g": 10.0,
+          "C": 10.0,
+          "C_drained": true,
+          "B": 465.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 34400.0,
+          "W_spread": 0.0,
+          "ISF_W": 0.0,
+          "A_w_blocks": 2293.0,
+          "J_agg_rows": 4800.0,
+          "scan_types": {
+            "Index Scan": 16,
+            "Seq Scan": 16
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 68800.0,
+          "R_g": 10.0,
+          "C": 10.0,
+          "C_drained": true,
+          "B": 465.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 34524.0,
+          "W_spread": 124.0,
+          "ISF_W": 0.0036046511627906975,
+          "A_w_blocks": 2219.0,
+          "J_agg_rows": 4800.0,
+          "scan_types": {
+            "Index Scan": 16,
+            "Seq Scan": 16
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "A3_q14_part_C_seq_S1",
+      "scenario": "A_access",
+      "family_id": "A3_q14_part",
+      "abcd_role": "C",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "apac",
+          "W": 65200.0,
+          "R_g": 10.0,
+          "C": 10.0,
+          "C_drained": true,
+          "B": 461.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 32616.0,
+          "W_spread": 16.0,
+          "ISF_W": 0.00049079754601227,
+          "A_w_blocks": 9614.0,
+          "J_agg_rows": 1200.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 65200.0,
+          "R_g": 10.0,
+          "C": 10.0,
+          "C_drained": true,
+          "B": 461.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 32644.0,
+          "W_spread": 44.0,
+          "ISF_W": 0.0013496932515337423,
+          "A_w_blocks": 9614.0,
+          "J_agg_rows": 1200.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 65200.0,
+          "R_g": 10.0,
+          "C": 10.0,
+          "C_drained": true,
+          "B": 461.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 32620.0,
+          "W_spread": 20.0,
+          "ISF_W": 0.0006134969325153375,
+          "A_w_blocks": 9612.0,
+          "J_agg_rows": 1200.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "A3_q14_part_D_seq_S2",
+      "scenario": "A_access",
+      "family_id": "A3_q14_part",
+      "abcd_role": "D",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "apac",
+          "W": 68800.0,
+          "R_g": 10.0,
+          "C": 10.0,
+          "C_drained": true,
+          "B": 465.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 34400.0,
+          "W_spread": 0.0,
+          "ISF_W": 0.0,
+          "A_w_blocks": 37305.0,
+          "J_agg_rows": 4800.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 68800.0,
+          "R_g": 10.0,
+          "C": 10.0,
+          "C_drained": true,
+          "B": 465.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 34524.0,
+          "W_spread": 124.0,
+          "ISF_W": 0.0036046511627906975,
+          "A_w_blocks": 37307.0,
+          "J_agg_rows": 4800.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 68800.0,
+          "R_g": 10.0,
+          "C": 10.0,
+          "C_drained": true,
+          "B": 465.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 34416.0,
+          "W_spread": 16.0,
+          "ISF_W": 0.00046511627906976747,
+          "A_w_blocks": 37306.0,
+          "J_agg_rows": 4800.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "B1_q3_col_A_good_order_S1",
+      "scenario": "B_join",
+      "family_id": "B1_q3_col",
+      "abcd_role": "A",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 150188.0,
+          "R_g": 7.0,
+          "C": 7.0,
+          "C_drained": true,
+          "B": 404.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 75771.0,
+          "W_spread": 677.0,
+          "ISF_W": 0.00901536740618425,
+          "A_w_blocks": 9666.0,
+          "J_agg_rows": 48128.0,
+          "scan_types": {
+            "Seq Scan": 48
+          },
+          "join_types": {
+            "Hash Join": 32
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 150188.0,
+          "R_g": 7.0,
+          "C": 7.0,
+          "C_drained": true,
+          "B": 404.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 75842.0,
+          "W_spread": 748.0,
+          "ISF_W": 0.009960849069166644,
+          "A_w_blocks": 9660.0,
+          "J_agg_rows": 48128.0,
+          "scan_types": {
+            "Seq Scan": 48
+          },
+          "join_types": {
+            "Hash Join": 32
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 150188.0,
+          "R_g": 7.0,
+          "C": 7.0,
+          "C_drained": true,
+          "B": 404.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 75643.0,
+          "W_spread": 549.0,
+          "ISF_W": 0.007310837084187818,
+          "A_w_blocks": 9692.0,
+          "J_agg_rows": 48128.0,
+          "scan_types": {
+            "Seq Scan": 48
+          },
+          "join_types": {
+            "Hash Join": 32
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "B1_q3_col_B_good_order_S2",
+      "scenario": "B_join",
+      "family_id": "B1_q3_col",
+      "abcd_role": "B",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 600750.0,
+          "R_g": 7.0,
+          "C": 7.0,
+          "C_drained": true,
+          "B": 418.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 301742.0,
+          "W_spread": 1367.0,
+          "ISF_W": 0.004550977944236371,
+          "A_w_blocks": 38067.0,
+          "J_agg_rows": 192000.0,
+          "scan_types": {
+            "Seq Scan": 48
+          },
+          "join_types": {
+            "Hash Join": 32
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 600750.0,
+          "R_g": 7.0,
+          "C": 7.0,
+          "C_drained": true,
+          "B": 418.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 302451.0,
+          "W_spread": 2076.0,
+          "ISF_W": 0.006911360799001248,
+          "A_w_blocks": 37963.0,
+          "J_agg_rows": 192000.0,
+          "scan_types": {
+            "Seq Scan": 48
+          },
+          "join_types": {
+            "Hash Join": 32
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 600750.0,
+          "R_g": 7.0,
+          "C": 7.0,
+          "C_drained": true,
+          "B": 418.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 300818.0,
+          "W_spread": 443.0,
+          "ISF_W": 0.001474823137744486,
+          "A_w_blocks": 38034.0,
+          "J_agg_rows": 192000.0,
+          "scan_types": {
+            "Seq Scan": 48
+          },
+          "join_types": {
+            "Hash Join": 32
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "B1_q3_col_C_bad_order_S1",
+      "scenario": "B_join",
+      "family_id": "B1_q3_col",
+      "abcd_role": "C",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "apac",
+          "W": 153750.0,
+          "R_g": 7.0,
+          "C": 7.0,
+          "C_drained": true,
+          "B": 404.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 77654.0,
+          "W_spread": 779.0,
+          "ISF_W": 0.010133333333333333,
+          "A_w_blocks": 9660.0,
+          "J_agg_rows": 960000.0,
+          "scan_types": {
+            "Seq Scan": 48
+          },
+          "join_types": {
+            "Hash Join": 32
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 153750.0,
+          "R_g": 7.0,
+          "C": 7.0,
+          "C_drained": true,
+          "B": 404.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 77449.0,
+          "W_spread": 574.0,
+          "ISF_W": 0.007466666666666667,
+          "A_w_blocks": 9692.0,
+          "J_agg_rows": 960000.0,
+          "scan_types": {
+            "Seq Scan": 48
+          },
+          "join_types": {
+            "Hash Join": 32
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 153750.0,
+          "R_g": 7.0,
+          "C": 7.0,
+          "C_drained": true,
+          "B": 404.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 77572.0,
+          "W_spread": 697.0,
+          "ISF_W": 0.009066666666666667,
+          "A_w_blocks": 9666.0,
+          "J_agg_rows": 960000.0,
+          "scan_types": {
+            "Seq Scan": 48
+          },
+          "join_types": {
+            "Hash Join": 32
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "B1_q3_col_D_bad_order_S2",
+      "scenario": "B_join",
+      "family_id": "B1_q3_col",
+      "abcd_role": "D",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "apac",
+          "W": 615000.0,
+          "R_g": 7.0,
+          "C": 7.0,
+          "C_drained": true,
+          "B": 418.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 307951.0,
+          "W_spread": 451.0,
+          "ISF_W": 0.0014666666666666667,
+          "A_w_blocks": 38034.0,
+          "J_agg_rows": 3840000.0,
+          "scan_types": {
+            "Seq Scan": 48
+          },
+          "join_types": {
+            "Hash Join": 32
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 615000.0,
+          "R_g": 7.0,
+          "C": 7.0,
+          "C_drained": true,
+          "B": 418.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 308894.0,
+          "W_spread": 1394.0,
+          "ISF_W": 0.004533333333333334,
+          "A_w_blocks": 38067.0,
+          "J_agg_rows": 3840000.0,
+          "scan_types": {
+            "Seq Scan": 48
+          },
+          "join_types": {
+            "Hash Join": 32
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 615000.0,
+          "R_g": 7.0,
+          "C": 7.0,
+          "C_drained": true,
+          "B": 418.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 309632.0,
+          "W_spread": 2132.0,
+          "ISF_W": 0.006933333333333333,
+          "A_w_blocks": 37963.0,
+          "J_agg_rows": 3840000.0,
+          "scan_types": {
+            "Seq Scan": 48
+          },
+          "join_types": {
+            "Hash Join": 32
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "B2_q5_supp_A_good_order_S1",
+      "scenario": "B_join",
+      "family_id": "B2_q5_supp",
+      "abcd_role": "A",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 166188.0,
+          "R_g": 60.0,
+          "C": 60.0,
+          "C_drained": true,
+          "B": 2073.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 83643.0,
+          "W_spread": 549.0,
+          "ISF_W": 0.006606975232868799,
+          "A_w_blocks": 9772.0,
+          "J_agg_rows": 48128.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 166188.0,
+          "R_g": 60.0,
+          "C": 60.0,
+          "C_drained": true,
+          "B": 2073.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 83771.0,
+          "W_spread": 677.0,
+          "ISF_W": 0.008147399330878283,
+          "A_w_blocks": 9746.0,
+          "J_agg_rows": 48128.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 166188.0,
+          "R_g": 60.0,
+          "C": 60.0,
+          "C_drained": true,
+          "B": 2073.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 83842.0,
+          "W_spread": 748.0,
+          "ISF_W": 0.009001853322742918,
+          "A_w_blocks": 9740.0,
+          "J_agg_rows": 48128.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "B2_q5_supp_B_good_order_S2",
+      "scenario": "B_join",
+      "family_id": "B2_q5_supp",
+      "abcd_role": "B",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "apac",
+          "W": 616750.0,
+          "R_g": 60.0,
+          "C": 60.0,
+          "C_drained": true,
+          "B": 2193.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 308818.0,
+          "W_spread": 443.0,
+          "ISF_W": 0.0014365626266720714,
+          "A_w_blocks": 38114.0,
+          "J_agg_rows": 192000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 616750.0,
+          "R_g": 60.0,
+          "C": 60.0,
+          "C_drained": true,
+          "B": 2193.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 309742.0,
+          "W_spread": 1367.0,
+          "ISF_W": 0.00443291447101743,
+          "A_w_blocks": 38147.0,
+          "J_agg_rows": 192000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 616750.0,
+          "R_g": 60.0,
+          "C": 60.0,
+          "C_drained": true,
+          "B": 2193.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 310451.0,
+          "W_spread": 2076.0,
+          "ISF_W": 0.0067320632346980136,
+          "A_w_blocks": 38043.0,
+          "J_agg_rows": 192000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "B2_q5_supp_C_bad_order_S1",
+      "scenario": "B_join",
+      "family_id": "B2_q5_supp",
+      "abcd_role": "C",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 169750.0,
+          "R_g": 60.0,
+          "C": 60.0,
+          "C_drained": true,
+          "B": 2073.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 85572.0,
+          "W_spread": 697.0,
+          "ISF_W": 0.008212076583210604,
+          "A_w_blocks": 9746.0,
+          "J_agg_rows": 960000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 169750.0,
+          "R_g": 60.0,
+          "C": 60.0,
+          "C_drained": true,
+          "B": 2073.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 85654.0,
+          "W_spread": 779.0,
+          "ISF_W": 0.00917820324005891,
+          "A_w_blocks": 9740.0,
+          "J_agg_rows": 960000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 169750.0,
+          "R_g": 60.0,
+          "C": 60.0,
+          "C_drained": true,
+          "B": 2073.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 85449.0,
+          "W_spread": 574.0,
+          "ISF_W": 0.006762886597938144,
+          "A_w_blocks": 9772.0,
+          "J_agg_rows": 960000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "B2_q5_supp_D_bad_order_S2",
+      "scenario": "B_join",
+      "family_id": "B2_q5_supp",
+      "abcd_role": "D",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 631000.0,
+          "R_g": 60.0,
+          "C": 60.0,
+          "C_drained": true,
+          "B": 2193.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 317632.0,
+          "W_spread": 2132.0,
+          "ISF_W": 0.006757527733755943,
+          "A_w_blocks": 38043.0,
+          "J_agg_rows": 3840000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 631000.0,
+          "R_g": 60.0,
+          "C": 60.0,
+          "C_drained": true,
+          "B": 2193.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 316894.0,
+          "W_spread": 1394.0,
+          "ISF_W": 0.00441838351822504,
+          "A_w_blocks": 38147.0,
+          "J_agg_rows": 3840000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 631000.0,
+          "R_g": 60.0,
+          "C": 60.0,
+          "C_drained": true,
+          "B": 2193.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 315951.0,
+          "W_spread": 451.0,
+          "ISF_W": 0.0014294770206022187,
+          "A_w_blocks": 38114.0,
+          "J_agg_rows": 3840000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "B3_q10_part_A_good_order_S1",
+      "scenario": "B_join",
+      "family_id": "B3_q10_part",
+      "abcd_role": "A",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 202668.0,
+          "R_g": 4.0,
+          "C": 4.0,
+          "C_drained": true,
+          "B": 313.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 102545.0,
+          "W_spread": 1211.0,
+          "ISF_W": 0.011950579272504785,
+          "A_w_blocks": 11392.0,
+          "J_agg_rows": 48128.0,
+          "scan_types": {
+            "Index Scan": 3,
+            "Seq Scan": 61
+          },
+          "join_types": {
+            "Hash Join": 45,
+            "Nested Loop": 3
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 202828.0,
+          "R_g": 4.0,
+          "C": 4.0,
+          "C_drained": true,
+          "B": 313.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 102634.0,
+          "W_spread": 1220.0,
+          "ISF_W": 0.012029897252844774,
+          "A_w_blocks": 11866.0,
+          "J_agg_rows": 48128.0,
+          "scan_types": {
+            "Index Scan": 3,
+            "Seq Scan": 61
+          },
+          "join_types": {
+            "Hash Join": 45,
+            "Nested Loop": 3
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 199276.0,
+          "R_g": 4.0,
+          "C": 4.0,
+          "C_drained": true,
+          "B": 313.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 106545.0,
+          "W_spread": 6907.0,
+          "ISF_W": 0.06932094180934985,
+          "A_w_blocks": 13220.0,
+          "J_agg_rows": 48128.0,
+          "scan_types": {
+            "Index Scan": 4,
+            "Seq Scan": 60
+          },
+          "join_types": {
+            "Hash Join": 44,
+            "Nested Loop": 4
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "B3_q10_part_B_good_order_S2",
+      "scenario": "B_join",
+      "family_id": "B3_q10_part",
+      "abcd_role": "B",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "apac",
+          "W": 664750.0,
+          "R_g": 4.0,
+          "C": 4.0,
+          "C_drained": true,
+          "B": 317.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 332818.0,
+          "W_spread": 443.0,
+          "ISF_W": 0.0013328318916886047,
+          "A_w_blocks": 38386.0,
+          "J_agg_rows": 192000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 664750.0,
+          "R_g": 4.0,
+          "C": 4.0,
+          "C_drained": true,
+          "B": 317.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 333742.0,
+          "W_spread": 1367.0,
+          "ISF_W": 0.004112824370063934,
+          "A_w_blocks": 38419.0,
+          "J_agg_rows": 192000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 664750.0,
+          "R_g": 4.0,
+          "C": 4.0,
+          "C_drained": true,
+          "B": 317.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 334451.0,
+          "W_spread": 2076.0,
+          "ISF_W": 0.006245957126739376,
+          "A_w_blocks": 38315.0,
+          "J_agg_rows": 192000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "B3_q10_part_C_bad_order_S1",
+      "scenario": "B_join",
+      "family_id": "B3_q10_part",
+      "abcd_role": "C",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 217750.0,
+          "R_g": 4.0,
+          "C": 4.0,
+          "C_drained": true,
+          "B": 313.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 109572.0,
+          "W_spread": 697.0,
+          "ISF_W": 0.006401836969001148,
+          "A_w_blocks": 10018.0,
+          "J_agg_rows": 960000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 217750.0,
+          "R_g": 4.0,
+          "C": 4.0,
+          "C_drained": true,
+          "B": 313.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 109654.0,
+          "W_spread": 779.0,
+          "ISF_W": 0.0071549942594718715,
+          "A_w_blocks": 10012.0,
+          "J_agg_rows": 960000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 217750.0,
+          "R_g": 4.0,
+          "C": 4.0,
+          "C_drained": true,
+          "B": 313.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 109449.0,
+          "W_spread": 574.0,
+          "ISF_W": 0.005272101033295063,
+          "A_w_blocks": 10044.0,
+          "J_agg_rows": 960000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "B3_q10_part_D_bad_order_S2",
+      "scenario": "B_join",
+      "family_id": "B3_q10_part",
+      "abcd_role": "D",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 679000.0,
+          "R_g": 4.0,
+          "C": 4.0,
+          "C_drained": true,
+          "B": 317.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 341632.0,
+          "W_spread": 2132.0,
+          "ISF_W": 0.006279823269513991,
+          "A_w_blocks": 38315.0,
+          "J_agg_rows": 3840000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 679000.0,
+          "R_g": 4.0,
+          "C": 4.0,
+          "C_drained": true,
+          "B": 317.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 339951.0,
+          "W_spread": 451.0,
+          "ISF_W": 0.0013284241531664213,
+          "A_w_blocks": 38386.0,
+          "J_agg_rows": 3840000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 679000.0,
+          "R_g": 4.0,
+          "C": 4.0,
+          "C_drained": true,
+          "B": 317.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 340894.0,
+          "W_spread": 1394.0,
+          "ISF_W": 0.004106038291605302,
+          "A_w_blocks": 38419.0,
+          "J_agg_rows": 3840000.0,
+          "scan_types": {
+            "Seq Scan": 64
+          },
+          "join_types": {
+            "Hash Join": 48
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "C1_q1_agg_A_unif_S1",
+      "scenario": "C_skew",
+      "family_id": "C1_q1_agg",
+      "abcd_role": "A",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 120000.0,
+          "R_g": 6.0,
+          "C": 6.0,
+          "C_drained": true,
+          "B": 377.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 60544.0,
+          "W_spread": 544.0,
+          "ISF_W": 0.009066666666666667,
+          "A_w_blocks": 9236.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 120000.0,
+          "R_g": 6.0,
+          "C": 6.0,
+          "C_drained": true,
+          "B": 377.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 60448.0,
+          "W_spread": 448.0,
+          "ISF_W": 0.007466666666666667,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 120000.0,
+          "R_g": 6.0,
+          "C": 6.0,
+          "C_drained": true,
+          "B": 377.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 60608.0,
+          "W_spread": 608.0,
+          "ISF_W": 0.010133333333333333,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "C1_q1_agg_B_unif_S2",
+      "scenario": "C_skew",
+      "family_id": "C1_q1_agg",
+      "abcd_role": "B",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "apac",
+          "W": 480000.0,
+          "R_g": 6.0,
+          "C": 6.0,
+          "C_drained": true,
+          "B": 383.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 240352.0,
+          "W_spread": 352.0,
+          "ISF_W": 0.0014666666666666667,
+          "A_w_blocks": 36929.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 480000.0,
+          "R_g": 6.0,
+          "C": 6.0,
+          "C_drained": true,
+          "B": 383.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 241664.0,
+          "W_spread": 1664.0,
+          "ISF_W": 0.006933333333333333,
+          "A_w_blocks": 36931.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 480000.0,
+          "R_g": 6.0,
+          "C": 6.0,
+          "C_drained": true,
+          "B": 383.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 241088.0,
+          "W_spread": 1088.0,
+          "ISF_W": 0.004533333333333334,
+          "A_w_blocks": 36930.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "C1_q1_agg_C_skew_S1",
+      "scenario": "C_skew",
+      "family_id": "C1_q1_agg",
+      "abcd_role": "C",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 120000.0,
+          "R_g": 6.0,
+          "C": 6.0,
+          "C_drained": true,
+          "B": 377.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 109600.0,
+          "W_spread": 49600.0,
+          "ISF_W": 0.8266666666666667,
+          "A_w_blocks": 1245.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 120000.0,
+          "R_g": 6.0,
+          "C": 6.0,
+          "C_drained": true,
+          "B": 377.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 109600.0,
+          "W_spread": 49600.0,
+          "ISF_W": 0.8266666666666667,
+          "A_w_blocks": 1245.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 120000.0,
+          "R_g": 6.0,
+          "C": 6.0,
+          "C_drained": true,
+          "B": 377.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 109600.0,
+          "W_spread": 49600.0,
+          "ISF_W": 0.8266666666666667,
+          "A_w_blocks": 1245.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "C1_q1_agg_D_skew_S2",
+      "scenario": "C_skew",
+      "family_id": "C1_q1_agg",
+      "abcd_role": "D",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 480000.0,
+          "R_g": 6.0,
+          "C": 6.0,
+          "C_drained": true,
+          "B": 383.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 438720.0,
+          "W_spread": 198720.0,
+          "ISF_W": 0.828,
+          "A_w_blocks": 4958.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 480000.0,
+          "R_g": 6.0,
+          "C": 6.0,
+          "C_drained": true,
+          "B": 383.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 438720.0,
+          "W_spread": 198720.0,
+          "ISF_W": 0.828,
+          "A_w_blocks": 4958.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 480000.0,
+          "R_g": 6.0,
+          "C": 6.0,
+          "C_drained": true,
+          "B": 383.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 438720.0,
+          "W_spread": 198720.0,
+          "ISF_W": 0.828,
+          "A_w_blocks": 4958.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "C2_q3_join_A_unif_S1",
+      "scenario": "C_skew",
+      "family_id": "C2_q3_join",
+      "abcd_role": "A",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 150000.0,
+          "R_g": 15.0,
+          "C": 15.0,
+          "C_drained": true,
+          "B": 669.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 75680.0,
+          "W_spread": 680.0,
+          "ISF_W": 0.009066666666666667,
+          "A_w_blocks": 9461.0,
+          "J_agg_rows": 120000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 150000.0,
+          "R_g": 15.0,
+          "C": 15.0,
+          "C_drained": true,
+          "B": 669.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 75560.0,
+          "W_spread": 560.0,
+          "ISF_W": 0.007466666666666667,
+          "A_w_blocks": 9461.0,
+          "J_agg_rows": 120000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 150000.0,
+          "R_g": 15.0,
+          "C": 15.0,
+          "C_drained": true,
+          "B": 669.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 75760.0,
+          "W_spread": 760.0,
+          "ISF_W": 0.010133333333333333,
+          "A_w_blocks": 9460.0,
+          "J_agg_rows": 120000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "C2_q3_join_B_unif_S2",
+      "scenario": "C_skew",
+      "family_id": "C2_q3_join",
+      "abcd_role": "B",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "apac",
+          "W": 600000.0,
+          "R_g": 15.0,
+          "C": 15.0,
+          "C_drained": true,
+          "B": 699.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 300440.0,
+          "W_spread": 440.0,
+          "ISF_W": 0.0014666666666666667,
+          "A_w_blocks": 37725.0,
+          "J_agg_rows": 480000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 600000.0,
+          "R_g": 15.0,
+          "C": 15.0,
+          "C_drained": true,
+          "B": 699.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 302080.0,
+          "W_spread": 2080.0,
+          "ISF_W": 0.006933333333333333,
+          "A_w_blocks": 37729.0,
+          "J_agg_rows": 480000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 600000.0,
+          "R_g": 15.0,
+          "C": 15.0,
+          "C_drained": true,
+          "B": 699.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 301360.0,
+          "W_spread": 1360.0,
+          "ISF_W": 0.004533333333333334,
+          "A_w_blocks": 37726.0,
+          "J_agg_rows": 480000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "C2_q3_join_C_skew_S1",
+      "scenario": "C_skew",
+      "family_id": "C2_q3_join",
+      "abcd_role": "C",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 150000.0,
+          "R_g": 15.0,
+          "C": 15.0,
+          "C_drained": true,
+          "B": 669.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 137000.0,
+          "W_spread": 62000.0,
+          "ISF_W": 0.8266666666666667,
+          "A_w_blocks": 1464.0,
+          "J_agg_rows": 120000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 150000.0,
+          "R_g": 15.0,
+          "C": 15.0,
+          "C_drained": true,
+          "B": 669.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 137000.0,
+          "W_spread": 62000.0,
+          "ISF_W": 0.8266666666666667,
+          "A_w_blocks": 1467.0,
+          "J_agg_rows": 120000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 150000.0,
+          "R_g": 15.0,
+          "C": 15.0,
+          "C_drained": true,
+          "B": 669.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 137000.0,
+          "W_spread": 62000.0,
+          "ISF_W": 0.8266666666666667,
+          "A_w_blocks": 1467.0,
+          "J_agg_rows": 120000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "C2_q3_join_D_skew_S2",
+      "scenario": "C_skew",
+      "family_id": "C2_q3_join",
+      "abcd_role": "D",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 600000.0,
+          "R_g": 15.0,
+          "C": 15.0,
+          "C_drained": true,
+          "B": 699.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 548400.0,
+          "W_spread": 248400.0,
+          "ISF_W": 0.828,
+          "A_w_blocks": 5754.0,
+          "J_agg_rows": 480000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 600000.0,
+          "R_g": 15.0,
+          "C": 15.0,
+          "C_drained": true,
+          "B": 699.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 548400.0,
+          "W_spread": 248400.0,
+          "ISF_W": 0.828,
+          "A_w_blocks": 5754.0,
+          "J_agg_rows": 480000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 600000.0,
+          "R_g": 15.0,
+          "C": 15.0,
+          "C_drained": true,
+          "B": 699.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 548400.0,
+          "W_spread": 248400.0,
+          "ISF_W": 0.828,
+          "A_w_blocks": 5754.0,
+          "J_agg_rows": 480000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "C3_q6_detail_A_unif_S1",
+      "scenario": "C_skew",
+      "family_id": "C3_q6_detail",
+      "abcd_role": "A",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "apac",
+          "W": 18000.0,
+          "R_g": 18000.0,
+          "C": 18000.0,
+          "C_drained": true,
+          "B": 469595.0,
+          "R_f": 0.0,
+          "K_fetch": 19.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 9036.0,
+          "W_spread": 36.0,
+          "ISF_W": 0.004,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 18000.0,
+          "R_g": 18000.0,
+          "C": 18000.0,
+          "C_drained": true,
+          "B": 469595.0,
+          "R_f": 0.0,
+          "K_fetch": 19.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 9100.0,
+          "W_spread": 100.0,
+          "ISF_W": 0.011111111111111112,
+          "A_w_blocks": 9236.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 18000.0,
+          "R_g": 18000.0,
+          "C": 18000.0,
+          "C_drained": true,
+          "B": 469595.0,
+          "R_f": 0.0,
+          "K_fetch": 19.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 9044.0,
+          "W_spread": 44.0,
+          "ISF_W": 0.004888888888888889,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "C3_q6_detail_B_unif_S2",
+      "scenario": "C_skew",
+      "family_id": "C3_q6_detail",
+      "abcd_role": "B",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "apac",
+          "W": 72000.0,
+          "R_g": 72000.0,
+          "C": 72000.0,
+          "C_drained": true,
+          "B": 1877861.0,
+          "R_f": 0.0,
+          "K_fetch": 73.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 36040.0,
+          "W_spread": 40.0,
+          "ISF_W": 0.0011111111111111111,
+          "A_w_blocks": 36929.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 72000.0,
+          "R_g": 72000.0,
+          "C": 72000.0,
+          "C_drained": true,
+          "B": 1877861.0,
+          "R_f": 0.0,
+          "K_fetch": 73.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 36260.0,
+          "W_spread": 260.0,
+          "ISF_W": 0.007222222222222222,
+          "A_w_blocks": 36931.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 72000.0,
+          "R_g": 72000.0,
+          "C": 72000.0,
+          "C_drained": true,
+          "B": 1877861.0,
+          "R_f": 0.0,
+          "K_fetch": 73.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 36244.0,
+          "W_spread": 244.0,
+          "ISF_W": 0.0067777777777777775,
+          "A_w_blocks": 36930.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "C3_q6_detail_C_skew_S1",
+      "scenario": "C_skew",
+      "family_id": "C3_q6_detail",
+      "abcd_role": "C",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "apac",
+          "W": 18000.0,
+          "R_g": 18000.0,
+          "C": 18000.0,
+          "C_drained": true,
+          "B": 469595.0,
+          "R_f": 0.0,
+          "K_fetch": 19.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 16432.0,
+          "W_spread": 7432.0,
+          "ISF_W": 0.8257777777777778,
+          "A_w_blocks": 1245.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 18000.0,
+          "R_g": 18000.0,
+          "C": 18000.0,
+          "C_drained": true,
+          "B": 469595.0,
+          "R_f": 0.0,
+          "K_fetch": 19.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 16432.0,
+          "W_spread": 7432.0,
+          "ISF_W": 0.8257777777777778,
+          "A_w_blocks": 1245.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 18000.0,
+          "R_g": 18000.0,
+          "C": 18000.0,
+          "C_drained": true,
+          "B": 469595.0,
+          "R_f": 0.0,
+          "K_fetch": 19.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 16432.0,
+          "W_spread": 7432.0,
+          "ISF_W": 0.8257777777777778,
+          "A_w_blocks": 1245.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "C3_q6_detail_D_skew_S2",
+      "scenario": "C_skew",
+      "family_id": "C3_q6_detail",
+      "abcd_role": "D",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 72000.0,
+          "R_g": 72000.0,
+          "C": 72000.0,
+          "C_drained": true,
+          "B": 1877861.0,
+          "R_f": 0.0,
+          "K_fetch": 73.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 65808.0,
+          "W_spread": 29808.0,
+          "ISF_W": 0.828,
+          "A_w_blocks": 4958.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 72000.0,
+          "R_g": 72000.0,
+          "C": 72000.0,
+          "C_drained": true,
+          "B": 1877861.0,
+          "R_f": 0.0,
+          "K_fetch": 73.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 65808.0,
+          "W_spread": 29808.0,
+          "ISF_W": 0.828,
+          "A_w_blocks": 4958.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 72000.0,
+          "R_g": 72000.0,
+          "C": 72000.0,
+          "C_drained": true,
+          "B": 1877861.0,
+          "R_f": 0.0,
+          "K_fetch": 73.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 65808.0,
+          "W_spread": 29808.0,
+          "ISF_W": 0.828,
+          "A_w_blocks": 4958.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "D1_q1_proj_A_early_proj_S1",
+      "scenario": "D_width",
+      "family_id": "D1_q1_proj",
+      "abcd_role": "A",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 12000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 252572.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 6108.0,
+          "W_spread": 108.0,
+          "ISF_W": 0.018,
+          "A_w_blocks": 9236.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 12000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 252572.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 6084.0,
+          "W_spread": 84.0,
+          "ISF_W": 0.014,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 12000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 252572.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 6052.0,
+          "W_spread": 52.0,
+          "ISF_W": 0.008666666666666666,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "D1_q1_proj_B_early_proj_S2",
+      "scenario": "D_width",
+      "family_id": "D1_q1_proj",
+      "abcd_role": "B",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 48000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 1009832.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 24172.0,
+          "W_spread": 172.0,
+          "ISF_W": 0.007166666666666667,
+          "A_w_blocks": 36931.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 48000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 1009832.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 24088.0,
+          "W_spread": 88.0,
+          "ISF_W": 0.0036666666666666666,
+          "A_w_blocks": 36929.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 48000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 1009832.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 24148.0,
+          "W_spread": 148.0,
+          "ISF_W": 0.006166666666666667,
+          "A_w_blocks": 36930.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "D1_q1_proj_C_late_proj_S1",
+      "scenario": "D_width",
+      "family_id": "D1_q1_proj",
+      "abcd_role": "C",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "apac",
+          "W": 12000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 6461542.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 6084.0,
+          "W_spread": 84.0,
+          "ISF_W": 0.014,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 12000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 6461542.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 6108.0,
+          "W_spread": 108.0,
+          "ISF_W": 0.018,
+          "A_w_blocks": 9236.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 12000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 6461542.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 6052.0,
+          "W_spread": 52.0,
+          "ISF_W": 0.008666666666666666,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "D1_q1_proj_D_late_proj_S2",
+      "scenario": "D_width",
+      "family_id": "D1_q1_proj",
+      "abcd_role": "D",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": true,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 48000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 25845634.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 24148.0,
+          "W_spread": 148.0,
+          "ISF_W": 0.006166666666666667,
+          "A_w_blocks": 36930.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 48000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 25845634.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 24172.0,
+          "W_spread": 172.0,
+          "ISF_W": 0.007166666666666667,
+          "A_w_blocks": 36931.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 48000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 25845634.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 24088.0,
+          "W_spread": 88.0,
+          "ISF_W": 0.0036666666666666666,
+          "A_w_blocks": 36929.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "D2_q6_proj_A_early_proj_S1",
+      "scenario": "D_width",
+      "family_id": "D2_q6_proj",
+      "abcd_role": "A",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 12000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 240577.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 6168.0,
+          "W_spread": 168.0,
+          "ISF_W": 0.028,
+          "A_w_blocks": 9236.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 12000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 240577.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 6080.0,
+          "W_spread": 80.0,
+          "ISF_W": 0.013333333333333334,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 12000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 240577.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 6072.0,
+          "W_spread": 72.0,
+          "ISF_W": 0.012,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "D2_q6_proj_B_early_proj_S2",
+      "scenario": "D_width",
+      "family_id": "D2_q6_proj",
+      "abcd_role": "B",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 48000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 961837.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 24352.0,
+          "W_spread": 352.0,
+          "ISF_W": 0.014666666666666666,
+          "A_w_blocks": 36931.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 48000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 961837.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 24008.0,
+          "W_spread": 8.0,
+          "ISF_W": 0.0003333333333333333,
+          "A_w_blocks": 36930.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 48000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 961837.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 24096.0,
+          "W_spread": 96.0,
+          "ISF_W": 0.004,
+          "A_w_blocks": 36929.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "D2_q6_proj_C_late_proj_S1",
+      "scenario": "D_width",
+      "family_id": "D2_q6_proj",
+      "abcd_role": "C",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 12000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 6449547.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 6080.0,
+          "W_spread": 80.0,
+          "ISF_W": 0.013333333333333334,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 12000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 6449547.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 6168.0,
+          "W_spread": 168.0,
+          "ISF_W": 0.028,
+          "A_w_blocks": 9236.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 12000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 6449547.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 6072.0,
+          "W_spread": 72.0,
+          "ISF_W": 0.012,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "D2_q6_proj_D_late_proj_S2",
+      "scenario": "D_width",
+      "family_id": "D2_q6_proj",
+      "abcd_role": "D",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": true,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 48000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 25797639.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 24008.0,
+          "W_spread": 8.0,
+          "ISF_W": 0.0003333333333333333,
+          "A_w_blocks": 36930.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 48000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 25797639.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 24352.0,
+          "W_spread": 352.0,
+          "ISF_W": 0.014666666666666666,
+          "A_w_blocks": 36931.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 48000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 25797639.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 24096.0,
+          "W_spread": 96.0,
+          "ISF_W": 0.004,
+          "A_w_blocks": 36929.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "D3_q12_proj_A_early_proj_S1",
+      "scenario": "D_width",
+      "family_id": "D3_q12_proj",
+      "abcd_role": "A",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 66000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 240570.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 33112.0,
+          "W_spread": 112.0,
+          "ISF_W": 0.003393939393939394,
+          "A_w_blocks": 9437.0,
+          "J_agg_rows": 12000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 66000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 240570.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 33248.0,
+          "W_spread": 248.0,
+          "ISF_W": 0.0075151515151515155,
+          "A_w_blocks": 9436.0,
+          "J_agg_rows": 12000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 66000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 240570.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 33360.0,
+          "W_spread": 360.0,
+          "ISF_W": 0.01090909090909091,
+          "A_w_blocks": 9437.0,
+          "J_agg_rows": 12000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "D3_q12_proj_B_early_proj_S2",
+      "scenario": "D_width",
+      "family_id": "D3_q12_proj",
+      "abcd_role": "B",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 264000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 961830.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 132888.0,
+          "W_spread": 888.0,
+          "ISF_W": 0.006727272727272728,
+          "A_w_blocks": 37705.0,
+          "J_agg_rows": 48000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 264000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 961830.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 132192.0,
+          "W_spread": 192.0,
+          "ISF_W": 0.0014545454545454545,
+          "A_w_blocks": 37701.0,
+          "J_agg_rows": 48000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 264000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 961830.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 132808.0,
+          "W_spread": 808.0,
+          "ISF_W": 0.006121212121212121,
+          "A_w_blocks": 37702.0,
+          "J_agg_rows": 48000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "D3_q12_proj_C_late_proj_S1",
+      "scenario": "D_width",
+      "family_id": "D3_q12_proj",
+      "abcd_role": "C",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 66000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 6449540.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 33360.0,
+          "W_spread": 360.0,
+          "ISF_W": 0.01090909090909091,
+          "A_w_blocks": 9437.0,
+          "J_agg_rows": 12000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 66000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 6449540.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 33248.0,
+          "W_spread": 248.0,
+          "ISF_W": 0.0075151515151515155,
+          "A_w_blocks": 9436.0,
+          "J_agg_rows": 12000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 66000.0,
+          "R_g": 12000.0,
+          "C": 12000.0,
+          "C_drained": true,
+          "B": 6449540.0,
+          "R_f": 0.0,
+          "K_fetch": 13.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 33112.0,
+          "W_spread": 112.0,
+          "ISF_W": 0.003393939393939394,
+          "A_w_blocks": 9437.0,
+          "J_agg_rows": 12000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "D3_q12_proj_D_late_proj_S2",
+      "scenario": "D_width",
+      "family_id": "D3_q12_proj",
+      "abcd_role": "D",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": true,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 264000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 25797632.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 132888.0,
+          "W_spread": 888.0,
+          "ISF_W": 0.006727272727272728,
+          "A_w_blocks": 37705.0,
+          "J_agg_rows": 48000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 264000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 25797632.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 132808.0,
+          "W_spread": 808.0,
+          "ISF_W": 0.006121212121212121,
+          "A_w_blocks": 37702.0,
+          "J_agg_rows": 48000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 264000.0,
+          "R_g": 48000.0,
+          "C": 48000.0,
+          "C_drained": true,
+          "B": 25797632.0,
+          "R_f": 0.0,
+          "K_fetch": 49.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 132192.0,
+          "W_spread": 192.0,
+          "ISF_W": 0.0014545454545454545,
+          "A_w_blocks": 37701.0,
+          "J_agg_rows": 48000.0,
+          "scan_types": {
+            "Seq Scan": 32
+          },
+          "join_types": {
+            "Hash Join": 16
+          },
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "DF1_late_filter_A_remote_filt_S1",
+      "scenario": "D_g5_filter",
+      "family_id": "DF1_late_filter",
+      "abcd_role": "A",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "apac",
+          "W": 2400.0,
+          "R_g": 2400.0,
+          "C": 2400.0,
+          "C_drained": true,
+          "B": 50611.0,
+          "R_f": 0.0,
+          "K_fetch": 3.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 1210.0,
+          "W_spread": 10.0,
+          "ISF_W": 0.008333333333333333,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 2400.0,
+          "R_g": 2400.0,
+          "C": 2400.0,
+          "C_drained": true,
+          "B": 50611.0,
+          "R_f": 0.0,
+          "K_fetch": 3.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 1238.0,
+          "W_spread": 38.0,
+          "ISF_W": 0.03166666666666667,
+          "A_w_blocks": 9236.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 2400.0,
+          "R_g": 2400.0,
+          "C": 2400.0,
+          "C_drained": true,
+          "B": 50611.0,
+          "R_f": 0.0,
+          "K_fetch": 3.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 1205.0,
+          "W_spread": 5.0,
+          "ISF_W": 0.004166666666666667,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "DF1_late_filter_B_remote_filt_S2",
+      "scenario": "D_g5_filter",
+      "family_id": "DF1_late_filter",
+      "abcd_role": "B",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 9600.0,
+          "R_g": 9600.0,
+          "C": 9600.0,
+          "C_drained": true,
+          "B": 202036.0,
+          "R_f": 0.0,
+          "K_fetch": 10.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 4867.0,
+          "W_spread": 67.0,
+          "ISF_W": 0.013958333333333333,
+          "A_w_blocks": 36931.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 9600.0,
+          "R_g": 9600.0,
+          "C": 9600.0,
+          "C_drained": true,
+          "B": 202036.0,
+          "R_f": 0.0,
+          "K_fetch": 10.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 4847.0,
+          "W_spread": 47.0,
+          "ISF_W": 0.009791666666666667,
+          "A_w_blocks": 36929.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 9600.0,
+          "R_g": 9600.0,
+          "C": 9600.0,
+          "C_drained": true,
+          "B": 202036.0,
+          "R_f": 0.0,
+          "K_fetch": 10.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 4826.0,
+          "W_spread": 26.0,
+          "ISF_W": 0.005416666666666667,
+          "A_w_blocks": 36930.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "DF1_late_filter_C_local_filt_S1",
+      "scenario": "D_g5_filter",
+      "family_id": "DF1_late_filter",
+      "abcd_role": "C",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "us",
+          "W": 24000.0,
+          "R_g": 24000.0,
+          "C": 24000.0,
+          "C_drained": true,
+          "B": 626096.0,
+          "R_f": 21600.0,
+          "K_fetch": 25.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 12016.0,
+          "W_spread": 16.0,
+          "ISF_W": 0.0013333333333333333,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 24000.0,
+          "R_g": 24000.0,
+          "C": 24000.0,
+          "C_drained": true,
+          "B": 626096.0,
+          "R_f": 21600.0,
+          "K_fetch": 25.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 12136.0,
+          "W_spread": 136.0,
+          "ISF_W": 0.011333333333333334,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 24000.0,
+          "R_g": 24000.0,
+          "C": 24000.0,
+          "C_drained": true,
+          "B": 626096.0,
+          "R_f": 21600.0,
+          "K_fetch": 25.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 12160.0,
+          "W_spread": 160.0,
+          "ISF_W": 0.013333333333333334,
+          "A_w_blocks": 9236.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "DF1_late_filter_D_local_filt_S2",
+      "scenario": "D_g5_filter",
+      "family_id": "DF1_late_filter",
+      "abcd_role": "D",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "apac",
+          "W": 96000.0,
+          "R_g": 96000.0,
+          "C": 96000.0,
+          "C_drained": true,
+          "B": 2503856.0,
+          "R_f": 86400.0,
+          "K_fetch": 97.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 48088.0,
+          "W_spread": 88.0,
+          "ISF_W": 0.0018333333333333333,
+          "A_w_blocks": 36929.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 96000.0,
+          "R_g": 96000.0,
+          "C": 96000.0,
+          "C_drained": true,
+          "B": 2503856.0,
+          "R_f": 86400.0,
+          "K_fetch": 97.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 48344.0,
+          "W_spread": 344.0,
+          "ISF_W": 0.007166666666666667,
+          "A_w_blocks": 36931.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 96000.0,
+          "R_g": 96000.0,
+          "C": 96000.0,
+          "C_drained": true,
+          "B": 2503856.0,
+          "R_f": 86400.0,
+          "K_fetch": 97.0,
+          "S_fetch": 1000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 48256.0,
+          "W_spread": 256.0,
+          "ISF_W": 0.005333333333333333,
+          "A_w_blocks": 36930.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "DF2_fetch_size_A_fs_10000_S1",
+      "scenario": "D_g5_fetch",
+      "family_id": "DF2_fetch_size",
+      "abcd_role": "A",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 120000.0,
+          "R_g": 420.0,
+          "C": 420.0,
+          "C_drained": true,
+          "B": 13637.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 10000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 60544.0,
+          "W_spread": 544.0,
+          "ISF_W": 0.009066666666666667,
+          "A_w_blocks": 9236.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 120000.0,
+          "R_g": 420.0,
+          "C": 420.0,
+          "C_drained": true,
+          "B": 13637.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 10000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 60608.0,
+          "W_spread": 608.0,
+          "ISF_W": 0.010133333333333333,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 120000.0,
+          "R_g": 420.0,
+          "C": 420.0,
+          "C_drained": true,
+          "B": 13637.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 10000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 60448.0,
+          "W_spread": 448.0,
+          "ISF_W": 0.007466666666666667,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "DF2_fetch_size_B_fs_10000_S2",
+      "scenario": "D_g5_fetch",
+      "family_id": "DF2_fetch_size",
+      "abcd_role": "B",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "apac",
+          "W": 480000.0,
+          "R_g": 420.0,
+          "C": 420.0,
+          "C_drained": true,
+          "B": 14057.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 10000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 240352.0,
+          "W_spread": 352.0,
+          "ISF_W": 0.0014666666666666667,
+          "A_w_blocks": 36929.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 480000.0,
+          "R_g": 420.0,
+          "C": 420.0,
+          "C_drained": true,
+          "B": 14057.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 10000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 241088.0,
+          "W_spread": 1088.0,
+          "ISF_W": 0.004533333333333334,
+          "A_w_blocks": 36930.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 480000.0,
+          "R_g": 420.0,
+          "C": 420.0,
+          "C_drained": true,
+          "B": 14057.0,
+          "R_f": 0.0,
+          "K_fetch": 1.0,
+          "S_fetch": 10000.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 241664.0,
+          "W_spread": 1664.0,
+          "ISF_W": 0.006933333333333333,
+          "A_w_blocks": 36931.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "DF2_fetch_size_C_fs_50_S1",
+      "scenario": "D_g5_fetch",
+      "family_id": "DF2_fetch_size",
+      "abcd_role": "C",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "eu",
+          "W": 120000.0,
+          "R_g": 420.0,
+          "C": 420.0,
+          "C_drained": true,
+          "B": 14502.0,
+          "R_f": 0.0,
+          "K_fetch": 9.0,
+          "S_fetch": 50.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 60544.0,
+          "W_spread": 544.0,
+          "ISF_W": 0.009066666666666667,
+          "A_w_blocks": 9236.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "apac",
+          "W": 120000.0,
+          "R_g": 420.0,
+          "C": 420.0,
+          "C_drained": true,
+          "B": 14502.0,
+          "R_f": 0.0,
+          "K_fetch": 9.0,
+          "S_fetch": 50.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 60608.0,
+          "W_spread": 608.0,
+          "ISF_W": 0.010133333333333333,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 120000.0,
+          "R_g": 420.0,
+          "C": 420.0,
+          "C_drained": true,
+          "B": 14502.0,
+          "R_f": 0.0,
+          "K_fetch": 9.0,
+          "S_fetch": 50.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 60448.0,
+          "W_spread": 448.0,
+          "ISF_W": 0.007466666666666667,
+          "A_w_blocks": 9238.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    },
+    {
+      "state_id": "DF2_fetch_size_D_fs_50_S2",
+      "scenario": "D_g5_fetch",
+      "family_id": "DF2_fetch_size",
+      "abcd_role": "D",
+      "gac_spill_bytes": 0,
+      "gac_spill_present": false,
+      "reg_work_mem_kb": "",
+      "wrk_work_mem_kb": "",
+      "gac_fdw_nodes": [],
+      "paths": [
+        {
+          "region": "apac",
+          "W": 480000.0,
+          "R_g": 420.0,
+          "C": 420.0,
+          "C_drained": true,
+          "B": 14922.0,
+          "R_f": 0.0,
+          "K_fetch": 9.0,
+          "S_fetch": 50.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 240352.0,
+          "W_spread": 352.0,
+          "ISF_W": 0.0014666666666666667,
+          "A_w_blocks": 36929.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "eu",
+          "W": 480000.0,
+          "R_g": 420.0,
+          "C": 420.0,
+          "C_drained": true,
+          "B": 14922.0,
+          "R_f": 0.0,
+          "K_fetch": 9.0,
+          "S_fetch": 50.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 241088.0,
+          "W_spread": 1088.0,
+          "ISF_W": 0.004533333333333334,
+          "A_w_blocks": 36930.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        },
+        {
+          "region": "us",
+          "W": 480000.0,
+          "R_g": 420.0,
+          "C": 420.0,
+          "C_drained": true,
+          "B": 14922.0,
+          "R_f": 0.0,
+          "K_fetch": 9.0,
+          "S_fetch": 50.0,
+          "T_w": 0.0,
+          "T_c": 0.0,
+          "D_rep": 0.0,
+          "W_max_worker": 241664.0,
+          "W_spread": 1664.0,
+          "ISF_W": 0.006933333333333333,
+          "A_w_blocks": 36931.0,
+          "J_agg_rows": 0.0,
+          "scan_types": {
+            "Seq Scan": 16
+          },
+          "join_types": {},
+          "p_core_8d": "observed",
+          "p_cand_11d": "observed"
+        }
+      ]
+    }
+  ]
+}

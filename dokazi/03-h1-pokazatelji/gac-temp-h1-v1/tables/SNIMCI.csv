@@ -1,0 +1,15 @@
+panel,state_id,capture_id,repetition,work_mem_kib,input_rows,temp_blocks,temp_bytes,temp_per_input,operator,output_rows,sort_method,sort_space_type,hash_batches,disk_usage_kib,sort_space_used_kib
+scale,local-gac_fdw-hashagg-n20000-w128-m64-g2048,local-gac_fdw-hashagg-n20000-w128-m64-g2048-r1,1,64,40000,387,3170304,79.2576,Aggregate,2048.0,,,21,1600,
+scale,local-gac_fdw-sort-n20000-w128-m64,local-gac_fdw-sort-n20000-w128-m64-r1,1,64,40000,6200,50790400,1269.76,Sort,40000.0,external merge,Disk,,,11848
+scale,local-gac_fdw-sort-n20000-w128-m64,local-gac_fdw-sort-n20000-w128-m64-r2,2,64,40000,6200,50790400,1269.76,Sort,40000.0,external merge,Disk,,,11848
+scale,local-gac_fdw-hashagg-n20000-w128-m64-g2048,local-gac_fdw-hashagg-n20000-w128-m64-g2048-r2,2,64,40000,388,3178496,79.4624,Aggregate,2048.0,,,21,1600,
+scale,local-gac_fdw-hashagg-n20000-w128-m64-g2048,local-gac_fdw-hashagg-n20000-w128-m64-g2048-r3,3,64,40000,388,3178496,79.4624,Aggregate,2048.0,,,21,1600,
+scale,local-gac_fdw-sort-n20000-w128-m64,local-gac_fdw-sort-n20000-w128-m64-r3,3,64,40000,6200,50790400,1269.76,Sort,40000.0,external merge,Disk,,,11848
+scale,local-gac_fdw-hashagg-n80000-w128-m64-g2048,local-gac_fdw-hashagg-n80000-w128-m64-g2048-r1,1,64,160000,1613,13213696,82.5856,Aggregate,2048.0,,,21,6976,
+scale,local-gac_fdw-sort-n80000-w128-m64,local-gac_fdw-sort-n80000-w128-m64-r1,1,64,160000,24784,203030528,1268.9408,Sort,160000.0,external merge,Disk,,,47184
+scale,local-gac_fdw-sort-n80000-w128-m64,local-gac_fdw-sort-n80000-w128-m64-r2,2,64,160000,24784,203030528,1268.9408,Sort,160000.0,external merge,Disk,,,47184
+scale,local-gac_fdw-hashagg-n80000-w128-m64-g2048,local-gac_fdw-hashagg-n80000-w128-m64-g2048-r2,2,64,160000,1617,13246464,82.7904,Aggregate,2048.0,,,21,6976,
+scale,local-gac_fdw-hashagg-n80000-w128-m64-g2048,local-gac_fdw-hashagg-n80000-w128-m64-g2048-r3,3,64,160000,1612,13205504,82.5344,Aggregate,2048.0,,,21,6976,
+scale,local-gac_fdw-sort-n80000-w128-m64,local-gac_fdw-sort-n80000-w128-m64-r3,3,64,160000,24784,203030528,1268.9408,Sort,160000.0,external merge,Disk,,,47184
+memory,category_tenant-gac_high-1000000,h1:main-attempt-02:14,1,65536,1000000,0,0,0.0,Aggregate,776.0,,,1,0,
+memory,category_tenant-gac_low-1000000,h1:main-attempt-02:13,1,64,1000000,6009,49225728,49.225728,Aggregate,776.0,,,5,27832,

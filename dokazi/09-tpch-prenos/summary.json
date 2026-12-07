@@ -1,0 +1,167 @@
+{
+  "correct": 32,
+  "pairs": 161,
+  "paths": 342,
+  "pilot": 3,
+  "planned": 44,
+  "quality": 32,
+  "questions": 16,
+  "runs": 41,
+  "scores": [
+    {
+      "balanced": 0.026674555427087288,
+      "difference": 0.00655439369825332,
+      "lower": 0.001802866337536475,
+      "metric": "MSE",
+      "n": 16,
+      "natural": 0.02012016172883397,
+      "subset": "all",
+      "upper": 0.011168031936632994
+    },
+    {
+      "balanced": 0.058824065553722646,
+      "difference": 0.031464825819353795,
+      "lower": 0.02151782859698372,
+      "metric": "regional_agg_present",
+      "n": 16,
+      "natural": 0.027359239734368858,
+      "subset": "all",
+      "upper": 0.04168906420263713
+    },
+    {
+      "balanced": 0.00021342577187092647,
+      "difference": -0.00045341820721077927,
+      "lower": -0.0006223683976838087,
+      "metric": "repartition_present",
+      "n": 16,
+      "natural": 0.0006668439790817058,
+      "subset": "all",
+      "upper": -0.00029116989267056125
+    },
+    {
+      "balanced": 0.005559053087126708,
+      "difference": -0.0029625971508726087,
+      "lower": -0.004348143839559458,
+      "metric": "worker_spill_present",
+      "n": 16,
+      "natural": 0.008521650237999317,
+      "subset": "all",
+      "upper": -0.0016713041222317856
+    },
+    {
+      "balanced": 0.04210167729562888,
+      "difference": -0.001831235668257122,
+      "lower": -0.02399139524288086,
+      "metric": "regional_spill_present",
+      "n": 16,
+      "natural": 0.04393291296388599,
+      "subset": "all",
+      "upper": 0.01897433433304151
+    },
+    {
+      "balanced": 0.020452806862063612,
+      "difference": 0.007909432807595136,
+      "lower": 0.0032943287954866605,
+      "metric": "MSE",
+      "n": 6,
+      "natural": 0.01254337405446848,
+      "subset": "prior_motif",
+      "upper": 0.013256165379024932
+    },
+    {
+      "balanced": 0.04403491294853982,
+      "difference": 0.026993272165629783,
+      "lower": 0.01644300927099157,
+      "metric": "regional_agg_present",
+      "n": 6,
+      "natural": 0.017041640782910043,
+      "subset": "prior_motif",
+      "upper": 0.03748687184220433
+    },
+    {
+      "balanced": 0.00015289553986672333,
+      "difference": -0.0002962240872577796,
+      "lower": -0.00049026613108226,
+      "metric": "repartition_present",
+      "n": 6,
+      "natural": 0.0004491196271245029,
+      "subset": "prior_motif",
+      "upper": -0.0001037582102172617
+    },
+    {
+      "balanced": 0.003699844799427353,
+      "difference": -0.0019242629077493316,
+      "lower": -0.003610230046737364,
+      "metric": "worker_spill_present",
+      "n": 6,
+      "natural": 0.005624107707176686,
+      "subset": "prior_motif",
+      "upper": -0.00044944933189623227
+    },
+    {
+      "balanced": 0.03392357416042056,
+      "difference": 0.0068649460597578725,
+      "lower": -0.01618351050240662,
+      "metric": "regional_spill_present",
+      "n": 6,
+      "natural": 0.027058628100662684,
+      "subset": "prior_motif",
+      "upper": 0.029323966570249
+    },
+    {
+      "balanced": 0.030407604566101493,
+      "difference": 0.005741370232648231,
+      "lower": -0.0009777207224862111,
+      "metric": "MSE",
+      "n": 10,
+      "natural": 0.024666234333453264,
+      "subset": "other_motif",
+      "upper": 0.012411836060060754
+    },
+    {
+      "balanced": 0.06769755711683234,
+      "difference": 0.034147758011588196,
+      "lower": 0.01958555971770769,
+      "metric": "regional_agg_present",
+      "n": 10,
+      "natural": 0.033549799105244145,
+      "subset": "other_motif",
+      "upper": 0.04787737722527353
+    },
+    {
+      "balanced": 0.0002497439110734483,
+      "difference": -0.0005477346791825791,
+      "lower": -0.0007542377765768792,
+      "metric": "repartition_present",
+      "n": 10,
+      "natural": 0.0007974785902560273,
+      "subset": "other_motif",
+      "upper": -0.00034024400675656646
+    },
+    {
+      "balanced": 0.006674578059746321,
+      "difference": -0.003585597696746575,
+      "lower": -0.005332875733250439,
+      "metric": "worker_spill_present",
+      "n": 10,
+      "natural": 0.010260175756492896,
+      "subset": "other_motif",
+      "upper": -0.0019227947076823806
+    },
+    {
+      "balanced": 0.04700853917675387,
+      "difference": -0.007048944705066118,
+      "lower": -0.040018128103418336,
+      "metric": "regional_spill_present",
+      "n": 10,
+      "natural": 0.05405748388181999,
+      "subset": "other_motif",
+      "upper": 0.022443739486081433
+    }
+  ],
+  "signatures": {
+    "0000": 29,
+    "0001": 129,
+    "1000": 3
+  }
+}

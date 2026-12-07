@@ -1,0 +1,80 @@
+{
+  "schema_version": "citracer-diff-evaluation-manifest-v1",
+  "evaluation_id": "accounting-diff-gate",
+  "label": "Accounting and diff validation gate",
+  "cases": [
+    {
+      "case_id": "regional-pushdown",
+      "family": "pushdown",
+      "logical_question_id": "regional-join",
+      "states": [
+        {
+          "state_id": "before",
+          "label": "Large GAC fan-in",
+          "executions": [
+            {"execution_id": "pushdown-before-1", "trace": "traces/pushdown-before.json"}
+          ]
+        },
+        {
+          "state_id": "after",
+          "label": "Regional reduction",
+          "executions": [
+            {"execution_id": "pushdown-after-1", "trace": "traces/pushdown-after.json"}
+          ]
+        }
+      ],
+      "transitions": [
+        {
+          "from": "before",
+          "to": "after",
+          "declared_action": {"label": "Rewrite query for regional aggregation"}
+        }
+      ],
+      "comparison": {"from_state": "before", "to_state": "after"},
+      "expectations": {
+        "trace_complete": true,
+        "result_status": "equivalent",
+        "morphology": "changed",
+        "context": "any",
+        "reconciliation": "consistent",
+        "required_boundary_kinds": ["region_to_gac"],
+        "changed_boundary_kinds": ["region_to_gac"]
+      }
+    },
+    {
+      "case_id": "negative-control",
+      "family": "negative_control",
+      "logical_question_id": "regional-join",
+      "states": [
+        {
+          "state_id": "repeat-a",
+          "executions": [
+            {"execution_id": "control-a-1", "trace": "traces/control-a-1.json"},
+            {"execution_id": "control-a-2", "trace": "traces/control-a-2.json"}
+          ]
+        },
+        {
+          "state_id": "repeat-b",
+          "executions": [
+            {"execution_id": "control-b-1", "trace": "traces/control-b-1.json"},
+            {"execution_id": "control-b-2", "trace": "traces/control-b-2.json"}
+          ]
+        }
+      ],
+      "transitions": [
+        {"from": "repeat-a", "to": "repeat-b", "declared_action": null}
+      ],
+      "comparison": {"from_state": "repeat-a", "to_state": "repeat-b"},
+      "expectations": {
+        "trace_complete": true,
+        "result_status": "equivalent",
+        "morphology": "stable",
+        "context": "stable",
+        "reconciliation": "consistent",
+        "required_boundary_kinds": ["worker_to_region", "region_to_gac"],
+        "stable_boundary_kinds": ["worker_to_region", "region_to_gac"],
+        "negative_control": true
+      }
+    }
+  ]
+}

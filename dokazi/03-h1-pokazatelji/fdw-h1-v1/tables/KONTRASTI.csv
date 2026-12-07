@@ -1,0 +1,9 @@
+contrast_id,B_before,B_after,B_per_C_before,B_per_C_after,B_change_percent,B_per_C_change_percent,verdict,expectation
+fdw-line-volume-1,3211003,12843463,160.55015,160.5432875,299.9829025385526,-0.00427436536185111,podrzano,"Relative B/C change smaller than B change, with fixed projected width"
+fdw-line-width-1,5142343,12843463,64.2792875,160.5432875,149.75897173720227,149.75897173720227,podrzano,B/C increases with projected payload width
+fdw-line-width-2,12843463,43646183,160.5432875,545.5772875,239.83188957682208,239.83188957682208,podrzano,B/C increases with projected payload width
+fdw-line-discard-1,12843463,12843463,160.5432875,160.5432875,0.0,0.0,podrzano,B and C stay unchanged while local output decreases
+fdw-line-discard-2,12843463,12843463,160.5432875,160.5432875,0.0,0.0,podrzano,B and C stay unchanged while local output decreases
+fdw-line-discard_volume-1,3211003,12843463,160.55015,160.5432875,299.9829025385526,-0.00427436536185111,podrzano,"Relative B/C change smaller than B change, with fixed projected width"
+fdw-line-fetch-1,12843463,12836887,160.5432875,160.4610875,-0.051201144115103535,-0.051201144115103535,neodlucivo,"Measure response, no practical-equivalence tolerance specified"
+fdw-line-fetch-2,12836887,12834551,160.4610875,160.4318875,-0.018197558333262573,-0.018197558333262573,neodlucivo,"Measure response, no practical-equivalence tolerance specified"

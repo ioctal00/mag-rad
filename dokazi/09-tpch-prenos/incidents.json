@@ -1,0 +1,56 @@
+[
+  {
+    "action": "withhold_remaining_same_question",
+    "cluster_config_matches": true,
+    "database_ready": true,
+    "kernel_summary": "signal 11 in citracer_pg.so",
+    "log_sha256": "ef9f5679315d4ff351f845422b4a6ec59e24bb9c097ca40dbca65f9862215345",
+    "postgres_recovery": [
+      "2026-11-29 13:14:39.659 UTC [916] LOG:  client backend (PID 108120) was terminated by signal 11: Segmentation fault",
+      "2026-11-29 13:14:39.667 UTC [916] LOG:  all server processes terminated; reinitializing",
+      "2026-11-29 13:14:39.855 UTC [108146] LOG:  database system was not properly shut down; automatic recovery in progress",
+      "2026-11-29 13:14:39.870 UTC [916] LOG:  database system is ready to accept connections"
+    ],
+    "question": 2,
+    "reason": "backend_signal_11_in_instrumentation",
+    "run_id": "20261129T131438.045138Z--exp-26a1aaa1b07f42a7-1-1",
+    "source_step": "main-r1-q02",
+    "time": 1795958080.1735466
+  },
+  {
+    "action": "withhold_remaining_same_question",
+    "cluster_config_matches": true,
+    "database_ready": true,
+    "kernel_summary": "signal 11 in citracer_pg.so",
+    "log_sha256": "822219e55aeb4e481e9b10325160da7ede3260927bca15e4a902c6f75ae1cef9",
+    "postgres_recovery": [
+      "2026-11-29 13:06:34.559 UTC [916] LOG:  client backend (PID 106596) was terminated by signal 11: Segmentation fault",
+      "2026-11-29 13:06:34.598 UTC [916] LOG:  all server processes terminated; reinitializing",
+      "2026-11-29 13:06:34.822 UTC [106625] LOG:  database system was not properly shut down; automatic recovery in progress",
+      "2026-11-29 13:06:34.837 UTC [916] LOG:  database system is ready to accept connections"
+    ],
+    "question": 16,
+    "reason": "backend_signal_11_in_instrumentation",
+    "run_id": "20261129T130627.466495Z--exp-228f2826c6e0499b-1-1",
+    "source_step": "main-r1-q16",
+    "time": 1795957691.0388346
+  },
+  {
+    "action": "withhold_remaining_same_question",
+    "cluster_config_matches": true,
+    "database_ready": true,
+    "kernel_summary": "signal 11 in citracer_pg.so",
+    "log_sha256": "37455f7dfa46167a05e1991aeda9888a1d7be16f8922314fc9bec37b7697af98",
+    "postgres_recovery": [
+      "2026-11-29 13:14:24.509 UTC [916] LOG:  client backend (PID 107891) was terminated by signal 11: Segmentation fault",
+      "2026-11-29 13:14:24.524 UTC [916] LOG:  all server processes terminated; reinitializing",
+      "2026-11-29 13:14:24.691 UTC [107917] LOG:  database system was not properly shut down; automatic recovery in progress",
+      "2026-11-29 13:14:24.710 UTC [916] LOG:  database system is ready to accept connections"
+    ],
+    "question": 20,
+    "reason": "backend_signal_11_in_instrumentation",
+    "run_id": "20261129T131423.222732Z--exp-aa3f6d989a834266-1-1",
+    "source_step": "main-r1-q20",
+    "time": 1795958066.1314266
+  }
+]

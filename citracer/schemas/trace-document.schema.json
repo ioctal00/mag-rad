@@ -1,0 +1,755 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ioctal00.github.io/citracer/schemas/trace-document-v5.json",
+  "title": "citracer trace document",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "document_id",
+    "trace_token",
+    "capture_context",
+    "canonical_trace",
+    "operator_execution_graph",
+    "runtime_placement_graph",
+    "temporal_execution_view",
+    "plan_template_view",
+    "intermediate_result_graph",
+    "execution_state",
+    "context_snapshot",
+    "canonical_snapshot",
+    "evidence_ledger",
+    "diagnosis_overview",
+    "diagnostic_metrics",
+    "artifact_inventory",
+    "evidence_coverage",
+    "regime_characterization",
+    "validation"
+  ],
+  "properties": {
+    "schema_version": {"const": "citracer-trace-document-v5"},
+    "document_id": {"type": "string"},
+    "trace_token": {"type": "string", "minLength": 1},
+    "source_collected_at": {"type": ["number", "string", "null"]},
+    "capture_context": {
+      "type": "object",
+      "required": ["instrumentation"],
+      "properties": {
+        "instrumentation": {"type": "object"},
+        "correlation": {"type": "object"},
+        "capture_diagnostics": {"type": "object"},
+        "executor_lifecycle": {"type": "object"},
+        "settings_snapshot_id": {"type": ["string", "null"]},
+        "effective_settings": {"type": ["object", "array"]},
+        "detail_level": {"enum": ["compact", "full"]},
+        "source_bundle_ref": {"type": ["string", "null"]}
+      }
+    },
+    "context_snapshot": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "context_id",
+        "availability",
+        "content",
+        "collection",
+        "redaction"
+      ],
+      "properties": {
+        "schema_version": {"const": "citracer-context-snapshot-v1"},
+        "context_id": {"type": "string", "minLength": 1},
+        "availability": {"enum": ["observed", "partial", "unavailable"]},
+        "content": {"type": "object"},
+        "collection": {"type": "object"},
+        "redaction": {"type": "object"}
+      }
+    },
+    "canonical_trace": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "canonical_trace_id",
+        "identity_contract",
+        "components",
+        "plan_scope_index",
+        "relation_contract",
+        "relation_evidence",
+        "capability_manifest",
+        "issues",
+        "summary"
+      ],
+      "properties": {
+        "schema_version": {"const": "citracer-canonical-trace-v1"},
+        "canonical_trace_id": {"type": "string"},
+        "identity_contract": {"type": "object"},
+        "components": {"type": "object"},
+        "plan_scope_index": {"type": "object"},
+        "relation_contract": {"type": "object"},
+        "relation_evidence": {"type": "array"},
+        "capability_manifest": {"type": "object"},
+        "issues": {"type": "array"},
+        "summary": {"type": "object"}
+      }
+    },
+    "operator_execution_graph": {"$ref": "#/$defs/graph"},
+    "runtime_placement_graph": {
+      "allOf": [
+        {"$ref": "#/$defs/graph"},
+        {
+          "type": "object",
+          "required": ["bindings", "ambient_observations"]
+        }
+      ]
+    },
+    "intermediate_result_graph": {
+      "allOf": [
+        {"$ref": "#/$defs/graph"},
+        {
+          "type": "object",
+          "required": ["schema_version", "summary", "transfer_matrix", "target_partitions", "graph_id"],
+          "properties": {
+            "schema_version": {"const": "citracer-intermediate-result-graph-v3"},
+            "target_partitions": {"type": "array"},
+            "summary": {
+              "type": "object",
+              "properties": {
+                "broadcast_expected_worker_copy_count": {"type": "integer", "minimum": 0},
+                "broadcast_worker_copy_count": {"type": "integer", "minimum": 0},
+                "broadcast_worker_copy_bytes_observed_count": {"type": "integer", "minimum": 0},
+                "broadcast_coordinator_local_copy_count": {"type": "integer", "minimum": 0},
+                "broadcast_worker_copy_bytes": {"type": ["integer", "null"], "minimum": 0},
+                "broadcast_worker_copy_bytes_observed_lower_bound": {"type": ["integer", "null"], "minimum": 0},
+                "broadcast_worker_copy_bytes_availability": {
+                  "enum": ["observed", "partial", "missing", "not_applicable"]
+                },
+                "broadcast_worker_copy_bytes_definition": {
+                  "type": "object",
+                  "required": ["metric_definition_id", "payload_semantics", "aggregation_law"],
+                  "properties": {
+                    "metric_definition_id": {"const": "citus.broadcast_worker_copy_file_bytes.v1"},
+                    "payload_semantics": {"const": "sum_of_citus_broadcast_result_file_bytes_per_worker_copy"}
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "temporal_execution_view": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "timeline_id",
+        "time_contract",
+        "wall_clock_intervals",
+        "operator_timings",
+        "concurrency",
+        "parallelism_layers",
+        "async_execution",
+        "stage_barriers",
+        "critical_path",
+        "coverage"
+      ],
+      "properties": {
+        "schema_version": {"const": "citracer-temporal-execution-v1"},
+        "timeline_id": {"type": "string"},
+        "time_contract": {"type": "object"},
+        "wall_clock_intervals": {"type": "array"},
+        "operator_timings": {"type": "array"},
+        "milestones": {"type": "array"},
+        "stage_barriers": {
+          "type": "object",
+          "required": ["schema_version", "status", "regions", "milestones"],
+          "properties": {
+            "schema_version": {"const": "citracer-stage-barriers-v1"},
+            "status": {"enum": ["complete", "partial", "unavailable"]},
+            "regions": {"type": "array"},
+            "milestones": {"type": "array"}
+          }
+        },
+        "concurrency": {"type": "object"},
+        "parallelism_layers": {"type": "object"},
+        "async_execution": {"type": "object"},
+        "critical_path": {
+          "type": "object",
+          "required": [
+            "schema_version",
+            "status",
+            "method",
+            "path_interval_ids",
+            "slack"
+          ],
+          "properties": {
+            "schema_version": {"const": "citracer-critical-path-v1"},
+            "status": {"enum": ["complete", "partial", "unavailable"]},
+            "path_interval_ids": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "slack": {"type": "array"}
+          }
+        },
+        "coverage": {"type": "object"}
+      }
+    },
+    "diagnostic_metrics": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "cardinality_estimation",
+        "row_flow",
+        "data_volume",
+        "task_distribution",
+        "spill_intensity",
+        "critical_path"
+      ],
+      "properties": {
+        "schema_version": {"const": "citracer-diagnostic-metrics-v1"},
+        "cardinality_estimation": {"type": "object"},
+        "row_flow": {"type": "object"},
+        "data_volume": {"type": "object"},
+        "task_distribution": {"type": "object"},
+        "spill_intensity": {"type": "object"},
+        "critical_path": {"type": "object"}
+      }
+    },
+    "plan_template_view": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "template_count",
+        "instance_count",
+        "templates",
+        "coverage",
+        "interpretation"
+      ],
+      "properties": {
+        "schema_version": {"const": "citracer-plan-template-view-v1"},
+        "template_count": {"type": "integer", "minimum": 0},
+        "instance_count": {"type": "integer", "minimum": 0},
+        "templates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "template_id",
+              "structural_fingerprint",
+              "instance_count",
+              "operators",
+              "edges",
+              "instance_refs"
+            ]
+          }
+        }
+      }
+    },
+    "distributed_stage_view": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "view_id",
+        "stage_count",
+        "stages",
+        "execution_annotations",
+        "operator_annotations",
+        "interpretation"
+      ],
+      "properties": {
+        "schema_version": {"const": "citracer-distributed-stage-view-v4"},
+        "view_id": {"type": "string"},
+        "stage_count": {"type": "integer", "minimum": 0},
+        "stages": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/distributedStage"}
+        },
+        "execution_annotations": {"type": "object"},
+        "operator_annotations": {"type": "object"},
+        "interpretation": {"type": "object"}
+      }
+    },
+    "execution_state": {
+      "type": "object",
+      "required": [
+        "state_id",
+        "operator_execution_graph_ref",
+        "runtime_placement_graph_ref",
+        "temporal_execution_view_ref",
+        "intermediate_result_graph_ref",
+        "context",
+        "outcomes",
+        "result_evidence",
+        "evidence_quality_ref"
+      ],
+      "properties": {
+        "state_id": {"type": "string"},
+        "canonical_trace_ref": {"const": "canonical_trace"},
+        "operator_execution_graph_ref": {"const": "operator_execution_graph"},
+        "runtime_placement_graph_ref": {"const": "runtime_placement_graph"},
+        "temporal_execution_view_ref": {"const": "temporal_execution_view"},
+        "distributed_stage_view_ref": {"const": "distributed_stage_view"},
+        "intermediate_result_graph_ref": {"const": "intermediate_result_graph"},
+        "query_identity": {
+          "type": "object",
+          "properties": {
+            "normalized_sql_hash": {"type": "string"},
+            "logical_question_id": {"type": "string"},
+            "query_variant_id": {"type": "string"}
+          }
+        },
+        "context": {"type": "object"},
+        "outcomes": {"type": "object"},
+        "result_evidence": {"type": "object"},
+        "evidence_quality_ref": {"const": "evidence_coverage"}
+      }
+    },
+    "canonical_snapshot": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "snapshot_id",
+        "component_map",
+        "identity",
+        "graph",
+        "evidence",
+        "time",
+        "metrics",
+        "context",
+        "results",
+        "quality"
+      ],
+      "properties": {
+        "schema_version": {"const": "citracer-canonical-snapshot-v1"},
+        "snapshot_id": {"type": "string"},
+        "component_map": {"type": "object"},
+        "identity": {"type": "object"},
+        "graph": {"type": "object"},
+        "evidence": {"type": "object"},
+        "time": {"type": "object"},
+        "metrics": {
+          "type": "object",
+          "required": ["values", "regime_characterization_ref"],
+          "properties": {
+            "values": {
+              "type": "array",
+              "items": {"$ref": "#/$defs/typedMetric"}
+            }
+          }
+        },
+        "context": {"type": "object"},
+        "results": {"type": "object"},
+        "quality": {
+          "type": "object",
+          "required": ["status", "evidence_coverage_ref", "missing_is_zero"],
+          "properties": {
+            "status": {"enum": ["complete", "bounded", "partial", "unavailable"]},
+            "missing_is_zero": {"const": false}
+          }
+        }
+      }
+    },
+    "evidence_ledger": {
+      "type": "object",
+      "required": ["schema_version", "entries", "summary", "interpretation"],
+      "properties": {
+        "schema_version": {"const": "citracer-evidence-ledger-v1"},
+        "entries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "ledger_entry_id",
+              "scope",
+              "status",
+              "relation",
+              "left_ref",
+              "right_ref",
+              "method",
+              "candidate_refs"
+            ],
+            "properties": {
+              "status": {"enum": ["matched", "associated", "ambiguous", "unmatched"]}
+            }
+          }
+        }
+      }
+    },
+    "diagnosis_overview": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "diagnosis_id",
+        "summary",
+        "findings",
+        "regime_memberships",
+        "interpretation"
+      ],
+      "properties": {
+        "schema_version": {"const": "citracer-diagnosis-overview-v1"},
+        "diagnosis_id": {"type": "string"},
+        "summary": {"type": "object"},
+        "findings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "finding_id",
+              "category",
+              "severity",
+              "title",
+              "statement",
+              "certainty",
+              "scope",
+              "phenomenon",
+              "exposed_time",
+              "critical_path_relation",
+              "counterevidence",
+              "alternative_explanations",
+              "evidence_refs",
+              "metric_refs",
+              "drilldown_targets",
+              "causal_claim"
+            ],
+            "properties": {
+              "scope": {"type": "string", "minLength": 1},
+              "phenomenon": {"type": "string", "minLength": 1},
+              "exposed_time": {"type": "object"},
+              "critical_path_relation": {"type": "string", "minLength": 1},
+              "counterevidence": {"type": "array", "items": {"type": "string"}},
+              "alternative_explanations": {
+                "type": "array",
+                "items": {"type": "string"}
+              },
+              "drilldown_targets": {
+                "type": "array",
+                "items": {"type": "string"}
+              },
+              "causal_claim": {"const": false}
+            }
+          }
+        }
+      }
+    },
+    "artifact_inventory": {
+      "type": "object",
+      "required": ["schema_version", "artifact_count", "artifacts"]
+    },
+    "evidence_coverage": {
+      "type": "object",
+      "required": ["schema_version", "identity", "plans", "timing", "artifacts"],
+      "properties": {
+        "identity": {"$ref": "#/$defs/taskVisibility"}
+      }
+    },
+    "regime_characterization": {
+      "type": "object",
+      "required": ["schema_version", "scope", "domains", "interpretation"],
+      "properties": {
+        "schema_version": {"const": "citracer-regime-v1"},
+        "metric_catalog_version": {"type": "string"},
+        "domains": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": [
+              "domain_id",
+              "evidence_status",
+              "coverage",
+              "patterns",
+              "signals"
+            ],
+            "properties": {
+              "signals": {
+                "type": "array",
+                "items": {"$ref": "#/$defs/typedMetric"}
+              }
+            }
+          }
+        }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "required": ["valid", "complete", "incomplete_layers", "issue_count"]
+    }
+  },
+  "$defs": {
+    "distributedStage": {
+      "type": "object",
+      "required": [
+        "stage_id",
+        "comparison_key",
+        "kind",
+        "region",
+        "phases",
+        "dependencies",
+        "worker_pipelines",
+        "data_movement",
+        "evidence_status"
+      ],
+      "properties": {
+        "stage_id": {"type": "string", "minLength": 1},
+        "stage_identity_method": {"type": "string", "minLength": 1},
+        "stage_identity_components": {"type": "object"},
+        "stage_observation_count": {"type": "integer", "minimum": 1},
+        "deduplicated_observation_count": {"type": "integer", "minimum": 0},
+        "comparison_key": {"type": "string", "minLength": 1},
+        "kind": {"type": "string", "minLength": 1},
+        "region": {"type": ["string", "null"]},
+        "phases": {"type": "array"},
+        "dependencies": {"type": "array"},
+        "worker_pipelines": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/workerPipeline"}
+        },
+        "data_movement": {"type": "object"},
+        "evidence_status": {"enum": ["complete", "partial"]}
+      }
+    },
+    "workerPipeline": {
+      "type": "object",
+      "required": [
+        "worker_pipeline_id",
+        "comparison_key",
+        "worker_host",
+        "execution_count",
+        "backend_session_count",
+        "phases",
+        "dependencies",
+        "backend_sequences",
+        "timing"
+      ],
+      "properties": {
+        "worker_pipeline_id": {"type": "string", "minLength": 1},
+        "comparison_key": {"type": "string", "minLength": 1},
+        "worker_host": {"type": "string", "minLength": 1},
+        "execution_count": {"type": "integer", "minimum": 0},
+        "backend_session_count": {"type": "integer", "minimum": 0},
+        "phases": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/workerPhase"}
+        },
+        "dependencies": {"type": "array"},
+        "backend_sequences": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/backendSequence"}
+        },
+        "timing": {"type": "object"}
+      }
+    },
+    "workerPhase": {
+      "type": "object",
+      "required": [
+        "phase_id",
+        "comparison_key",
+        "kind",
+        "timing",
+        "evidence_kind"
+      ],
+      "properties": {
+        "phase_id": {"type": "string", "minLength": 1},
+        "comparison_key": {"type": "string", "minLength": 1},
+        "kind": {
+          "enum": ["partition_producer", "partition_exchange", "partition_consumer"]
+        },
+        "timing": {"type": "object"},
+        "output": {"type": "object"},
+        "evidence_kind": {"enum": ["observed", "derived"]}
+      }
+    },
+    "backendSequence": {
+      "type": "object",
+      "required": [
+        "backend_sequence_id",
+        "execution_count",
+        "ordered_execution_node_ids",
+        "steps",
+        "timing",
+        "ordering_basis"
+      ],
+      "properties": {
+        "backend_sequence_id": {"type": "string", "minLength": 1},
+        "worker_pid": {"type": ["string", "null"]},
+        "execution_count": {"type": "integer", "minimum": 0},
+        "ordered_execution_node_ids": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["sequence_index", "execution_node_id", "phase_kind"],
+            "properties": {
+              "sequence_index": {"type": "integer", "minimum": 0},
+              "execution_node_id": {"type": "string", "minLength": 1},
+              "phase_kind": {"type": "string", "minLength": 1}
+            }
+          }
+        },
+        "timing": {"type": "object"},
+        "ordering_basis": {"type": "string", "minLength": 1}
+      }
+    },
+    "typedMetric": {
+      "type": "object",
+      "required": [
+        "metric_id",
+        "value",
+        "unit",
+        "entity_id",
+        "scope",
+        "time_window",
+        "evidence_kind",
+        "measurement_kind",
+        "attribution",
+        "source",
+        "uncertainty",
+        "availability",
+        "coverage",
+        "evidence_refs"
+      ],
+      "properties": {
+        "metric_id": {"type": "string", "minLength": 1},
+        "value": {"type": ["number", "boolean", "string", "null"]},
+        "unit": {"type": "string"},
+        "entity_id": {"type": "string", "minLength": 1},
+        "scope": {"type": "string", "minLength": 1},
+        "time_window": {
+          "type": "object",
+          "required": ["kind", "timeline_ref"],
+          "properties": {
+            "kind": {"const": "whole_execution"},
+            "timeline_ref": {"const": "temporal_execution_view"}
+          }
+        },
+        "evidence_kind": {
+          "enum": ["observed", "derived", "proxy", "ambient"]
+        },
+        "measurement_kind": {
+          "enum": ["observed", "derived", "proxy", "declared"]
+        },
+        "attribution": {
+          "enum": [
+            "query_direct",
+            "query_associated",
+            "sampled_query_activity",
+            "execution_context",
+            "ambient_node_context"
+          ]
+        },
+        "source": {"type": "string", "minLength": 1},
+        "uncertainty": {
+          "type": "object",
+          "required": ["status", "basis"],
+          "properties": {
+            "status": {"enum": ["quantified", "not_quantified"]},
+            "basis": {"type": "string", "minLength": 1}
+          }
+        },
+        "availability": {
+          "enum": [
+            "observed",
+            "not_applicable",
+            "unsupported",
+            "missing",
+            "ambiguous",
+            "invalid"
+          ]
+        },
+        "reason_code": {"type": ["string", "null"]},
+        "coverage": {"type": "object"},
+        "evidence_refs": {
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      }
+    },
+    "taskVisibility": {
+      "type": "object",
+      "properties": {
+        "unlisted_repartition_tasks": {
+          "type": "integer", "minimum": 0,
+          "description": "Declared tasks whose individual identities Citus omits from the repartition job list."
+        },
+        "resolved_repartition_tasks": {
+          "type": "integer", "minimum": 0,
+          "description": "Unlisted repartition tasks bound to exactly one observed execution by (dependent job ids, partition id) read from repartition_<job>_<map>_<partition> result IDs."
+        },
+        "unresolved_repartition_tasks": {
+          "type": "integer", "minimum": 0,
+          "description": "Unlisted repartition tasks without a unique observed partition identity; their individual identity stays partial."
+        },
+        "repartition_task_identity_source": {
+          "type": "string", "enum": ["citus_repartition_result_ids"]
+        }
+      }
+    },
+    "graph": {
+      "type": "object",
+      "required": ["schema_version", "nodes", "edges", "issues"],
+      "properties": {
+        "coverage": {
+          "type": "object",
+          "properties": {
+            "citus_tasks": {"$ref": "#/$defs/taskVisibility"},
+            "actual_worker_plans": {"$ref": "#/$defs/taskVisibility"}
+          }
+        },
+        "nodes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "kind", "attributes"]
+          }
+        },
+        "edges": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "source", "target", "relation", "semantics", "attributes"],
+            "properties": {
+              "semantics": {
+                "type": "object",
+                "required": [
+                  "family",
+                  "hierarchy",
+                  "layout_role",
+                  "scope_transition",
+                  "source_role",
+                  "target_role",
+                  "channels"
+                ],
+                "properties": {
+                  "family": {"type": "string", "minLength": 1},
+                  "hierarchy": {"enum": ["source_parent", "none"]},
+                  "layout_role": {"enum": ["primary", "secondary"]},
+                  "scope_transition": {"type": "string", "minLength": 1},
+                  "source_role": {"type": "string", "minLength": 1},
+                  "target_role": {"type": "string", "minLength": 1},
+                  "channels": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": ["kind", "direction"],
+                      "properties": {
+                        "kind": {"type": "string", "minLength": 1},
+                        "direction": {
+                          "enum": ["source_to_target", "target_to_source", "bidirectional"]
+                        },
+                        "measurement_ref": {"type": "string"}
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "issues": {"type": "array"}
+      }
+    }
+  }
+}

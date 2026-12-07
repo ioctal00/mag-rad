@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ioctal00.github.io/citracer/schemas/intervention-record-v2.json",
+  "title": "citracer intervention record",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "record_id",
+    "identity",
+    "action",
+    "before",
+    "after",
+    "result_equivalence",
+    "record_status",
+    "runtime_outcome",
+    "episode",
+    "structured_diff",
+    "interpretation"
+  ],
+  "properties": {
+    "schema_version": {"const": "citracer-intervention-record-v2"},
+    "record_id": {"type": "string"},
+    "identity": {
+      "type": "object",
+      "required": ["logical_question_id", "action_id", "intervention_id"],
+      "properties": {
+        "logical_question_id": {"type": "string", "minLength": 1},
+        "action_id": {"type": "string", "minLength": 1},
+        "intervention_id": {"type": "string", "minLength": 1},
+        "before_query_identity": {"type": "object"},
+        "after_query_identity": {"type": "object"}
+      }
+    },
+    "action": {
+      "type": "object",
+      "required": [
+        "action_id",
+        "declared_type",
+        "target",
+        "scope",
+        "change",
+        "expected_effect",
+        "rollback"
+      ],
+      "properties": {
+        "action_id": {"type": "string", "minLength": 1},
+        "declared_type": {"type": "string", "minLength": 1},
+        "target": {"type": "object"},
+        "scope": {"type": "string", "minLength": 1},
+        "change": {"type": "object"},
+        "expected_effect": {},
+        "rollback": {
+          "type": "object",
+          "required": ["required", "status"],
+          "properties": {
+            "required": {"type": "boolean"},
+            "status": {"type": "string"}
+          }
+        }
+      }
+    },
+    "result_equivalence": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": {
+          "enum": ["equivalent", "not_equivalent", "indeterminate", "not_checked"]
+        }
+      }
+    },
+    "record_status": {"enum": ["accepted", "retained_for_audit"]},
+    "episode": {
+      "type": "object",
+      "required": [
+        "before_state_id",
+        "action_id",
+        "after_state_id",
+        "validation_status",
+        "diff_contract"
+      ]
+    },
+    "structured_diff": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "temporal",
+        "structural",
+        "data_flow",
+        "placement",
+        "resources",
+        "outcome_context",
+        "regime"
+      ],
+      "properties": {
+        "schema_version": {"const": "citracer-structured-diff-v1"},
+        "temporal": {
+          "type": "object",
+          "required": ["before", "after", "deltas", "interpretation"]
+        },
+        "regime": {
+          "type": "object",
+          "required": ["domain_deltas"],
+          "properties": {
+            "domain_deltas": {"type": "array", "minItems": 6, "maxItems": 6}
+          }
+        }
+      }
+    }
+  }
+}

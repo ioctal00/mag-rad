@@ -1,0 +1,10 @@
+{
+  "exchange_batches": 3288,
+  "exchange_captures": 6,
+  "exchange_scopes": 14,
+  "role": "retrospective_exploration",
+  "worker_captures": 15,
+  "worker_operand_rows": 432,
+  "worker_scopes": 30,
+  "worker_states": 5
+}

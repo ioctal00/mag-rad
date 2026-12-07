@@ -1,0 +1,88 @@
+{
+  "counts": {
+    "exchange_batches": 3288,
+    "exchange_captures": 6,
+    "exchange_scopes": 14,
+    "worker_captures": 15,
+    "worker_operand_rows": 432,
+    "worker_scopes": 30,
+    "worker_states": 5
+  },
+  "outputs": [
+    {
+      "path": "data/analytical-counterexamples.json",
+      "sha256": "dc9726227d236436cde43c696d62614421124a3964a1a4f0a9158d2743b87229"
+    },
+    {
+      "path": "data/exchange-matrices.json",
+      "sha256": "c84cd275ac6d7603aabdfc71582fc3474fbe7a3330d81561bb23f06f61d1e5db"
+    },
+    {
+      "path": "data/summary.json",
+      "sha256": "8f2a8ba06e6291339762032142ab69cdb6cdb4ebe36a5a33b8690a902e7e133b"
+    },
+    {
+      "path": "figures/exchange-counterexample.png",
+      "sha256": "d5f2471d7f21065c574821806252478a18f15161bbedca93bd0809797c5af967"
+    },
+    {
+      "path": "figures/exchange-counterexample.svg",
+      "sha256": "7786423cb06e9ee58554717e49405b670d27193322e98ee0ae97316e54f2cf28"
+    },
+    {
+      "path": "figures/exchange-measured.png",
+      "sha256": "835a4e5dd32278a81de3926661ea96edd9b1fd47dcdd17f41c8c388de18d7286"
+    },
+    {
+      "path": "figures/exchange-measured.svg",
+      "sha256": "10c92a8ff88fbcf5d9f0513f7ff88e791f628abc952e9f95517ab7d742e518de"
+    },
+    {
+      "path": "figures/task-granularity.png",
+      "sha256": "62c466017f210b353eab198179afee0bda7c91113dfac341849aea0680ece9c5"
+    },
+    {
+      "path": "figures/task-granularity.svg",
+      "sha256": "94da9b4d2b461d08dc22bba8f47c50e8e11fc110bd2e6e350a7344c5d35e5b7d"
+    },
+    {
+      "path": "tables/exchange-scopes.csv",
+      "sha256": "d0001dd3064de42e8f2e1df25f251e5cf26b9edbac6e302a2cdfe23f3964e644"
+    },
+    {
+      "path": "tables/worker-scopes.csv",
+      "sha256": "0e4baee5dd5fede886de1b4c4d5a539de19ae9a8c307aeaa591f819be982ced4"
+    }
+  ],
+  "quantities": "Base scan rows and target intermediate-file bytes, not CPU, elapsed time or TCP traffic.",
+  "role": "retrospective_exploration_not_confirmation",
+  "schema": "h1-structure-offline-v1",
+  "selection": "All operand rows and all batches in the two existing audited panels. No ranking or tuned thresholds.",
+  "sources": [
+    {
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/analysis/worker-task-h1-v1/manifest.json",
+      "sha256": "cf0245ab3b4ef6b15db8e08fb9ba9cdc37f700a0f786bd7c95aa75f710a452cb"
+    },
+    {
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/analysis/worker-task-h1-v1/tables/OPERANDI.csv",
+      "sha256": "cf7e6a54a79731163130f337a43b15eb9a9a77eaf6a7d64897e73a3dda13b281"
+    },
+    {
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/analysis/citus-exchange-h1-v1/manifest.json",
+      "sha256": "40354b732f5fb996dee8e8d80c53d24ac5449fc6471837057afce1de591bde4a"
+    },
+    {
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/analysis/citus-exchange-h1-v1/tables/events.csv",
+      "sha256": "1ba68275038a89ecbf25bc173cbc2df030fbd68e4ce5a8e5f2a734b2426c00ae"
+    },
+    {
+      "path": "citracer/experiments/h1-macro-v1/structure_offline.py",
+      "sha256": "54986eacd5fcb8c00b7f3de4f270c0cb1de1b6e03ce07b1b153bb91b0fb5f9de"
+    },
+    {
+      "path": "citracer/experiments/h1-macro-v1/test_structure_offline.py",
+      "sha256": "5d5e404de1f7c74850d5db8af506d994cae1fa947f8e70b6af43ba862947ed5c"
+    }
+  ],
+  "unit": "Capture, cluster/region and intermediate boundary kept separate. Tasks and batches are not independent experiments."
+}

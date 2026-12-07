@@ -1,0 +1,252 @@
+[
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 5.221394777297974,
+    "phase": "main",
+    "question": 1,
+    "result_row_count": 4,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "f696409085d0c261cc2b332988dd8c1c6d5cfff8592f8bc1d5ecb4783e6cf7ec",
+    "sql_sha256": "1e0c95e87d4b3138180d9a7a4f0b29000b37ae2f0b15874dee19d3c862f7d8e7"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 0.5366935729980469,
+    "phase": "main",
+    "question": 2,
+    "result_row_count": 100,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "c5697178ffce22bcaebad9b6bd10be22178f4733c867bd0607fb6ebe558e8e8e",
+    "sql_sha256": "636be7afa8f67cc2b1a311fd667260f2ef448797ecf522f01cfe7baf11f04c6b"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 2.256249189376831,
+    "phase": "main",
+    "question": 3,
+    "result_row_count": 10,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "de8c28b451ef0e509b126bc7ee550ac5b0f8d132f55507e44bbe7071405f4bd5",
+    "sql_sha256": "b955107ecdf65226856af679114df6e2a52c645c355b1dbc2167a6512c8b9d15"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 1.0469586849212646,
+    "phase": "main",
+    "question": 4,
+    "result_row_count": 5,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "cb061ffe3d79abe2e9ffd84cf531e93bb315206ac3c3fddc7bdf309dd3eb0909",
+    "sql_sha256": "72f9dbbfaf06437885d5f3505612135ebbe098799497d36b8bf725f8a0ec1ae3"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 6.164569854736328,
+    "phase": "main",
+    "question": 5,
+    "result_row_count": 5,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "0c19d6111d255308b3c55927543fdcd4e0e2f2b3b75cf7ac65f68ed9f726e24a",
+    "sql_sha256": "31a58b88563eb9d4b5a3885b440017aa72171aec8a21387be5b898c57cfc1839"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 0.9670512676239014,
+    "phase": "main",
+    "question": 6,
+    "result_row_count": 1,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "6d00709a6a49bfa4fda84cecf6059dd5523a57ddc8f2d786ffb95bffa2ec1a3a",
+    "sql_sha256": "2c63f31186c54261da15ddcd806c2a54a263663e7c1eb534e603bd7501bc9b4b"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 2.962496042251587,
+    "phase": "main",
+    "question": 7,
+    "result_row_count": 4,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "169079c8f958667d898d2136bdb9dc113a7eaad5d9ae37c58fbaaf3f11018ffa",
+    "sql_sha256": "e2cb5bd74bf60376909d411542f6a563b95a25df970c13fca521c7c0e18436d8"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 1.0287835597991943,
+    "phase": "main",
+    "question": 8,
+    "result_row_count": 2,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "6686f531c99c712cd4716309ac31420bffef16cc91135e3aeb85180e9799e1ef",
+    "sql_sha256": "f545d1fc40cb1fd977e0510a691c17923043c2b92b94483d206869b81a10dbb7"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 6.696347236633301,
+    "phase": "main",
+    "question": 9,
+    "result_row_count": 175,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "134ecfa8b601fc20f0b6059b1f164978e01a759e05a1dbfc62d9145c8eb5b657",
+    "sql_sha256": "4644afebeaceac37e4b7dae57afdd9707e46cbc18a6e3637cf494bdf90e04ee4"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 1.5505008697509766,
+    "phase": "main",
+    "question": 10,
+    "result_row_count": 20,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "fc2c9a6155d191e091913397bd59bcba1d15cf7c68f4baa208db81c8385803f2",
+    "sql_sha256": "5fb80985cd7f2e262976b4c5b0f9f820a12846069f730132ca095923514fdf19"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 1.2455220222473145,
+    "phase": "main",
+    "question": 11,
+    "result_row_count": 919,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "aab076e9241994d786c75f877e64407e01830c7d22d570b59d5b9f59885d9e27",
+    "sql_sha256": "0c0280e698b2456ed686bb9783b4dc4dc6830df652d242b88a9fe2c696239e8b"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 1.8200514316558838,
+    "phase": "main",
+    "question": 12,
+    "result_row_count": 2,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "7d908fb2694134871ed56b5cc3f4a08023a4d1dd55d42646677c4feccd9bb624",
+    "sql_sha256": "6867db0e1eb4ea0bbd6c4f194237ea40fd905fed1a9fbeab9492007d7234839a"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 1.5920467376708984,
+    "phase": "main",
+    "question": 13,
+    "result_row_count": 42,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "e43be23dd2bcc07e5ae7424871961966abdc83029277795e977c4bfe4c38370a",
+    "sql_sha256": "db7e827a3cc814572cd7fcc621353958c4928010fa53a3ad76d97d0d4224782e"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 1.0588793754577637,
+    "phase": "main",
+    "question": 14,
+    "result_row_count": 1,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "a032d9a4b475133d25d3e3305dc766407fb6387bc4eb064fd1f11ca5f3fc9618",
+    "sql_sha256": "e79d28d396bfca9393abeaec270936f2ce7909e474f297ac28b123168595698b"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 1.1548831462860107,
+    "phase": "main",
+    "question": 15,
+    "result_row_count": 1,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "9135c5353cb6e08efb6335a987346c19c1ab345e5f2eaa97b01898706b1e4047",
+    "sql_sha256": "b15a12f1793a4f972ad8e91e05cfb8564c2ae563fe646278b65a85cbc3403282"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 0.7049217224121094,
+    "phase": "main",
+    "question": 16,
+    "result_row_count": 18315,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "d6a2d28b229b6dc40f70b91ad89710845a7e38287adcb707aefabec266c2d26c",
+    "sql_sha256": "249d00ea8fd021eddf0b376d7a7a8bff198265c361e9a3bc009f30192bb73a24"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 1.1575636863708496,
+    "phase": "main",
+    "question": 17,
+    "result_row_count": 1,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "109d1e6ac15431fa4e0972001935a0af993ccd871f0cb2fd45d5b708182f766f",
+    "sql_sha256": "6f929db250f6674c13044ecb63dac0951c3d5e6299bec55f74861f16db667135"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 5.789579629898071,
+    "phase": "main",
+    "question": 18,
+    "result_row_count": 10,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "fb1931998bf0e06a2d9bbe296767fe730844888239058b1c907c8fc53f4c706a",
+    "sql_sha256": "9b2e77a2c97384819ac31c48265d84082ac3c90355186e6a2dab332c81f69917"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 0.3094761371612549,
+    "phase": "main",
+    "question": 19,
+    "result_row_count": 1,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "82a33cf63dc251aea34f2e36441a26038240b10d08a898c58dc8746beb3ec599",
+    "sql_sha256": "04c29b317994e9dcefab4e264ea9faf1b87c38d34d55efcd87cf4d31e8f2ee5d"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 0.8058481216430664,
+    "phase": "main",
+    "question": 20,
+    "result_row_count": 179,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "1c238618b2d32cb8a78b0fa0bbb9679fe9f5a2cf1656133a1fc29b36fc730d6f",
+    "sql_sha256": "9703f563e07effc38e599584934f7093c1f8b6e02ac3caa43e9165b831fe35d5"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 2.307926654815674,
+    "phase": "main",
+    "question": 21,
+    "result_row_count": 100,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "614416043701a7132e7f31103ac9b6e4f04ad779d11558ab68e9b66db3008379",
+    "sql_sha256": "b6927358121b4a62509caac33e70bc2d43293dddfadb3c4a3ed53e3b2c844374"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 0.2932906150817871,
+    "phase": "main",
+    "question": 22,
+    "result_row_count": 7,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "18633b76f583f9664edcd632012da18c11784285f17f5834f384a96940bc66ff",
+    "sql_sha256": "aaf9b2f9b3e81c4bcc3211d299f2d13f748931d5f06a7e35c21849cef973de45"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 8.886837244033813,
+    "phase": "pilot",
+    "question": 1,
+    "result_row_count": 4,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "f6cea29ba29669f297133a5b0ada71553fcdc980c4bd760aef3c16d22b5317c1",
+    "sql_sha256": "874887072035e5807ab41cb46fbe08ec33b64775c6edc9d547732dfcb1b2cb71"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 12.5906240940094,
+    "phase": "pilot",
+    "question": 9,
+    "result_row_count": 175,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "305cecda99da48cede8424d5830d478f38f04b3ebeda82ccd7fcefbddc2d77bb",
+    "sql_sha256": "0f3f9299ada0d749c911766d0a7cfe391dd15d696fd0ffb45e7d828dd68a1ceb"
+  },
+  {
+    "canonicalization_version": "psql-csv-semantic-v1",
+    "duration_s": 5.258096218109131,
+    "phase": "pilot",
+    "question": 21,
+    "result_row_count": 100,
+    "result_semantics": "unordered_multiset",
+    "result_sha256": "e3f1be314181c3dd846dc43c9d62b09fd6b2771d5ff7b099e66e022579fd87c5",
+    "sql_sha256": "1afec209d4f88fd3656418214d2457e15dae8dc14ba2d3bcc3bfe6fc12e2ee48"
+  }
+]

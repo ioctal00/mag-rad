@@ -1,0 +1,27 @@
+---
+citracer_agent_enabled: false
+citracer_agent_source_archive: "{{ lookup('env', 'CITRACER_AGENT_SOURCE_ARCHIVE') }}"
+citracer_agent_install_dir: /opt/citracer-agent
+citracer_agent_config_dir: /etc/citracer-agent
+citracer_agent_spool_dir: /var/lib/citracer-agent
+citracer_agent_user: citracer_agent
+citracer_agent_group: citracer_agent
+citracer_agent_database_role: postgres
+citracer_agent_database_password: "{{ lookup('env', 'MASTER_REGIMES_POSTGRES_ADMIN_PASSWORD') }}"
+citracer_agent_port: 8743
+citracer_agent_controller_cidr: >-
+  {{ (hostvars[groups.get('analytics_clients', [])[0]].private_ip ~ '/32')
+     if groups.get('analytics_clients', []) | length > 0 else '' }}
+citracer_agent_token: "{{ lookup('env', 'CITRACER_AGENT_TOKEN') }}"
+citracer_agent_log_path: /var/log/postgresql/postgresql-18-main.log
+citracer_agent_max_capture_seconds: 3600
+citracer_agent_allow_broad_capture_windows: false
+citracer_agent_max_broad_capture_seconds: 120
+citracer_agent_max_archive_bytes: 67108864
+citracer_agent_allowed_databases: []
+citracer_agent_node_role: ""
+citracer_agent_enable_auto_explain_collector: false
+citracer_agent_enable_hook_collector: false
+citracer_agent_hook_spool_dir: /var/lib/postgresql/citracer-events
+citracer_agent_trace_database: >-
+  {{ 'analytics' if 'analytics_clients' in group_names else 'app' }}

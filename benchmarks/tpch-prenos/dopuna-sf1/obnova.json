@@ -1,0 +1,58 @@
+{
+  "config-end": {
+    "manifest_sha256": "ac16481cfefd9143fec87a7aea5be0d21f6e7dd65ade6f6e0ee6933a0d30fe68",
+    "nodes": 10,
+    "phase": "config-end",
+    "source_files": 60,
+    "time": 1796107033.2014124
+  },
+  "controller-restored": {
+    "limits": {
+      "apac": 300.0,
+      "eu": 300.0,
+      "gac": 300.0,
+      "us": 300.0
+    },
+    "phase": "controller-restored",
+    "time": 1796107023.680596
+  },
+  "loaded": {
+    "global_rows": 8661245,
+    "phase": "loaded",
+    "population_sha256": "e7cb71d02167618b209107af219ce888bef257f441f502aab438f9d57164473a",
+    "time": 1796102429.1308355
+  },
+  "main": {
+    "phase": "main",
+    "steps": 23,
+    "time": 1796106997.479689
+  },
+  "meter-restored": {
+    "nodes": 10,
+    "phase": "meter-restored",
+    "time": 1796106999.4839299
+  },
+  "population-after": {
+    "all_table_digests_match": true,
+    "foreign_partitions": 24,
+    "phase": "population-after",
+    "population_sha256": "e7cb71d02167618b209107af219ce888bef257f441f502aab438f9d57164473a",
+    "time": 1796107018.5736055
+  },
+  "restored": {
+    "initial_sha256": "6e017aff831ccfc9f4d42587e25f87ec83fece333e1b914a64641d120c1aec8d",
+    "matching_configuration": true,
+    "nodes": 10,
+    "phase": "restored",
+    "restored_sha256": "1bd5c884390d5f7c408a3a345ef9410c6064f0a56aecc9ae7b0aba269d1d0eb8",
+    "schemas_removed": true,
+    "target_connections": {
+      "apac": "ready",
+      "eu": "ready",
+      "gac": "ready",
+      "us": "ready"
+    },
+    "time": 1796107032.9852042,
+    "unique_controller_runs": 23
+  }
+}

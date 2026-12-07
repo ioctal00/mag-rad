@@ -1,0 +1,295 @@
+{
+  "h1": {
+    "DRF": {
+      "centers": {
+        "gac_aggregation": [
+          -1.0044373881081095
+        ],
+        "regional_preaggregation": [
+          0.892284053863975
+        ]
+      },
+      "mean": [
+        3.04896122914908
+      ],
+      "scale": [
+        2.3454065693695325
+      ]
+    },
+    "R": {
+      "centers": {
+        "gac_aggregation": [
+          1.0021645032265472
+        ],
+        "regional_preaggregation": [
+          -0.8845722799096133
+        ]
+      },
+      "mean": [
+        10.455091899795514
+      ],
+      "scale": [
+        2.66151262494263
+      ]
+    },
+    "W": {
+      "centers": {
+        "gac_aggregation": [
+          -0.5773502691896258
+        ],
+        "regional_preaggregation": [
+          -0.5773502691896258
+        ]
+      },
+      "mean": [
+        13.179348292503185
+      ],
+      "scale": [
+        0.09869730411806805
+      ]
+    },
+    "W_R": {
+      "centers": {
+        "gac_aggregation": [
+          -0.5773502691896258,
+          1.0021645032265472
+        ],
+        "regional_preaggregation": [
+          -0.5773502691896258,
+          -0.8845722799096133
+        ]
+      },
+      "mean": [
+        13.179348292503185,
+        10.455091899795514
+      ],
+      "scale": [
+        0.09869730411806805,
+        2.66151262494263
+      ]
+    },
+    "duration_ms": {
+      "centers": {
+        "gac_aggregation": [
+          0.9579704727445029
+        ],
+        "regional_preaggregation": [
+          -0.7567416012374959
+        ]
+      },
+      "mean": [
+        7.801496218627186
+      ],
+      "scale": [
+        0.802462982810848
+      ]
+    }
+  },
+  "h2_baseline": {
+    "observed_regional_aggregate": 0.038288288288288286,
+    "observed_worker_join": 0.20045045045045046,
+    "regional_operator_spill_present": 0.11861861861861861,
+    "worker_operator_spill_present": 0.1828078078078078
+  },
+  "h2_decoder": {
+    "fcm": [
+      {
+        "observed_regional_aggregate": 0.0,
+        "observed_worker_join": 0.07661822985468955,
+        "regional_operator_spill_present": 0.02774108322324967,
+        "worker_operator_spill_present": 0.003963011889035667
+      },
+      {
+        "observed_regional_aggregate": 0.0,
+        "observed_worker_join": 0.6037735849056604,
+        "regional_operator_spill_present": 0.07547169811320754,
+        "worker_operator_spill_present": 0.3018867924528302
+      },
+      {
+        "observed_regional_aggregate": 0.0,
+        "observed_worker_join": 0.5527950310559006,
+        "regional_operator_spill_present": 0.3167701863354037,
+        "worker_operator_spill_present": 1.0
+      },
+      {
+        "observed_regional_aggregate": 0.15254237288135591,
+        "observed_worker_join": 0.0,
+        "regional_operator_spill_present": 0.6271186440677966,
+        "worker_operator_spill_present": 0.042372881355932195
+      },
+      {
+        "observed_regional_aggregate": 0.24087591240875914,
+        "observed_worker_join": 0.17518248175182483,
+        "regional_operator_spill_present": 0.0,
+        "worker_operator_spill_present": 0.19343065693430658
+      }
+    ],
+    "kmeans": [
+      {
+        "observed_regional_aggregate": 0.0,
+        "observed_worker_join": 0.07661822985468955,
+        "regional_operator_spill_present": 0.02774108322324967,
+        "worker_operator_spill_present": 0.003963011889035667
+      },
+      {
+        "observed_regional_aggregate": 0.0,
+        "observed_worker_join": 0.5527950310559006,
+        "regional_operator_spill_present": 0.3167701863354037,
+        "worker_operator_spill_present": 1.0
+      },
+      {
+        "observed_regional_aggregate": 0.0,
+        "observed_worker_join": 0.6037735849056604,
+        "regional_operator_spill_present": 0.07547169811320754,
+        "worker_operator_spill_present": 0.3018867924528302
+      },
+      {
+        "observed_regional_aggregate": 0.15254237288135591,
+        "observed_worker_join": 0.0,
+        "regional_operator_spill_present": 0.6271186440677966,
+        "worker_operator_spill_present": 0.042372881355932195
+      },
+      {
+        "observed_regional_aggregate": 0.24087591240875914,
+        "observed_worker_join": 0.17518248175182483,
+        "regional_operator_spill_present": 0.0,
+        "worker_operator_spill_present": 0.19343065693430658
+      }
+    ]
+  },
+  "h2_model": {
+    "algorithms": {
+      "fcm": {
+        "centers": [
+          [
+            -0.47896537197572275,
+            0.40302333577412597,
+            -0.31468191481645524,
+            -0.17807780411344273,
+            -0.39709055132126186,
+            -0.0978756013390535
+          ],
+          [
+            -0.3826343937150822,
+            0.3696905392614492,
+            2.680253452310109,
+            -0.12186240089730987,
+            -0.31072372864455394,
+            -0.058311193622745436
+          ],
+          [
+            -0.1901257984281156,
+            0.4160762937867296,
+            -0.16991871491453087,
+            -0.13041840500643337,
+            2.3588949281344065,
+            0.14214484796766028
+          ],
+          [
+            1.8732244804266902,
+            -1.7928746750194136,
+            -0.3249762304232343,
+            -0.1512871321778855,
+            -0.28728477003034864,
+            2.0752705999224252
+          ],
+          [
+            1.894069144645788,
+            -2.4144049378476584,
+            -0.3198005043882642,
+            0.15393911972086335,
+            -0.16426514632946426,
+            -1.7207316340483472
+          ]
+        ],
+        "converged": true,
+        "iterations": 69,
+        "objective": 774.5838864131919,
+        "seed": 3
+      },
+      "kmeans": {
+        "centers": [
+          [
+            -0.4780340804693206,
+            0.40462363718626904,
+            -0.3190076117461703,
+            -0.007302140294502912,
+            -0.40166473367900823,
+            -0.1394298778357273
+          ],
+          [
+            -0.19972395499208215,
+            0.4449673247001869,
+            -0.23716362551109604,
+            -0.17311252176587366,
+            2.440966980979929,
+            0.2150513383681163
+          ],
+          [
+            -0.1013644639338272,
+            0.3062525876223987,
+            3.003022681499845,
+            0.10184065958301154,
+            0.16061798920319065,
+            -0.13005022426065402
+          ],
+          [
+            1.6625151322896066,
+            -1.3103583534362138,
+            -0.3711051375770327,
+            -0.28985607682141806,
+            -0.25724940343071134,
+            2.394559998720102
+          ],
+          [
+            2.168013000363984,
+            -2.5664284797758263,
+            -0.3678615077885498,
+            0.4966244512028019,
+            0.1283559595882958,
+            -1.8375513319690238
+          ]
+        ],
+        "converged": true,
+        "iterations": 3,
+        "objective": 1732.6571398415579,
+        "seed": 1
+      }
+    },
+    "columns": [
+      "worker_base_scan_emissions_per_regional_root_emission",
+      "fdw_visit_capacity",
+      "fdw_local_rejection",
+      "worker_input_isf_max",
+      "worker_temp_per_input_row",
+      "regional_temp_per_output_row"
+    ],
+    "k": 5,
+    "scaler": {
+      "mean": [
+        1.8470585485170685,
+        0.5922843485306183,
+        0.05983012488991038,
+        0.04244608173225651,
+        0.6178222623362919,
+        4.013393690157813
+      ],
+      "scale": [
+        2.2980767393611243,
+        0.21446405711616348,
+        0.16122149448144188,
+        0.07209190467585981,
+        1.5296087197551482,
+        2.184098816906122
+      ]
+    },
+    "transform": "log1p + population standardization"
+  },
+  "sources": {
+    "captures.jsonl": "c0ded88c500bda79ab69894538e53fc643a10a7597035564907587ad61eaf98f",
+    "h1-path-transfer-v1/provenance.jsonl.gz": "16d7b90d79c6c886f3f14b17a6a4ef98415351c6f34c98d2e3ebd3e47dc6b279",
+    "path-clustering-v2/assignments.csv": "a6ea30c171ea243ab23aa3e25f3d8f98bdc29e3c9141c5b4f87e5598f3704d72",
+    "path-clustering-v2/model.json": "fa0f06e3f72cd0cab15fd5795b77a0de23095aa2795840d949d80207b888aa99",
+    "path-features-freeze-v2/physical_annotations.csv": "124d7a4f3160a6acb6d9d6c2734355448c425fcd6d0534e19cc6485af0076ebc"
+  }
+}

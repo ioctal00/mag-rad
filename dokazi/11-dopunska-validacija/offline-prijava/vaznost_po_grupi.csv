@@ -1,0 +1,37 @@
+fcm_prototip,arhetip,grupa,udio,I_G
+C0,prolazni tok,FDW dohvat,0.1931,0.4468
+C0,prolazni tok,GAC filter,0.1079,0.3341
+C0,prolazni tok,neravnomjernost,0.0640,0.2572
+C0,prolazni tok,privremeni upis (spill),0.4110,0.6520
+C0,prolazni tok,regionalna redukcija,0.1680,0.4168
+C0,prolazni tok,repartition,0.0560,0.2407
+C1,neravnomjerni workeri,FDW dohvat,0.0723,0.9907
+C1,neravnomjerni workeri,GAC filter,0.2389,1.8003
+C1,neravnomjerni workeri,neravnomjernost,0.5237,2.6655
+C1,neravnomjerni workeri,privremeni upis (spill),0.1622,1.4833
+C1,neravnomjerni workeri,regionalna redukcija,0.0011,0.1202
+C1,neravnomjerni workeri,repartition,0.0018,0.1545
+C2,GAC odbacuje redove,FDW dohvat,0.0183,0.1948
+C2,GAC odbacuje redove,GAC filter,0.9139,1.3764
+C2,GAC odbacuje redove,neravnomjernost,0.0027,0.0753
+C2,GAC odbacuje redove,privremeni upis (spill),0.0527,0.3306
+C2,GAC odbacuje redove,regionalna redukcija,0.0039,0.0899
+C2,GAC odbacuje redove,repartition,0.0084,0.1323
+C3,repartition i dvostruki upis,FDW dohvat,0.0039,0.2796
+C3,repartition i dvostruki upis,GAC filter,0.0003,0.0745
+C3,repartition i dvostruki upis,neravnomjernost,0.0025,0.2247
+C3,repartition i dvostruki upis,privremeni upis (spill),0.5428,3.2896
+C3,repartition i dvostruki upis,regionalna redukcija,0.0006,0.1070
+C3,repartition i dvostruki upis,repartition,0.4499,2.9951
+C4,dvostruki privremeni upis,FDW dohvat,0.0026,0.1106
+C4,dvostruki privremeni upis,GAC filter,0.0065,0.1749
+C4,dvostruki privremeni upis,neravnomjernost,0.0009,0.0646
+C4,dvostruki privremeni upis,privremeni upis (spill),0.9691,2.1303
+C4,dvostruki privremeni upis,regionalna redukcija,0.0196,0.3033
+C4,dvostruki privremeni upis,repartition,0.0012,0.0754
+C5,snažna redukcija u regionu,FDW dohvat,0.3908,1.8534
+C5,snažna redukcija u regionu,GAC filter,0.0102,0.2989
+C5,snažna redukcija u regionu,neravnomjernost,0.0001,0.0309
+C5,snažna redukcija u regionu,privremeni upis (spill),0.2325,1.4297
+C5,snažna redukcija u regionu,regionalna redukcija,0.3621,1.7841
+C5,snažna redukcija u regionu,repartition,0.0043,0.1953

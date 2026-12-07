@@ -1,0 +1,63 @@
+{
+  "server_id": {{ citracer_controller_server_id | to_json }},
+  "data_dir": {{ citracer_controller_data_dir | to_json }},
+  "nodes_file": {{ (citracer_controller_config_dir ~ '/nodes.json') | to_json }},
+  "trace_catalog_file": {{ citracer_controller_trace_catalog_file | to_json }},
+  "bind_host": {{ citracer_controller_bind_host | to_json }},
+  "port": {{ citracer_controller_port }},
+  "public_base_url": {{ citracer_controller_public_base_url | to_json }},
+  "auth_required": {{ citracer_controller_auth_required | bool | lower }},
+  "regional_database": {{ citracer_controller_regional_database | to_json }},
+  "require_hook_capture": {{ citracer_controller_require_hook_capture | bool | lower }},
+  "activity_sampling": {{ citracer_controller_activity_sampling | bool | lower }},
+  "max_concurrent_runs": 1,
+  "max_queued_runs": {{ citracer_controller_max_queued_runs }},
+  "max_result_bytes": {{ citracer_controller_max_result_bytes }},
+  "auto_explain_crosscheck": {{ citracer_controller_auto_explain_crosscheck | bool | lower }},
+  "probe_targets_on_startup": {{ citracer_controller_probe_targets_on_startup | bool | lower }},
+  "target_probe_timeout_seconds": {{ citracer_controller_target_probe_timeout_seconds }},
+  "cors_allowed_origins": {{ citracer_controller_cors_allowed_origins | to_json }},
+  "targets": [
+    {
+      "target_id": "gac",
+      "node_id": {{ inventory_hostname | to_json }},
+      "database": {{ citracer_controller_database | to_json }},
+      "label": "GAC coordinator",
+      "node_role": "gac",
+      "description": "Global PostgreSQL entry point with FDW mappings to all configured regional Citus coordinators.",
+      "default": true,
+      "distributed_trace_supported": true,
+      "postgres_command": [
+        "psql",
+        "-h",
+        "127.0.0.1",
+        "-U",
+        {{ citracer_controller_database_role | to_json }}
+      ],
+      "read_only": true,
+      "max_query_seconds": {{ citracer_controller_max_query_seconds }}
+    }
+{% for host in groups.get('coordinators', []) %}
+    ,{
+      "target_id": {{ (hostvars[host].logical_region | default(host.split('-')[0])) | to_json }},
+      "node_id": {{ host | to_json }},
+      "database": {{ citracer_controller_regional_database | to_json }},
+      "label": {{ ((hostvars[host].logical_region | default(host.split('-')[0]) | upper) ~ ' regional coordinator') | to_json }},
+      "node_role": "regional_coordinator",
+      "logical_region": {{ (hostvars[host].logical_region | default(host.split('-')[0])) | to_json }},
+      "description": "Direct read-only entry point for regional PostgreSQL/Citus execution tracing.",
+      "default": false,
+      "distributed_trace_supported": true,
+      "postgres_command": [
+        "psql",
+        "-h",
+        {{ hostvars[host].private_ip | default(hostvars[host].ansible_host) | to_json }},
+        "-U",
+        {{ citracer_controller_database_role | to_json }}
+      ],
+      "read_only": true,
+      "max_query_seconds": {{ citracer_controller_max_query_seconds }}
+    }
+{% endfor %}
+  ]
+}

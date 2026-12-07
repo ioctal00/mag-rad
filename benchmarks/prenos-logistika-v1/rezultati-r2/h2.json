@@ -1,0 +1,1274 @@
+[
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 0,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.9920634920634921,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 1.0,
+      "worker_input_isf_max": 0.0031680000000000597,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.3736059738301159,
+        "fcm": 0.6861125764273716,
+        "kmeans": 0.3935480568516265
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.03826414246827778,
+          "observed_worker_join": 0.22262676088087663,
+          "regional_operator_spill_present": 0.11157907523780233,
+          "worker_operator_spill_present": 0.21210556627308
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q01",
+    "region": "eu"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 0,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.9920634920634921,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 1.0,
+      "worker_input_isf_max": 0.005055999999999949,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.3692590481962925,
+        "fcm": 0.6810531967709356,
+        "kmeans": 0.38920113121780314
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.03818965712787692,
+          "observed_worker_join": 0.2223126865907064,
+          "regional_operator_spill_present": 0.11135234584310479,
+          "worker_operator_spill_present": 0.211657012340445
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q01",
+    "region": "us"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 1,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.9932894736842105,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 1.0767253940919328,
+      "worker_input_isf_max": 0.0039475427208901515,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.36955809925935257,
+        "fcm": 0.6821149025893254,
+        "kmeans": 0.3895001822808632
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.03834561308526307,
+          "observed_worker_join": 0.22248147659928028,
+          "regional_operator_spill_present": 0.11153097077819936,
+          "worker_operator_spill_present": 0.21196871980415974
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q02",
+    "region": "eu"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 1,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.993421052631579,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 1.0767152317880795,
+      "worker_input_isf_max": 0.009748344370861028,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.3562902621339404,
+        "fcm": 0.6668969988241008,
+        "kmeans": 0.376232345155451
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.03814556710337766,
+          "observed_worker_join": 0.22162057901361581,
+          "regional_operator_spill_present": 0.11090291018343873,
+          "worker_operator_spill_present": 0.21073907016599766
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q02",
+    "region": "us"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 1,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.9976875,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 5.872956211238489,
+      "worker_input_isf_max": 0.003931428571428475,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.45584737323740554,
+        "fcm": 0.6228133121784337,
+        "kmeans": 0.4754790257567821
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.04494403795287785,
+          "observed_worker_join": 0.2258408803920983,
+          "regional_operator_spill_present": 0.11596447128332082,
+          "worker_operator_spill_present": 0.21959960075740817
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q03",
+    "region": "eu"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 1,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.99225,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 5.905139833711262,
+      "worker_input_isf_max": 0.0050834285714285166,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.4514167152616073,
+        "fcm": 0.6178506823832411,
+        "kmeans": 0.47104836778098386
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.04511710268955746,
+          "observed_worker_join": 0.225604872839085,
+          "regional_operator_spill_present": 0.11583686129931912,
+          "worker_operator_spill_present": 0.21933179710956566
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q03",
+    "region": "us"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 1,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.9397692307692308,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 6.115822214946387,
+      "worker_input_isf_max": 0.0031680000000000597,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.4623607547906862,
+        "fcm": 0.6053937837243933,
+        "kmeans": 0.4825258411141105
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.04727897124320367,
+          "observed_worker_join": 0.2252958744514208,
+          "regional_operator_spill_present": 0.11611469033992763,
+          "worker_operator_spill_present": 0.21956389212648333
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q04",
+    "region": "eu"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 1,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.9398461538461539,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 6.115403503028319,
+      "worker_input_isf_max": 0.005055999999999949,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.45797874439132574,
+        "fcm": 0.6004686117541053,
+        "kmeans": 0.47814383071475003
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.04722348833461907,
+          "observed_worker_join": 0.22503027278419888,
+          "regional_operator_spill_present": 0.1158989462802474,
+          "worker_operator_spill_present": 0.21918352406530833
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q04",
+    "region": "us"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 1,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.9951372549019608,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 1.4721981399747792,
+      "worker_input_isf_max": 0.0031680000000000597,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.3824581124387941,
+        "fcm": 0.6744393336137838,
+        "kmeans": 0.40208976495817067
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.039042015306199974,
+          "observed_worker_join": 0.22261637656921626,
+          "regional_operator_spill_present": 0.11191958567558184,
+          "worker_operator_spill_present": 0.2125253033320349
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q05",
+    "region": "eu"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 1,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.9951372549019608,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 1.472217843631778,
+      "worker_input_isf_max": 0.005055999999999949,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.37811176482921605,
+        "fcm": 0.669383629985118,
+        "kmeans": 0.3977434173485926
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.0389685385135906,
+          "observed_worker_join": 0.22230482465723178,
+          "regional_operator_spill_present": 0.11169267315885231,
+          "worker_operator_spill_present": 0.21208012691958192
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q05",
+    "region": "us"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 1,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.9566428571428571,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 6.716120361382812,
+      "worker_input_isf_max": 0.0037760000000000016,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.46010296408292944,
+        "fcm": 0.6057036932527265,
+        "kmeans": 0.4802680504063537
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.04726279507655924,
+          "observed_worker_join": 0.22586284775143145,
+          "regional_operator_spill_present": 0.11652766553219426,
+          "worker_operator_spill_present": 0.22040738897357234
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q06",
+    "region": "eu"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 1,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.9565714285714285,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 6.716696535244922,
+      "worker_input_isf_max": 0.014016000000000028,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.4366718049165313,
+        "fcm": 0.5796525120730982,
+        "kmeans": 0.45683689123995563
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.04707824757519352,
+          "observed_worker_join": 0.22470089026130424,
+          "regional_operator_spill_present": 0.11556202617502989,
+          "worker_operator_spill_present": 0.21875558077041685
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q06",
+    "region": "us"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 1,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.9920634920634921,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 4.5,
+      "worker_input_isf_max": 0.003931428571428475,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.43749467073505016,
+        "fcm": 0.6305318845190598,
+        "kmeans": 0.45712632325442676
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.0435355979709204,
+          "observed_worker_join": 0.22459076901553054,
+          "regional_operator_spill_present": 0.11472209719950689,
+          "worker_operator_spill_present": 0.21728089451166308
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q07",
+    "region": "eu"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 1,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.9920634920634921,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 4.5,
+      "worker_input_isf_max": 0.0050834285714285166,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.4348433539351116,
+        "fcm": 0.6274916876638752,
+        "kmeans": 0.4544750064544882
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.04349841042497087,
+          "observed_worker_join": 0.22442061856398157,
+          "regional_operator_spill_present": 0.11459040016075021,
+          "worker_operator_spill_present": 0.21703754996254415
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q07",
+    "region": "us"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 0,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.9967368421052631,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 3.850283380856831,
+      "worker_input_isf_max": 0.003931428571428475,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.43019855922518263,
+        "fcm": 0.637766771986808,
+        "kmeans": 0.4498302117445592
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.042571315178358986,
+          "observed_worker_join": 0.22411333341386094,
+          "regional_operator_spill_present": 0.11412403532001168,
+          "worker_operator_spill_present": 0.2162324632493319
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q08",
+    "region": "eu"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 0,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.9967894736842106,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 3.850080081665699,
+      "worker_input_isf_max": 0.0050834285714285166,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.4275646864747056,
+        "fcm": 0.6347371885230915,
+        "kmeans": 0.4471963389940821
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.04253070403151252,
+          "observed_worker_join": 0.22394015015380814,
+          "regional_operator_spill_present": 0.11399117929243341,
+          "worker_operator_spill_present": 0.21598414947748312
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q08",
+    "region": "us"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 1,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.469,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 27.04904051172708,
+      "worker_input_isf_max": 0.031982942430703654,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.5677957274121419,
+        "fcm": 0.4022146734241882,
+        "kmeans": 0.7171945830329919
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.24087591240875914,
+          "observed_worker_join": 0.17518248175182483,
+          "regional_operator_spill_present": 0.0,
+          "worker_operator_spill_present": 0.19343065693430658
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.11654557587614404,
+          "observed_worker_join": 0.22148999667701252,
+          "regional_operator_spill_present": 0.10947092441689377,
+          "worker_operator_spill_present": 0.23321709458414705
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.24087591240875914,
+          "observed_worker_join": 0.17518248175182483,
+          "regional_operator_spill_present": 0.0,
+          "worker_operator_spill_present": 0.19343065693430658
+        }
+      }
+    },
+    "question": "q09",
+    "region": "eu"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 1,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.47,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 26.995744680851065,
+      "worker_input_isf_max": 0.001145850384678404,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.6385973853541956,
+        "fcm": 0.47422811187456543,
+        "kmeans": 0.7879962409750457
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.24087591240875914,
+          "observed_worker_join": 0.17518248175182483,
+          "regional_operator_spill_present": 0.0,
+          "worker_operator_spill_present": 0.19343065693430658
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.11173853257832807,
+          "observed_worker_join": 0.22377244983671338,
+          "regional_operator_spill_present": 0.11433757997388158,
+          "worker_operator_spill_present": 0.23545523130459328
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.24087591240875914,
+          "observed_worker_join": 0.17518248175182483,
+          "regional_operator_spill_present": 0.0,
+          "worker_operator_spill_present": 0.19343065693430658
+        }
+      }
+    },
+    "question": "q09",
+    "region": "us"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 0,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.905,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 34.530386740331494,
+      "worker_input_isf_max": 0.0031680000000000597,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.5930408786681037,
+        "fcm": 0.6940679238999351,
+        "kmeans": 0.6132059649915279
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.06550123342641709,
+          "observed_worker_join": 0.23468269932372748,
+          "regional_operator_spill_present": 0.1267829254148275,
+          "worker_operator_spill_present": 0.23901274271044512
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q10",
+    "region": "eu"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 0,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.905,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 34.530386740331494,
+      "worker_input_isf_max": 0.005055999999999949,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.5886939530342803,
+        "fcm": 0.6894290160876663,
+        "kmeans": 0.6088590393577046
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.06552444760360251,
+          "observed_worker_join": 0.2345150190582903,
+          "regional_operator_spill_present": 0.12659580106208282,
+          "worker_operator_spill_present": 0.2387832516890204
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q10",
+    "region": "us"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 1,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.091,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 3090.6593406593406,
+      "worker_input_isf_max": 0.003931428571428475,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.32568332987169835,
+        "fcm": 0.5004500276246756,
+        "kmeans": 0.3837675669198164
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.24087591240875914,
+          "observed_worker_join": 0.17518248175182483,
+          "regional_operator_spill_present": 0.0,
+          "worker_operator_spill_present": 0.19343065693430658
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.20774931901144708,
+          "observed_worker_join": 0.18768238899124454,
+          "regional_operator_spill_present": 0.05239003407555041,
+          "worker_operator_spill_present": 0.2076202717067021
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.24087591240875914,
+          "observed_worker_join": 0.17518248175182483,
+          "regional_operator_spill_present": 0.0,
+          "worker_operator_spill_present": 0.19343065693430658
+        }
+      }
+    },
+    "question": "q11",
+    "region": "eu"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 1,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.091,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 3090.6593406593406,
+      "worker_input_isf_max": 0.0050834285714285166,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.3230320130717598,
+        "fcm": 0.4949545346297599,
+        "kmeans": 0.3811162501198779
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.24087591240875914,
+          "observed_worker_join": 0.17518248175182483,
+          "regional_operator_spill_present": 0.0,
+          "worker_operator_spill_present": 0.19343065693430658
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.20823421216492247,
+          "observed_worker_join": 0.18749521026135757,
+          "regional_operator_spill_present": 0.05162983673247155,
+          "worker_operator_spill_present": 0.20740849746264284
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.24087591240875914,
+          "observed_worker_join": 0.17518248175182483,
+          "regional_operator_spill_present": 0.0,
+          "worker_operator_spill_present": 0.19343065693430658
+        }
+      }
+    },
+    "question": "q11",
+    "region": "us"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 0,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.97590625,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 2.0013449037753372,
+      "worker_input_isf_max": 0.0031680000000000597,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.38899737267627515,
+        "fcm": 0.6571507264375211,
+        "kmeans": 0.40862902519565175
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.040445138532255856,
+          "observed_worker_join": 0.2225376079227805,
+          "regional_operator_spill_present": 0.11236262275533013,
+          "worker_operator_spill_present": 0.21301751205081387
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q12",
+    "region": "eu"
+  },
+  {
+    "facts": {
+      "observed_regional_aggregate": 0,
+      "observed_worker_join": 0,
+      "regional_operator_spill_present": 0,
+      "worker_operator_spill_present": 0
+    },
+    "features": {
+      "fdw_local_rejection": 0.0,
+      "fdw_visit_capacity": 0.97696875,
+      "regional_temp_per_output_row": 0.0,
+      "worker_base_scan_emissions_per_regional_root_emission": 1.9991683459680774,
+      "worker_input_isf_max": 0.005055999999999949,
+      "worker_temp_per_input_row": 0.0
+    },
+    "matched": true,
+    "missing": {},
+    "prediction": {
+      "coordinate_mae": {
+        "dominant_fcm": 0.385015606419137,
+        "fcm": 0.652491950879845,
+        "kmeans": 0.40464725893851367
+      },
+      "probabilities": {
+        "baseline": {
+          "observed_regional_aggregate": 0.038288288288288286,
+          "observed_worker_join": 0.20045045045045046,
+          "regional_operator_spill_present": 0.11861861861861861,
+          "worker_operator_spill_present": 0.1828078078078078
+        },
+        "dominant_fcm": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        },
+        "fcm": {
+          "observed_regional_aggregate": 0.04034090283884675,
+          "observed_worker_join": 0.22224317442267694,
+          "regional_operator_spill_present": 0.11213440706224234,
+          "worker_operator_spill_present": 0.21258530635455078
+        },
+        "kmeans": {
+          "observed_regional_aggregate": 0.0,
+          "observed_worker_join": 0.07661822985468955,
+          "regional_operator_spill_present": 0.02774108322324967,
+          "worker_operator_spill_present": 0.003963011889035667
+        }
+      }
+    },
+    "question": "q12",
+    "region": "us"
+  }
+]
