@@ -42,7 +42,7 @@ Agent čvora prikuplja događaje, kontroler usklađuje snimanje, a modul
 Ključni mjerni ugovori koje kod i testovi provjeravaju:
 
 - Veza između roditeljskog i podređenog operatora pripada istom planu, istoj
-  naredbi i istom backendu, pa plan workera nije dijete regionalnog operatora.
+  naredbi i istom backendu, pa plan radnog čvora nije dijete regionalnog operatora.
 - Nedostajuća mjera nikada se ne zamjenjuje nulom.
 - FDW TCP bajtovi, Citus razmjena i veličina materijalizovanog repartition
   fragmenta nisu međusobno zamjenjive veličine.
