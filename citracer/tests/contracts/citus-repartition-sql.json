@@ -1,0 +1,24 @@
+{
+  "producer": {
+    "sql": "SELECT partition_index FROM worker_partition_query_result('repartition_300_1', 'SELECT * FROM public.events_1201', 1, 'hash', ARRAY[]::text[], ARRAY[]::text[], true, true, true)",
+    "result_set_id": "repartition_300",
+    "source_partition_id": 1,
+    "physical_relation": "public.events_1201"
+  },
+  "fetch": {
+    "sql": "SELECT bytes FROM fetch_intermediate_results(ARRAY['repartition_300_1_3', 'repartition_300_1_4']::text[], '10.0.0.11', 5432) bytes",
+    "result_ids": [
+      "repartition_300_1_3",
+      "repartition_300_1_4"
+    ],
+    "source_host": "10.0.0.11",
+    "source_port": 5432
+  },
+  "consumer": {
+    "sql": "SELECT * FROM read_intermediate_results(ARRAY['repartition_300_1_3', 'repartition_300_1_4']::text[], 'binary')",
+    "result_ids": [
+      "repartition_300_1_3",
+      "repartition_300_1_4"
+    ]
+  }
+}

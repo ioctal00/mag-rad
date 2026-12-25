@@ -1,0 +1,1567 @@
+{
+  "role": "retrospective_fdw_analysis_not_global_h1_verdict",
+  "pairs": [
+    {
+      "contrast_id": "fdw-line-volume-1",
+      "repetition": 1,
+      "region": "eu",
+      "before_slot": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r1",
+      "after_slot": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1",
+      "B_before": 3211003,
+      "B_after": 12843463,
+      "C_before": 20000,
+      "C_after": 80000,
+      "output_before": 20000,
+      "output_after": 80000,
+      "fetch_before": 21,
+      "fetch_after": 81,
+      "B_per_C_before": 160.55015,
+      "B_per_C_after": 160.5432875,
+      "B_change_percent": 299.9829025385526,
+      "B_per_C_change_percent": -0.00427436536185111,
+      "exact_ratio_equal": false,
+      "verdict": "podrzano",
+      "expectation": "Relative B/C change smaller than B change, with fixed projected width"
+    },
+    {
+      "contrast_id": "fdw-line-volume-1",
+      "repetition": 1,
+      "region": "us",
+      "before_slot": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r1",
+      "after_slot": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1",
+      "B_before": 3211003,
+      "B_after": 12843463,
+      "C_before": 20000,
+      "C_after": 80000,
+      "output_before": 20000,
+      "output_after": 80000,
+      "fetch_before": 21,
+      "fetch_after": 81,
+      "B_per_C_before": 160.55015,
+      "B_per_C_after": 160.5432875,
+      "B_change_percent": 299.9829025385526,
+      "B_per_C_change_percent": -0.00427436536185111,
+      "exact_ratio_equal": false,
+      "verdict": "podrzano",
+      "expectation": "Relative B/C change smaller than B change, with fixed projected width"
+    },
+    {
+      "contrast_id": "fdw-line-volume-1",
+      "repetition": 2,
+      "region": "eu",
+      "before_slot": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r2",
+      "after_slot": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r2",
+      "B_before": 3211003,
+      "B_after": 12843463,
+      "C_before": 20000,
+      "C_after": 80000,
+      "output_before": 20000,
+      "output_after": 80000,
+      "fetch_before": 21,
+      "fetch_after": 81,
+      "B_per_C_before": 160.55015,
+      "B_per_C_after": 160.5432875,
+      "B_change_percent": 299.9829025385526,
+      "B_per_C_change_percent": -0.00427436536185111,
+      "exact_ratio_equal": false,
+      "verdict": "podrzano",
+      "expectation": "Relative B/C change smaller than B change, with fixed projected width"
+    },
+    {
+      "contrast_id": "fdw-line-volume-1",
+      "repetition": 2,
+      "region": "us",
+      "before_slot": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r2",
+      "after_slot": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r2",
+      "B_before": 3211003,
+      "B_after": 12843463,
+      "C_before": 20000,
+      "C_after": 80000,
+      "output_before": 20000,
+      "output_after": 80000,
+      "fetch_before": 21,
+      "fetch_after": 81,
+      "B_per_C_before": 160.55015,
+      "B_per_C_after": 160.5432875,
+      "B_change_percent": 299.9829025385526,
+      "B_per_C_change_percent": -0.00427436536185111,
+      "exact_ratio_equal": false,
+      "verdict": "podrzano",
+      "expectation": "Relative B/C change smaller than B change, with fixed projected width"
+    },
+    {
+      "contrast_id": "fdw-line-volume-1",
+      "repetition": 3,
+      "region": "eu",
+      "before_slot": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r3",
+      "after_slot": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r3",
+      "B_before": 3211003,
+      "B_after": 12843463,
+      "C_before": 20000,
+      "C_after": 80000,
+      "output_before": 20000,
+      "output_after": 80000,
+      "fetch_before": 21,
+      "fetch_after": 81,
+      "B_per_C_before": 160.55015,
+      "B_per_C_after": 160.5432875,
+      "B_change_percent": 299.9829025385526,
+      "B_per_C_change_percent": -0.00427436536185111,
+      "exact_ratio_equal": false,
+      "verdict": "podrzano",
+      "expectation": "Relative B/C change smaller than B change, with fixed projected width"
+    },
+    {
+      "contrast_id": "fdw-line-volume-1",
+      "repetition": 3,
+      "region": "us",
+      "before_slot": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r3",
+      "after_slot": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r3",
+      "B_before": 3211003,
+      "B_after": 12843463,
+      "C_before": 20000,
+      "C_after": 80000,
+      "output_before": 20000,
+      "output_after": 80000,
+      "fetch_before": 21,
+      "fetch_after": 81,
+      "B_per_C_before": 160.55015,
+      "B_per_C_after": 160.5432875,
+      "B_change_percent": 299.9829025385526,
+      "B_per_C_change_percent": -0.00427436536185111,
+      "exact_ratio_equal": false,
+      "verdict": "podrzano",
+      "expectation": "Relative B/C change smaller than B change, with fixed projected width"
+    },
+    {
+      "contrast_id": "fdw-line-width-1",
+      "repetition": 1,
+      "region": "eu",
+      "before_slot": "fdw-line-n80000-w32-k10-s1000-raw-rk70-q8-r1",
+      "after_slot": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1",
+      "B_before": 5142343,
+      "B_after": 12843463,
+      "C_before": 80000,
+      "C_after": 80000,
+      "output_before": 80000,
+      "output_after": 80000,
+      "fetch_before": 81,
+      "fetch_after": 81,
+      "B_per_C_before": 64.2792875,
+      "B_per_C_after": 160.5432875,
+      "B_change_percent": 149.75897173720227,
+      "B_per_C_change_percent": 149.75897173720227,
+      "exact_ratio_equal": false,
+      "verdict": "podrzano",
+      "expectation": "B/C increases with projected payload width"
+    },
+    {
+      "contrast_id": "fdw-line-width-1",
+      "repetition": 1,
+      "region": "us",
+      "before_slot": "fdw-line-n80000-w32-k10-s1000-raw-rk70-q8-r1",
+      "after_slot": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1",
+      "B_before": 5142343,
+      "B_after": 12843463,
+      "C_before": 80000,
+      "C_after": 80000,
+      "output_before": 80000,
+      "output_after": 80000,
+      "fetch_before": 81,
+      "fetch_after": 81,
+      "B_per_C_before": 64.2792875,
+      "B_per_C_after": 160.5432875,
+      "B_change_percent": 149.75897173720227,
+      "B_per_C_change_percent": 149.75897173720227,
+      "exact_ratio_equal": false,
+      "verdict": "podrzano",
+      "expectation": "B/C increases with projected payload width"
+    },
+    {
+      "contrast_id": "fdw-line-width-2",
+      "repetition": 1,
+      "region": "eu",
+      "before_slot": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1",
+      "after_slot": "fdw-line-n80000-w512-k10-s1000-raw-rk70-q8-r1",
+      "B_before": 12843463,
+      "B_after": 43646183,
+      "C_before": 80000,
+      "C_after": 80000,
+      "output_before": 80000,
+      "output_after": 80000,
+      "fetch_before": 81,
+      "fetch_after": 81,
+      "B_per_C_before": 160.5432875,
+      "B_per_C_after": 545.5772875,
+      "B_change_percent": 239.83188957682208,
+      "B_per_C_change_percent": 239.83188957682208,
+      "exact_ratio_equal": false,
+      "verdict": "podrzano",
+      "expectation": "B/C increases with projected payload width"
+    },
+    {
+      "contrast_id": "fdw-line-width-2",
+      "repetition": 1,
+      "region": "us",
+      "before_slot": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1",
+      "after_slot": "fdw-line-n80000-w512-k10-s1000-raw-rk70-q8-r1",
+      "B_before": 12843463,
+      "B_after": 43646183,
+      "C_before": 80000,
+      "C_after": 80000,
+      "output_before": 80000,
+      "output_after": 80000,
+      "fetch_before": 81,
+      "fetch_after": 81,
+      "B_per_C_before": 160.5432875,
+      "B_per_C_after": 545.5772875,
+      "B_change_percent": 239.83188957682208,
+      "B_per_C_change_percent": 239.83188957682208,
+      "exact_ratio_equal": false,
+      "verdict": "podrzano",
+      "expectation": "B/C increases with projected payload width"
+    },
+    {
+      "contrast_id": "fdw-line-discard-1",
+      "repetition": 1,
+      "region": "eu",
+      "before_slot": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1",
+      "after_slot": "fdw-line-n80000-w128-k5-s1000-raw-rk70-q8-r1",
+      "B_before": 12843463,
+      "B_after": 12843463,
+      "C_before": 80000,
+      "C_after": 80000,
+      "output_before": 80000,
+      "output_after": 40000,
+      "fetch_before": 81,
+      "fetch_after": 81,
+      "B_per_C_before": 160.5432875,
+      "B_per_C_after": 160.5432875,
+      "B_change_percent": 0.0,
+      "B_per_C_change_percent": 0.0,
+      "exact_ratio_equal": true,
+      "verdict": "podrzano",
+      "expectation": "B and C stay unchanged while local output decreases"
+    },
+    {
+      "contrast_id": "fdw-line-discard-1",
+      "repetition": 1,
+      "region": "us",
+      "before_slot": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1",
+      "after_slot": "fdw-line-n80000-w128-k5-s1000-raw-rk70-q8-r1",
+      "B_before": 12843463,
+      "B_after": 12843463,
+      "C_before": 80000,
+      "C_after": 80000,
+      "output_before": 80000,
+      "output_after": 40000,
+      "fetch_before": 81,
+      "fetch_after": 81,
+      "B_per_C_before": 160.5432875,
+      "B_per_C_after": 160.5432875,
+      "B_change_percent": 0.0,
+      "B_per_C_change_percent": 0.0,
+      "exact_ratio_equal": true,
+      "verdict": "podrzano",
+      "expectation": "B and C stay unchanged while local output decreases"
+    },
+    {
+      "contrast_id": "fdw-line-discard-2",
+      "repetition": 1,
+      "region": "eu",
+      "before_slot": "fdw-line-n80000-w128-k5-s1000-raw-rk70-q8-r1",
+      "after_slot": "fdw-line-n80000-w128-k2-s1000-raw-rk70-q8-r1",
+      "B_before": 12843463,
+      "B_after": 12843463,
+      "C_before": 80000,
+      "C_after": 80000,
+      "output_before": 40000,
+      "output_after": 16000,
+      "fetch_before": 81,
+      "fetch_after": 81,
+      "B_per_C_before": 160.5432875,
+      "B_per_C_after": 160.5432875,
+      "B_change_percent": 0.0,
+      "B_per_C_change_percent": 0.0,
+      "exact_ratio_equal": true,
+      "verdict": "podrzano",
+      "expectation": "B and C stay unchanged while local output decreases"
+    },
+    {
+      "contrast_id": "fdw-line-discard-2",
+      "repetition": 1,
+      "region": "us",
+      "before_slot": "fdw-line-n80000-w128-k5-s1000-raw-rk70-q8-r1",
+      "after_slot": "fdw-line-n80000-w128-k2-s1000-raw-rk70-q8-r1",
+      "B_before": 12843463,
+      "B_after": 12843463,
+      "C_before": 80000,
+      "C_after": 80000,
+      "output_before": 40000,
+      "output_after": 16000,
+      "fetch_before": 81,
+      "fetch_after": 81,
+      "B_per_C_before": 160.5432875,
+      "B_per_C_after": 160.5432875,
+      "B_change_percent": 0.0,
+      "B_per_C_change_percent": 0.0,
+      "exact_ratio_equal": true,
+      "verdict": "podrzano",
+      "expectation": "B and C stay unchanged while local output decreases"
+    },
+    {
+      "contrast_id": "fdw-line-discard_volume-1",
+      "repetition": 1,
+      "region": "eu",
+      "before_slot": "fdw-line-n20000-w128-k2-s1000-raw-rk70-q8-r1",
+      "after_slot": "fdw-line-n80000-w128-k2-s1000-raw-rk70-q8-r1",
+      "B_before": 3211003,
+      "B_after": 12843463,
+      "C_before": 20000,
+      "C_after": 80000,
+      "output_before": 4000,
+      "output_after": 16000,
+      "fetch_before": 21,
+      "fetch_after": 81,
+      "B_per_C_before": 160.55015,
+      "B_per_C_after": 160.5432875,
+      "B_change_percent": 299.9829025385526,
+      "B_per_C_change_percent": -0.00427436536185111,
+      "exact_ratio_equal": false,
+      "verdict": "podrzano",
+      "expectation": "Relative B/C change smaller than B change, with fixed projected width"
+    },
+    {
+      "contrast_id": "fdw-line-discard_volume-1",
+      "repetition": 1,
+      "region": "us",
+      "before_slot": "fdw-line-n20000-w128-k2-s1000-raw-rk70-q8-r1",
+      "after_slot": "fdw-line-n80000-w128-k2-s1000-raw-rk70-q8-r1",
+      "B_before": 3211003,
+      "B_after": 12843463,
+      "C_before": 20000,
+      "C_after": 80000,
+      "output_before": 4000,
+      "output_after": 16000,
+      "fetch_before": 21,
+      "fetch_after": 81,
+      "B_per_C_before": 160.55015,
+      "B_per_C_after": 160.5432875,
+      "B_change_percent": 299.9829025385526,
+      "B_per_C_change_percent": -0.00427436536185111,
+      "exact_ratio_equal": false,
+      "verdict": "podrzano",
+      "expectation": "Relative B/C change smaller than B change, with fixed projected width"
+    },
+    {
+      "contrast_id": "fdw-line-fetch-1",
+      "repetition": 1,
+      "region": "eu",
+      "before_slot": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1",
+      "after_slot": "fdw-line-n80000-w128-k10-s4096-raw-rk70-q8-r1",
+      "B_before": 12843463,
+      "B_after": 12836887,
+      "C_before": 80000,
+      "C_after": 80000,
+      "output_before": 80000,
+      "output_after": 80000,
+      "fetch_before": 81,
+      "fetch_after": 20,
+      "B_per_C_before": 160.5432875,
+      "B_per_C_after": 160.4610875,
+      "B_change_percent": -0.051201144115103535,
+      "B_per_C_change_percent": -0.051201144115103535,
+      "exact_ratio_equal": false,
+      "verdict": "neodlucivo",
+      "expectation": "Measure response, no practical-equivalence tolerance specified"
+    },
+    {
+      "contrast_id": "fdw-line-fetch-1",
+      "repetition": 1,
+      "region": "us",
+      "before_slot": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1",
+      "after_slot": "fdw-line-n80000-w128-k10-s4096-raw-rk70-q8-r1",
+      "B_before": 12843463,
+      "B_after": 12836887,
+      "C_before": 80000,
+      "C_after": 80000,
+      "output_before": 80000,
+      "output_after": 80000,
+      "fetch_before": 81,
+      "fetch_after": 20,
+      "B_per_C_before": 160.5432875,
+      "B_per_C_after": 160.4610875,
+      "B_change_percent": -0.051201144115103535,
+      "B_per_C_change_percent": -0.051201144115103535,
+      "exact_ratio_equal": false,
+      "verdict": "neodlucivo",
+      "expectation": "Measure response, no practical-equivalence tolerance specified"
+    },
+    {
+      "contrast_id": "fdw-line-fetch-2",
+      "repetition": 1,
+      "region": "eu",
+      "before_slot": "fdw-line-n80000-w128-k10-s4096-raw-rk70-q8-r1",
+      "after_slot": "fdw-line-n80000-w128-k10-s262144-raw-rk70-q8-r1",
+      "B_before": 12836887,
+      "B_after": 12834551,
+      "C_before": 80000,
+      "C_after": 80000,
+      "output_before": 80000,
+      "output_after": 80000,
+      "fetch_before": 20,
+      "fetch_after": 1,
+      "B_per_C_before": 160.4610875,
+      "B_per_C_after": 160.4318875,
+      "B_change_percent": -0.018197558333262573,
+      "B_per_C_change_percent": -0.018197558333262573,
+      "exact_ratio_equal": false,
+      "verdict": "neodlucivo",
+      "expectation": "Measure response, no practical-equivalence tolerance specified"
+    },
+    {
+      "contrast_id": "fdw-line-fetch-2",
+      "repetition": 1,
+      "region": "us",
+      "before_slot": "fdw-line-n80000-w128-k10-s4096-raw-rk70-q8-r1",
+      "after_slot": "fdw-line-n80000-w128-k10-s262144-raw-rk70-q8-r1",
+      "B_before": 12836887,
+      "B_after": 12834551,
+      "C_before": 80000,
+      "C_after": 80000,
+      "output_before": 80000,
+      "output_after": 80000,
+      "fetch_before": 20,
+      "fetch_after": 1,
+      "B_per_C_before": 160.4610875,
+      "B_per_C_after": 160.4318875,
+      "B_change_percent": -0.018197558333262573,
+      "B_per_C_change_percent": -0.018197558333262573,
+      "exact_ratio_equal": false,
+      "verdict": "neodlucivo",
+      "expectation": "Measure response, no practical-equivalence tolerance specified"
+    }
+  ],
+  "measurements": [
+    {
+      "slot_id": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T030814.161113Z--h1-macro-confirmation-v1-fdw-line-n20000-w128-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-1",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 3211003,
+      "cursor_number": 1,
+      "fetch_count": 21,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "eu",
+      "relation": "h1_macro_probe_7845eddd7b.eu_line_20000_128_1000",
+      "rows_considered": 20000,
+      "rows_output": 20000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T030814.161113Z--h1-macro-confirmation-v1-fdw-line-n20000-w128-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-2",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 3211003,
+      "cursor_number": 2,
+      "fetch_count": 21,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "us",
+      "relation": "h1_macro_probe_7845eddd7b.us_line_20000_128_1000",
+      "rows_considered": 20000,
+      "rows_output": 20000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r2",
+      "state_id": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8",
+      "repetition": 2,
+      "trace_id": "20261011T031343.842597Z--h1-macro-confirmation-v1-fdw-line-n20000-w128-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-1",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 3211003,
+      "cursor_number": 1,
+      "fetch_count": 21,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "eu",
+      "relation": "h1_macro_probe_7845eddd7b.eu_line_20000_128_1000",
+      "rows_considered": 20000,
+      "rows_output": 20000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r2",
+      "state_id": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8",
+      "repetition": 2,
+      "trace_id": "20261011T031343.842597Z--h1-macro-confirmation-v1-fdw-line-n20000-w128-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-2",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 3211003,
+      "cursor_number": 2,
+      "fetch_count": 21,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "us",
+      "relation": "h1_macro_probe_7845eddd7b.us_line_20000_128_1000",
+      "rows_considered": 20000,
+      "rows_output": 20000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r3",
+      "state_id": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8",
+      "repetition": 3,
+      "trace_id": "20261011T031621.291457Z--h1-macro-confirmation-v1-fdw-line-n20000-w128-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-1",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 3211003,
+      "cursor_number": 1,
+      "fetch_count": 21,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "eu",
+      "relation": "h1_macro_probe_7845eddd7b.eu_line_20000_128_1000",
+      "rows_considered": 20000,
+      "rows_output": 20000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r3",
+      "state_id": "fdw-line-n20000-w128-k10-s1000-raw-rk70-q8",
+      "repetition": 3,
+      "trace_id": "20261011T031621.291457Z--h1-macro-confirmation-v1-fdw-line-n20000-w128-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-2",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 3211003,
+      "cursor_number": 2,
+      "fetch_count": 21,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "us",
+      "relation": "h1_macro_probe_7845eddd7b.us_line_20000_128_1000",
+      "rows_considered": 20000,
+      "rows_output": 20000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T054833.095930Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-1",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 12843463,
+      "cursor_number": 1,
+      "fetch_count": 81,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "eu",
+      "relation": "h1_macro_probe_7845eddd7b.eu_line_80000_128_1000",
+      "rows_considered": 80000,
+      "rows_output": 80000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T054833.095930Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-2",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 12843463,
+      "cursor_number": 2,
+      "fetch_count": 81,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "us",
+      "relation": "h1_macro_probe_7845eddd7b.us_line_80000_128_1000",
+      "rows_considered": 80000,
+      "rows_output": 80000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r2",
+      "state_id": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8",
+      "repetition": 2,
+      "trace_id": "20261011T070636.522897Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-1",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 12843463,
+      "cursor_number": 1,
+      "fetch_count": 81,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "eu",
+      "relation": "h1_macro_probe_7845eddd7b.eu_line_80000_128_1000",
+      "rows_considered": 80000,
+      "rows_output": 80000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r2",
+      "state_id": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8",
+      "repetition": 2,
+      "trace_id": "20261011T070636.522897Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-2",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 12843463,
+      "cursor_number": 2,
+      "fetch_count": 81,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "us",
+      "relation": "h1_macro_probe_7845eddd7b.us_line_80000_128_1000",
+      "rows_considered": 80000,
+      "rows_output": 80000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r3",
+      "state_id": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8",
+      "repetition": 3,
+      "trace_id": "20261011T070900.829278Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-1",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 12843463,
+      "cursor_number": 1,
+      "fetch_count": 81,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "eu",
+      "relation": "h1_macro_probe_7845eddd7b.eu_line_80000_128_1000",
+      "rows_considered": 80000,
+      "rows_output": 80000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r3",
+      "state_id": "fdw-line-n80000-w128-k10-s1000-raw-rk70-q8",
+      "repetition": 3,
+      "trace_id": "20261011T070900.829278Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-2",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 12843463,
+      "cursor_number": 2,
+      "fetch_count": 81,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "us",
+      "relation": "h1_macro_probe_7845eddd7b.us_line_80000_128_1000",
+      "rows_considered": 80000,
+      "rows_output": 80000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w32-k10-s1000-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n80000-w32-k10-s1000-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T070138.726314Z--h1-macro-confirmation-v1-fdw-line-n80000-w32-k10",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-1",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 5142343,
+      "cursor_number": 1,
+      "fetch_count": 81,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "eu",
+      "relation": "h1_macro_probe_7845eddd7b.eu_line_80000_32_1000",
+      "rows_considered": 80000,
+      "rows_output": 80000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w32-k10-s1000-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n80000-w32-k10-s1000-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T070138.726314Z--h1-macro-confirmation-v1-fdw-line-n80000-w32-k10",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-2",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 5142343,
+      "cursor_number": 2,
+      "fetch_count": 81,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "us",
+      "relation": "h1_macro_probe_7845eddd7b.us_line_80000_32_1000",
+      "rows_considered": 80000,
+      "rows_output": 80000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w512-k10-s1000-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n80000-w512-k10-s1000-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T070410.803060Z--h1-macro-confirmation-v1-fdw-line-n80000-w512-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-1",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 43646183,
+      "cursor_number": 1,
+      "fetch_count": 81,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "eu",
+      "relation": "h1_macro_probe_7845eddd7b.eu_line_80000_512_1000",
+      "rows_considered": 80000,
+      "rows_output": 80000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w512-k10-s1000-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n80000-w512-k10-s1000-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T070410.803060Z--h1-macro-confirmation-v1-fdw-line-n80000-w512-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-2",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 43646183,
+      "cursor_number": 2,
+      "fetch_count": 81,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "us",
+      "relation": "h1_macro_probe_7845eddd7b.us_line_80000_512_1000",
+      "rows_considered": 80000,
+      "rows_output": 80000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w128-k5-s1000-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n80000-w128-k5-s1000-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T065907.311903Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k5",
+      "actual_filter": "h1_macro_probe_7845eddd7b.fdw_keep(eu_line_80000_128_1000.id, 5)",
+      "branch_id": "fdw-branch-1",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 12843463,
+      "cursor_number": 1,
+      "fetch_count": 81,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 5,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "eu",
+      "relation": "h1_macro_probe_7845eddd7b.eu_line_80000_128_1000",
+      "rows_considered": 80000,
+      "rows_output": 40000,
+      "rows_removed_by_filter": 40000,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w128-k5-s1000-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n80000-w128-k5-s1000-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T065907.311903Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k5",
+      "actual_filter": "h1_macro_probe_7845eddd7b.fdw_keep(us_line_80000_128_1000.id, 5)",
+      "branch_id": "fdw-branch-2",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 12843463,
+      "cursor_number": 2,
+      "fetch_count": 81,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 5,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "us",
+      "relation": "h1_macro_probe_7845eddd7b.us_line_80000_128_1000",
+      "rows_considered": 80000,
+      "rows_output": 40000,
+      "rows_removed_by_filter": 40000,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w128-k2-s1000-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n80000-w128-k2-s1000-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T065609.405209Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k2",
+      "actual_filter": "h1_macro_probe_7845eddd7b.fdw_keep(eu_line_80000_128_1000.id, 2)",
+      "branch_id": "fdw-branch-1",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 12843463,
+      "cursor_number": 1,
+      "fetch_count": 81,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 2,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "eu",
+      "relation": "h1_macro_probe_7845eddd7b.eu_line_80000_128_1000",
+      "rows_considered": 80000,
+      "rows_output": 16000,
+      "rows_removed_by_filter": 64000,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w128-k2-s1000-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n80000-w128-k2-s1000-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T065609.405209Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k2",
+      "actual_filter": "h1_macro_probe_7845eddd7b.fdw_keep(us_line_80000_128_1000.id, 2)",
+      "branch_id": "fdw-branch-2",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 12843463,
+      "cursor_number": 2,
+      "fetch_count": 81,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 2,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "us",
+      "relation": "h1_macro_probe_7845eddd7b.us_line_80000_128_1000",
+      "rows_considered": 80000,
+      "rows_output": 16000,
+      "rows_removed_by_filter": 64000,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n20000-w128-k2-s1000-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n20000-w128-k2-s1000-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T031101.905071Z--h1-macro-confirmation-v1-fdw-line-n20000-w128-k2",
+      "actual_filter": "h1_macro_probe_7845eddd7b.fdw_keep(eu_line_20000_128_1000.id, 2)",
+      "branch_id": "fdw-branch-1",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 3211003,
+      "cursor_number": 1,
+      "fetch_count": 21,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 2,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "eu",
+      "relation": "h1_macro_probe_7845eddd7b.eu_line_20000_128_1000",
+      "rows_considered": 20000,
+      "rows_output": 4000,
+      "rows_removed_by_filter": 16000,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n20000-w128-k2-s1000-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n20000-w128-k2-s1000-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T031101.905071Z--h1-macro-confirmation-v1-fdw-line-n20000-w128-k2",
+      "actual_filter": "h1_macro_probe_7845eddd7b.fdw_keep(us_line_20000_128_1000.id, 2)",
+      "branch_id": "fdw-branch-2",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 3211003,
+      "cursor_number": 2,
+      "fetch_count": 21,
+      "fetch_size": 1000,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 2,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "us",
+      "relation": "h1_macro_probe_7845eddd7b.us_line_20000_128_1000",
+      "rows_considered": 20000,
+      "rows_output": 4000,
+      "rows_removed_by_filter": 16000,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w128-k10-s4096-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n80000-w128-k10-s4096-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T065333.431799Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-1",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 12836887,
+      "cursor_number": 1,
+      "fetch_count": 20,
+      "fetch_size": 4096,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "eu",
+      "relation": "h1_macro_probe_7845eddd7b.eu_line_80000_128_4096",
+      "rows_considered": 80000,
+      "rows_output": 80000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w128-k10-s4096-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n80000-w128-k10-s4096-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T065333.431799Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-2",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 12836887,
+      "cursor_number": 2,
+      "fetch_count": 20,
+      "fetch_size": 4096,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "us",
+      "relation": "h1_macro_probe_7845eddd7b.us_line_80000_128_4096",
+      "rows_considered": 80000,
+      "rows_output": 80000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w128-k10-s262144-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n80000-w128-k10-s262144-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T065048.478189Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-1",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 12834551,
+      "cursor_number": 1,
+      "fetch_count": 1,
+      "fetch_size": 262144,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "eu",
+      "relation": "h1_macro_probe_7845eddd7b.eu_line_80000_128_262144",
+      "rows_considered": 80000,
+      "rows_output": 80000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    },
+    {
+      "slot_id": "fdw-line-n80000-w128-k10-s262144-raw-rk70-q8-r1",
+      "state_id": "fdw-line-n80000-w128-k10-s262144-raw-rk70-q8",
+      "repetition": 1,
+      "trace_id": "20261011T065048.478189Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k1",
+      "actual_filter": null,
+      "branch_id": "fdw-branch-2",
+      "byte_semantics": "tcp_application_stream_bytes_including_postgresql_protocol_and_tls_framing_excluding_ip_tcp_headers",
+      "bytes_received": 12834551,
+      "cursor_number": 2,
+      "fetch_count": 1,
+      "fetch_size": 262144,
+      "full_consumption_status": "observed_simple_gac_plan_and_terminal_fetch",
+      "keep": 10,
+      "measurement_status": "available",
+      "path_status": "not_assessed",
+      "reason": null,
+      "region": "us",
+      "relation": "h1_macro_probe_7845eddd7b.us_line_80000_128_262144",
+      "rows_considered": 80000,
+      "rows_output": 80000,
+      "rows_removed_by_filter": 0,
+      "scan_plan_width": 58,
+      "worker_work_status": "not_assessed"
+    }
+  ],
+  "source_refs": [
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r1/checksums.json",
+      "sha256": "ab6d6b2776556cfa484ad9b8c3543f320fe710c165a4e94f58bd9bbd996a6516"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r1/observation-evidence.json",
+      "sha256": "f8a5741516e5b9b49df04f00133226ef434f6d11579fea1b00705e2ffb83a540"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r1/capture.json",
+      "sha256": "fb65fb028a854221a6ba982fc5c13e668ee97521976ef861e65c4fc99f4fdca9"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r1/case.json",
+      "sha256": "b76ee00f0773e33b2889eb0713261bf71371d4f8dad08e4fbf5680ca55a77409"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r1/capture/nodes/eu-analytics-1/20261011T030814.161113Z--h1-macro-confirmation-v1-fdw-line-n20000-w128-k1--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "090d70172780402ac6236aa0bc3cce2a9c2ef62175b2738620a5327e6b3c77b6"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r1/execution/session.sql.gz",
+      "sha256": "55f72c2ea814b9590b0866075654079b8c02254fc1d76a17dfe81cc97ce954ae"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r1/execution/execution.json.gz",
+      "sha256": "5cd97f85f30cd5073b235528c5ccab20b1f87eeb26777e313282fd2cb4cdfa7f"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r1/oracle.json",
+      "sha256": "aa5f5183f73c49d544c077b97ab465ad3c7ee362bdc30c2aef76e8f30c4b047a"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r1/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r2/checksums.json",
+      "sha256": "e74bb465acbbea97c530de69da5deae02eede8faaf4f0f658d8b6d6c91961c40"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r2/observation-evidence.json",
+      "sha256": "22edd6cabf86aaf0b999ade1ced058061e9097a941318a79cfb6a01b2cdb6fec"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r2/capture.json",
+      "sha256": "7cfc47dede462b0f4269110800f063b042aabb0c76481da3f734c2e09e7ac81a"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r2/case.json",
+      "sha256": "b76ee00f0773e33b2889eb0713261bf71371d4f8dad08e4fbf5680ca55a77409"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r2/capture/nodes/eu-analytics-1/20261011T031343.842597Z--h1-macro-confirmation-v1-fdw-line-n20000-w128-k1--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "3cbb2ed01ba1883e68c308ef7430a76f23fcde8b45401141a825acf941dfa6a9"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r2/execution/session.sql.gz",
+      "sha256": "fe050c7653b078bda089596591d2d790ee338347e390ee163d86d82918db2f45"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r2/execution/execution.json.gz",
+      "sha256": "62709589fab6d11e5bb2e70baf81c7e89eb94c54b1264ee4c2f8755e05a2b5b2"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r2/oracle.json",
+      "sha256": "aa5f5183f73c49d544c077b97ab465ad3c7ee362bdc30c2aef76e8f30c4b047a"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r2/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r3/checksums.json",
+      "sha256": "fb1f7491e1974968c4c7ec967d5b66db323a2cec37656e6b267407263b33ac91"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r3/observation-evidence.json",
+      "sha256": "521ca7871f3d2c4971a344cadc1b6a960f0f6bf5bd31360fab1a32e83f8abc84"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r3/capture.json",
+      "sha256": "9922d929f6624e52ae2932e59fc6031e05bb6d263979673ce17864ea48aeb6de"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r3/case.json",
+      "sha256": "b76ee00f0773e33b2889eb0713261bf71371d4f8dad08e4fbf5680ca55a77409"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r3/capture/nodes/eu-analytics-1/20261011T031621.291457Z--h1-macro-confirmation-v1-fdw-line-n20000-w128-k1--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "120272f4881c84f8ed76bea17c146a6d4e03b53be4588aad2766e232c34e0329"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r3/execution/session.sql.gz",
+      "sha256": "575453c83487c56eaa8776edf552fd8b4b48e1e2d791168066987a1292701932"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r3/execution/execution.json.gz",
+      "sha256": "e4774a11a6b38b4d88de965647a4788afe4c2a38ed793b7d7d1ed4f5432c253f"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r3/oracle.json",
+      "sha256": "aa5f5183f73c49d544c077b97ab465ad3c7ee362bdc30c2aef76e8f30c4b047a"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k10-s1000-raw-rk70-q8-r3/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1/checksums.json",
+      "sha256": "47afa8bc1c146ef49265510f23b5d5e8681bc0974cead8b79551e4203038b1c3"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1/observation-evidence.json",
+      "sha256": "2039545d722362cfe3635a1adf5d30d1d4cacb81e506ad897eff2f55a03e2af4"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1/capture.json",
+      "sha256": "a3929b4c216da8144612305bd3c5bbf1b5ceb34cbd7d0a050d8920008a8105f9"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1/case.json",
+      "sha256": "28a52a40415d94b3494d3aba489b033599931c6940dc814bdfcc52450f03ac52"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1/capture/nodes/eu-analytics-1/20261011T054833.095930Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k1--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "faafd15db7f6132cdbc3743736fac2932f84c97de82b8803d0a85cd037b20fef"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1/execution/session.sql.gz",
+      "sha256": "296309084db101bd2514e6f621e14535d888a066827740f7d132ef32aacba069"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1/execution/execution.json.gz",
+      "sha256": "a65e300deb8933303294d27c8f62823085aa4447dc5aa53b18c7540b65a085ac"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1/oracle.json",
+      "sha256": "e7e58e6a7d2075b52fbef7618bfabc00e37d56fc49dc35c5723e2b0164a867a7"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-05/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r1/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r2/checksums.json",
+      "sha256": "18162fe8ae834178272fa62abdd1d5072e9a8388de78e6778ce7895df7b3611f"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r2/observation-evidence.json",
+      "sha256": "97de83ceb4cf303810cf4f8b732dbd25aa4c9fd959e58be64d0d70db734eb82f"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r2/capture.json",
+      "sha256": "5e4b2d9842ac8cce93a598a888c163f650fe62bd0be0900275c237d0f6316294"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r2/case.json",
+      "sha256": "28a52a40415d94b3494d3aba489b033599931c6940dc814bdfcc52450f03ac52"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r2/capture/nodes/eu-analytics-1/20261011T070636.522897Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k1--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "da08a8485f0fcc5ed099f5d4768b17cd6d3c6da0fbd34390da34047a08cf2647"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r2/execution/session.sql.gz",
+      "sha256": "893dce930999cedf795d999570f178819e3e65ee28e68c3b02f4a61945a96c64"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r2/execution/execution.json.gz",
+      "sha256": "6e9582116884d2780f3d785af9c418256015dba157743cd1639a59d0d3398ab9"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r2/oracle.json",
+      "sha256": "e7e58e6a7d2075b52fbef7618bfabc00e37d56fc49dc35c5723e2b0164a867a7"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r2/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r3/checksums.json",
+      "sha256": "462d62d84f21a77379da3f88488d13b776c8bcc8b6b4312b02b6ac55fd3b4c17"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r3/observation-evidence.json",
+      "sha256": "f365ad50551c2dcdf8d5562275bc5ca14e26d9950fab42558c6f2cfb19e0cbf0"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r3/capture.json",
+      "sha256": "9f8d829f0ffd784b09a7ea511e507ad15a0fa07369db5e3ddcf9aa01694efe62"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r3/case.json",
+      "sha256": "28a52a40415d94b3494d3aba489b033599931c6940dc814bdfcc52450f03ac52"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r3/capture/nodes/eu-analytics-1/20261011T070900.829278Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k1--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "e3f87ae3f43a88f60a937cefc62a8c4bef325fa5fe433efc2b1618ad5d97099f"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r3/execution/session.sql.gz",
+      "sha256": "764122b93b839793360e2a65ac461d9681d4456976cfcbaa5c3722efc5a87655"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r3/execution/execution.json.gz",
+      "sha256": "115dcb2acdd033275f7e444fc2eef94e19f05385f1d1062154ef270f64d56fb2"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r3/oracle.json",
+      "sha256": "e7e58e6a7d2075b52fbef7618bfabc00e37d56fc49dc35c5723e2b0164a867a7"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s1000-raw-rk70-q8-r3/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w32-k10-s1000-raw-rk70-q8-r1/checksums.json",
+      "sha256": "fbc9314661148f9db3709c3d63a79fd820d2acd32ea30ca4cade1389c92f8efe"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w32-k10-s1000-raw-rk70-q8-r1/observation-evidence.json",
+      "sha256": "04370817e2f46697b9e6ba1d2742456ad01a4f97427f1cef94de5d96d64ebb43"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w32-k10-s1000-raw-rk70-q8-r1/capture.json",
+      "sha256": "8ba485eb0a8fdb94c52b7589c9067c19f6e6dd5b3e788be4e3fd59106b11fd2a"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w32-k10-s1000-raw-rk70-q8-r1/case.json",
+      "sha256": "73c1bab5b3c564fc3164ceffc9a89183cf65b2a212923e89970df4c40e801dfd"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w32-k10-s1000-raw-rk70-q8-r1/capture/nodes/eu-analytics-1/20261011T070138.726314Z--h1-macro-confirmation-v1-fdw-line-n80000-w32-k10--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "2d14b736a98578c93ca86bce8c489c98cb4046625c5c9b690707306ed91145d4"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w32-k10-s1000-raw-rk70-q8-r1/execution/session.sql.gz",
+      "sha256": "c2a476cc5da8373535a737f51792c91cd2a886a78808047c866fd3a9a8bc847a"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w32-k10-s1000-raw-rk70-q8-r1/execution/execution.json.gz",
+      "sha256": "cf6a2a7b1a629f86a2cf6135b68b7a5013c0c84942a3bb4ffe40a253d698ed1b"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w32-k10-s1000-raw-rk70-q8-r1/oracle.json",
+      "sha256": "ead9317039977b3f1e04d01f863f469cd13b8dcc13dc0223f152425c90462c29"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w32-k10-s1000-raw-rk70-q8-r1/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w512-k10-s1000-raw-rk70-q8-r1/checksums.json",
+      "sha256": "6909e70ea0624e453a419fefa06d6777b7219146c06f425a8be6829b573c5ac8"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w512-k10-s1000-raw-rk70-q8-r1/observation-evidence.json",
+      "sha256": "915cfebcbabe4265741c076b582dada6d46933f6fc602fd073ea12d1c0219f4f"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w512-k10-s1000-raw-rk70-q8-r1/capture.json",
+      "sha256": "ccb583e187de6cebdebb84c0ed97c4ba36c506b46cfee4317c808443791ae638"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w512-k10-s1000-raw-rk70-q8-r1/case.json",
+      "sha256": "307ed200af915ad71f2ad8280d729f5b1ba29b9e19cd152b369d49267b2e06a9"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w512-k10-s1000-raw-rk70-q8-r1/capture/nodes/eu-analytics-1/20261011T070410.803060Z--h1-macro-confirmation-v1-fdw-line-n80000-w512-k1--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "5631929d47ff7dd116b42bb09354dec68f355c38cbd4df0739482e8922c500e6"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w512-k10-s1000-raw-rk70-q8-r1/execution/session.sql.gz",
+      "sha256": "98d22ddbdf0ec8efec805871e5560874020e056e7354b3006a3e2b6e997aeea7"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w512-k10-s1000-raw-rk70-q8-r1/execution/execution.json.gz",
+      "sha256": "52754791b4ecbfc1eeede2fda152f1b6b2855fcca7b0abcf7d7f80abd2af542a"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w512-k10-s1000-raw-rk70-q8-r1/oracle.json",
+      "sha256": "ec1760e71904945b1028401a6fc439a80bf46adad91c3696e1d0cd8d40d8cef9"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w512-k10-s1000-raw-rk70-q8-r1/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k5-s1000-raw-rk70-q8-r1/checksums.json",
+      "sha256": "eb7e23ff2f3e7c23e4dc09012ed67efda23ff6d6e164870eb968cd604f20e877"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k5-s1000-raw-rk70-q8-r1/observation-evidence.json",
+      "sha256": "0579145e669f4daedd1f3bded802433b90a119f2f0b2fe7cbe632c6a4ee42ab1"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k5-s1000-raw-rk70-q8-r1/capture.json",
+      "sha256": "eaa7b689cc868d90cac9632d432dda88ac07f844f2f7ab621d10f000be53a2d8"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k5-s1000-raw-rk70-q8-r1/case.json",
+      "sha256": "63322a38378e51b7816ac9daed1233ca5245a3111809b72f429780e33a91609a"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k5-s1000-raw-rk70-q8-r1/capture/nodes/eu-analytics-1/20261011T065907.311903Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k5--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "6d6dc89438f037947e0cfa2f646ce96574db042672051bee1785173ae4781770"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k5-s1000-raw-rk70-q8-r1/execution/session.sql.gz",
+      "sha256": "66fadcc603c794eeb4072e2d71ab4f0339b861a4569afdd6a9b0a17cb412e9bc"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k5-s1000-raw-rk70-q8-r1/execution/execution.json.gz",
+      "sha256": "15100c7bc2c3f7694f0c666385c1398fc70476c9ac6dbe8dd134fc26fb3eaec0"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k5-s1000-raw-rk70-q8-r1/oracle.json",
+      "sha256": "2221967ebbd3cff450036dd07c534d4fb0bf70d8e6e47617c6d7daa5738a20f5"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k5-s1000-raw-rk70-q8-r1/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k2-s1000-raw-rk70-q8-r1/checksums.json",
+      "sha256": "e6ad7a3568bf48d0c7cdce6caf200edd7594511d49a83054de866244857740fc"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k2-s1000-raw-rk70-q8-r1/observation-evidence.json",
+      "sha256": "3a6b87bf8e776f40c60a07b2752a2782b6197b5600cf7a0e969776f96e70abb7"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k2-s1000-raw-rk70-q8-r1/capture.json",
+      "sha256": "dc19856628d9bde32da79b865a6998fa6b1543610fc437b3249d59ce7b10e9b8"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k2-s1000-raw-rk70-q8-r1/case.json",
+      "sha256": "a45f626f404284ee5118175f10ca580fe0d3b90ea8b206012ec35d0d796d547a"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k2-s1000-raw-rk70-q8-r1/capture/nodes/eu-analytics-1/20261011T065609.405209Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k2--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "98399d48aeab9146b62f4a541c5366134b19db13ee46f6226b5e07cf864c876d"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k2-s1000-raw-rk70-q8-r1/execution/session.sql.gz",
+      "sha256": "37ea653c4f41892f9dd5c0b33bac65936eecc3517d759ff60af59a177b7afdd0"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k2-s1000-raw-rk70-q8-r1/execution/execution.json.gz",
+      "sha256": "48fdeceb97f19fa4beb2681a19c24d5dbc5944670cf2a2049deb13bb0a8ec690"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k2-s1000-raw-rk70-q8-r1/oracle.json",
+      "sha256": "75729c4fc12025b9fb0b8665efe2918a5efe27a3813a3faaa0cde4eb8afcc115"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k2-s1000-raw-rk70-q8-r1/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k2-s1000-raw-rk70-q8-r1/checksums.json",
+      "sha256": "9d5d61341ad0f29d8a11b737d8443b63999b9e77291d204e09ea5cfe95509d94"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k2-s1000-raw-rk70-q8-r1/observation-evidence.json",
+      "sha256": "551809eeff3aee7a8e6d21cea7efeb1aa14d4110b5806d4c94f110ef6525a974"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k2-s1000-raw-rk70-q8-r1/capture.json",
+      "sha256": "1acaf2ac89901c9d9a66217dc5ad9e161929eb16dbaaedc7fa7cfa078dfe6697"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k2-s1000-raw-rk70-q8-r1/case.json",
+      "sha256": "a7bc59e12fca681cf975dc9bd0bb110b14b82050920491b73d0699a39ecb7642"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k2-s1000-raw-rk70-q8-r1/capture/nodes/eu-analytics-1/20261011T031101.905071Z--h1-macro-confirmation-v1-fdw-line-n20000-w128-k2--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "a3891f844e5e70bdce806ee47b3fac12300d032c77229676389c5191ed933714"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k2-s1000-raw-rk70-q8-r1/execution/session.sql.gz",
+      "sha256": "096e6597ef92f72f357dba264296c0188c9c42bc26b83bb146cb958ea2eb4234"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k2-s1000-raw-rk70-q8-r1/execution/execution.json.gz",
+      "sha256": "7329c63dfe2d2ae11f69f0d3ad7a999c44cc3b261161309281453e7051fdad80"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k2-s1000-raw-rk70-q8-r1/oracle.json",
+      "sha256": "1eca3d146b58285837e78155e312c85a3323809a8330b3acceb048d60493826d"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-03/operations/captures/fdw-line-n20000-w128-k2-s1000-raw-rk70-q8-r1/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s4096-raw-rk70-q8-r1/checksums.json",
+      "sha256": "2aae4c583525b24b217e5d380bc8484d1cf8208794421dbf2ab3053a21d3223b"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s4096-raw-rk70-q8-r1/observation-evidence.json",
+      "sha256": "3947a8da386a979c69f65c35b233b592e08abff83ec02c9e629201f3c7cd6785"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s4096-raw-rk70-q8-r1/capture.json",
+      "sha256": "5c551ecd6328a520ee71c6dd094a2204af6e7ce960cb6d4a1af72d7ac0af5afa"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s4096-raw-rk70-q8-r1/case.json",
+      "sha256": "cf0370b2f3afdc7d4fd18eb340d43ad8e357d7069c6d7bc3669091fb7f8d1a01"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s4096-raw-rk70-q8-r1/capture/nodes/eu-analytics-1/20261011T065333.431799Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k1--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "260aae4580cf4a5ad9f86a014cb2bf6e34fbe04fa561e950cdf8aad91fd91748"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s4096-raw-rk70-q8-r1/execution/session.sql.gz",
+      "sha256": "ea504a4ab58dc4c5360173281ed4e0deadbb3d7dbe3dc8aaf962aad63820b22c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s4096-raw-rk70-q8-r1/execution/execution.json.gz",
+      "sha256": "2524400bd2b3c7ef5bdadf867e441eb307167ac3002541ebf18cbb982004d4d1"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s4096-raw-rk70-q8-r1/oracle.json",
+      "sha256": "e7e58e6a7d2075b52fbef7618bfabc00e37d56fc49dc35c5723e2b0164a867a7"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s4096-raw-rk70-q8-r1/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s262144-raw-rk70-q8-r1/checksums.json",
+      "sha256": "b18ac0f24d3ef0180cbca3ff1ba555a95566391edf65a5b8029721e7458479ab"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s262144-raw-rk70-q8-r1/observation-evidence.json",
+      "sha256": "bdda999568c4efe09ee7d2e3ef35f5c05c9984659a64df5f5980fdc82b9e284f"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s262144-raw-rk70-q8-r1/capture.json",
+      "sha256": "a5818724a6f581d759af878b8f5379f03f046d05808fb44430c7d199724be9c0"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s262144-raw-rk70-q8-r1/case.json",
+      "sha256": "04aba61fb515b337ff09384eeda27496c566430eb5977ea4658c4c2b02cc1414"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s262144-raw-rk70-q8-r1/capture/nodes/eu-analytics-1/20261011T065048.478189Z--h1-macro-confirmation-v1-fdw-line-n80000-w128-k1--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "9f3601a7ebbcf75cf5b8530c9c53782c6038ece67e427a5f6233f855e66222c7"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s262144-raw-rk70-q8-r1/execution/session.sql.gz",
+      "sha256": "612be4338884298cc3d4073145f8e218ee5d620986b979d18da6fcdc5c134e4a"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s262144-raw-rk70-q8-r1/execution/execution.json.gz",
+      "sha256": "c5abe2bc6d6a14a91008c598d078476e994298ad7a12ce57bc63e7f0a161faa7"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s262144-raw-rk70-q8-r1/oracle.json",
+      "sha256": "e7e58e6a7d2075b52fbef7618bfabc00e37d56fc49dc35c5723e2b0164a867a7"
+    },
+    {
+      "path": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h1-macro-v1/confirmation-v1-attempt-06/operations/captures/fdw-line-n80000-w128-k10-s262144-raw-rk70-q8-r1/result-verification.json",
+      "sha256": "5914e7d129fde64e52737e346a6da5a523e1b2a836e0597cefbee9262590cf9c"
+    }
+  ]
+}

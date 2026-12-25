@@ -1,0 +1,458 @@
+{
+  "coexistence": {
+    "by_fact": {},
+    "eligible": 0,
+    "eligible_questions": 0,
+    "mae": {},
+    "mse": {},
+    "per_question": {},
+    "planned": 0,
+    "projection": 0
+  },
+  "complex": {
+    "by_fact": {
+      "observed_regional_aggregate": {
+        "known_all": 12,
+        "known_projectable": 12,
+        "mse": {
+          "baseline": 0.0014659930200470739,
+          "dominant_fcm": 0.019340401726250733,
+          "fcm": 0.010987111477769006,
+          "kmeans": 0.019340401726250733
+        },
+        "positive_all": 0,
+        "positive_projectable": 0
+      },
+      "observed_worker_join": {
+        "known_all": 12,
+        "known_projectable": 12,
+        "mse": {
+          "baseline": 0.339729932635338,
+          "dominant_fcm": 0.3718154716155071,
+          "fcm": 0.3367315064935243,
+          "kmeans": 0.3718154716155071
+        },
+        "positive_all": 6,
+        "positive_projectable": 6
+      },
+      "regional_operator_spill_present": {
+        "known_all": 12,
+        "known_projectable": 12,
+        "mse": {
+          "baseline": 0.014070376682989294,
+          "dominant_fcm": 0.0005130451322661762,
+          "fcm": 0.011673134687536536,
+          "kmeans": 0.0005130451322661762
+        },
+        "positive_all": 0,
+        "positive_projectable": 0
+      },
+      "worker_operator_spill_present": {
+        "known_all": 12,
+        "known_projectable": 12,
+        "mse": {
+          "baseline": 0.0334186945954964,
+          "dominant_fcm": 0.012482276656167562,
+          "fcm": 0.04903243856529104,
+          "kmeans": 0.012482276656167562
+        },
+        "positive_all": 0,
+        "positive_projectable": 0
+      }
+    },
+    "eligible": 12,
+    "eligible_questions": 6,
+    "mae": {
+      "dominant_fcm": 0.46174646140647013,
+      "fcm": 0.591292874795916,
+      "kmeans": 0.5095036508315571
+    },
+    "mse": {
+      "baseline": 0.09717124923346769,
+      "dominant_fcm": 0.10103779878254789,
+      "fcm": 0.10210604780603022,
+      "kmeans": 0.10103779878254789
+    },
+    "per_question": {
+      "q07": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.4361690123350809,
+          "fcm": 0.6290117860914675,
+          "kmeans": 0.45580066485445747
+        },
+        "mse": {
+          "baseline": 0.17205863662085508,
+          "dominant_fcm": 0.2133547916495797,
+          "fcm": 0.1658973396266468,
+          "kmeans": 0.2133547916495797
+        },
+        "paths": 2,
+        "projected": 2
+      },
+      "q08": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.42888162284994413,
+          "fcm": 0.6362519802549498,
+          "kmeans": 0.4485132753693207
+        },
+        "mse": {
+          "baseline": 0.022283861846080315,
+          "dominant_fcm": 0.0016639065769244858,
+          "fcm": 0.02792763376360028,
+          "kmeans": 0.0016639065769244858
+        },
+        "paths": 2,
+        "projected": 2
+      },
+      "q09": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.6031965563831687,
+          "fcm": 0.4382213926493768,
+          "kmeans": 0.7525954120040188
+        },
+        "mse": {
+          "baseline": 0.17205863662085508,
+          "dominant_fcm": 0.1939401406574671,
+          "fcm": 0.17119521880843241,
+          "kmeans": 0.1939401406574671
+        },
+        "paths": 2,
+        "projected": 2
+      },
+      "q10": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.590867415851192,
+          "fcm": 0.6917484699938007,
+          "kmeans": 0.6110325021746162
+        },
+        "mse": {
+          "baseline": 0.022283861846080315,
+          "dominant_fcm": 0.0016639065769244858,
+          "fcm": 0.03311275847854553,
+          "kmeans": 0.0016639065769244858
+        },
+        "paths": 2,
+        "projected": 2
+      },
+      "q11": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.3243576714717291,
+          "fcm": 0.49770228112721776,
+          "kmeans": 0.38244190851984716
+        },
+        "mse": {
+          "baseline": 0.17205863662085508,
+          "dominant_fcm": 0.1939401406574671,
+          "fcm": 0.187260002365451,
+          "kmeans": 0.1939401406574671
+        },
+        "paths": 2,
+        "projected": 2
+      },
+      "q12": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.3870064895477061,
+          "fcm": 0.6548213386586831,
+          "kmeans": 0.4066381420670827
+        },
+        "mse": {
+          "baseline": 0.022283861846080315,
+          "dominant_fcm": 0.0016639065769244858,
+          "fcm": 0.027243333793505294,
+          "kmeans": 0.0016639065769244858
+        },
+        "paths": 2,
+        "projected": 2
+      }
+    },
+    "planned": 12,
+    "projection": 12
+  },
+  "h1": {
+    "DRF": {
+      "correct": 24
+    },
+    "R": {
+      "correct": 18,
+      "wrong": 6
+    },
+    "W": {
+      "unresolved": 24
+    },
+    "W_R": {
+      "correct": 18,
+      "wrong": 6
+    },
+    "duration_ms": {
+      "correct": 12,
+      "wrong": 12
+    }
+  },
+  "h2": {
+    "by_fact": {
+      "observed_regional_aggregate": {
+        "known_all": 24,
+        "known_projectable": 24,
+        "mse": {
+          "baseline": 0.0014659930200470739,
+          "dominant_fcm": 0.009670200863125367,
+          "fcm": 0.006404468341554112,
+          "kmeans": 0.009670200863125367
+        },
+        "positive_all": 0,
+        "positive_projectable": 0
+      },
+      "observed_worker_join": {
+        "known_all": 24,
+        "known_projectable": 24,
+        "mse": {
+          "baseline": 0.4395797824851878,
+          "dominant_fcm": 0.5416610541685453,
+          "fcm": 0.4233100041631924,
+          "kmeans": 0.5416610541685453
+        },
+        "positive_all": 16,
+        "positive_projectable": 16
+      },
+      "regional_operator_spill_present": {
+        "known_all": 24,
+        "known_projectable": 24,
+        "mse": {
+          "baseline": 0.014070376682989294,
+          "dominant_fcm": 0.0006413064153327202,
+          "fcm": 0.012307546410689148,
+          "kmeans": 0.0006413064153327202
+        },
+        "positive_all": 0,
+        "positive_projectable": 0
+      },
+      "worker_operator_spill_present": {
+        "known_all": 24,
+        "known_projectable": 24,
+        "mse": {
+          "baseline": 0.0334186945954964,
+          "dominant_fcm": 0.0062489910597001,
+          "fcm": 0.04777820694236397,
+          "kmeans": 0.0062489910597001
+        },
+        "positive_all": 0,
+        "positive_projectable": 0
+      }
+    },
+    "eligible": 24,
+    "eligible_questions": 12,
+    "mae": {
+      "dominant_fcm": 0.43727579809357664,
+      "fcm": 0.6161415721303177,
+      "kmeans": 0.4711108631168387
+    },
+    "mse": {
+      "baseline": 0.12213371169593015,
+      "dominant_fcm": 0.13955538812667587,
+      "fcm": 0.12245005646444991,
+      "kmeans": 0.13955538812667587
+    },
+    "per_question": {
+      "q01": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.3714325110132042,
+          "fcm": 0.6835828865991536,
+          "kmeans": 0.39137459403471486
+        },
+        "mse": {
+          "baseline": 0.022283861846080315,
+          "dominant_fcm": 0.0016639065769244858,
+          "fcm": 0.027068112107807366,
+          "kmeans": 0.0016639065769244858
+        },
+        "paths": 2,
+        "projected": 2
+      },
+      "q02": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.36292418069664645,
+          "fcm": 0.674505950706713,
+          "kmeans": 0.38286626371815713
+        },
+        "mse": {
+          "baseline": 0.17205863662085508,
+          "dominant_fcm": 0.2133547916495797,
+          "fcm": 0.165926919297323,
+          "kmeans": 0.2133547916495797
+        },
+        "paths": 2,
+        "projected": 2
+      },
+      "q03": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.4536320442495064,
+          "fcm": 0.6203319972808374,
+          "kmeans": 0.47326369676888297
+        },
+        "mse": {
+          "baseline": 0.17205863662085508,
+          "dominant_fcm": 0.2133547916495797,
+          "fcm": 0.16578275423213543,
+          "kmeans": 0.2133547916495797
+        },
+        "paths": 2,
+        "projected": 2
+      },
+      "q04": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.460169749591006,
+          "fcm": 0.6029311977392493,
+          "kmeans": 0.48033483591443027
+        },
+        "mse": {
+          "baseline": 0.17205863662085508,
+          "dominant_fcm": 0.2133547916495797,
+          "fcm": 0.16604685327803176,
+          "kmeans": 0.2133547916495797
+        },
+        "paths": 2,
+        "projected": 2
+      },
+      "q05": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.38028493863400503,
+          "fcm": 0.6719114817994509,
+          "kmeans": 0.39991659115338163
+        },
+        "mse": {
+          "baseline": 0.17205863662085508,
+          "dominant_fcm": 0.2133547916495797,
+          "fcm": 0.16591551767107648,
+          "kmeans": 0.2133547916495797
+        },
+        "paths": 2,
+        "projected": 2
+      },
+      "q06": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.44838738449973037,
+          "fcm": 0.5926781026629124,
+          "kmeans": 0.46855247082315465
+        },
+        "mse": {
+          "baseline": 0.17205863662085508,
+          "dominant_fcm": 0.2133547916495797,
+          "fcm": 0.1660242341508436,
+          "kmeans": 0.2133547916495797
+        },
+        "paths": 2,
+        "projected": 2
+      },
+      "q07": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.4361690123350809,
+          "fcm": 0.6290117860914675,
+          "kmeans": 0.45580066485445747
+        },
+        "mse": {
+          "baseline": 0.17205863662085508,
+          "dominant_fcm": 0.2133547916495797,
+          "fcm": 0.1658973396266468,
+          "kmeans": 0.2133547916495797
+        },
+        "paths": 2,
+        "projected": 2
+      },
+      "q08": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.42888162284994413,
+          "fcm": 0.6362519802549498,
+          "kmeans": 0.4485132753693207
+        },
+        "mse": {
+          "baseline": 0.022283861846080315,
+          "dominant_fcm": 0.0016639065769244858,
+          "fcm": 0.02792763376360028,
+          "kmeans": 0.0016639065769244858
+        },
+        "paths": 2,
+        "projected": 2
+      },
+      "q09": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.6031965563831687,
+          "fcm": 0.4382213926493768,
+          "kmeans": 0.7525954120040188
+        },
+        "mse": {
+          "baseline": 0.17205863662085508,
+          "dominant_fcm": 0.1939401406574671,
+          "fcm": 0.17119521880843241,
+          "kmeans": 0.1939401406574671
+        },
+        "paths": 2,
+        "projected": 2
+      },
+      "q10": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.590867415851192,
+          "fcm": 0.6917484699938007,
+          "kmeans": 0.6110325021746162
+        },
+        "mse": {
+          "baseline": 0.022283861846080315,
+          "dominant_fcm": 0.0016639065769244858,
+          "fcm": 0.03311275847854553,
+          "kmeans": 0.0016639065769244858
+        },
+        "paths": 2,
+        "projected": 2
+      },
+      "q11": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.3243576714717291,
+          "fcm": 0.49770228112721776,
+          "kmeans": 0.38244190851984716
+        },
+        "mse": {
+          "baseline": 0.17205863662085508,
+          "dominant_fcm": 0.1939401406574671,
+          "fcm": 0.187260002365451,
+          "kmeans": 0.1939401406574671
+        },
+        "paths": 2,
+        "projected": 2
+      },
+      "q12": {
+        "complete": 2,
+        "mae": {
+          "dominant_fcm": 0.3870064895477061,
+          "fcm": 0.6548213386586831,
+          "kmeans": 0.4066381420670827
+        },
+        "mse": {
+          "baseline": 0.022283861846080315,
+          "dominant_fcm": 0.0016639065769244858,
+          "fcm": 0.027243333793505294,
+          "kmeans": 0.0016639065769244858
+        },
+        "paths": 2,
+        "projected": 2
+      }
+    },
+    "planned": 24,
+    "projection": 24
+  }
+}

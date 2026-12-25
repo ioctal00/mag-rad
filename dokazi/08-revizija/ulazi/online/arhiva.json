@@ -1,0 +1,9 @@
+{
+  "putanja_u_radnoj_kopiji": "local/revizija-online-01-bundles.tar.gz",
+  "format": "tar.gz",
+  "broj_snimaka": 39,
+  "bajtova": 8040973,
+  "sha256": "8b1c14d974f3fab45ceb7eb6de13a849ea80f6e20c820d5e291502b7a28c5120",
+  "clanovi": "run_id/source/collector-bundle.json",
+  "otisci_clanova": "izvrsenja.jsonl, kolona bundle_sha256 za režim full"
+}

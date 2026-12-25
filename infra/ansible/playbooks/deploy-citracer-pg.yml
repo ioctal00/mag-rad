@@ -1,0 +1,17 @@
+---
+- name: Check topology inputs
+  ansible.builtin.import_playbook: infra-guard.yml
+- name: Deploy Citracer PostgreSQL hook to the complete trace topology
+  hosts: db_nodes:analytics_clients
+  become: true
+  vars_files:
+    - "{{ lookup('env', 'INFRA_GROUP_VARS_FILE') | default(playbook_dir ~ '/../group_vars/all.yml', true) }}"
+  roles:
+    - role: citracer_pg
+      citracer_pg_enabled: true
+      citracer_pg_install_sql_extension: true
+      citracer_pg_capture_timing: >-
+        {{ lookup('env', 'CITRACER_PG_CAPTURE_TIMING')
+           | default('true', true) | bool }}
+      tags:
+        - citracer_pg

@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ioctal00.github.io/citracer/schemas/fcm-model-v1.json",
+  "title": "Frozen Citracer FCM model",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "model_id",
+    "fuzzifier",
+    "minimum_feature_fraction",
+    "features",
+    "prototypes"
+  ],
+  "properties": {
+    "schema_version": {"const": "citracer-fcm-model-v1"},
+    "model_id": {"type": "string", "minLength": 1},
+    "metric_catalog_version": {"type": "string", "minLength": 1},
+    "fuzzifier": {"type": "number", "exclusiveMinimum": 1},
+    "minimum_feature_fraction": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 1
+    },
+    "minimum_task_plan_coverage": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 1,
+      "default": 1
+    },
+    "features": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["metric_id", "scale"],
+        "properties": {
+          "metric_id": {"type": "string", "minLength": 1},
+          "transform": {
+            "enum": ["identity", "log1p", "signed_log1p", "arctan_log1p"]
+          },
+          "center": {"type": "number"},
+          "scale": {"type": "number", "exclusiveMinimum": 0},
+          "weight": {"type": "number", "exclusiveMinimum": 0}
+        }
+      }
+    },
+    "prototypes": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["prototype_id", "coordinates"],
+        "properties": {
+          "prototype_id": {"type": "string", "minLength": 1},
+          "label": {"type": "string"},
+          "coordinates": {
+            "type": "object",
+            "additionalProperties": {"type": "number"}
+          }
+        }
+      }
+    }
+  }
+}

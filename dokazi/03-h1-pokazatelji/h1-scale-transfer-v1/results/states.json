@@ -1,0 +1,806 @@
+[
+  {
+    "state_id": "gac_fanin-n100000-eu50-delay0",
+    "family": "gac_fanin",
+    "volume": 100000,
+    "physical_key": {
+      "aggregation_layers": [
+        "gac_operator"
+      ],
+      "repartition": false,
+      "temp_write": true
+    },
+    "summaries": {
+      "absolute": [
+        {
+          "median": 100000.0,
+          "mad": 0.0,
+          "minimum": 100000.0,
+          "maximum": 100000.0,
+          "n": 5
+        },
+        {
+          "median": 2104411,
+          "mad": 0,
+          "minimum": 2104411,
+          "maximum": 2104411,
+          "n": 5
+        },
+        {
+          "median": 100000.0,
+          "mad": 0.0,
+          "minimum": 100000.0,
+          "maximum": 100000.0,
+          "n": 5
+        },
+        {
+          "median": 1155072,
+          "mad": 0,
+          "minimum": 1155072,
+          "maximum": 1155072,
+          "n": 5
+        }
+      ],
+      "normalized": [
+        {
+          "median": 0.999990000099999,
+          "mad": 0.0,
+          "minimum": 0.999990000099999,
+          "maximum": 0.999990000099999,
+          "n": 5
+        },
+        {
+          "median": 21.04389956100439,
+          "mad": 0.0,
+          "minimum": 21.04389956100439,
+          "maximum": 21.04389956100439,
+          "n": 5
+        },
+        {
+          "median": 12500.0,
+          "mad": 0.0,
+          "minimum": 12500.0,
+          "maximum": 12500.0,
+          "n": 5
+        },
+        {
+          "median": 11.55060449395506,
+          "mad": 0.0,
+          "minimum": 11.55060449395506,
+          "maximum": 11.55060449395506,
+          "n": 5
+        }
+      ]
+    },
+    "vectors": {
+      "absolute": [
+        100000.0,
+        2104411,
+        100000.0,
+        1155072
+      ],
+      "normalized": [
+        0.999990000099999,
+        21.04389956100439,
+        12500.0,
+        11.55060449395506
+      ]
+    }
+  },
+  {
+    "state_id": "gac_fanin-n200000-eu50-delay0",
+    "family": "gac_fanin",
+    "volume": 200000,
+    "physical_key": {
+      "aggregation_layers": [
+        "gac_operator"
+      ],
+      "repartition": false,
+      "temp_write": true
+    },
+    "summaries": {
+      "absolute": [
+        {
+          "median": 200000.0,
+          "mad": 0.0,
+          "minimum": 200000.0,
+          "maximum": 200000.0,
+          "n": 5
+        },
+        {
+          "median": 4208501,
+          "mad": 0,
+          "minimum": 4208501,
+          "maximum": 4208501,
+          "n": 5
+        },
+        {
+          "median": 200000.0,
+          "mad": 0.0,
+          "minimum": 200000.0,
+          "maximum": 200000.0,
+          "n": 5
+        },
+        {
+          "median": 2301952,
+          "mad": 0,
+          "minimum": 2301952,
+          "maximum": 2301952,
+          "n": 5
+        }
+      ],
+      "normalized": [
+        {
+          "median": 0.9999950000249999,
+          "mad": 0.0,
+          "minimum": 0.9999950000249999,
+          "maximum": 0.9999950000249999,
+          "n": 5
+        },
+        {
+          "median": 21.04239978800106,
+          "mad": 0.0,
+          "minimum": 21.04239978800106,
+          "maximum": 21.04239978800106,
+          "n": 5
+        },
+        {
+          "median": 25000.0,
+          "mad": 0.0,
+          "minimum": 25000.0,
+          "maximum": 25000.0,
+          "n": 5
+        },
+        {
+          "median": 11.509702451487742,
+          "mad": 0.0,
+          "minimum": 11.509702451487742,
+          "maximum": 11.509702451487742,
+          "n": 5
+        }
+      ]
+    },
+    "vectors": {
+      "absolute": [
+        200000.0,
+        4208501,
+        200000.0,
+        2301952
+      ],
+      "normalized": [
+        0.9999950000249999,
+        21.04239978800106,
+        25000.0,
+        11.509702451487742
+      ]
+    }
+  },
+  {
+    "state_id": "gac_fanin-n400000-eu50-delay0",
+    "family": "gac_fanin",
+    "volume": 400000,
+    "physical_key": {
+      "aggregation_layers": [
+        "gac_operator"
+      ],
+      "repartition": false,
+      "temp_write": true
+    },
+    "summaries": {
+      "absolute": [
+        {
+          "median": 400000.0,
+          "mad": 0.0,
+          "minimum": 400000.0,
+          "maximum": 400000.0,
+          "n": 5
+        },
+        {
+          "median": 8416681,
+          "mad": 0,
+          "minimum": 8416681,
+          "maximum": 8416681,
+          "n": 5
+        },
+        {
+          "median": 400000.0,
+          "mad": 0.0,
+          "minimum": 400000.0,
+          "maximum": 400000.0,
+          "n": 5
+        },
+        {
+          "median": 4603904,
+          "mad": 0,
+          "minimum": 4603904,
+          "maximum": 4603904,
+          "n": 5
+        }
+      ],
+      "normalized": [
+        {
+          "median": 0.99999750000625,
+          "mad": 0.0,
+          "minimum": 0.99999750000625,
+          "maximum": 0.99999750000625,
+          "n": 5
+        },
+        {
+          "median": 21.04164989587526,
+          "mad": 0.0,
+          "minimum": 21.04164989587526,
+          "maximum": 21.04164989587526,
+          "n": 5
+        },
+        {
+          "median": 50000.0,
+          "mad": 0.0,
+          "minimum": 50000.0,
+          "maximum": 50000.0,
+          "n": 5
+        },
+        {
+          "median": 11.509731225671937,
+          "mad": 0.0,
+          "minimum": 11.509731225671937,
+          "maximum": 11.509731225671937,
+          "n": 5
+        }
+      ]
+    },
+    "vectors": {
+      "absolute": [
+        400000.0,
+        8416681,
+        400000.0,
+        4603904
+      ],
+      "normalized": [
+        0.99999750000625,
+        21.04164989587526,
+        50000.0,
+        11.509731225671937
+      ]
+    }
+  },
+  {
+    "state_id": "regional_aggregate-n100000-eu50-delay0",
+    "family": "regional_aggregate",
+    "volume": 100000,
+    "physical_key": {
+      "aggregation_layers": [
+        "gac_operator",
+        "regional_operator",
+        "worker_operator"
+      ],
+      "repartition": false,
+      "temp_write": false
+    },
+    "summaries": {
+      "absolute": [
+        {
+          "median": 16.0,
+          "mad": 0.0,
+          "minimum": 16.0,
+          "maximum": 16.0,
+          "n": 5
+        },
+        {
+          "median": 888,
+          "mad": 0,
+          "minimum": 888,
+          "maximum": 888,
+          "n": 5
+        },
+        {
+          "median": 16.0,
+          "mad": 0.0,
+          "minimum": 16.0,
+          "maximum": 16.0,
+          "n": 5
+        },
+        {
+          "median": 0,
+          "mad": 0,
+          "minimum": 0,
+          "maximum": 0,
+          "n": 5
+        }
+      ],
+      "normalized": [
+        {
+          "median": 0.00015999840001599985,
+          "mad": 0.0,
+          "minimum": 0.00015999840001599985,
+          "maximum": 0.00015999840001599985,
+          "n": 5
+        },
+        {
+          "median": 0.008879911200887991,
+          "mad": 0.0,
+          "minimum": 0.008879911200887991,
+          "maximum": 0.008879911200887991,
+          "n": 5
+        },
+        {
+          "median": 2.0,
+          "mad": 0.0,
+          "minimum": 2.0,
+          "maximum": 2.0,
+          "n": 5
+        },
+        {
+          "median": 0.0,
+          "mad": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "n": 5
+        }
+      ]
+    },
+    "vectors": {
+      "absolute": [
+        16.0,
+        888,
+        16.0,
+        0
+      ],
+      "normalized": [
+        0.00015999840001599985,
+        0.008879911200887991,
+        2.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "state_id": "regional_aggregate-n200000-eu50-delay0",
+    "family": "regional_aggregate",
+    "volume": 200000,
+    "physical_key": {
+      "aggregation_layers": [
+        "gac_operator",
+        "regional_operator",
+        "worker_operator"
+      ],
+      "repartition": false,
+      "temp_write": false
+    },
+    "summaries": {
+      "absolute": [
+        {
+          "median": 16.0,
+          "mad": 0.0,
+          "minimum": 16.0,
+          "maximum": 16.0,
+          "n": 5
+        },
+        {
+          "median": 904,
+          "mad": 0,
+          "minimum": 904,
+          "maximum": 904,
+          "n": 5
+        },
+        {
+          "median": 16.0,
+          "mad": 0.0,
+          "minimum": 16.0,
+          "maximum": 16.0,
+          "n": 5
+        },
+        {
+          "median": 0,
+          "mad": 0,
+          "minimum": 0,
+          "maximum": 0,
+          "n": 5
+        }
+      ],
+      "normalized": [
+        {
+          "median": 7.999960000199999e-05,
+          "mad": 0.0,
+          "minimum": 7.999960000199999e-05,
+          "maximum": 7.999960000199999e-05,
+          "n": 5
+        },
+        {
+          "median": 0.004519977400113,
+          "mad": 0.0,
+          "minimum": 0.004519977400113,
+          "maximum": 0.004519977400113,
+          "n": 5
+        },
+        {
+          "median": 2.0,
+          "mad": 0.0,
+          "minimum": 2.0,
+          "maximum": 2.0,
+          "n": 5
+        },
+        {
+          "median": 0.0,
+          "mad": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "n": 5
+        }
+      ]
+    },
+    "vectors": {
+      "absolute": [
+        16.0,
+        904,
+        16.0,
+        0
+      ],
+      "normalized": [
+        7.999960000199999e-05,
+        0.004519977400113,
+        2.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "state_id": "regional_aggregate-n400000-eu50-delay0",
+    "family": "regional_aggregate",
+    "volume": 400000,
+    "physical_key": {
+      "aggregation_layers": [
+        "gac_operator",
+        "regional_operator",
+        "worker_operator"
+      ],
+      "repartition": false,
+      "temp_write": false
+    },
+    "summaries": {
+      "absolute": [
+        {
+          "median": 16.0,
+          "mad": 0.0,
+          "minimum": 16.0,
+          "maximum": 16.0,
+          "n": 5
+        },
+        {
+          "median": 920,
+          "mad": 0,
+          "minimum": 920,
+          "maximum": 920,
+          "n": 5
+        },
+        {
+          "median": 16.0,
+          "mad": 0.0,
+          "minimum": 16.0,
+          "maximum": 16.0,
+          "n": 5
+        },
+        {
+          "median": 0,
+          "mad": 0,
+          "minimum": 0,
+          "maximum": 0,
+          "n": 5
+        }
+      ],
+      "normalized": [
+        {
+          "median": 3.999990000025e-05,
+          "mad": 0.0,
+          "minimum": 3.999990000025e-05,
+          "maximum": 3.999990000025e-05,
+          "n": 5
+        },
+        {
+          "median": 0.002299994250014375,
+          "mad": 0.0,
+          "minimum": 0.002299994250014375,
+          "maximum": 0.002299994250014375,
+          "n": 5
+        },
+        {
+          "median": 2.0,
+          "mad": 0.0,
+          "minimum": 2.0,
+          "maximum": 2.0,
+          "n": 5
+        },
+        {
+          "median": 0.0,
+          "mad": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "n": 5
+        }
+      ]
+    },
+    "vectors": {
+      "absolute": [
+        16.0,
+        920,
+        16.0,
+        0
+      ],
+      "normalized": [
+        3.999990000025e-05,
+        0.002299994250014375,
+        2.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "state_id": "repartition_join-n100000-eu50-delay0",
+    "family": "repartition_join",
+    "volume": 100000,
+    "physical_key": {
+      "aggregation_layers": [
+        "gac_operator",
+        "regional_operator",
+        "worker_operator"
+      ],
+      "repartition": true,
+      "temp_write": true
+    },
+    "summaries": {
+      "absolute": [
+        {
+          "median": 16.0,
+          "mad": 0.0,
+          "minimum": 16.0,
+          "maximum": 16.0,
+          "n": 5
+        },
+        {
+          "median": 888,
+          "mad": 0,
+          "minimum": 888,
+          "maximum": 888,
+          "n": 5
+        },
+        {
+          "median": 16.0,
+          "mad": 0.0,
+          "minimum": 16.0,
+          "maximum": 16.0,
+          "n": 5
+        },
+        {
+          "median": 172032,
+          "mad": 0,
+          "minimum": 172032,
+          "maximum": 172032,
+          "n": 5
+        }
+      ],
+      "normalized": [
+        {
+          "median": 0.00013792984543236695,
+          "mad": 0.0,
+          "minimum": 0.00013792984543236695,
+          "maximum": 0.00013792984543236695,
+          "n": 5
+        },
+        {
+          "median": 0.0076551064214963665,
+          "mad": 0.0,
+          "minimum": 0.0076551064214963665,
+          "maximum": 0.0076551064214963665,
+          "n": 5
+        },
+        {
+          "median": 2.0,
+          "mad": 0.0,
+          "minimum": 2.0,
+          "maximum": 2.0,
+          "n": 5
+        },
+        {
+          "median": 1.4830216980888096,
+          "mad": 0.0,
+          "minimum": 1.4830216980888096,
+          "maximum": 1.4830216980888096,
+          "n": 5
+        }
+      ]
+    },
+    "vectors": {
+      "absolute": [
+        16.0,
+        888,
+        16.0,
+        172032
+      ],
+      "normalized": [
+        0.00013792984543236695,
+        0.0076551064214963665,
+        2.0,
+        1.4830216980888096
+      ]
+    }
+  },
+  {
+    "state_id": "repartition_join-n200000-eu50-delay0",
+    "family": "repartition_join",
+    "volume": 200000,
+    "physical_key": {
+      "aggregation_layers": [
+        "gac_operator",
+        "regional_operator",
+        "worker_operator"
+      ],
+      "repartition": true,
+      "temp_write": true
+    },
+    "summaries": {
+      "absolute": [
+        {
+          "median": 16.0,
+          "mad": 0.0,
+          "minimum": 16.0,
+          "maximum": 16.0,
+          "n": 5
+        },
+        {
+          "median": 904,
+          "mad": 0,
+          "minimum": 904,
+          "maximum": 904,
+          "n": 5
+        },
+        {
+          "median": 16.0,
+          "mad": 0.0,
+          "minimum": 16.0,
+          "maximum": 16.0,
+          "n": 5
+        },
+        {
+          "median": 335872,
+          "mad": 0,
+          "minimum": 335872,
+          "maximum": 335872,
+          "n": 5
+        }
+      ],
+      "normalized": [
+        {
+          "median": 7.40737311401336e-05,
+          "mad": 0.0,
+          "minimum": 7.40737311401336e-05,
+          "maximum": 7.40737311401336e-05,
+          "n": 5
+        },
+        {
+          "median": 0.004185165809417549,
+          "mad": 0.0,
+          "minimum": 0.004185165809417549,
+          "maximum": 0.004185165809417549,
+          "n": 5
+        },
+        {
+          "median": 2.0,
+          "mad": 0.0,
+          "minimum": 2.0,
+          "maximum": 2.0,
+          "n": 5
+        },
+        {
+          "median": 1.5549557640936849,
+          "mad": 0.0,
+          "minimum": 1.5549557640936849,
+          "maximum": 1.5549557640936849,
+          "n": 5
+        }
+      ]
+    },
+    "vectors": {
+      "absolute": [
+        16.0,
+        904,
+        16.0,
+        335872
+      ],
+      "normalized": [
+        7.40737311401336e-05,
+        0.004185165809417549,
+        2.0,
+        1.5549557640936849
+      ]
+    }
+  },
+  {
+    "state_id": "repartition_join-n400000-eu50-delay0",
+    "family": "repartition_join",
+    "volume": 400000,
+    "physical_key": {
+      "aggregation_layers": [
+        "gac_operator",
+        "regional_operator",
+        "worker_operator"
+      ],
+      "repartition": true,
+      "temp_write": true
+    },
+    "summaries": {
+      "absolute": [
+        {
+          "median": 16.0,
+          "mad": 0.0,
+          "minimum": 16.0,
+          "maximum": 16.0,
+          "n": 5
+        },
+        {
+          "median": 904,
+          "mad": 0,
+          "minimum": 904,
+          "maximum": 904,
+          "n": 5
+        },
+        {
+          "median": 16.0,
+          "mad": 0.0,
+          "minimum": 16.0,
+          "maximum": 16.0,
+          "n": 5
+        },
+        {
+          "median": 663552,
+          "mad": 0,
+          "minimum": 663552,
+          "maximum": 663552,
+          "n": 5
+        }
+      ],
+      "normalized": [
+        {
+          "median": 3.8461446006139407e-05,
+          "mad": 0.0,
+          "minimum": 3.8461446006139407e-05,
+          "maximum": 3.8461446006139407e-05,
+          "n": 5
+        },
+        {
+          "median": 0.0021730716993468764,
+          "mad": 0.0,
+          "minimum": 0.0021730716993468764,
+          "maximum": 0.0021730716993468764,
+          "n": 5
+        },
+        {
+          "median": 2.0,
+          "mad": 0.0,
+          "minimum": 2.0,
+          "maximum": 2.0,
+          "n": 5
+        },
+        {
+          "median": 1.5950730887666136,
+          "mad": 0.0,
+          "minimum": 1.5950730887666136,
+          "maximum": 1.5950730887666136,
+          "n": 5
+        }
+      ]
+    },
+    "vectors": {
+      "absolute": [
+        16.0,
+        904,
+        16.0,
+        663552
+      ],
+      "normalized": [
+        3.8461446006139407e-05,
+        0.0021730716993468764,
+        2.0,
+        1.5950730887666136
+      ]
+    }
+  }
+]

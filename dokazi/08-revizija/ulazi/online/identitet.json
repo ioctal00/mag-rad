@@ -1,0 +1,12 @@
+{
+  "files": {
+    "benchmarks/baseline/sql/queries/gac-heavy-finalization.sql": "c4a159f2394243648972896b60c9108610ddac9590696c384c9bec1ab0c4d836",
+    "benchmarks/baseline/sql/queries/large-fdw-flow.sql": "fbe685e08cf23ef983088524213fa2696433af697c7dd75fa1abfc55f5e23dd5",
+    "benchmarks/rezijski-trosak-upareni/PROTOKOL.md": "a13c87a09368f816e1e55dbc30ee013dba0d3b9047057a83acb82258fc60c252",
+    "benchmarks/rezijski-trosak-upareni/pokreni.py": "3728a4598d24dde3ae513b1d0d1c3ea80216be9983587fcf18cb1b4b5fa8ea2c",
+    "benchmarks/rezijski-trosak-upareni/remote.py": "d9c772a4d9cda1fba5588e807c3fe44d4fe7fc627314dc0b123aa9375a785de6"
+  },
+  "git": "92a99343b557d3419fc53615981bc14a9d1d1634",
+  "seed": 20261129,
+  "utc": "20261129114933"
+}

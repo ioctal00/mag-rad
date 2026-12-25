@@ -1,0 +1,473 @@
+{
+  "schema_version": "citracer-readiness-panel-v1",
+  "panel_id": "mechanism-diff-panel-v1",
+  "environment_contract": {
+    "topology_id": "n3-gac-eu-us-apac-two-workers",
+    "postgresql_major": 18,
+    "citus_major": 14,
+    "region_count": 3,
+    "workers_per_region": 2,
+    "shard_count": 32,
+    "required_capabilities": {
+      "global_users": true,
+      "reference_table": "tenants",
+      "regional_targets": ["eu", "us", "apac"]
+    }
+  },
+  "executions": [
+    {
+      "execution_id": "01-fdw-fetch-small",
+      "phase": "balanced-n3-medium",
+      "required_state": "fdw_fetch_size_100_network_default",
+      "label": "large FDW flow, fetch size 100",
+      "logical_question_id": "large-fdw-flow",
+      "query_variant_id": "fetch-small",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/large-fdw-flow.sql",
+      "timeout_seconds": 300
+      ,"trace_expectations": {
+        "assertions": ["materialized_on_gac", "three_fdw_branches", "large_region_to_gac_row_flow"]
+      }
+    },
+    {
+      "execution_id": "02-fdw-fetch-large",
+      "phase": "balanced-n3-medium",
+      "required_state": "fdw_fetch_size_10000_network_default",
+      "label": "large FDW flow, fetch size 10000",
+      "logical_question_id": "large-fdw-flow",
+      "query_variant_id": "fetch-large",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/large-fdw-flow.sql",
+      "timeout_seconds": 300
+      ,"trace_expectations": {
+        "assertions": ["materialized_on_gac", "three_fdw_branches", "large_region_to_gac_row_flow"]
+      }
+    },
+    {
+      "execution_id": "03-gac-finalize-low-memory",
+      "phase": "balanced-n3-medium",
+      "required_state": "network_default",
+      "label": "GAC finalization with low memory",
+      "logical_question_id": "gac-finalization-memory",
+      "query_variant_id": "work-mem-low",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "session_settings": {"work_mem": "64kB"},
+      "sql_path": "queries/gac-heavy-finalization.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["gac_finalization_operator", "fixed_time_predicate", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "04-gac-finalize-high-memory",
+      "phase": "balanced-n3-medium",
+      "required_state": "network_default",
+      "label": "GAC finalization with high memory",
+      "logical_question_id": "gac-finalization-memory",
+      "query_variant_id": "work-mem-high",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "session_settings": {"work_mem": "256MB"},
+      "sql_path": "queries/gac-heavy-finalization.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["gac_finalization_operator", "fixed_time_predicate", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "05-regional-finalize-low-memory",
+      "phase": "balanced-n3-medium",
+      "required_state": "eu_cluster_work_mem_64kB",
+      "label": "regional finalization with low memory",
+      "logical_question_id": "regional-finalization-memory",
+      "query_variant_id": "work-mem-low",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/regional-heavy-finalization.sql",
+      "timeout_seconds": 240,
+      "trace_expectations": {
+        "assertions": ["regional_finalization_operator", "fixed_time_predicate", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "06-regional-finalize-high-memory",
+      "phase": "balanced-n3-medium",
+      "required_state": "eu_cluster_work_mem_256MB",
+      "label": "regional finalization with high memory",
+      "logical_question_id": "regional-finalization-memory",
+      "query_variant_id": "work-mem-high",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/regional-heavy-finalization.sql",
+      "timeout_seconds": 240,
+      "trace_expectations": {
+        "assertions": ["regional_finalization_operator", "fixed_time_predicate", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "07-remote-path-delay-eu",
+      "phase": "balanced-n3-medium",
+      "required_state": "eu_region_egress_delay_120ms",
+      "label": "regional branches with controlled EU path delay",
+      "logical_question_id": "controlled-regional-remote-path-delay",
+      "query_variant_id": "eu-delayed",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/three-region-count.sql",
+      "timeout_seconds": 240,
+      "trace_expectations": {
+        "assertions": ["three_fdw_branches", "three_regional_statements", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "08-remote-path-default",
+      "phase": "balanced-n3-medium",
+      "required_state": "network_default",
+      "label": "regional branches after controlled path delay removal",
+      "logical_question_id": "controlled-regional-remote-path-delay",
+      "query_variant_id": "network-default",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/three-region-count.sql",
+      "timeout_seconds": 240,
+      "trace_expectations": {
+        "assertions": ["three_fdw_branches", "three_regional_statements", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "09-reference-join-gac",
+      "phase": "balanced-n3-medium",
+      "required_state": "network_default",
+      "label": "reference table join finalized on GAC",
+      "logical_question_id": "reference-join-pushdown",
+      "query_variant_id": "gac-join",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/reference-join-gac.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["gac_join_present", "materialized_on_gac", "three_fdw_regions", "large_region_to_gac_row_flow"]
+      }
+    },
+    {
+      "execution_id": "10-reference-join-regional",
+      "phase": "balanced-n3-medium",
+      "required_state": "network_default",
+      "label": "region-partitioned reference join retained on GAC",
+      "logical_question_id": "reference-join-pushdown",
+      "query_variant_id": "region-partitioned-gac-join",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/reference-join-regional.sql",
+      "timeout_seconds": 240,
+      "trace_expectations": {
+        "assertions": ["gac_join_present", "reference_replica_read", "repartition_stage_count_equals_zero"]
+      }
+    },
+    {
+      "execution_id": "11-colocated-join-gac",
+      "phase": "balanced-n3-medium",
+      "required_state": "network_default",
+      "label": "colocated distributed join finalized on GAC",
+      "logical_question_id": "colocated-join-pushdown",
+      "query_variant_id": "gac-join",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/colocated-join-gac.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["gac_join_present", "materialized_on_gac", "three_fdw_regions", "large_region_to_gac_row_flow"]
+      }
+    },
+    {
+      "execution_id": "12-colocated-join-regional",
+      "phase": "balanced-n3-medium",
+      "required_state": "network_default",
+      "label": "region-partitioned colocated join retained on GAC",
+      "logical_question_id": "colocated-join-pushdown",
+      "query_variant_id": "region-partitioned-gac-join",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/colocated-join-regional.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["gac_join_present", "repartition_stage_count_equals_zero"]
+      }
+    },
+    {
+      "execution_id": "13-remote-distributed-join",
+      "phase": "balanced-n3-medium",
+      "required_state": "network_default",
+      "label": "direct non-colocated distributed join",
+      "logical_question_id": "remote-to-broadcast-join",
+      "query_variant_id": "direct-distributed",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/remote-distributed-join.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "on_failure": "unsupported_pair",
+        "assertions": ["repartition_stage_present", "recursive_subplan_absent"]
+      }
+    },
+    {
+      "execution_id": "14-broadcast-small-side-join",
+      "phase": "balanced-n3-medium",
+      "required_state": "network_default_plan_must_confirm_broadcast",
+      "label": "materialized small-side distributed join",
+      "logical_question_id": "remote-to-broadcast-join",
+      "query_variant_id": "recursive-broadcast",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/broadcast-small-side-join.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "on_failure": "unsupported_pair",
+        "assertions": ["recursive_intermediate_result_present", "read_intermediate_result_present", "repartition_stage_absent"]
+      }
+    },
+    {
+      "execution_id": "15-reshuffle-low-memory",
+      "phase": "balanced-n3-medium",
+      "required_state": "eu_cluster_work_mem_64kB",
+      "label": "reshuffle join with low memory",
+      "logical_question_id": "reshuffle-memory",
+      "query_variant_id": "work-mem-low",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/reshuffle-join.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["repartition_stage_present", "read_intermediate_result_present", "regional_worker_plan_contains_join", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "16-reshuffle-high-memory",
+      "phase": "balanced-n3-medium",
+      "required_state": "eu_cluster_work_mem_256MB",
+      "label": "reshuffle join with high memory",
+      "logical_question_id": "reshuffle-memory",
+      "query_variant_id": "work-mem-high",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/reshuffle-join.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["repartition_stage_present", "read_intermediate_result_present", "regional_worker_plan_contains_join", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "17-hot-shards-dispersed",
+      "phase": "eu-hot-n3-medium",
+      "required_state": "eu_hot_shards_dispersed",
+      "label": "hot tenant work with dispersed hot shards",
+      "logical_question_id": "hot-shard-placement",
+      "query_variant_id": "dispersed",
+      "dataset_snapshot_id": "n3-medium-eu-hot-wide-global-dim-v1",
+      "sql_path": "queries/hot-tenant-worker-probe.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["worker_shard_plans_present", "multiple_worker_executions_present", "worker_finalization_operator", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "18-hot-shards-concentrated",
+      "phase": "eu-hot-n3-medium",
+      "required_state": "eu_hot_shards_concentrated",
+      "label": "hot tenant work with concentrated hot shards",
+      "logical_question_id": "hot-shard-placement",
+      "query_variant_id": "concentrated",
+      "dataset_snapshot_id": "n3-medium-eu-hot-wide-global-dim-v1",
+      "sql_path": "queries/hot-tenant-worker-probe.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["worker_shard_plans_present", "multiple_worker_executions_present", "worker_finalization_operator", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "19-hot-worker-low-memory",
+      "phase": "eu-hot-n3-medium",
+      "required_state": "hot_shards_concentrated_dominant_worker_work_mem_64kB",
+      "label": "hot worker shard scan with low memory",
+      "logical_question_id": "hot-worker-memory",
+      "query_variant_id": "dominant-worker-low-memory",
+      "dataset_snapshot_id": "n3-medium-eu-hot-wide-global-dim-v1",
+      "state_parameters": {
+        "target_worker": "$dominant_hot_worker",
+        "expected_hot_colocation_groups": "$audited_hot_colocation_groups",
+        "target_work_mem": "64kB",
+        "unchanged_peer_work_mem": "$captured_default",
+        "rollback_required": true
+      },
+      "sql_path": "queries/hot-worker-memory.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["worker_shard_plans_present", "multiple_worker_executions_present", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "20-hot-worker-high-memory",
+      "phase": "eu-hot-n3-medium",
+      "required_state": "hot_shards_concentrated_dominant_worker_work_mem_256MB",
+      "label": "hot worker shard scan with high memory",
+      "logical_question_id": "hot-worker-memory",
+      "query_variant_id": "dominant-worker-high-memory",
+      "dataset_snapshot_id": "n3-medium-eu-hot-wide-global-dim-v1",
+      "state_parameters": {
+        "target_worker": "$dominant_hot_worker",
+        "expected_hot_colocation_groups": "$audited_hot_colocation_groups",
+        "target_work_mem": "256MB",
+        "unchanged_peer_work_mem": "$captured_default",
+        "rollback_required": true
+      },
+      "sql_path": "queries/hot-worker-memory.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["worker_shard_plans_present", "multiple_worker_executions_present", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "21-quick-three-region-pushdown",
+      "phase": "balanced-n3-medium",
+      "required_state": "network_default",
+      "label": "quick pushdown across three regions",
+      "logical_question_id": "quick-three-region-pushdown",
+      "query_variant_id": "three-region",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "../../examples/queries/readiness/quick-n3-pushdown.sql",
+      "timeout_seconds": 120,
+      "trace_expectations": {
+        "assertions": ["three_fdw_branches", "three_regional_statements", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "22-async-fdw-disabled",
+      "phase": "balanced-n3-medium",
+      "required_state": "fdw_async_false_fetch_default_network_default",
+      "label": "three-region aggregate with synchronous FDW branches",
+      "logical_question_id": "async-fdw-three-regions",
+      "query_variant_id": "async-disabled",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "../../examples/queries/readiness/async-n3-aggregate.sql",
+      "timeout_seconds": 180,
+      "trace_expectations": {
+        "assertions": ["three_fdw_branches", "async_capable_false", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "23-async-fdw-enabled",
+      "phase": "balanced-n3-medium",
+      "required_state": "fdw_async_true_fetch_default_network_default",
+      "label": "three-region aggregate with asynchronous FDW branches",
+      "logical_question_id": "async-fdw-three-regions",
+      "query_variant_id": "async-enabled",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "../../examples/queries/readiness/async-n3-aggregate.sql",
+      "timeout_seconds": 180,
+      "trace_expectations": {
+        "assertions": ["three_fdw_branches", "async_capable_true", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "24-apac-repartition-join",
+      "phase": "balanced-n3-medium",
+      "required_state": "network_default",
+      "label": "APAC non-colocated repartition join",
+      "logical_question_id": "apac-repartition-join",
+      "query_variant_id": "repartition",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "../../examples/queries/readiness/apac-repartition-join.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["repartition_stage_present", "apac_worker_plans_present", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "25-negative-control-a",
+      "phase": "balanced-n3-medium",
+      "required_state": "network_default",
+      "label": "negative control, first execution",
+      "logical_question_id": "negative-control-repeat",
+      "query_variant_id": "repeat-a",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/large-fdw-flow.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["materialized_on_gac", "three_fdw_branches", "large_region_to_gac_row_flow"]
+      }
+    },
+    {
+      "execution_id": "26-negative-control-b",
+      "phase": "balanced-n3-medium",
+      "required_state": "network_default",
+      "label": "negative control, repeated execution",
+      "logical_question_id": "negative-control-repeat",
+      "query_variant_id": "repeat-b",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/large-fdw-flow.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["materialized_on_gac", "three_fdw_branches", "large_region_to_gac_row_flow"]
+      }
+    },
+    {
+      "execution_id": "27-repartition-mechanism",
+      "phase": "balanced-n3-medium",
+      "required_state": "network_default",
+      "label": "non-colocated join requiring repartition",
+      "logical_question_id": "repartition-to-colocated",
+      "query_variant_id": "repartition",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/reshuffle-join.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["repartition_stage_present", "read_intermediate_result_present", "regional_worker_plan_contains_join", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "28-colocated-mechanism",
+      "phase": "balanced-n3-medium",
+      "required_state": "network_default",
+      "label": "equivalent colocated join without repartition",
+      "logical_question_id": "repartition-to-colocated",
+      "query_variant_id": "colocated",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/colocated-join-summary.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["repartition_stage_absent", "regional_worker_plan_contains_join", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "29-repeated-eu-fdw-branches",
+      "phase": "balanced-n3-medium",
+      "required_state": "network_default",
+      "label": "two equivalent FDW branches to one region",
+      "logical_question_id": "same-region-fdw-branch-collapse",
+      "query_variant_id": "two-materialized-branches",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/repeated-eu-fdw-branches.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["two_fdw_branches_one_region", "nonempty_input"]
+      }
+    },
+    {
+      "execution_id": "30-shared-eu-fdw-branch",
+      "phase": "balanced-n3-medium",
+      "required_state": "network_default",
+      "label": "one shared FDW branch reused on GAC",
+      "logical_question_id": "same-region-fdw-branch-collapse",
+      "query_variant_id": "one-shared-materialized-branch",
+      "dataset_snapshot_id": "n3-medium-balanced-wide-global-dim-v1",
+      "sql_path": "queries/shared-eu-fdw-branch.sql",
+      "timeout_seconds": 300,
+      "trace_expectations": {
+        "assertions": ["one_fdw_branch_one_region", "nonempty_input"]
+      }
+    }
+  ],
+  "comparisons": [
+    {"comparison_id": "fdw-fetch-size", "before_execution_id": "01-fdw-fetch-small", "after_execution_id": "02-fdw-fetch-large", "logical_question_id": "large-fdw-flow", "declared_action": {"action_id": "increase-fdw-fetch-size", "label": "fetch_size 100 to 10000"}, "expected_result_contract": {"same_result": true, "shape": "ordered_rows", "rule": "exact_serialized_result_sha256"}},
+    {"comparison_id": "gac-finalization-memory", "before_execution_id": "03-gac-finalize-low-memory", "after_execution_id": "04-gac-finalize-high-memory", "logical_question_id": "gac-finalization-memory", "declared_action": {"action_id": "increase-gac-work-mem", "label": "GAC work_mem 64kB to 256MB"}, "expected_result_contract": {"same_result": true, "shape": "single_row", "rule": "exact_serialized_result_sha256"}},
+    {"comparison_id": "regional-finalization-memory", "before_execution_id": "05-regional-finalize-low-memory", "after_execution_id": "06-regional-finalize-high-memory", "logical_question_id": "regional-finalization-memory", "declared_action": {"action_id": "increase-regional-work-mem", "label": "Regional work_mem 64kB to 256MB"}, "expected_result_contract": {"same_result": true, "shape": "single_row", "rule": "exact_serialized_result_sha256"}},
+    {"comparison_id": "controlled-regional-remote-path-delay", "before_execution_id": "07-remote-path-delay-eu", "after_execution_id": "08-remote-path-default", "logical_question_id": "controlled-regional-remote-path-delay", "declared_action": {"action_id": "remove-eu-network-delay", "label": "Remove controlled EU path delay"}, "expected_result_contract": {"same_result": true, "shape": "ordered_rows", "rule": "exact_serialized_result_sha256"}},
+    {"comparison_id": "reference-join-pushdown", "before_execution_id": "09-reference-join-gac", "after_execution_id": "10-reference-join-regional", "logical_question_id": "reference-join-pushdown", "declared_action": {"action_id": "push-reference-join-regionally", "label": "Move reference-table join into regional branches"}, "expected_result_contract": {"same_result": true, "shape": "ordered_rows", "rule": "exact_serialized_result_sha256"}},
+    {"comparison_id": "colocated-join-pushdown", "before_execution_id": "11-colocated-join-gac", "after_execution_id": "12-colocated-join-regional", "logical_question_id": "colocated-join-pushdown", "declared_action": {"action_id": "push-colocated-join-regionally", "label": "Move colocated distributed join into regional branches"}, "expected_result_contract": {"same_result": true, "shape": "ordered_rows", "rule": "exact_serialized_result_sha256"}},
+    {"comparison_id": "remote-to-broadcast-join", "before_execution_id": "13-remote-distributed-join", "after_execution_id": "14-broadcast-small-side-join", "logical_question_id": "remote-to-broadcast-join", "declared_action": {"action_id": "materialize-small-join-side", "label": "Materialize and broadcast the small join side"}, "expected_result_contract": {"same_result": true, "shape": "single_row", "rule": "exact_serialized_result_sha256"}},
+    {"comparison_id": "reshuffle-memory", "before_execution_id": "15-reshuffle-low-memory", "after_execution_id": "16-reshuffle-high-memory", "logical_question_id": "reshuffle-memory", "declared_action": {"action_id": "increase-reshuffle-work-mem", "label": "Regional work_mem 64kB to 256MB"}, "expected_result_contract": {"same_result": true, "shape": "single_row", "rule": "exact_serialized_result_sha256"}},
+    {"comparison_id": "hot-shard-placement", "before_execution_id": "17-hot-shards-dispersed", "after_execution_id": "18-hot-shards-concentrated", "logical_question_id": "hot-shard-placement", "declared_action": {"action_id": "concentrate-hot-shards", "label": "Move hot-bearing colocation groups to one worker"}, "expected_result_contract": {"same_result": true, "shape": "single_row", "rule": "exact_serialized_result_sha256"}},
+    {"comparison_id": "hot-worker-memory", "before_execution_id": "19-hot-worker-low-memory", "after_execution_id": "20-hot-worker-high-memory", "logical_question_id": "hot-worker-memory", "declared_action": {"action_id": "increase-hot-worker-work-mem", "label": "Dominant worker work_mem 64kB to 256MB"}, "expected_result_contract": {"same_result": true, "shape": "single_row", "rule": "exact_serialized_result_sha256"}},
+    {"comparison_id": "async-fdw-three-regions", "before_execution_id": "22-async-fdw-disabled", "after_execution_id": "23-async-fdw-enabled", "logical_question_id": "async-fdw-three-regions", "declared_action": {"action_id": "enable-async-fdw", "label": "Set async_capable from false to true on regional FDW servers"}, "expected_result_contract": {"same_result": true, "shape": "single_row", "rule": "exact_serialized_result_sha256"}},
+    {"comparison_id": "negative-control-repeat", "before_execution_id": "25-negative-control-a", "after_execution_id": "26-negative-control-b", "logical_question_id": "negative-control-repeat", "declared_action": null, "expected_result_contract": {"same_result": true, "shape": "ordered_rows", "rule": "exact_serialized_result_sha256"}},
+    {"comparison_id": "repartition-to-colocated", "before_execution_id": "27-repartition-mechanism", "after_execution_id": "28-colocated-mechanism", "logical_question_id": "repartition-to-colocated", "declared_action": {"action_id": "use-colocated-distribution", "label": "Rewrite the join to use the colocated user relation"}, "expected_result_contract": {"same_result": true, "shape": "single_row", "rule": "exact_serialized_result_sha256"}},
+    {"comparison_id": "same-region-fdw-branch-collapse", "before_execution_id": "29-repeated-eu-fdw-branches", "after_execution_id": "30-shared-eu-fdw-branch", "logical_question_id": "same-region-fdw-branch-collapse", "declared_action": {"action_id": "share-repeated-fdw-input", "label": "Reuse one materialized EU input instead of executing two equivalent FDW branches"}, "expected_result_contract": {"same_result": true, "shape": "single_row", "rule": "exact_serialized_result_sha256"}}
+  ]
+}

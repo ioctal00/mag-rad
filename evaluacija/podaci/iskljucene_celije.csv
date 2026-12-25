@@ -1,0 +1,11 @@
+campaign,excluded_states,target_matrix,exclusion_rule_physical,measured_evidence
+topology,09-reference-join-gac vs 10-reference-join-regional,M x N,"Regionalne putanje fizicki identicne (DRF=1.0, W=193507, Tc/W=30.0, wj=0 na oba stanja); razlika samo na GAC sloju.","d_P8D=0.000, d_P11D=0.000"
+topology,11-colocated-join-gac vs 12-colocated-join-regional,M x N,"Regionalne putanje fizicki identicne (DRF=1.0, W=193507, Tc/W=38.0, wj=0 na oba stanja); razlika samo na GAC sloju.","d_P8D=0.000, d_P11D=0.000"
+L2a,L2a_LQ1_detail_64M_64K,M1 x M2 (agg x wsp),Pri wrk_work_mem=64kB na detaljnom toku bez agregacije nije doslo do worker spilla.,T_w=0 B (0/9 putanja)
+L2a,L2a_LQ4_window_64M_64K,M x N / M1 x M2,Window upit nije aktivirao worker spill na wrk_work_mem=64kB (radi samo koordinatorov spill).,T_w=0 B (0/9 putanja)
+L2b,L2b_LQ5_col_detail_64M_64K,M1 x M2 (2x2x2 kocka),Kolocirani detaljni tok nije aktivirao worker spill na 64kB; zato LQ5 ostvaruje 7/8 celija kocke (3 potpuna 2x2 lica).,T_w=0 B (0/9 putanja)
+L2b,L2b_LQ6_col_detail_64M_64K i L2b_LQ6_col_partial_64M_64K,M1 x M2 (rep x wsp),Kolocirana LQ6 stanja nisu aktivirala worker spill na 64kB; zato LQ6 ulazi samo u lica rep x agg i (agg x wsp | rep=1).,T_w=0 B (0/18 putanja)
+L2c,L2c_LQ2_unif_64M_64K i L2c_LQ2_skew_64M_64K,M1 x M2 (skew x wsp),"LQ2 detaljni tok nije aktivirao worker spill na 64kB (samo cisti kontrast skew-a, ne 2x2 mjesavina).",T_w=0 B (0/18 putanja)
+mixture,"coordinator_local_join (xlarge, reg_wm=262144kB)",M x N (csp x 64x),"Na xlarge obimu (6,4M) i visoki reg_work_mem (256MB) prelazi u koordinatorov spill, pa nedostaje cista celija bez spilla (koristen small->large 16x).",regional_spill=1 na 8/8 xlarge stanja
+mixture,"derived_side_join, coordinator_local_join, ordered_statistic (wsp)",M x N / M1 x M2 (wsp),"Ove tri familije ne ostvaruju cist worker spill na sva 4 stanja (wsp=0 vecinom), pa ne ulaze u worker_spill 2x2 blokove.",wsp=0 na >95% stanja
+L2d,L2b/L2c mjesovite celije i LQ5_col na 4x obimu,M x N (col vs rep x 4x),L2d sadrzi samo LQ1 detail/partial i LQ5 rep_partial na 4x/WAN40 (bez LQ5 col_partial na 4x); zabiljezeno kao granica pokrivenosti bez novih mjerenja.,nedostaje parnjak na 4x obimu

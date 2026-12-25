@@ -1,0 +1,50 @@
+[
+  {
+    "N_star_bytes": 1.0,
+    "N_star_time": 0.978,
+    "direct_ms": 2222.0,
+    "identical_result": true,
+    "q": "q1_fanin",
+    "read_ms": 50.7,
+    "refresh_ms": 2123.6,
+    "saved_per_read_B": 12410907.0,
+    "saved_per_read_ms": 2171.3,
+    "wan_ms": 0
+  },
+  {
+    "N_star_bytes": 1.0,
+    "N_star_time": 1.004,
+    "direct_ms": 24564.5,
+    "identical_result": true,
+    "q": "q1_fanin",
+    "read_ms": 51.9,
+    "refresh_ms": 24606.3,
+    "saved_per_read_B": 12410907.0,
+    "saved_per_read_ms": 24512.6,
+    "wan_ms": 60
+  },
+  {
+    "N_star_bytes": 1.0,
+    "N_star_time": 1.011,
+    "direct_ms": 7204.5,
+    "identical_result": true,
+    "q": "q2_preagg",
+    "read_ms": 46.8,
+    "refresh_ms": 7236.2,
+    "saved_per_read_B": 6920.0,
+    "saved_per_read_ms": 7157.7,
+    "wan_ms": 0
+  },
+  {
+    "N_star_bytes": 1.0,
+    "N_star_time": 1.005,
+    "direct_ms": 9927.3,
+    "identical_result": true,
+    "q": "q2_preagg",
+    "read_ms": 52.4,
+    "refresh_ms": 9925.5,
+    "saved_per_read_B": 6920.0,
+    "saved_per_read_ms": 9874.9,
+    "wan_ms": 60
+  }
+]

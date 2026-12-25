@@ -1,0 +1,10 @@
+{
+  "osnovni-korpus": ["main_corpus"],
+  "sql-i-profili": ["H1-500", "H1-500-ponovljeni-pokusaji", "H1-profili", "h1-ciljani-kontrasti", "h1-dopuna-izlaz-sort-v1"],
+  "mehanizmi-i-prenos": ["h1_transfer", "h1_factorial", "blind_phase2", "h1_micro_probes", "single_region_mixture", "worker_spill_localization", "archive/citracer-hypotheses-v2", "archive/h1-physical-transfer-v2", "archive/reference-mixture-preflight-v1", "archive/hierarchical-descriptors-v1", "archive/citracer-formula-transfer-v1", "archive/h1-macro-v1", "d3-ponovna-provjera-20261203"],
+  "topologija-i-okruzenje": ["topology_scaling", "archive/topology-scaling", "h3_controlled", "reprezentacije-L3", "cell-2vcpu"],
+  "novi-upiti-i-logistika": ["external_logistics_main", "external_logistics_pilot", "reprezentacije-L1a", "reprezentacije-L1b", "reprezentacije-L1c", "reprezentacije-L1d", "reprezentacije-L2a", "reprezentacije-L2b", "reprezentacije-L2c", "reprezentacije-L2d"],
+  "kontrolisani-panel-po-uzoru-na-tpch": ["faza2"],
+  "tpch-i-fdw": ["tpch-sf1-prenos", "tpch-sf1-dugi", "tpch-sf1-dopuna-1201", "tpch-fdw-provjera", "tpch-fdw-q20-mali"],
+  "tehnicke-i-dopunske-provjere": ["dopuna-recenzija", "revizija-online-upareno", "arhivski-primjeri", "citracer-popravke-20261202", "citracer-fdw-direktne-sonde", "citracer-fdw-popravka", "citracer-learning-live-smoke", "archive/reconstruction-refresh-v1", "archive/correlation-fix-w6", "archive/worker-timing-validation-v1", "archive/correlation-fix-v1", "archive/diff-localization-v1", "archive/native-source-comparison-v3", "archive/collector-hardening-v1", "archive/tir-current-capture-check-v1", "archive/reconstruction-comparison-v1", "archive/correlation-fix-standard-final", "archive/native-source-comparison-v2"]
+}

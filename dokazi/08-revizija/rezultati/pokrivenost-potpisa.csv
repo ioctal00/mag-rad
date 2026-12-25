@@ -1,0 +1,62 @@
+skup,regionalna_agregacija,repartition,upis_workera,upis_koordinatora,putanja,SQL_familija,stanja,poznat_u_D1
+kontrolisani panel,0,0,0,1,14,1,7,1
+kontrolisani panel,1,0,0,0,14,1,7,1
+kontrolisani panel,1,1,1,0,14,1,7,0
+lokalizacijski panel,1,0,0,0,2,2,2,1
+lokalizacijski panel,1,0,1,0,6,2,6,1
+mješoviti panel,0,0,0,0,26,3,26,1
+mješoviti panel,0,0,0,1,34,3,34,1
+mješoviti panel,0,0,1,0,4,2,4,0
+mješoviti panel,0,0,1,1,4,2,4,1
+mješoviti panel,1,0,0,0,71,5,71,1
+mješoviti panel,1,0,0,1,65,4,65,1
+mješoviti panel,1,0,1,0,19,3,19,1
+mješoviti panel,1,0,1,1,17,3,17,1
+nova logistika,0,0,0,0,48,7,16,1
+nova logistika,0,0,0,1,12,4,4,1
+nova logistika,0,0,1,0,6,2,2,0
+nova logistika,0,1,0,0,6,2,2,0
+nova logistika,0,1,1,0,6,2,2,0
+nova logistika,1,0,0,0,27,5,9,1
+nova logistika,1,0,0,1,6,2,2,1
+nova logistika,1,0,1,0,15,4,5,1
+nova logistika,1,1,0,0,12,2,4,0
+nova logistika,1,1,1,0,6,2,2,0
+novi skup: kontrola,0,0,0,0,4,1,2,1
+novi skup: kontrola,0,0,1,0,8,2,4,0
+novi skup: kontrola,0,1,0,0,12,2,4,0
+novi skup: nove kombinacije,1,1,0,0,18,3,6,0
+novi skup: nove kombinacije,1,1,1,0,18,3,6,0
+parametarski test,0,0,0,0,96,4,32,1
+parametarski test,0,0,0,1,30,4,10,1
+parametarski test,0,0,1,1,18,2,6,1
+razvojni,0,0,0,0,74,6,57,1
+razvojni,0,0,0,1,780,19,335,1
+razvojni,0,0,1,1,30,4,15,1
+razvojni,0,1,0,1,4,4,4,1
+razvojni,0,1,1,1,70,4,42,1
+razvojni,1,0,0,0,125,7,72,1
+razvojni,1,0,0,1,24,3,13,1
+razvojni,1,0,1,0,18,3,10,1
+razvojni,1,0,1,1,55,5,37,1
+stara logistika,0,0,0,0,36,9,18,1
+stara logistika,1,0,0,0,36,9,18,1
+topologija: 4 regiona,0,0,0,0,16,3,6,1
+topologija: 4 regiona,0,0,0,1,49,7,15,1
+topologija: 4 regiona,0,1,0,0,1,1,1,0
+topologija: 4 regiona,0,1,0,1,1,1,1,1
+topologija: 4 regiona,0,1,1,1,2,1,2,1
+topologija: 4 regiona,1,0,0,0,21,3,6,1
+topologija: 4 regiona,1,0,1,0,2,1,2,1
+topologija: 6 workera,0,0,0,0,12,3,6,1
+topologija: 6 workera,0,0,0,1,37,7,13,1
+topologija: 6 workera,0,1,0,0,1,1,1,0
+topologija: 6 workera,0,1,0,1,1,1,1,1
+topologija: 6 workera,0,1,1,1,2,1,2,1
+topologija: 6 workera,1,0,0,0,15,3,7,1
+topologija: polazna,0,0,0,0,14,3,6,1
+topologija: polazna,0,0,0,1,37,7,13,1
+topologija: polazna,0,1,0,0,1,1,1,0
+topologija: polazna,0,1,0,1,1,1,1,1
+topologija: polazna,0,1,1,1,2,1,2,1
+topologija: polazna,1,0,0,0,18,4,8,1

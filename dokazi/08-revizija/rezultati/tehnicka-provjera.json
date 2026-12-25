@@ -1,0 +1,13 @@
+{
+  "usporedbe": 126,
+  "navedena_promjena": 126,
+  "status_rezultata": {
+    "passed": 126
+  },
+  "ponovljiva_fizicka_promjena": {
+    "pozitivan": 22,
+    "nedostaje": 102,
+    "nula": 2
+  },
+  "isti_obracun_i_sheme": 50
+}

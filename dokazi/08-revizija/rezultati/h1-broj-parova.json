@@ -1,0 +1,395 @@
+{
+  "ispravljeno": {
+    "familije": {
+      "events:corpus:dba_local_memory_topk": {
+        "P2": 226,
+        "P3": 179,
+        "P4": 516
+      },
+      "events:corpus:distinct_active_users": {
+        "P2": 36,
+        "P3": 62,
+        "P4": 60
+      },
+      "events:corpus:event_filter_summary": {
+        "P2": 1102,
+        "P2_other": 12
+      },
+      "events:corpus:event_full_scan_summary": {
+        "P2": 366,
+        "P2_other": 2
+      },
+      "events:corpus:event_raw_wide_sample": {
+        "P2": 844,
+        "P2_other": 6,
+        "P3": 14,
+        "P4": 48
+      },
+      "events:corpus:global_user_topk": {
+        "P2": 648
+      },
+      "events:corpus:joined_event_sample": {
+        "P2": 49,
+        "P3": 80,
+        "P4": 83
+      },
+      "events:corpus:joined_event_summary": {
+        "P2": 59,
+        "P3": 71,
+        "P4": 73
+      },
+      "events:corpus:joined_user_value_topk": {
+        "P2": 46,
+        "P3": 83,
+        "P4": 86
+      },
+      "events:corpus:tenant_point_rollup": {
+        "P2": 115,
+        "P2_other": 22,
+        "P3": 10,
+        "P4": 14
+      },
+      "events:corpus:tenant_tier_daily_join": {
+        "P2": 8
+      },
+      "events:corpus:top_tenants": {
+        "P2": 42,
+        "P2_other": 29,
+        "P3": 311,
+        "P4": 144
+      },
+      "events:corpus:user_segment_topk": {
+        "P2": 159,
+        "P3": 355,
+        "P4": 361
+      },
+      "events:corpus:user_value_topk": {
+        "P2": 179,
+        "P2_other": 10,
+        "P3": 444,
+        "P4": 292
+      },
+      "events:formula:agg_raw_or_regional": {
+        "P2": 264,
+        "P3": 24,
+        "P4": 264
+      },
+      "events:formula:formula_join": {
+        "P2": 132
+      },
+      "events:h1_physical:active_users": {
+        "P2": 30,
+        "P2_other": 6,
+        "P3": 12,
+        "P4": 24
+      },
+      "events:h1_physical:category_tenant": {
+        "P2": 30,
+        "P2_other": 6,
+        "P3": 12,
+        "P4": 24
+      },
+      "events:h1_physical:tenant_day": {
+        "P2": 30,
+        "P2_other": 6,
+        "P3": 12,
+        "P4": 24
+      },
+      "events:h1_physical:user_totals": {
+        "P2": 30,
+        "P2_other": 6,
+        "P3": 12,
+        "P4": 24
+      }
+    },
+    "kategorije": {
+      "P2": 4395,
+      "P2_other": 105,
+      "P3": 1681,
+      "P4": 2037
+    }
+  },
+  "izvorno": {
+    "familije": {
+      "events:corpus:dba_local_memory_topk": {
+        "P2": 194,
+        "P3": 276,
+        "P4": 419
+      },
+      "events:corpus:distinct_active_users": {
+        "P3": 122
+      },
+      "events:corpus:event_filter_summary": {
+        "P2": 858,
+        "P2_other": 12
+      },
+      "events:corpus:event_full_scan_summary": {
+        "P2": 278,
+        "P2_other": 2
+      },
+      "events:corpus:event_raw_wide_sample": {
+        "P2": 676,
+        "P2_other": 6,
+        "P3": 26,
+        "P4": 36
+      },
+      "events:corpus:global_user_topk": {
+        "P2": 468
+      },
+      "events:corpus:joined_event_sample": {
+        "P3": 163
+      },
+      "events:corpus:joined_event_summary": {
+        "P3": 144
+      },
+      "events:corpus:joined_user_value_topk": {
+        "P3": 169
+      },
+      "events:corpus:tenant_point_rollup": {
+        "P2_other": 22,
+        "P3": 24
+      },
+      "events:corpus:tenant_tier_daily_join": {},
+      "events:corpus:top_tenants": {
+        "P2": 40,
+        "P2_other": 29,
+        "P3": 311,
+        "P4": 144
+      },
+      "events:corpus:user_segment_topk": {
+        "P3": 716
+      },
+      "events:corpus:user_value_topk": {
+        "P2_other": 10,
+        "P3": 736
+      },
+      "events:formula:agg_raw_or_regional": {
+        "P2": 264,
+        "P3": 24,
+        "P4": 264
+      },
+      "events:formula:formula_join": {
+        "P2": 132
+      },
+      "events:h1_physical:active_users": {
+        "P2": 30,
+        "P2_other": 6,
+        "P3": 12,
+        "P4": 24
+      },
+      "events:h1_physical:category_tenant": {
+        "P2": 30,
+        "P2_other": 6,
+        "P3": 12,
+        "P4": 24
+      },
+      "events:h1_physical:tenant_day": {
+        "P2": 30,
+        "P2_other": 6,
+        "P3": 12,
+        "P4": 24
+      },
+      "events:h1_physical:user_totals": {
+        "P2": 30,
+        "P2_other": 6,
+        "P3": 12,
+        "P4": 24
+      }
+    },
+    "kategorije": {
+      "P2": 3030,
+      "P2_other": 105,
+      "P3": 2759,
+      "P4": 959
+    }
+  },
+  "puni_WAN": {
+    "familije": {
+      "events:corpus:dba_local_memory_topk": {
+        "P2": 226,
+        "P3": 179,
+        "P4": 516
+      },
+      "events:corpus:distinct_active_users": {
+        "P2": 36,
+        "P3": 62,
+        "P4": 60
+      },
+      "events:corpus:event_filter_summary": {
+        "P2": 1112,
+        "P2_other": 12
+      },
+      "events:corpus:event_full_scan_summary": {
+        "P2": 374,
+        "P2_other": 2
+      },
+      "events:corpus:event_raw_wide_sample": {
+        "P2": 854,
+        "P2_other": 6,
+        "P3": 14,
+        "P4": 48
+      },
+      "events:corpus:global_user_topk": {
+        "P2": 664
+      },
+      "events:corpus:joined_event_sample": {
+        "P2": 49,
+        "P3": 80,
+        "P4": 83
+      },
+      "events:corpus:joined_event_summary": {
+        "P2": 59,
+        "P3": 71,
+        "P4": 73
+      },
+      "events:corpus:joined_user_value_topk": {
+        "P2": 46,
+        "P3": 83,
+        "P4": 86
+      },
+      "events:corpus:tenant_point_rollup": {
+        "P2": 115,
+        "P2_other": 22,
+        "P3": 10,
+        "P4": 14
+      },
+      "events:corpus:tenant_tier_daily_join": {
+        "P2": 8
+      },
+      "events:corpus:top_tenants": {
+        "P2": 42,
+        "P2_other": 29,
+        "P3": 311,
+        "P4": 144
+      },
+      "events:corpus:user_segment_topk": {
+        "P2": 159,
+        "P3": 355,
+        "P4": 361
+      },
+      "events:corpus:user_value_topk": {
+        "P2": 179,
+        "P2_other": 10,
+        "P3": 444,
+        "P4": 292
+      },
+      "events:formula:agg_raw_or_regional": {
+        "P2": 264,
+        "P3": 24,
+        "P4": 264
+      },
+      "events:formula:formula_join": {
+        "P2": 132
+      },
+      "events:h1_physical:active_users": {
+        "P2": 30,
+        "P2_other": 6,
+        "P3": 12,
+        "P4": 24
+      },
+      "events:h1_physical:category_tenant": {
+        "P2": 30,
+        "P2_other": 6,
+        "P3": 12,
+        "P4": 24
+      },
+      "events:h1_physical:tenant_day": {
+        "P2": 30,
+        "P2_other": 6,
+        "P3": 12,
+        "P4": 24
+      },
+      "events:h1_physical:user_totals": {
+        "P2": 30,
+        "P2_other": 6,
+        "P3": 12,
+        "P4": 24
+      }
+    },
+    "kategorije": {
+      "P2": 4439,
+      "P2_other": 105,
+      "P3": 1681,
+      "P4": 2037
+    }
+  },
+  "samo_manifest": {
+    "familije": {
+      "events:corpus:dba_local_memory_topk": {},
+      "events:corpus:distinct_active_users": {
+        "P3": 8
+      },
+      "events:corpus:event_filter_summary": {
+        "P2": 14,
+        "P2_other": 12
+      },
+      "events:corpus:event_full_scan_summary": {
+        "P2": 8,
+        "P2_other": 2
+      },
+      "events:corpus:event_raw_wide_sample": {
+        "P2": 10,
+        "P2_other": 6,
+        "P3": 2
+      },
+      "events:corpus:global_user_topk": {
+        "P2": 28
+      },
+      "events:corpus:joined_event_sample": {
+        "P3": 15
+      },
+      "events:corpus:joined_event_summary": {
+        "P3": 14
+      },
+      "events:corpus:joined_user_value_topk": {
+        "P3": 15
+      },
+      "events:corpus:tenant_point_rollup": {
+        "P2_other": 22
+      },
+      "events:corpus:tenant_tier_daily_join": {},
+      "events:corpus:top_tenants": {
+        "P2_other": 29,
+        "P3": 1
+      },
+      "events:corpus:user_segment_topk": {
+        "P3": 19
+      },
+      "events:corpus:user_value_topk": {
+        "P2_other": 10,
+        "P3": 23
+      },
+      "events:formula:agg_raw_or_regional": {
+        "P2": 96
+      },
+      "events:formula:formula_join": {
+        "P2": 48
+      },
+      "events:h1_physical:active_users": {
+        "P2": 18,
+        "P2_other": 6,
+        "P3": 6
+      },
+      "events:h1_physical:category_tenant": {
+        "P2": 18,
+        "P2_other": 6,
+        "P3": 6
+      },
+      "events:h1_physical:tenant_day": {
+        "P2": 18,
+        "P2_other": 6,
+        "P3": 6
+      },
+      "events:h1_physical:user_totals": {
+        "P2": 18,
+        "P2_other": 6,
+        "P3": 6
+      }
+    },
+    "kategorije": {
+      "P2": 276,
+      "P2_other": 105,
+      "P3": 121
+    }
+  }
+}

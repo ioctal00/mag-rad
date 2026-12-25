@@ -1,0 +1,13 @@
+obracun,skala,pravilo,putanje,familije,razlika,donja,gornja
+arhiva,median_iqr,barem_polovina,201,11,-0.009337241,-0.027973302,0.007382705
+arhiva,median_iqr,vise_od_polovine,200,10,-0.009707190,-0.030075572,0.008850479
+arhiva,zscore,barem_polovina,201,11,0.014108393,-0.011065388,0.035559820
+arhiva,zscore,vise_od_polovine,200,10,0.024920150,0.009001273,0.040039680
+bez_zadataka,median_iqr,barem_polovina,201,11,-0.009335069,-0.027972011,0.007389433
+bez_zadataka,median_iqr,vise_od_polovine,200,10,-0.009704852,-0.030074614,0.008858190
+bez_zadataka,zscore,barem_polovina,201,11,0.013623505,-0.011149253,0.034600592
+bez_zadataka,zscore,vise_od_polovine,200,10,0.024386483,0.009124914,0.038974317
+sa_zadacima,median_iqr,barem_polovina,201,11,-0.007410440,-0.023160023,0.007894867
+sa_zadacima,median_iqr,vise_od_polovine,200,10,-0.006247919,-0.024108422,0.010362527
+sa_zadacima,zscore,barem_polovina,201,11,0.025926601,-0.004530809,0.057801813
+sa_zadacima,zscore,vise_od_polovine,200,10,0.037971161,0.013486342,0.064576104

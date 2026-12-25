@@ -1,0 +1,326 @@
+[
+  {
+    "arm": "A1_extension_not_loaded",
+    "latency_average_ms": 0.563,
+    "latency_median_ms": 0.519,
+    "latency_p95_ms": 0.834,
+    "raw_output": "pgbench (18.4 (Ubuntu 18.4-1.pgdg22.04+1))\ntransaction type: /tmp/citracer-pgbench-a1-1.sql\nscaling factor: 1\nquery mode: simple\nnumber of clients: 4\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 60 s\nnumber of transactions actually processed: 425292\nnumber of failed transactions: 0 (0.000%)\nlatency average = 0.563 ms\ninitial connection time = 90.763 ms\ntps = 7098.830973 (without initial connection time)\nstatement latencies in milliseconds and failures:\n         0.560           0 SELECT count(*) FROM pg_catalog.pg_class;\ntransaction_latency_median_ms=0.519000\ntransaction_latency_p95_ms=0.834000\n",
+    "repetition": 1,
+    "tps": 7098.830973
+  },
+  {
+    "arm": "A1_extension_not_loaded",
+    "latency_average_ms": 0.549,
+    "latency_median_ms": 0.516,
+    "latency_p95_ms": 0.774,
+    "raw_output": "pgbench (18.4 (Ubuntu 18.4-1.pgdg22.04+1))\ntransaction type: /tmp/citracer-pgbench-a1-2.sql\nscaling factor: 1\nquery mode: simple\nnumber of clients: 4\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 60 s\nnumber of transactions actually processed: 436945\nnumber of failed transactions: 0 (0.000%)\nlatency average = 0.549 ms\ninitial connection time = 51.135 ms\ntps = 7288.529313 (without initial connection time)\nstatement latencies in milliseconds and failures:\n         0.546           0 SELECT count(*) FROM pg_catalog.pg_class;\ntransaction_latency_median_ms=0.516000\ntransaction_latency_p95_ms=0.774000\n",
+    "repetition": 2,
+    "tps": 7288.529313
+  },
+  {
+    "arm": "A1_extension_not_loaded",
+    "latency_average_ms": 0.551,
+    "latency_median_ms": 0.527,
+    "latency_p95_ms": 0.754,
+    "raw_output": "pgbench (18.4 (Ubuntu 18.4-1.pgdg22.04+1))\ntransaction type: /tmp/citracer-pgbench-a1-3.sql\nscaling factor: 1\nquery mode: simple\nnumber of clients: 4\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 60 s\nnumber of transactions actually processed: 434918\nnumber of failed transactions: 0 (0.000%)\nlatency average = 0.551 ms\ninitial connection time = 48.040 ms\ntps = 7254.326166 (without initial connection time)\nstatement latencies in milliseconds and failures:\n         0.548           0 SELECT count(*) FROM pg_catalog.pg_class;\ntransaction_latency_median_ms=0.527000\ntransaction_latency_p95_ms=0.754000\n",
+    "repetition": 3,
+    "tps": 7254.326166
+  },
+  {
+    "arm": "A2_loaded_idle",
+    "latency_average_ms": 0.571,
+    "latency_median_ms": 0.539,
+    "latency_p95_ms": 0.81,
+    "raw_output": "pgbench (18.4 (Ubuntu 18.4-1.pgdg22.04+1))\ntransaction type: /tmp/citracer-pgbench-a2-1.sql\nscaling factor: 1\nquery mode: simple\nnumber of clients: 4\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 60 s\nnumber of transactions actually processed: 420300\nnumber of failed transactions: 0 (0.000%)\nlatency average = 0.571 ms\ninitial connection time = 51.195 ms\ntps = 7010.866225 (without initial connection time)\nstatement latencies in milliseconds and failures:\n         0.567           0 SELECT count(*) FROM pg_catalog.pg_class;\ntransaction_latency_median_ms=0.539000\ntransaction_latency_p95_ms=0.810000\n",
+    "repetition": 1,
+    "tps": 7010.866225
+  },
+  {
+    "arm": "A2_loaded_idle",
+    "latency_average_ms": 0.602,
+    "latency_median_ms": 0.545,
+    "latency_p95_ms": 0.954,
+    "raw_output": "pgbench (18.4 (Ubuntu 18.4-1.pgdg22.04+1))\ntransaction type: /tmp/citracer-pgbench-a2-2.sql\nscaling factor: 1\nquery mode: simple\nnumber of clients: 4\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 60 s\nnumber of transactions actually processed: 398654\nnumber of failed transactions: 0 (0.000%)\nlatency average = 0.602 ms\ninitial connection time = 47.832 ms\ntps = 6649.415777 (without initial connection time)\nstatement latencies in milliseconds and failures:\n         0.598           0 SELECT count(*) FROM pg_catalog.pg_class;\ntransaction_latency_median_ms=0.545000\ntransaction_latency_p95_ms=0.954000\n",
+    "repetition": 2,
+    "tps": 6649.415777
+  },
+  {
+    "arm": "A2_loaded_idle",
+    "latency_average_ms": 0.557,
+    "latency_median_ms": 0.529,
+    "latency_p95_ms": 0.773,
+    "raw_output": "pgbench (18.4 (Ubuntu 18.4-1.pgdg22.04+1))\ntransaction type: /tmp/citracer-pgbench-a2-3.sql\nscaling factor: 1\nquery mode: simple\nnumber of clients: 4\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 60 s\nnumber of transactions actually processed: 430800\nnumber of failed transactions: 0 (0.000%)\nlatency average = 0.557 ms\ninitial connection time = 46.437 ms\ntps = 7185.428232 (without initial connection time)\nstatement latencies in milliseconds and failures:\n         0.554           0 SELECT count(*) FROM pg_catalog.pg_class;\ntransaction_latency_median_ms=0.529000\ntransaction_latency_p95_ms=0.773000\n",
+    "repetition": 3,
+    "tps": 7185.428232
+  },
+  {
+    "arm": "A3_loaded_with_traced_olap",
+    "latency_average_ms": 0.603,
+    "latency_median_ms": 0.535,
+    "latency_p95_ms": 0.826,
+    "raw_output": "pgbench (18.4 (Ubuntu 18.4-1.pgdg22.04+1))\ntransaction type: /tmp/citracer-pgbench-a3-1.sql\nscaling factor: 1\nquery mode: simple\nnumber of clients: 4\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 60 s\nnumber of transactions actually processed: 397680\nnumber of failed transactions: 0 (0.000%)\nlatency average = 0.603 ms\ninitial connection time = 47.074 ms\ntps = 6633.087910 (without initial connection time)\nstatement latencies in milliseconds and failures:\n         0.600           0 SELECT count(*) FROM pg_catalog.pg_class;\ntransaction_latency_median_ms=0.535000\ntransaction_latency_p95_ms=0.826000\n",
+    "repetition": 1,
+    "tps": 6633.08791,
+    "traced_run": {
+      "background_writer": {
+        "nodes": {
+          "apac-coord-1": {
+            "cpu_ms": 20.0,
+            "pid": 1066137,
+            "status": "observed"
+          },
+          "apac-worker-1": {
+            "cpu_ms": 20.0,
+            "pid": 950644,
+            "status": "observed"
+          },
+          "apac-worker-2": {
+            "cpu_ms": 20.0,
+            "pid": 950030,
+            "status": "observed"
+          },
+          "eu-analytics-1": {
+            "cpu_ms": 20.0,
+            "pid": 3377651,
+            "status": "observed"
+          },
+          "eu-coord-1": {
+            "cpu_ms": 30.0,
+            "pid": 3317057,
+            "status": "observed"
+          },
+          "eu-worker-1": {
+            "cpu_ms": 50.0,
+            "pid": 679985,
+            "status": "observed"
+          },
+          "eu-worker-2": {
+            "cpu_ms": 40.0,
+            "pid": 625921,
+            "status": "observed"
+          },
+          "us-coord-1": {
+            "cpu_ms": 30.0,
+            "pid": 3151978,
+            "status": "observed"
+          },
+          "us-worker-1": {
+            "cpu_ms": 30.0,
+            "pid": 2711567,
+            "status": "observed"
+          },
+          "us-worker-2": {
+            "cpu_ms": 20.0,
+            "pid": 3748034,
+            "status": "observed"
+          }
+        },
+        "total_cpu_ms": 280.0
+      },
+      "bundle_path": "/home/mirna/eldin/master-regimes-infra/generated/runs/citracer-overhead/20260830-final-v1/ambient/captures/20260830T030636.816866Z--overhead-ambient-traced-olap/source/collector-bundle.json",
+      "capture": {
+        "capture_quality_status": "complete",
+        "event_count": 228,
+        "inspected_spool_bytes": 977658,
+        "inspected_spool_bytes_coverage": "complete",
+        "loss_observed": false,
+        "missing_inspected_spool_byte_nodes": [],
+        "missing_selected_spool_byte_nodes": [],
+        "queue_loss_count": 0,
+        "retained_artifact_bytes": 41418142,
+        "selected_spool_bytes": 875797,
+        "selected_spool_bytes_coverage": "complete",
+        "window_admitted_bytes": 917632
+      },
+      "duration_ms": 2066.7552947998047,
+      "error": null,
+      "phase": "complete",
+      "result_raw_sha256": "926814ced12e0fef275ca4cefaa94ea0ae7bb1b8d2301176f389717a2c9f620c",
+      "result_size_bytes": 46,
+      "run_id": "20260830T030636.816866Z--overhead-ambient-traced-olap",
+      "status": "complete",
+      "trace_path": "/home/mirna/eldin/master-regimes-infra/generated/runs/citracer-overhead/20260830-final-v1/ambient/captures/20260830T030636.816866Z--overhead-ambient-traced-olap/trace/trace-document.json",
+      "warnings": []
+    }
+  },
+  {
+    "arm": "A3_loaded_with_traced_olap",
+    "latency_average_ms": 0.606,
+    "latency_median_ms": 0.536,
+    "latency_p95_ms": 0.833,
+    "raw_output": "pgbench (18.4 (Ubuntu 18.4-1.pgdg22.04+1))\ntransaction type: /tmp/citracer-pgbench-a3-2.sql\nscaling factor: 1\nquery mode: simple\nnumber of clients: 4\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 60 s\nnumber of transactions actually processed: 395429\nnumber of failed transactions: 0 (0.000%)\nlatency average = 0.606 ms\ninitial connection time = 47.400 ms\ntps = 6595.582488 (without initial connection time)\nstatement latencies in milliseconds and failures:\n         0.603           0 SELECT count(*) FROM pg_catalog.pg_class;\ntransaction_latency_median_ms=0.536000\ntransaction_latency_p95_ms=0.833000\n",
+    "repetition": 2,
+    "tps": 6595.582488,
+    "traced_run": {
+      "background_writer": {
+        "nodes": {
+          "apac-coord-1": {
+            "cpu_ms": 20.0,
+            "pid": 1066137,
+            "status": "observed"
+          },
+          "apac-worker-1": {
+            "cpu_ms": 20.0,
+            "pid": 950644,
+            "status": "observed"
+          },
+          "apac-worker-2": {
+            "cpu_ms": 20.0,
+            "pid": 950030,
+            "status": "observed"
+          },
+          "eu-analytics-1": {
+            "cpu_ms": 20.0,
+            "pid": 3377651,
+            "status": "observed"
+          },
+          "eu-coord-1": {
+            "cpu_ms": 30.0,
+            "pid": 3317057,
+            "status": "observed"
+          },
+          "eu-worker-1": {
+            "cpu_ms": 50.0,
+            "pid": 679985,
+            "status": "observed"
+          },
+          "eu-worker-2": {
+            "cpu_ms": 50.0,
+            "pid": 625921,
+            "status": "observed"
+          },
+          "us-coord-1": {
+            "cpu_ms": 20.0,
+            "pid": 3151978,
+            "status": "observed"
+          },
+          "us-worker-1": {
+            "cpu_ms": 20.0,
+            "pid": 2711567,
+            "status": "observed"
+          },
+          "us-worker-2": {
+            "cpu_ms": 30.0,
+            "pid": 3748034,
+            "status": "observed"
+          }
+        },
+        "total_cpu_ms": 280.0
+      },
+      "bundle_path": "/home/mirna/eldin/master-regimes-infra/generated/runs/citracer-overhead/20260830-final-v1/ambient/captures/20260830T030738.096013Z--overhead-ambient-traced-olap/source/collector-bundle.json",
+      "capture": {
+        "capture_quality_status": "complete",
+        "event_count": 238,
+        "inspected_spool_bytes": 1028517,
+        "inspected_spool_bytes_coverage": "complete",
+        "loss_observed": false,
+        "missing_inspected_spool_byte_nodes": [],
+        "missing_selected_spool_byte_nodes": [],
+        "queue_loss_count": 0,
+        "retained_artifact_bytes": 41473160,
+        "selected_spool_bytes": 918810,
+        "selected_spool_bytes_coverage": "complete",
+        "window_admitted_bytes": 968491
+      },
+      "duration_ms": 2131.1469078063965,
+      "error": null,
+      "phase": "complete",
+      "result_raw_sha256": "926814ced12e0fef275ca4cefaa94ea0ae7bb1b8d2301176f389717a2c9f620c",
+      "result_size_bytes": 46,
+      "run_id": "20260830T030738.096013Z--overhead-ambient-traced-olap",
+      "status": "complete",
+      "trace_path": "/home/mirna/eldin/master-regimes-infra/generated/runs/citracer-overhead/20260830-final-v1/ambient/captures/20260830T030738.096013Z--overhead-ambient-traced-olap/trace/trace-document.json",
+      "warnings": []
+    }
+  },
+  {
+    "arm": "A3_loaded_with_traced_olap",
+    "latency_average_ms": 0.626,
+    "latency_median_ms": 0.538,
+    "latency_p95_ms": 0.944,
+    "raw_output": "pgbench (18.4 (Ubuntu 18.4-1.pgdg22.04+1))\ntransaction type: /tmp/citracer-pgbench-a3-3.sql\nscaling factor: 1\nquery mode: simple\nnumber of clients: 4\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 60 s\nnumber of transactions actually processed: 382756\nnumber of failed transactions: 0 (0.000%)\nlatency average = 0.626 ms\ninitial connection time = 58.228 ms\ntps = 6385.355742 (without initial connection time)\nstatement latencies in milliseconds and failures:\n         0.623           0 SELECT count(*) FROM pg_catalog.pg_class;\ntransaction_latency_median_ms=0.538000\ntransaction_latency_p95_ms=0.944000\n",
+    "repetition": 3,
+    "tps": 6385.355742,
+    "traced_run": {
+      "background_writer": {
+        "nodes": {
+          "apac-coord-1": {
+            "cpu_ms": 40.0,
+            "pid": 1066137,
+            "status": "observed"
+          },
+          "apac-worker-1": {
+            "cpu_ms": 30.0,
+            "pid": 950644,
+            "status": "observed"
+          },
+          "apac-worker-2": {
+            "cpu_ms": 20.0,
+            "pid": 950030,
+            "status": "observed"
+          },
+          "eu-analytics-1": {
+            "cpu_ms": 20.0,
+            "pid": 3377651,
+            "status": "observed"
+          },
+          "eu-coord-1": {
+            "cpu_ms": 30.0,
+            "pid": 3317057,
+            "status": "observed"
+          },
+          "eu-worker-1": {
+            "cpu_ms": 40.0,
+            "pid": 679985,
+            "status": "observed"
+          },
+          "eu-worker-2": {
+            "cpu_ms": 50.0,
+            "pid": 625921,
+            "status": "observed"
+          },
+          "us-coord-1": {
+            "cpu_ms": 20.0,
+            "pid": 3151978,
+            "status": "observed"
+          },
+          "us-worker-1": {
+            "cpu_ms": 20.0,
+            "pid": 2711567,
+            "status": "observed"
+          },
+          "us-worker-2": {
+            "cpu_ms": 30.0,
+            "pid": 3748034,
+            "status": "observed"
+          }
+        },
+        "total_cpu_ms": 300.0
+      },
+      "bundle_path": "/home/mirna/eldin/master-regimes-infra/generated/runs/citracer-overhead/20260830-final-v1/ambient/captures/20260830T030839.488004Z--overhead-ambient-traced-olap/source/collector-bundle.json",
+      "capture": {
+        "capture_quality_status": "complete",
+        "event_count": 241,
+        "inspected_spool_bytes": 1037910,
+        "inspected_spool_bytes_coverage": "complete",
+        "loss_observed": false,
+        "missing_inspected_spool_byte_nodes": [],
+        "missing_selected_spool_byte_nodes": [],
+        "queue_loss_count": 0,
+        "retained_artifact_bytes": 41493144,
+        "selected_spool_bytes": 927747,
+        "selected_spool_bytes_coverage": "complete",
+        "window_admitted_bytes": 977884
+      },
+      "duration_ms": 2151.7908573150635,
+      "error": null,
+      "phase": "complete",
+      "result_raw_sha256": "926814ced12e0fef275ca4cefaa94ea0ae7bb1b8d2301176f389717a2c9f620c",
+      "result_size_bytes": 46,
+      "run_id": "20260830T030839.488004Z--overhead-ambient-traced-olap",
+      "status": "complete",
+      "trace_path": "/home/mirna/eldin/master-regimes-infra/generated/runs/citracer-overhead/20260830-final-v1/ambient/captures/20260830T030839.488004Z--overhead-ambient-traced-olap/trace/trace-document.json",
+      "warnings": []
+    }
+  }
+]

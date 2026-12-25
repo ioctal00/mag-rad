@@ -1,0 +1,1 @@
+-- Version 0.5 adds executor result observations without changing SQL objects.

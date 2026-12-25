@@ -1,0 +1,22 @@
+{
+  "analysis_code_status": "new uncommitted analysis; exact source hashes recorded",
+  "analysis_kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "citracer_commit": "ce68992afe70451c80d1fe65453f78b7693a6d21",
+  "collector_changed": false,
+  "created_utc": "2026-09-08T01:19:05.653255+00:00",
+  "infra_commit": "d592d419daaed8781da57571eebf88860058bee3",
+  "input_sha256": {
+    "audit-inputs.json": "bb4ef953fc3f81bf8846ebb61652f08e7e0d25cb24c2d63e1cd89e0e22607644",
+    "corpus-captures.csv": "94358fecfa7d57427f5f3ab93b3cfacde1ce4bba59501e4de45798a19b83e06b",
+    "corpus-diff-summary.csv": "e29360d67896c98d10344e8afb51b0cb5d385f44ec33aa066848b3ea41daf657",
+    "h3-controlled-pairs.csv": "7d44b1d82d674465fbca5e05e9218383df5066a94df2bdf93096b9ffb77cb9b2",
+    "protocol.json": "290b18a3d3bee11d866fb91e1d75722d868d1180946ba6e8fdcfc04c2f7122cd",
+    "run_audit.py": "9fca8bb85bb7a1efdeb5752f6df7847c7969c67181203257eca050ba343b76f3",
+    "test_audit.py": "973ee02a11acd2ab2ee914f9481173fb55d5fbb02cbfb86dea752affb0395241"
+  },
+  "python": "3.12.3",
+  "run_ref_base": "retained corpus campaigns",
+  "source_capture_context": "Historical context preserved in each verified trace; no new DB run",
+  "source_citus_commit": "5c292aaf0eda3c5e1744d6f47390cf11bffb978d",
+  "trace_ref_base": "retained corpus campaigns/merged-analysis"
+}

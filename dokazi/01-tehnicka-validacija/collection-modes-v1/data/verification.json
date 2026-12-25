@@ -1,0 +1,13 @@
+{
+  "equal_result_signatures": true,
+  "input_sources_verified": true,
+  "measured": 48,
+  "no_capture_loss": true,
+  "numbers_recomputed": true,
+  "passed": true,
+  "postflight_sha256": "750bbcaddfb1e705d8c20f92cad843c908a9e94fa594d1dca3e755bc61cc58d8",
+  "raw_files_verified": 1948,
+  "restart_blocks": 4,
+  "restored_nodes": 10,
+  "warmups": 24
+}

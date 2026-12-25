@@ -1,0 +1,46 @@
+{
+  "do_utc": "2026-12-01 06:37:14",
+  "od_utc": "2026-12-01 05:17:30",
+  "postgresql": {
+    "apac-coord-1": {
+      "crash_markers": 0,
+      "lines": 57764
+    },
+    "apac-worker-1": {
+      "crash_markers": 0,
+      "lines": 1229785
+    },
+    "apac-worker-2": {
+      "crash_markers": 0,
+      "lines": 1229743
+    },
+    "eu-analytics-1": {
+      "crash_markers": 0,
+      "lines": 195
+    },
+    "eu-coord-1": {
+      "crash_markers": 0,
+      "lines": 59261
+    },
+    "eu-worker-1": {
+      "crash_markers": 0,
+      "lines": 1265494
+    },
+    "eu-worker-2": {
+      "crash_markers": 0,
+      "lines": 1265154
+    },
+    "us-coord-1": {
+      "crash_markers": 0,
+      "lines": 57885
+    },
+    "us-worker-1": {
+      "crash_markers": 0,
+      "lines": 1230049
+    },
+    "us-worker-2": {
+      "crash_markers": 0,
+      "lines": 1229829
+    }
+  }
+}

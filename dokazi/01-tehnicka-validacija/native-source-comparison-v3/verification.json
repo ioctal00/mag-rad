@@ -1,0 +1,27 @@
+{
+  "concurrency": {
+    "full": {
+      "noise_remote_pids": [
+        222943
+      ],
+      "target_remote_pids": [
+        222938
+      ],
+      "valid_same_worker_samples": 11
+    },
+    "native": {
+      "noise_remote_pids": [
+        222708
+      ],
+      "target_remote_pids": [
+        222707
+      ],
+      "valid_same_worker_samples": 14
+    }
+  },
+  "fetch_file_bytes_independently_equal": 768,
+  "native_controls_without_active_collector": true,
+  "passed": true,
+  "source_files_verified": 397,
+  "ten_node_restoration": true
+}

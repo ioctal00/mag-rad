@@ -1,0 +1,41 @@
+blok,shema,opis,n_familija,metoda,monotono,izjednaceno,prelaza,zadrzano_min_pct,zadrzano_max_pct
+MIX_PROSP_L2_REP_AGG,logistika,repartition (col vs rep) x regionalna agregacija (detail vs partial) (logistika),2,8D profil,12,0,12,100.0,100.0
+MIX_PROSP_L2_REP_AGG,logistika,repartition (col vs rep) x regionalna agregacija (detail vs partial) (logistika),2,KM tvrdo,0,12,12,0.0,0.0
+MIX_PROSP_L2_REP_AGG,logistika,repartition (col vs rep) x regionalna agregacija (detail vs partial) (logistika),2,KM tvrdo (K=12),0,12,12,0.0,0.0
+MIX_PROSP_L2_REP_AGG,logistika,repartition (col vs rep) x regionalna agregacija (detail vs partial) (logistika),2,KM meko,12,0,12,15.6,21.1
+MIX_PROSP_L2_REP_AGG,logistika,repartition (col vs rep) x regionalna agregacija (detail vs partial) (logistika),2,FCM meko,12,0,12,16.3,20.6
+MIX_PROSP_L2_REP_WSP,logistika,"repartition (col vs rep) x worker_spill (64MB vs 64kB, uz reg_agg=1) (logistika)",1,8D profil,6,0,6,100.0,100.0
+MIX_PROSP_L2_REP_WSP,logistika,"repartition (col vs rep) x worker_spill (64MB vs 64kB, uz reg_agg=1) (logistika)",1,KM tvrdo,3,3,6,112.9,150.2
+MIX_PROSP_L2_REP_WSP,logistika,"repartition (col vs rep) x worker_spill (64MB vs 64kB, uz reg_agg=1) (logistika)",1,KM tvrdo (K=12),3,3,6,111.0,147.7
+MIX_PROSP_L2_REP_WSP,logistika,"repartition (col vs rep) x worker_spill (64MB vs 64kB, uz reg_agg=1) (logistika)",1,KM meko,6,0,6,50.9,55.0
+MIX_PROSP_L2_REP_WSP,logistika,"repartition (col vs rep) x worker_spill (64MB vs 64kB, uz reg_agg=1) (logistika)",1,FCM meko,6,0,6,51.8,56.5
+MIX_PROSP_L2_AGG_WSP,logistika,regionalna agregacija (detail vs partial) x worker_spill (64MB vs 64kB) (logistika),3,8D profil,18,0,18,100.0,100.0
+MIX_PROSP_L2_AGG_WSP,logistika,regionalna agregacija (detail vs partial) x worker_spill (64MB vs 64kB) (logistika),3,KM tvrdo,9,9,18,0.0,155.9
+MIX_PROSP_L2_AGG_WSP,logistika,regionalna agregacija (detail vs partial) x worker_spill (64MB vs 64kB) (logistika),3,KM tvrdo (K=12),9,9,18,0.0,153.2
+MIX_PROSP_L2_AGG_WSP,logistika,regionalna agregacija (detail vs partial) x worker_spill (64MB vs 64kB) (logistika),3,KM meko,9,0,18,21.6,53.8
+MIX_PROSP_L2_AGG_WSP,logistika,regionalna agregacija (detail vs partial) x worker_spill (64MB vs 64kB) (logistika),3,FCM meko,9,0,18,11.4,54.8
+MIX_PROSP_L2_AGG_CSP,logistika,regionalna agregacija (detail vs partial) x privremeni upis koordinatora (64MB vs 64kB) (logistika),2,8D profil,12,0,12,100.0,100.0
+MIX_PROSP_L2_AGG_CSP,logistika,regionalna agregacija (detail vs partial) x privremeni upis koordinatora (64MB vs 64kB) (logistika),2,KM tvrdo,0,12,12,0.0,0.0
+MIX_PROSP_L2_AGG_CSP,logistika,regionalna agregacija (detail vs partial) x privremeni upis koordinatora (64MB vs 64kB) (logistika),2,KM tvrdo (K=12),0,12,12,0.0,0.0
+MIX_PROSP_L2_AGG_CSP,logistika,regionalna agregacija (detail vs partial) x privremeni upis koordinatora (64MB vs 64kB) (logistika),2,KM meko,6,0,12,27.7,46.4
+MIX_PROSP_L2_AGG_CSP,logistika,regionalna agregacija (detail vs partial) x privremeni upis koordinatora (64MB vs 64kB) (logistika),2,FCM meko,6,0,12,34.2,42.5
+MIX_PROSP_L2_SKEW_WSP,logistika,"neravnomjernost workera (unif vs skew) x worker_spill (64MB vs 64kB, uz reg_agg=1) (logistika)",1,8D profil,6,0,6,100.0,100.0
+MIX_PROSP_L2_SKEW_WSP,logistika,"neravnomjernost workera (unif vs skew) x worker_spill (64MB vs 64kB, uz reg_agg=1) (logistika)",1,KM tvrdo,3,0,6,0.0,144.7
+MIX_PROSP_L2_SKEW_WSP,logistika,"neravnomjernost workera (unif vs skew) x worker_spill (64MB vs 64kB, uz reg_agg=1) (logistika)",1,KM tvrdo (K=12),3,0,6,0.0,129.2
+MIX_PROSP_L2_SKEW_WSP,logistika,"neravnomjernost workera (unif vs skew) x worker_spill (64MB vs 64kB, uz reg_agg=1) (logistika)",1,KM meko,3,0,6,23.2,35.8
+MIX_PROSP_L2_SKEW_WSP,logistika,"neravnomjernost workera (unif vs skew) x worker_spill (64MB vs 64kB, uz reg_agg=1) (logistika)",1,FCM meko,3,0,6,22.9,31.2
+MIX_RETRO_SKEW_CSP,osnovna shema,"neravnomjernost workera (50/50 vs 90/10) x privremeni upis koordinatora (OFF vs ON, wsp=0) (events)",7,8D profil,14,0,14,100.0,100.0
+MIX_RETRO_SKEW_CSP,osnovna shema,"neravnomjernost workera (50/50 vs 90/10) x privremeni upis koordinatora (OFF vs ON, wsp=0) (events)",7,KM tvrdo,2,10,14,0.0,0.0
+MIX_RETRO_SKEW_CSP,osnovna shema,"neravnomjernost workera (50/50 vs 90/10) x privremeni upis koordinatora (OFF vs ON, wsp=0) (events)",7,KM tvrdo (K=12),7,7,14,0.0,135.4
+MIX_RETRO_SKEW_CSP,osnovna shema,"neravnomjernost workera (50/50 vs 90/10) x privremeni upis koordinatora (OFF vs ON, wsp=0) (events)",7,KM meko,8,0,14,15.0,36.3
+MIX_RETRO_SKEW_CSP,osnovna shema,"neravnomjernost workera (50/50 vs 90/10) x privremeni upis koordinatora (OFF vs ON, wsp=0) (events)",7,FCM meko,8,0,14,13.9,32.7
+MIX_RETRO_SKEW_WSP,osnovna shema,"neravnomjernost workera (50/50 vs 90/10) x privremeni upis workera (OFF vs ON, csp=0) (events)",5,8D profil,10,0,10,100.0,100.0
+MIX_RETRO_SKEW_WSP,osnovna shema,"neravnomjernost workera (50/50 vs 90/10) x privremeni upis workera (OFF vs ON, csp=0) (events)",5,KM tvrdo,5,1,10,0.0,147.4
+MIX_RETRO_SKEW_WSP,osnovna shema,"neravnomjernost workera (50/50 vs 90/10) x privremeni upis workera (OFF vs ON, csp=0) (events)",5,KM tvrdo (K=12),5,0,10,0.0,131.6
+MIX_RETRO_SKEW_WSP,osnovna shema,"neravnomjernost workera (50/50 vs 90/10) x privremeni upis workera (OFF vs ON, csp=0) (events)",5,KM meko,6,0,10,22.6,34.7
+MIX_RETRO_SKEW_WSP,osnovna shema,"neravnomjernost workera (50/50 vs 90/10) x privremeni upis workera (OFF vs ON, csp=0) (events)",5,FCM meko,6,0,10,19.9,30.8
+MIX_RETRO_WSP_CSP,osnovna shema,"privremeni upis workera (OFF vs ON) x privremeni upis koordinatora (OFF vs ON, skew=0) (events)",4,8D profil,8,0,8,100.0,100.0
+MIX_RETRO_WSP_CSP,osnovna shema,"privremeni upis workera (OFF vs ON) x privremeni upis koordinatora (OFF vs ON, skew=0) (events)",4,KM tvrdo,4,4,8,0.0,84.9
+MIX_RETRO_WSP_CSP,osnovna shema,"privremeni upis workera (OFF vs ON) x privremeni upis koordinatora (OFF vs ON, skew=0) (events)",4,KM tvrdo (K=12),4,4,8,0.0,84.4
+MIX_RETRO_WSP_CSP,osnovna shema,"privremeni upis workera (OFF vs ON) x privremeni upis koordinatora (OFF vs ON, skew=0) (events)",4,KM meko,4,0,8,32.3,56.9
+MIX_RETRO_WSP_CSP,osnovna shema,"privremeni upis workera (OFF vs ON) x privremeni upis koordinatora (OFF vs ON, skew=0) (events)",4,FCM meko,4,0,8,27.4,52.4

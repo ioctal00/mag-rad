@@ -1,0 +1,32 @@
+{
+  "fit_code_sha256": "13bdef732442bac92b61fafa223bf39e93c0c5817a386a548287cbd57072fba4",
+  "fuzzifier": 2,
+  "imported_fcm_sha256": "36fd07ead7c2592e38541b7db09f6be8d1f46002724bc24306a0224b6c162d33",
+  "input_manifest_sha256": "f8effcbff7898fa899e97bf9b1c1bccb430cd9d8f1dfb4c80ef8b60e0de84027",
+  "ks": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "protocol_sha256": "fda1db8a5f2b39d94e991d8aabd2d494ec45ce8eb006751185d6187f04de42e3",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "versions": {
+    "numpy": "2.4.6",
+    "python": "3.14.5",
+    "scipy": "1.18.0",
+    "sklearn": "1.9.0"
+  }
+}

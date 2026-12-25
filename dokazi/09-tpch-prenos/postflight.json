@@ -1,0 +1,379 @@
+{
+  "checkpoints": {
+    "cleanup-intent": {
+      "phase": "cleanup-intent",
+      "resume": "cleanup.py",
+      "stage": "/var/tmp/ct_tpch_sf1_v1",
+      "time": 1795958873.3958683
+    },
+    "config-end": {
+      "manifest_sha256": "ac16481cfefd9143fec87a7aea5be0d21f6e7dd65ade6f6e0ee6933a0d30fe68",
+      "nodes": 10,
+      "phase": "config-end",
+      "source_files": 60,
+      "time": 1795958882.2819204
+    },
+    "config-start": {
+      "manifest_sha256": "ac16481cfefd9143fec87a7aea5be0d21f6e7dd65ade6f6e0ee6933a0d30fe68",
+      "nodes": 10,
+      "phase": "config-start",
+      "source_files": 60,
+      "time": 1795957466.7817922
+    },
+    "initial": {
+      "file": "initial.json",
+      "nodes": 10,
+      "phase": "initial",
+      "sha256": "880aaa0538be447ddb40e70f78ca4696ee2aba2c143794aea68fce2dd5f36bc5",
+      "time": 1795956828.149829
+    },
+    "load-intent": {
+      "cleanup": "cleanup.py",
+      "owner": "citracer-tpch-SF1-transfer-20261129",
+      "phase": "load-intent",
+      "remote_path": "/var/tmp/ct_tpch_sf1_v1",
+      "schemas": {
+        "apac-coord-1": [
+          "ct_tpch_sf1_v1"
+        ],
+        "eu-analytics-1": [
+          "ct_tpch_sf1_v1_ref",
+          "ct_tpch_sf1_v1_global"
+        ],
+        "eu-coord-1": [
+          "ct_tpch_sf1_v1"
+        ],
+        "us-coord-1": [
+          "ct_tpch_sf1_v1"
+        ]
+      },
+      "time": 1795956878.0126405
+    },
+    "loaded": {
+      "global_rows": 8661245,
+      "phase": "loaded",
+      "population_sha256": "e7cb71d02167618b209107af219ce888bef257f441f502aab438f9d57164473a",
+      "time": 1795957052.811957
+    },
+    "main": {
+      "accepted": 32,
+      "phase": "main",
+      "steps": 44,
+      "time": 1795958842.259076
+    },
+    "oracle": {
+      "phase": "oracle",
+      "questions": 25,
+      "time": 1795957111.2609692
+    },
+    "pilot": {
+      "accepted": 2,
+      "phase": "pilot",
+      "steps": 3,
+      "time": 1795957379.4115243
+    },
+    "plan-shapes": {
+      "phase": "plan-shapes",
+      "plans": 38,
+      "sha256": "534bb969b410eb2df14a300450f7d220f8806480198421b21fdeec68b89f2164",
+      "time": 1795958871.5386302
+    },
+    "population-after": {
+      "all_table_digests_match": true,
+      "foreign_partitions": 24,
+      "phase": "population-after",
+      "population_sha256": "e7cb71d02167618b209107af219ce888bef257f441f502aab438f9d57164473a",
+      "time": 1795958864.3434029
+    },
+    "restored": {
+      "initial_sha256": "880aaa0538be447ddb40e70f78ca4696ee2aba2c143794aea68fce2dd5f36bc5",
+      "matching_configuration": true,
+      "nodes": 10,
+      "phase": "restored",
+      "restored_sha256": "dd57459fc9f380950389af406d532e785b95f0638dc70314bef03a8d3f5d98ca",
+      "schemas_removed": true,
+      "target_connections": {
+        "apac": "ready",
+        "eu": "ready",
+        "gac": "ready",
+        "us": "ready"
+      },
+      "time": 1795958881.6466093,
+      "unique_controller_runs": 44
+    }
+  },
+  "dbgen_source": "https://github.com/avamingli/pg_tpch/tree/2735b06a601f7f9b81012342e258a1712b7a904b",
+  "effective_initial": {
+    "apac-coord-1": {
+      "db": "app",
+      "extension_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c",
+      "settings": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.queue_slots": "64",
+        "citus.shard_count": "32",
+        "enable_partitionwise_aggregate": "off",
+        "enable_partitionwise_join": "off",
+        "hash_mem_multiplier": "2",
+        "jit": "on",
+        "max_parallel_workers_per_gather": "2",
+        "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "versions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12",
+        "plpgsql": "1.0"
+      }
+    },
+    "apac-worker-1": {
+      "db": "app",
+      "extension_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c",
+      "settings": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.queue_slots": "64",
+        "citus.shard_count": "32",
+        "enable_partitionwise_aggregate": "off",
+        "enable_partitionwise_join": "off",
+        "hash_mem_multiplier": "2",
+        "jit": "on",
+        "max_parallel_workers_per_gather": "2",
+        "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "versions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12",
+        "plpgsql": "1.0"
+      }
+    },
+    "apac-worker-2": {
+      "db": "app",
+      "extension_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c",
+      "settings": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.queue_slots": "64",
+        "citus.shard_count": "32",
+        "enable_partitionwise_aggregate": "off",
+        "enable_partitionwise_join": "off",
+        "hash_mem_multiplier": "2",
+        "jit": "on",
+        "max_parallel_workers_per_gather": "2",
+        "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "versions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12",
+        "plpgsql": "1.0"
+      }
+    },
+    "eu-analytics-1": {
+      "db": "analytics",
+      "extension_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c",
+      "settings": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_tcp_info": "on",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.queue_slots": "64",
+        "enable_partitionwise_aggregate": "off",
+        "enable_partitionwise_join": "off",
+        "hash_mem_multiplier": "2",
+        "jit": "on",
+        "max_parallel_workers_per_gather": "2",
+        "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+        "shared_preload_libraries": "citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "4096"
+      },
+      "versions": {
+        "citracer_pg": "0.10.0",
+        "pg_stat_statements": "1.12",
+        "plpgsql": "1.0",
+        "postgres_fdw": "1.2"
+      }
+    },
+    "eu-coord-1": {
+      "db": "app",
+      "extension_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c",
+      "settings": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.queue_slots": "64",
+        "citus.shard_count": "32",
+        "enable_partitionwise_aggregate": "off",
+        "enable_partitionwise_join": "off",
+        "hash_mem_multiplier": "2",
+        "jit": "on",
+        "max_parallel_workers_per_gather": "2",
+        "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "versions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12",
+        "plpgsql": "1.0"
+      }
+    },
+    "eu-worker-1": {
+      "db": "app",
+      "extension_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c",
+      "settings": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.queue_slots": "64",
+        "citus.shard_count": "32",
+        "enable_partitionwise_aggregate": "off",
+        "enable_partitionwise_join": "off",
+        "hash_mem_multiplier": "2",
+        "jit": "on",
+        "max_parallel_workers_per_gather": "2",
+        "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "versions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12",
+        "plpgsql": "1.0"
+      }
+    },
+    "eu-worker-2": {
+      "db": "app",
+      "extension_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c",
+      "settings": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.queue_slots": "64",
+        "citus.shard_count": "32",
+        "enable_partitionwise_aggregate": "off",
+        "enable_partitionwise_join": "off",
+        "hash_mem_multiplier": "2",
+        "jit": "on",
+        "max_parallel_workers_per_gather": "2",
+        "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "versions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12",
+        "plpgsql": "1.0"
+      }
+    },
+    "us-coord-1": {
+      "db": "app",
+      "extension_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c",
+      "settings": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.queue_slots": "64",
+        "citus.shard_count": "32",
+        "enable_partitionwise_aggregate": "off",
+        "enable_partitionwise_join": "off",
+        "hash_mem_multiplier": "2",
+        "jit": "on",
+        "max_parallel_workers_per_gather": "2",
+        "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "versions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12",
+        "plpgsql": "1.0"
+      }
+    },
+    "us-worker-1": {
+      "db": "app",
+      "extension_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c",
+      "settings": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.queue_slots": "64",
+        "citus.shard_count": "32",
+        "enable_partitionwise_aggregate": "off",
+        "enable_partitionwise_join": "off",
+        "hash_mem_multiplier": "2",
+        "jit": "on",
+        "max_parallel_workers_per_gather": "2",
+        "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "versions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12",
+        "plpgsql": "1.0"
+      }
+    },
+    "us-worker-2": {
+      "db": "app",
+      "extension_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c",
+      "settings": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.queue_slots": "64",
+        "citus.shard_count": "32",
+        "enable_partitionwise_aggregate": "off",
+        "enable_partitionwise_join": "off",
+        "hash_mem_multiplier": "2",
+        "jit": "on",
+        "max_parallel_workers_per_gather": "2",
+        "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "versions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12",
+        "plpgsql": "1.0"
+      }
+    }
+  },
+  "raw_paths": "local/tpch-sf1-prenos/runs/<step>/<label>/capture.tar.gz",
+  "topology": "eu-us-apac-gac-vps"
+}

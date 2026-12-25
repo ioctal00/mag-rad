@@ -1,0 +1,614 @@
+[
+  {
+    "captures": [
+      "shard-003:shard-003-cond-27e6ec8c0d1431093261:r01",
+      "shard-003:shard-003-cond-27e6ec8c0d1431093261:r02"
+    ],
+    "case_id": "case-01",
+    "category": "small:no_temp",
+    "displays": [
+      {
+        "absolute": {
+          "gac_fanin_rows": 502.0,
+          "region_to_gac_payload_bytes": 101175,
+          "region_to_gac_rows": 502.0,
+          "temp_bytes": 0.0
+        },
+        "capture_id": "shard-003:shard-003-cond-27e6ec8c0d1431093261:r01",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 1.004,
+          "peak_temp_bytes_per_input_row": 0.0,
+          "region_to_gac_payload_bytes_per_input_row": 0.11189733868479292,
+          "region_to_gac_row_fraction": 0.0005552010281172823
+        },
+        "shared_denominators": {
+          "gac_final_rows": 500.0,
+          "regional_input_rows": 904176.0
+        }
+      },
+      {
+        "absolute": {
+          "gac_fanin_rows": 502.0,
+          "region_to_gac_payload_bytes": 101175,
+          "region_to_gac_rows": 502.0,
+          "temp_bytes": 0.0
+        },
+        "capture_id": "shard-003:shard-003-cond-27e6ec8c0d1431093261:r02",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 1.004,
+          "peak_temp_bytes_per_input_row": 0.0,
+          "region_to_gac_payload_bytes_per_input_row": 0.11189733868479292,
+          "region_to_gac_row_fraction": 0.0005552010281172823
+        },
+        "shared_denominators": {
+          "gac_final_rows": 500.0,
+          "regional_input_rows": 904176.0
+        }
+      }
+    ],
+    "logical_question": "dba_local_memory_topk",
+    "reviewer_status": "pending_independent_review",
+    "state_id": "shard-003:shard-003-cond-27e6ec8c0d1431093261"
+  },
+  {
+    "captures": [
+      "shard-002:shard-002-cond-109c31ba461fdca5461b:r01",
+      "shard-002:shard-002-cond-109c31ba461fdca5461b:r02"
+    ],
+    "case_id": "case-02",
+    "category": "small:no_temp",
+    "displays": [
+      {
+        "absolute": {
+          "gac_fanin_rows": 10.0,
+          "region_to_gac_payload_bytes": 394,
+          "region_to_gac_rows": 10.0,
+          "temp_bytes": 0.0
+        },
+        "capture_id": "shard-002:shard-002-cond-109c31ba461fdca5461b:r01",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 2.0,
+          "peak_temp_bytes_per_input_row": 0.0,
+          "region_to_gac_payload_bytes_per_input_row": 0.0081034943748586,
+          "region_to_gac_row_fraction": 0.00020567244606240102
+        },
+        "shared_denominators": {
+          "gac_final_rows": 5.0,
+          "regional_input_rows": 48620.0
+        }
+      },
+      {
+        "absolute": {
+          "gac_fanin_rows": 10.0,
+          "region_to_gac_payload_bytes": 394,
+          "region_to_gac_rows": 10.0,
+          "temp_bytes": 0.0
+        },
+        "capture_id": "shard-002:shard-002-cond-109c31ba461fdca5461b:r02",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 2.0,
+          "peak_temp_bytes_per_input_row": 0.0,
+          "region_to_gac_payload_bytes_per_input_row": 0.0081034943748586,
+          "region_to_gac_row_fraction": 0.00020567244606240102
+        },
+        "shared_denominators": {
+          "gac_final_rows": 5.0,
+          "regional_input_rows": 48620.0
+        }
+      }
+    ],
+    "logical_question": "distinct_active_users",
+    "reviewer_status": "pending_independent_review",
+    "state_id": "shard-002:shard-002-cond-109c31ba461fdca5461b"
+  },
+  {
+    "captures": [
+      "shard-002:shard-002-cond-1c854e4e54bf8a912f78:r01",
+      "shard-002:shard-002-cond-1c854e4e54bf8a912f78:r02"
+    ],
+    "case_id": "case-03",
+    "category": "small:no_temp",
+    "displays": [
+      {
+        "absolute": {
+          "gac_fanin_rows": 20.0,
+          "region_to_gac_payload_bytes": 1214,
+          "region_to_gac_rows": 20.0,
+          "temp_bytes": 0.0
+        },
+        "capture_id": "shard-002:shard-002-cond-1c854e4e54bf8a912f78:r01",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 2.0,
+          "peak_temp_bytes_per_input_row": 0.0,
+          "region_to_gac_payload_bytes_per_input_row": 0.0006272342637308246,
+          "region_to_gac_row_fraction": 1.0333348661133848e-05
+        },
+        "shared_denominators": {
+          "gac_final_rows": 10.0,
+          "regional_input_rows": 1935480.0
+        }
+      },
+      {
+        "absolute": {
+          "gac_fanin_rows": 20.0,
+          "region_to_gac_payload_bytes": 1214,
+          "region_to_gac_rows": 20.0,
+          "temp_bytes": 0.0
+        },
+        "capture_id": "shard-002:shard-002-cond-1c854e4e54bf8a912f78:r02",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 2.0,
+          "peak_temp_bytes_per_input_row": 0.0,
+          "region_to_gac_payload_bytes_per_input_row": 0.0006272342637308246,
+          "region_to_gac_row_fraction": 1.0333348661133848e-05
+        },
+        "shared_denominators": {
+          "gac_final_rows": 10.0,
+          "regional_input_rows": 1935480.0
+        }
+      }
+    ],
+    "logical_question": "event_raw_wide_sample",
+    "reviewer_status": "pending_independent_review",
+    "state_id": "shard-002:shard-002-cond-1c854e4e54bf8a912f78"
+  },
+  {
+    "captures": [
+      "shard-002:shard-002-cond-196abc46f718549013c8:r01",
+      "shard-002:shard-002-cond-196abc46f718549013c8:r02"
+    ],
+    "case_id": "case-04",
+    "category": "small:temp",
+    "displays": [
+      {
+        "absolute": {
+          "gac_fanin_rows": 53.0,
+          "region_to_gac_payload_bytes": 7186,
+          "region_to_gac_rows": 53.0,
+          "temp_bytes": 204800.0
+        },
+        "capture_id": "shard-002:shard-002-cond-196abc46f718549013c8:r01",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 1.06,
+          "peak_temp_bytes_per_input_row": 3.160249980711365,
+          "region_to_gac_payload_bytes_per_input_row": 0.11088650567085873,
+          "region_to_gac_row_fraction": 0.0008178381297739372
+        },
+        "shared_denominators": {
+          "gac_final_rows": 50.0,
+          "regional_input_rows": 64804.0
+        }
+      },
+      {
+        "absolute": {
+          "gac_fanin_rows": 53.0,
+          "region_to_gac_payload_bytes": 7186,
+          "region_to_gac_rows": 53.0,
+          "temp_bytes": 204800.0
+        },
+        "capture_id": "shard-002:shard-002-cond-196abc46f718549013c8:r02",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 1.06,
+          "peak_temp_bytes_per_input_row": 3.160249980711365,
+          "region_to_gac_payload_bytes_per_input_row": 0.11088650567085873,
+          "region_to_gac_row_fraction": 0.0008178381297739372
+        },
+        "shared_denominators": {
+          "gac_final_rows": 50.0,
+          "regional_input_rows": 64804.0
+        }
+      }
+    ],
+    "logical_question": "dba_local_memory_topk",
+    "reviewer_status": "pending_independent_review",
+    "state_id": "shard-002:shard-002-cond-196abc46f718549013c8"
+  },
+  {
+    "captures": [
+      "shard-002:shard-002-cond-0479a274a486a1166bf6:r01",
+      "shard-002:shard-002-cond-0479a274a486a1166bf6:r02"
+    ],
+    "case_id": "case-05",
+    "category": "small:temp",
+    "displays": [
+      {
+        "absolute": {
+          "gac_fanin_rows": 48620.0,
+          "region_to_gac_payload_bytes": 588470,
+          "region_to_gac_rows": 48620.0,
+          "temp_bytes": 540672.0
+        },
+        "capture_id": "shard-002:shard-002-cond-0479a274a486a1166bf6:r01",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 9724.0,
+          "peak_temp_bytes_per_input_row": 11.120133275745049,
+          "region_to_gac_payload_bytes_per_input_row": 12.103206433434114,
+          "region_to_gac_row_fraction": 0.9999794327553938
+        },
+        "shared_denominators": {
+          "gac_final_rows": 5.0,
+          "regional_input_rows": 48620.0
+        }
+      },
+      {
+        "absolute": {
+          "gac_fanin_rows": 48620.0,
+          "region_to_gac_payload_bytes": 588470,
+          "region_to_gac_rows": 48620.0,
+          "temp_bytes": 540672.0
+        },
+        "capture_id": "shard-002:shard-002-cond-0479a274a486a1166bf6:r02",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 9724.0,
+          "peak_temp_bytes_per_input_row": 11.120133275745049,
+          "region_to_gac_payload_bytes_per_input_row": 12.103206433434114,
+          "region_to_gac_row_fraction": 0.9999794327553938
+        },
+        "shared_denominators": {
+          "gac_final_rows": 5.0,
+          "regional_input_rows": 48620.0
+        }
+      }
+    ],
+    "logical_question": "distinct_active_users",
+    "reviewer_status": "pending_independent_review",
+    "state_id": "shard-002:shard-002-cond-0479a274a486a1166bf6"
+  },
+  {
+    "captures": [
+      "shard-003:shard-003-cond-2d2e7690acd399efe2d6:r01",
+      "shard-003:shard-003-cond-2d2e7690acd399efe2d6:r02"
+    ],
+    "case_id": "case-06",
+    "category": "small:temp",
+    "displays": [
+      {
+        "absolute": {
+          "gac_fanin_rows": 19424.0,
+          "region_to_gac_payload_bytes": 864793,
+          "region_to_gac_rows": 19424.0,
+          "temp_bytes": 303104.0
+        },
+        "capture_id": "shard-003:shard-003-cond-2d2e7690acd399efe2d6:r01",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 19424.0,
+          "peak_temp_bytes_per_input_row": 15.109117192562683,
+          "region_to_gac_payload_bytes_per_input_row": 43.10817008125218,
+          "region_to_gac_row_fraction": 0.9682468471162953
+        },
+        "shared_denominators": {
+          "gac_final_rows": 1.0,
+          "regional_input_rows": 20060.0
+        }
+      },
+      {
+        "absolute": {
+          "gac_fanin_rows": 19424.0,
+          "region_to_gac_payload_bytes": 864793,
+          "region_to_gac_rows": 19424.0,
+          "temp_bytes": 303104.0
+        },
+        "capture_id": "shard-003:shard-003-cond-2d2e7690acd399efe2d6:r02",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 19424.0,
+          "peak_temp_bytes_per_input_row": 15.109117192562683,
+          "region_to_gac_payload_bytes_per_input_row": 43.10817008125218,
+          "region_to_gac_row_fraction": 0.9682468471162953
+        },
+        "shared_denominators": {
+          "gac_final_rows": 1.0,
+          "regional_input_rows": 20060.0
+        }
+      }
+    ],
+    "logical_question": "event_filter_summary",
+    "reviewer_status": "pending_independent_review",
+    "state_id": "shard-003:shard-003-cond-2d2e7690acd399efe2d6"
+  },
+  {
+    "captures": [
+      "shard-002:shard-002-cond-0c7af2b49dccfbd25828:r01",
+      "shard-002:shard-002-cond-0c7af2b49dccfbd25828:r02"
+    ],
+    "case_id": "case-07",
+    "category": "large:no_temp",
+    "displays": [
+      {
+        "absolute": {
+          "gac_fanin_rows": 50000.0,
+          "region_to_gac_payload_bytes": 4026505,
+          "region_to_gac_rows": 50000.0,
+          "temp_bytes": 0.0
+        },
+        "capture_id": "shard-002:shard-002-cond-0c7af2b49dccfbd25828:r01",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 1.0,
+          "peak_temp_bytes_per_input_row": 0.0,
+          "region_to_gac_payload_bytes_per_input_row": 17.814501999787634,
+          "region_to_gac_row_fraction": 0.22121544614731178
+        },
+        "shared_denominators": {
+          "gac_final_rows": 50000.0,
+          "regional_input_rows": 226023.0
+        }
+      },
+      {
+        "absolute": {
+          "gac_fanin_rows": 50000.0,
+          "region_to_gac_payload_bytes": 4026505,
+          "region_to_gac_rows": 50000.0,
+          "temp_bytes": 0.0
+        },
+        "capture_id": "shard-002:shard-002-cond-0c7af2b49dccfbd25828:r02",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 1.0,
+          "peak_temp_bytes_per_input_row": 0.0,
+          "region_to_gac_payload_bytes_per_input_row": 17.814501999787634,
+          "region_to_gac_row_fraction": 0.22121544614731178
+        },
+        "shared_denominators": {
+          "gac_final_rows": 50000.0,
+          "regional_input_rows": 226023.0
+        }
+      }
+    ],
+    "logical_question": "user_value_topk",
+    "reviewer_status": "pending_independent_review",
+    "state_id": "shard-002:shard-002-cond-0c7af2b49dccfbd25828"
+  },
+  {
+    "captures": [
+      "shard-002:shard-002-cond-11842636f3c078af06ff:r01",
+      "shard-002:shard-002-cond-11842636f3c078af06ff:r02"
+    ],
+    "case_id": "case-08",
+    "category": "large:no_temp",
+    "displays": [
+      {
+        "absolute": {
+          "gac_fanin_rows": 49614.0,
+          "region_to_gac_payload_bytes": 4001581,
+          "region_to_gac_rows": 49614.0,
+          "temp_bytes": 0.0
+        },
+        "capture_id": "shard-002:shard-002-cond-11842636f3c078af06ff:r01",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 1.0,
+          "peak_temp_bytes_per_input_row": 0.0,
+          "region_to_gac_payload_bytes_per_input_row": 16.541678895783125,
+          "region_to_gac_row_fraction": 0.20509365091832052
+        },
+        "shared_denominators": {
+          "gac_final_rows": 49614.0,
+          "regional_input_rows": 241908.0
+        }
+      },
+      {
+        "absolute": {
+          "gac_fanin_rows": 49614.0,
+          "region_to_gac_payload_bytes": 4001581,
+          "region_to_gac_rows": 49614.0,
+          "temp_bytes": 0.0
+        },
+        "capture_id": "shard-002:shard-002-cond-11842636f3c078af06ff:r02",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 1.0,
+          "peak_temp_bytes_per_input_row": 0.0,
+          "region_to_gac_payload_bytes_per_input_row": 16.541678895783125,
+          "region_to_gac_row_fraction": 0.20509365091832052
+        },
+        "shared_denominators": {
+          "gac_final_rows": 49614.0,
+          "regional_input_rows": 241908.0
+        }
+      }
+    ],
+    "logical_question": "user_value_topk",
+    "reviewer_status": "pending_independent_review",
+    "state_id": "shard-002:shard-002-cond-11842636f3c078af06ff"
+  },
+  {
+    "captures": [
+      "shard-002:shard-002-cond-1cfea3aa0cb23e37acad:r01",
+      "shard-002:shard-002-cond-1cfea3aa0cb23e37acad:r02"
+    ],
+    "case_id": "case-09",
+    "category": "large:no_temp",
+    "displays": [
+      {
+        "absolute": {
+          "gac_fanin_rows": 25000.0,
+          "region_to_gac_payload_bytes": 2018818,
+          "region_to_gac_rows": 25000.0,
+          "temp_bytes": 0.0
+        },
+        "capture_id": "shard-002:shard-002-cond-1cfea3aa0cb23e37acad:r01",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 1.0,
+          "peak_temp_bytes_per_input_row": 0.0,
+          "region_to_gac_payload_bytes_per_input_row": 4.47170434031431,
+          "region_to_gac_row_fraction": 0.05537527826077326
+        },
+        "shared_denominators": {
+          "gac_final_rows": 25000.0,
+          "regional_input_rows": 451464.0
+        }
+      },
+      {
+        "absolute": {
+          "gac_fanin_rows": 25000.0,
+          "region_to_gac_payload_bytes": 2018818,
+          "region_to_gac_rows": 25000.0,
+          "temp_bytes": 0.0
+        },
+        "capture_id": "shard-002:shard-002-cond-1cfea3aa0cb23e37acad:r02",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 1.0,
+          "peak_temp_bytes_per_input_row": 0.0,
+          "region_to_gac_payload_bytes_per_input_row": 4.47170434031431,
+          "region_to_gac_row_fraction": 0.05537527826077326
+        },
+        "shared_denominators": {
+          "gac_final_rows": 25000.0,
+          "regional_input_rows": 451464.0
+        }
+      }
+    ],
+    "logical_question": "user_value_topk",
+    "reviewer_status": "pending_independent_review",
+    "state_id": "shard-002:shard-002-cond-1cfea3aa0cb23e37acad"
+  },
+  {
+    "captures": [
+      "shard-002:shard-002-cond-10c4892270535f86e212:r01",
+      "shard-002:shard-002-cond-10c4892270535f86e212:r02"
+    ],
+    "case_id": "case-10",
+    "category": "large:temp",
+    "displays": [
+      {
+        "absolute": {
+          "gac_fanin_rows": 64804.0,
+          "region_to_gac_payload_bytes": 4363369,
+          "region_to_gac_rows": 64804.0,
+          "temp_bytes": 1761280.0
+        },
+        "capture_id": "shard-002:shard-002-cond-10c4892270535f86e212:r01",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 1296.08,
+          "peak_temp_bytes_per_input_row": 27.178149834117736,
+          "region_to_gac_payload_bytes_per_input_row": 67.33074608440707,
+          "region_to_gac_row_fraction": 0.999984569091891
+        },
+        "shared_denominators": {
+          "gac_final_rows": 50.0,
+          "regional_input_rows": 64804.0
+        }
+      },
+      {
+        "absolute": {
+          "gac_fanin_rows": 64804.0,
+          "region_to_gac_payload_bytes": 4363369,
+          "region_to_gac_rows": 64804.0,
+          "temp_bytes": 1761280.0
+        },
+        "capture_id": "shard-002:shard-002-cond-10c4892270535f86e212:r02",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 1296.08,
+          "peak_temp_bytes_per_input_row": 27.178149834117736,
+          "region_to_gac_payload_bytes_per_input_row": 67.33074608440707,
+          "region_to_gac_row_fraction": 0.999984569091891
+        },
+        "shared_denominators": {
+          "gac_final_rows": 50.0,
+          "regional_input_rows": 64804.0
+        }
+      }
+    ],
+    "logical_question": "dba_local_memory_topk",
+    "reviewer_status": "pending_independent_review",
+    "state_id": "shard-002:shard-002-cond-10c4892270535f86e212"
+  },
+  {
+    "captures": [
+      "shard-002:shard-002-cond-00ac7552a3e6df9a94e9:r01",
+      "shard-002:shard-002-cond-00ac7552a3e6df9a94e9:r02"
+    ],
+    "case_id": "case-11",
+    "category": "large:temp",
+    "displays": [
+      {
+        "absolute": {
+          "gac_fanin_rows": 242662.0,
+          "region_to_gac_payload_bytes": 3091467,
+          "region_to_gac_rows": 242662.0,
+          "temp_bytes": 4366336.0
+        },
+        "capture_id": "shard-002:shard-002-cond-00ac7552a3e6df9a94e9:r01",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 9706.48,
+          "peak_temp_bytes_per_input_row": 17.993414735662213,
+          "region_to_gac_payload_bytes_per_input_row": 12.739754309474456,
+          "region_to_gac_row_fraction": 0.9999958790586122
+        },
+        "shared_denominators": {
+          "gac_final_rows": 25.0,
+          "regional_input_rows": 242662.0
+        }
+      },
+      {
+        "absolute": {
+          "gac_fanin_rows": 242662.0,
+          "region_to_gac_payload_bytes": 3091467,
+          "region_to_gac_rows": 242662.0,
+          "temp_bytes": 4366336.0
+        },
+        "capture_id": "shard-002:shard-002-cond-00ac7552a3e6df9a94e9:r02",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 9706.48,
+          "peak_temp_bytes_per_input_row": 17.993414735662213,
+          "region_to_gac_payload_bytes_per_input_row": 12.739754309474456,
+          "region_to_gac_row_fraction": 0.9999958790586122
+        },
+        "shared_denominators": {
+          "gac_final_rows": 25.0,
+          "regional_input_rows": 242662.0
+        }
+      }
+    ],
+    "logical_question": "distinct_active_users",
+    "reviewer_status": "pending_independent_review",
+    "state_id": "shard-002:shard-002-cond-00ac7552a3e6df9a94e9"
+  },
+  {
+    "captures": [
+      "shard-002:shard-002-cond-1a65b91f33382081c224:r01",
+      "shard-002:shard-002-cond-1a65b91f33382081c224:r02"
+    ],
+    "case_id": "case-12",
+    "category": "large:temp",
+    "displays": [
+      {
+        "absolute": {
+          "gac_fanin_rows": 968367.0,
+          "region_to_gac_payload_bytes": 43108033,
+          "region_to_gac_rows": 968367.0,
+          "temp_bytes": 15007744.0
+        },
+        "capture_id": "shard-002:shard-002-cond-1a65b91f33382081c224:r01",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 968367.0,
+          "peak_temp_bytes_per_input_row": 15.00294305822137,
+          "region_to_gac_payload_bytes_per_input_row": 43.09424284229047,
+          "region_to_gac_row_fraction": 0.9680572216890595
+        },
+        "shared_denominators": {
+          "gac_final_rows": 1.0,
+          "regional_input_rows": 1000319.0
+        }
+      },
+      {
+        "absolute": {
+          "gac_fanin_rows": 968367.0,
+          "region_to_gac_payload_bytes": 43108033,
+          "region_to_gac_rows": 968367.0,
+          "temp_bytes": 15007744.0
+        },
+        "capture_id": "shard-002:shard-002-cond-1a65b91f33382081c224:r02",
+        "normalized": {
+          "gac_fanin_to_final_rows_ratio": 968367.0,
+          "peak_temp_bytes_per_input_row": 15.00294305822137,
+          "region_to_gac_payload_bytes_per_input_row": 43.09424284229047,
+          "region_to_gac_row_fraction": 0.9680572216890595
+        },
+        "shared_denominators": {
+          "gac_final_rows": 1.0,
+          "regional_input_rows": 1000319.0
+        }
+      }
+    ],
+    "logical_question": "event_filter_summary",
+    "reviewer_status": "pending_independent_review",
+    "state_id": "shard-002:shard-002-cond-1a65b91f33382081c224"
+  }
+]

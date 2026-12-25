@@ -1,0 +1,39 @@
+---
+- name: Check topology inputs
+  ansible.builtin.import_playbook: infra-guard.yml
+- name: Update Citracer node-agent source only
+  hosts: db_nodes:analytics_clients
+  become: true
+  vars_files:
+    - "{{ lookup('env', 'INFRA_GROUP_VARS_FILE') | default(playbook_dir ~ '/../group_vars/all.yml', true) }}"
+  tasks:
+    - name: Require the packaged Citracer source archive
+      ansible.builtin.assert:
+        that:
+          - lookup('env', 'CITRACER_AGENT_SOURCE_ARCHIVE') | length > 0
+
+    - name: Remove previous Citracer agent Python package
+      ansible.builtin.file:
+        path: /opt/citracer-agent/src/citracer
+        state: absent
+
+    - name: Install current Citracer agent Python package
+      ansible.builtin.unarchive:
+        src: "{{ lookup('env', 'CITRACER_AGENT_SOURCE_ARCHIVE') }}"
+        dest: /opt/citracer-agent/src
+        owner: root
+        group: root
+
+    - name: Restart Citracer node agent
+      ansible.builtin.systemd:
+        name: citracer-agent
+        state: restarted
+
+    - name: Wait for Citracer node agent to remain active
+      ansible.builtin.command:
+        cmd: systemctl is-active citracer-agent
+      register: citracer_agent_service
+      until: citracer_agent_service.stdout == 'active'
+      retries: 10
+      delay: 1
+      changed_when: false

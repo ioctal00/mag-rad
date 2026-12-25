@@ -1,0 +1,1 @@
+-- Version 0.6 adds executor-hook network observations without changing SQL objects.

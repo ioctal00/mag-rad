@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ioctal00.github.io/citracer/schemas/retrieval-result-v1.json",
+  "title": "citracer retrieval result",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "retrieval_id",
+    "query",
+    "selected_tier",
+    "abstained",
+    "tiers",
+    "excluded_entries",
+    "interpretation"
+  ],
+  "properties": {
+    "schema_version": {"const": "citracer-retrieval-result-v1"},
+    "retrieval_id": {"type": "string"},
+    "selected_tier": {"type": ["string", "null"]},
+    "abstained": {"type": "boolean"},
+    "tiers": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["tier_id", "status", "candidate_count", "neighbors"]
+      }
+    },
+    "excluded_entries": {"type": "array"},
+    "interpretation": {"type": "object"}
+  }
+}

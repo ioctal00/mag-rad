@@ -1,0 +1,15 @@
+{
+  "local/tpch-sf1-dopuna-1201/network/apac-coord-1.jsonl.gz": "5812f8b1933ef42058bbcb64d7004b9086ff048482843f58b34d55b25dcdaaef",
+  "local/tpch-sf1-dopuna-1201/network/apac-worker-1.jsonl.gz": "5278bd6725fd08161ee25a1098c600248ed6efe7eb49d66de2875c9fa32b60ff",
+  "local/tpch-sf1-dopuna-1201/network/apac-worker-2.jsonl.gz": "5162795f79d76af7f2ea4185269a1e2ba4cdd048d3b38724b5835aca3363b162",
+  "local/tpch-sf1-dopuna-1201/network/clock-end.json": "0b5f552f452d77598b12b90eefc91606e18f392b84fbf121011ad5ff55aa228b",
+  "local/tpch-sf1-dopuna-1201/network/clock-start.json": "71edce749ec9f3054b757ec22bf2accdfb680aba334b577aceba40fbd9cdf7ae",
+  "local/tpch-sf1-dopuna-1201/network/eu-analytics-1.jsonl.gz": "507c3c2a4bb763bf6c1be4c93e04afc05c3f3f272b8fca660a1494b91da13159",
+  "local/tpch-sf1-dopuna-1201/network/eu-coord-1.jsonl.gz": "2ca08846ae320955913b4f3defcb766091b6f20f765cc2c873eadce33a386428",
+  "local/tpch-sf1-dopuna-1201/network/eu-worker-1.jsonl.gz": "cbb5efa4153371416d2babbe5dfbb3368d5204636c0a1d4bcb60db9ca9b14f40",
+  "local/tpch-sf1-dopuna-1201/network/eu-worker-2.jsonl.gz": "f5e7165a2f8855e797f004538b55bf63c779e8bb7d067822ec5955eb0e8cc36a",
+  "local/tpch-sf1-dopuna-1201/network/installed.json": "2980de3025c1f06d942696864b59ba95d579392aa8de46883225530a969d6ee8",
+  "local/tpch-sf1-dopuna-1201/network/us-coord-1.jsonl.gz": "3c6bd610f97cc44230a55c6d649ad634b66c99e181180146e11717a4e68cec9b",
+  "local/tpch-sf1-dopuna-1201/network/us-worker-1.jsonl.gz": "c9d48453e828895801204a06e9fcb9d43a7dd87dbe8c69c6c9a7b4d5ca24d47c",
+  "local/tpch-sf1-dopuna-1201/network/us-worker-2.jsonl.gz": "9e7817a9048f628ee62bf2c0f3ea6d2b80aa232dab8720b0153106aa71d64c60"
+}

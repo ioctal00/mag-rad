@@ -1,0 +1,110 @@
+# Isolated geo-separated cell: EU Citus cluster in Amsterdam and US Citus
+# cluster in New Jersey (1 coordinator + 2 workers each), plus their own GAC
+# next to EU. Every machine has 2 vCPU. Same shape as eu-us-gac-2c, so the
+# two cells differ mainly in the GAC <-> US path (AMS VPC versus real WAN).
+# Ran with 3 workers per region until 2026-12-07 (WAN replication campaign).
+#
+# Unlike the main topology and eu-us-gac-2c, where US is a logical region
+# colocated in AMS, here the two regions are in different Vultr regions, so
+# the GAC <-> US path crosses the real Atlantic WAN. Vultr VPCs are regional:
+# each region gets its own VPC with a fixed private network, and the GAC
+# reaches the US nodes over per-host WireGuard links that keep their private
+# VPC addresses (playbooks/cell-wireguard.yml). Inside each region the Citus
+# coordinator and workers talk over their own VPC.
+#
+# Shares nothing with the main topology or other cells: own resource names
+# (project_tag), VPCs, Terraform state, inventory, group vars, PKI and
+# Citracer controller, all under infra/local/cells/eu-us-wan-2c/. Operate it
+# only through `make cell-* CELL=eu-us-wan-2c`; see configs/cells/README.md.
+
+cell:
+  id: eu-us-wan-2c
+  purpose: >-
+    Observe the same software stack when EU and US are physically separate
+    Vultr regions (real WAN between the GAC and US), with 2 workers per
+    region and 2 vCPU per node.
+  # PostgreSQL/Citus settings must equal this system. `make cell-validate`
+  # checks it.
+  baseline_system: configs/systems/eu-us-apac-gac-vps.yml
+
+system_id: cell-eu-us-wan-2c
+provider: vultr
+# Always mrc-<cell id>: no resource of the main `master-regimes` topology or
+# of another cell can carry this prefix.
+project_tag: mrc-eu-us-wan-2c
+
+ssh:
+  authorized_keys:
+    laptop: env:MASTER_REGIMES_SSH_PUBLIC_KEY
+  private_key_path: env:MASTER_REGIMES_SSH_PRIVATE_KEY_FILE
+
+access:
+  admin_ipv4_cidrs: env:MASTER_REGIMES_ADMIN_IPV4_CIDRS
+  web_ipv4_cidrs: env:MASTER_REGIMES_WEB_IPV4_CIDRS
+  database_client_ipv4_cidrs: env:MASTER_REGIMES_DATABASE_CLIENT_IPV4_CIDRS
+
+secrets:
+  vultr_api_key: env:VULTR_API_KEY
+  postgres_admin_password: env:MASTER_REGIMES_POSTGRES_ADMIN_PASSWORD
+  app_db_password: env:MASTER_REGIMES_APP_DB_PASSWORD
+  analytics_db_password: env:MASTER_REGIMES_ANALYTICS_DB_PASSWORD
+
+postgres:
+  version: "18"
+  citus_package: "postgresql-18-citus-14.0"
+  app_db: app
+  app_user: app
+  passwords_source: env
+  shared_preload_libraries:
+    - citus
+    - pg_stat_statements
+  max_connections: 300
+  pg_stat_statements_track: all
+  citus_enable_repartition_joins: true
+
+# Same CPU family (high frequency) and RAM (2 GB) as the main `vhf-1c-2gb`
+# profile, with 2 vCPU.
+compute_profiles:
+  vps:
+    resource_type: instance
+    coordinator_plan: vhf-2c-2gb
+    worker_plan: vhf-2c-2gb
+    analytics_plan: vhf-2c-2gb
+    web_portal_plan: vhf-1c-2gb
+
+active_profile: vps
+
+regions:
+  eu:
+    vultr_region: ams
+    worker_count: 2
+    # Fixed, distinct private networks: every private address in the cell is
+    # unique, which Citus registration and Citracer attribution rely on.
+    vpc_v4_cidr: 10.61.0.0/24
+    tags: ["eu", "citus", "cell", "eu-us-wan-2c"]
+  us:
+    vultr_region: ewr
+    worker_count: 2
+    vpc_v4_cidr: 10.62.0.0/24
+    tags: ["us", "citus", "cell", "eu-us-wan-2c", "geo-region"]
+
+global_analytics:
+  enabled: true
+  anchor_region: eu
+  vultr_region: ams
+  attach_vpc: true
+  postgresql_enabled: true
+  app_db: analytics
+  app_user: analytics
+  public_access_cidrs: env:MASTER_REGIMES_GAC_PUBLIC_ACCESS_CIDRS
+
+web_portal:
+  enabled: false
+
+tools:
+  citus_datagen:
+    enabled: false
+  psql_benchmarks:
+    enabled: false
+  analytics_client:
+    enabled: false

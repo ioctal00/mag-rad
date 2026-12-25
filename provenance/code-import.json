@@ -1,0 +1,2970 @@
+{
+  "format_version": 1,
+  "components": [
+    {
+      "source_repository": "citracer",
+      "destination": "citracer",
+      "source_commit": "2ef42d7286351af4eccff220066e06deb5348dbc",
+      "source_dirty_paths": [],
+      "files": [
+        {
+          "path": ".gitignore",
+          "source_sha256": "c04bc6f65b9deda81ccecb96b0f5ca38bc49a3c0824d456dbfab575eb8f22780",
+          "imported_sha256": "c04bc6f65b9deda81ccecb96b0f5ca38bc49a3c0824d456dbfab575eb8f22780",
+          "adapted": false
+        },
+        {
+          "path": "docs/architecture/citus-execution-internals.md",
+          "source_sha256": "9a3124e5fb6574f0bcd682e1b281a7eeca27ee7b9c0c9b14fce1c6d0414ea1e4",
+          "imported_sha256": "9a3124e5fb6574f0bcd682e1b281a7eeca27ee7b9c0c9b14fce1c6d0414ea1e4",
+          "adapted": false
+        },
+        {
+          "path": "docs/architecture/clock-alignment.md",
+          "source_sha256": "280bf9d946aeeaa2e256252d3d2e37037cfeb33b653a1ca45455b880ce044a92",
+          "imported_sha256": "280bf9d946aeeaa2e256252d3d2e37037cfeb33b653a1ca45455b880ce044a92",
+          "adapted": false
+        },
+        {
+          "path": "docs/architecture/collection-internals.md",
+          "source_sha256": "cbe6f9f45ebb7ae2a6ecd45e3cc661752b5698da16354991c15fbc7ae9863a24",
+          "imported_sha256": "b2a818eaaa7b35073337de7209011aaae06f6be209deb90ba7d66ada1fd3e185",
+          "adapted": true
+        },
+        {
+          "path": "docs/architecture/controller-api.md",
+          "source_sha256": "3fc9d792fdfb2b26e9a66726df17ee76bacb9ce47e30a8bb2500f2c5821b718f",
+          "imported_sha256": "3fc9d792fdfb2b26e9a66726df17ee76bacb9ce47e30a8bb2500f2c5821b718f",
+          "adapted": false
+        },
+        {
+          "path": "docs/architecture/deployment.md",
+          "source_sha256": "0291a98f72a02493bfe26a6cce94e18f7c8ef6ca8d28bad6064304c45404c06e",
+          "imported_sha256": "a4cbb072c59da8256351239d7882cd1fd0ffb381a71f85812980cfb61891a073",
+          "adapted": true
+        },
+        {
+          "path": "docs/architecture/diagnostic-model.md",
+          "source_sha256": "cc5e24e4cacd66c728c2bd1d4af02cd0f8c49a89cc8b5d6119beb69abecaf2b3",
+          "imported_sha256": "cc5e24e4cacd66c728c2bd1d4af02cd0f8c49a89cc8b5d6119beb69abecaf2b3",
+          "adapted": false
+        },
+        {
+          "path": "docs/architecture/distributed-collection.md",
+          "source_sha256": "43ed5a6bd0cc06ae6cd3249f9e84d53200a53907bfa068891de949bbed738350",
+          "imported_sha256": "43ed5a6bd0cc06ae6cd3249f9e84d53200a53907bfa068891de949bbed738350",
+          "adapted": false
+        },
+        {
+          "path": "docs/architecture/evidence-to-views.md",
+          "source_sha256": "9bb7dae6bf2b5998eea194a9eb1fcb7229f496abc0b0695bdb7fabf7cb0ccd00",
+          "imported_sha256": "9bb7dae6bf2b5998eea194a9eb1fcb7229f496abc0b0695bdb7fabf7cb0ccd00",
+          "adapted": false
+        },
+        {
+          "path": "docs/architecture/execution-boundaries.md",
+          "source_sha256": "b4596dd3b774ad0b7235bb5790e4b1b763c3a42b222ec5a081010e6cf870bc3f",
+          "imported_sha256": "b3046d08b6f06ad31681e0abfafc3ca8657cd3604a5c46bd0342c3bad4561b3c",
+          "adapted": true
+        },
+        {
+          "path": "docs/architecture/postgres-hook.md",
+          "source_sha256": "4c909823a49015dea3c692ff463d039ec3eb9748c0ca25c98caae61808524ea5",
+          "imported_sha256": "6e6799dd3b5b165c9e91312e290609ccc00ad90296f6af26ddab0ea2703c69b9",
+          "adapted": true
+        },
+        {
+          "path": "docs/architecture/trace-model.md",
+          "source_sha256": "df1ddcd71f64ef17bcf5b75fa80a3afa95ee8a8b26b02375a3415ba48770ed8b",
+          "imported_sha256": "df1ddcd71f64ef17bcf5b75fa80a3afa95ee8a8b26b02375a3415ba48770ed8b",
+          "adapted": false
+        },
+        {
+          "path": "docs/contracts/collector-input.md",
+          "source_sha256": "cc17c4da61ce2d977c74ddcde233bcbd034e6e73f634652b3b978a61e29197c0",
+          "imported_sha256": "cc17c4da61ce2d977c74ddcde233bcbd034e6e73f634652b3b978a61e29197c0",
+          "adapted": false
+        },
+        {
+          "path": "docs/contracts/execution-context.md",
+          "source_sha256": "40e93370befc0fb3b9f13496c26df9102160bd3e240079c34e6125cc57648bb9",
+          "imported_sha256": "40e93370befc0fb3b9f13496c26df9102160bd3e240079c34e6125cc57648bb9",
+          "adapted": false
+        },
+        {
+          "path": "docs/contracts/graph-relations.md",
+          "source_sha256": "cca2e297f59c164b107cfbf8474666d9126d52bba2b2fd3dbe04505df7cd8603",
+          "imported_sha256": "cca2e297f59c164b107cfbf8474666d9126d52bba2b2fd3dbe04505df7cd8603",
+          "adapted": false
+        },
+        {
+          "path": "docs/contracts/metrics-and-output.md",
+          "source_sha256": "9ac997a24402d3d8655ca93e073b16a0d9029b49192aab8afdda08da6accf7ad",
+          "imported_sha256": "9ac997a24402d3d8655ca93e073b16a0d9029b49192aab8afdda08da6accf7ad",
+          "adapted": false
+        },
+        {
+          "path": "docs/contracts/trace-document-v5.md",
+          "source_sha256": "0be78cbea750314dc82d7240a4eac1495ea87bcaba5346070e01ee559468eed0",
+          "imported_sha256": "0be78cbea750314dc82d7240a4eac1495ea87bcaba5346070e01ee559468eed0",
+          "adapted": false
+        },
+        {
+          "path": "docs/contracts/transition-and-diff.md",
+          "source_sha256": "edfe931074306d6755285d900896c728f3b66e2374cc1c5425e445a32c5a2a07",
+          "imported_sha256": "edfe931074306d6755285d900896c728f3b66e2374cc1c5425e445a32c5a2a07",
+          "adapted": false
+        },
+        {
+          "path": "docs/guides/campaign-analysis.md",
+          "source_sha256": "77d7930f67daf76083f36a75d2b7511cf77eb9a9817721daff51a238e2ed4bc6",
+          "imported_sha256": "43ef7df6c2f568f2d295c5a9ff8005a1a9bce5a076dc1859ea3630d3ea80bd38",
+          "adapted": true
+        },
+        {
+          "path": "docs/guides/compare-runs.md",
+          "source_sha256": "8c6693151d9bb5abfe0c88f7fddbeb01e777a08653b5ae770ca9e83f53c8fe89",
+          "imported_sha256": "8c6693151d9bb5abfe0c88f7fddbeb01e777a08653b5ae770ca9e83f53c8fe89",
+          "adapted": false
+        },
+        {
+          "path": "docs/guides/diff-evaluation-pack.md",
+          "source_sha256": "86c83f73343fd659bacc006853c347799fdedf034eaf87539b5fdd018b09eb71",
+          "imported_sha256": "86c83f73343fd659bacc006853c347799fdedf034eaf87539b5fdd018b09eb71",
+          "adapted": false
+        },
+        {
+          "path": "docs/guides/episode-memory.md",
+          "source_sha256": "7b6950001675cbe7c86efe00caf7b50d7519e8e072435c82d7a36a77d336a7e6",
+          "imported_sha256": "7b6950001675cbe7c86efe00caf7b50d7519e8e072435c82d7a36a77d336a7e6",
+          "adapted": false
+        },
+        {
+          "path": "docs/guides/execution-account-and-episodes.md",
+          "source_sha256": "89b7b1a8fc3f3adaae02a2ac67b5758292944b4a63c07e3e81db2f3ca371ab7f",
+          "imported_sha256": "530f2b51e66353dd65a241256e7126dd4c0ea4a44e7a78adc8119b90e140dc23",
+          "adapted": true
+        },
+        {
+          "path": "docs/guides/fcm-projection.md",
+          "source_sha256": "303fbcd44676642944d3c221c2dbc187c3b51371768a75fe1ba99849d2bc7d0f",
+          "imported_sha256": "303fbcd44676642944d3c221c2dbc187c3b51371768a75fe1ba99849d2bc7d0f",
+          "adapted": false
+        },
+        {
+          "path": "docs/guides/local-processing.md",
+          "source_sha256": "d52bf8311617ce90498ae9e8a2a4118fe53231f96c1fcd3df7fa7a24f7c44b0e",
+          "imported_sha256": "d52bf8311617ce90498ae9e8a2a4118fe53231f96c1fcd3df7fa7a24f7c44b0e",
+          "adapted": false
+        },
+        {
+          "path": "docs/metrics/README.md",
+          "source_sha256": "0ecc31dd4ccf0d4fc226063ca600db50df73080758628288c5ff26292c32d10a",
+          "imported_sha256": "51566130c29a261211385675f4ee9492bbc98a9410c1ff50d8610029849e0e26",
+          "adapted": true
+        },
+        {
+          "path": "docs/metrics/collection-sources.md",
+          "source_sha256": "f0a4279aa0d906c854e47f61fe23154c20246b3a60768676db33cf35f4e72ef6",
+          "imported_sha256": "5232718d9e828011e3b4f3e6cdc750bf92eb4369a8cf53a4c498eec0e4292e96",
+          "adapted": true
+        },
+        {
+          "path": "docs/metrics/data-volume.md",
+          "source_sha256": "9207c7ec2ceb0319d7349ebfc3470b518aeffba5eca2e5f4c1f6de225f30f184",
+          "imported_sha256": "9207c7ec2ceb0319d7349ebfc3470b518aeffba5eca2e5f4c1f6de225f30f184",
+          "adapted": false
+        },
+        {
+          "path": "docs/metrics/derived-regime.md",
+          "source_sha256": "4589b20eb79e2a58339d956d8d648e84c073635426b9867342c55761bb62956f",
+          "imported_sha256": "4589b20eb79e2a58339d956d8d648e84c073635426b9867342c55761bb62956f",
+          "adapted": false
+        },
+        {
+          "path": "docs/metrics/derived-values-reference.md",
+          "source_sha256": "e33a5600bca7b9913bc40ebc3ac3ea0feda9e8f06e14f1aabaed3b59107a4878",
+          "imported_sha256": "e33a5600bca7b9913bc40ebc3ac3ea0feda9e8f06e14f1aabaed3b59107a4878",
+          "adapted": false
+        },
+        {
+          "path": "docs/metrics/diagnostic-metrics.md",
+          "source_sha256": "878d0d339da45091f6e599f7d7b8303d7341144e1917c9ead0e5ade306cca9da",
+          "imported_sha256": "878d0d339da45091f6e599f7d7b8303d7341144e1917c9ead0e5ade306cca9da",
+          "adapted": false
+        },
+        {
+          "path": "docs/metrics/flow-materialization-signature.md",
+          "source_sha256": "3d7f7ed1b49216ce3fa201a51f947946918f188a63ba97c62b7cf654e9bd73fe",
+          "imported_sha256": "41b62e7b211f0b5beb02db4fe87dced8d68ddd88996627be8f8505549810823d",
+          "adapted": true
+        },
+        {
+          "path": "docs/metrics/plan-runtime.md",
+          "source_sha256": "24ff80da7e4cfcc298c642f4d1a6c5d0eeaf44a66fdf680f84516221e200f461",
+          "imported_sha256": "21cb38db7ac08d0001555138a00eb4f894c5464b8885c3fa5b9416d158b1e495",
+          "adapted": true
+        },
+        {
+          "path": "docs/metrics/regime-characterization.md",
+          "source_sha256": "d79206ea9f6522fe1ab7cfb0c640fe606f68bf12561fb805273e708cc10ca7ad",
+          "imported_sha256": "d79206ea9f6522fe1ab7cfb0c640fe606f68bf12561fb805273e708cc10ca7ad",
+          "adapted": false
+        },
+        {
+          "path": "docs/metrics/scoped-distribution-accounting.md",
+          "source_sha256": "26d70354365a70204e9a2ba6bec044c37fc5ba4ef390456a0373cd6318d0258d",
+          "imported_sha256": "20754d6e35858f13c57a29825c6ff9fdd6786b7cb385185bf9fb85ed6d028f80",
+          "adapted": true
+        },
+        {
+          "path": "docs/trace-ir/COLUMN-DICTIONARY.md",
+          "source_sha256": "942735616a0ad89d65694f7d25fc8bda998fd70bdb4eb4d558b06f992f31c4b5",
+          "imported_sha256": "942735616a0ad89d65694f7d25fc8bda998fd70bdb4eb4d558b06f992f31c4b5",
+          "adapted": false
+        },
+        {
+          "path": "docs/trace-ir/LIVE-CHECK.md",
+          "source_sha256": "1fd36d039b82ef71ac2652d0cfb74660371522fce9d333d7ecabe0390a18829b",
+          "imported_sha256": "5fa6e69b9c0651418a427d270202125337f05559db1f2f9df416195cbf2d576e",
+          "adapted": true
+        },
+        {
+          "path": "docs/trace-ir/NAVIGACIJSKA-PROVJERA.md",
+          "source_sha256": "fb6bbf765161255698dc4a2051f016f87d9c10fbfe7c1eb03d62f57e574aa36e",
+          "imported_sha256": "fb6bbf765161255698dc4a2051f016f87d9c10fbfe7c1eb03d62f57e574aa36e",
+          "adapted": false
+        },
+        {
+          "path": "docs/trace-ir/PHYSICAL-VIEW.md",
+          "source_sha256": "c8c211776932ef0078679407b4377d49350e18de48f3d23b887f33d6dc299797",
+          "imported_sha256": "83033a030be1b1cff09f4bb786a388061ea99879801ae5c700b4a2c3c7fe7c4d",
+          "adapted": true
+        },
+        {
+          "path": "docs/trace-ir/README.md",
+          "source_sha256": "632f5e48fc86d1e4cc1c52f90869e4cb6b7332e4bb0ccbda62a48388fb622335",
+          "imported_sha256": "908cff043437ca3d1508207a5d0ffa753d57f807d99876d3e533318eb95ea142",
+          "adapted": true
+        },
+        {
+          "path": "docs/trace-ir/REDUNDANCIJA.md",
+          "source_sha256": "ac9f588e7cfec0444cb69b8172c042ed80f169f66e07ed5ebc5fe4e63338814e",
+          "imported_sha256": "a7251a28d765207ef24649329a077da49628f0d103f4ce2cf5459a87c22aee6f",
+          "adapted": true
+        },
+        {
+          "path": "docs/trace-ir/STATUS.md",
+          "source_sha256": "52dfc29670bd8ec396929536df0c3793d5dbcd290cb57c8877bbf20eb945ec5d",
+          "imported_sha256": "8a0df256d167493d6da18a9154b8d3d0254ef6429e880046e630b7814ee09751",
+          "adapted": true
+        },
+        {
+          "path": "docs/trace-ir/TERMINOLOGIJA.md",
+          "source_sha256": "7efa51c0a5142f6e3825e5a8536753eea6d2997c28b8c0301ff35faca2786895",
+          "imported_sha256": "7efa51c0a5142f6e3825e5a8536753eea6d2997c28b8c0301ff35faca2786895",
+          "adapted": false
+        },
+        {
+          "path": "docs/trace-ir/TRACE-VIEW.md",
+          "source_sha256": "812d2b7e4c1858d0b0bd783b0727c9c9230fd0fd0612d204446ca3ab1e0648cc",
+          "imported_sha256": "7a93893c4452db69414ef7586a03629e13187487938e21fa5f6a21cf0edfd013",
+          "adapted": true
+        },
+        {
+          "path": "docs/trace-ir/schema.json",
+          "source_sha256": "d285a6c4f8c85d562045aceb9c835f89882711d292e773ee2edec8efb4d32b37",
+          "imported_sha256": "d285a6c4f8c85d562045aceb9c835f89882711d292e773ee2edec8efb4d32b37",
+          "adapted": false
+        },
+        {
+          "path": "examples/controller.example.json",
+          "source_sha256": "bdac438dd1f19d6f7629610eb9070ad59500cad3bbb6d36a4e23888918b42e15",
+          "imported_sha256": "bdac438dd1f19d6f7629610eb9070ad59500cad3bbb6d36a4e23888918b42e15",
+          "adapted": false
+        },
+        {
+          "path": "examples/controller.local.example.json",
+          "source_sha256": "0c098b9f8221f7eec794031d33f1192a2be93a5f077d2f0b8516395391e88775",
+          "imported_sha256": "708a01653e7f46985f22eba20aafe4ba25603e19a4b7544ae11ff95a66632c5d",
+          "adapted": true
+        },
+        {
+          "path": "examples/diff-evaluation-manifest.example.json",
+          "source_sha256": "2e0b9f51e5943022d00b47a44b2e92d04e38c9d731d94485d2d52c93bfbd92b5",
+          "imported_sha256": "2e0b9f51e5943022d00b47a44b2e92d04e38c9d731d94485d2d52c93bfbd92b5",
+          "adapted": false
+        },
+        {
+          "path": "examples/distributed-capture-nodes.example.json",
+          "source_sha256": "bfefc4ee5647350a8eaf3e46c6636871db81f67615c68bb33c914ed9a7fd47ca",
+          "imported_sha256": "bfefc4ee5647350a8eaf3e46c6636871db81f67615c68bb33c914ed9a7fd47ca",
+          "adapted": false
+        },
+        {
+          "path": "examples/distributed-capture-request.example.json",
+          "source_sha256": "8df3b404c914afd05d2812867dfe724efa1968a884cd4f2b32c29f9620e92602",
+          "imported_sha256": "8df3b404c914afd05d2812867dfe724efa1968a884cd4f2b32c29f9620e92602",
+          "adapted": false
+        },
+        {
+          "path": "examples/execution-context.example.json",
+          "source_sha256": "000ae0a80e836836aa3081987bb0fa3a3da87a54ea964df68132ba546b21034f",
+          "imported_sha256": "000ae0a80e836836aa3081987bb0fa3a3da87a54ea964df68132ba546b21034f",
+          "adapted": false
+        },
+        {
+          "path": "examples/memory-manifest.example.json",
+          "source_sha256": "68bd859ceeb9fe943117b41b66fc3d16b564478286a61cbdae0e724a907a237b",
+          "imported_sha256": "68bd859ceeb9fe943117b41b66fc3d16b564478286a61cbdae0e724a907a237b",
+          "adapted": false
+        },
+        {
+          "path": "examples/node-agent.example.json",
+          "source_sha256": "ecb98a8c70929243a74c116fd9a2f78c9fc7f68f958217f0addad967191989dd",
+          "imported_sha256": "ecb98a8c70929243a74c116fd9a2f78c9fc7f68f958217f0addad967191989dd",
+          "adapted": false
+        },
+        {
+          "path": "examples/physical-observations.example.json",
+          "source_sha256": "5f6f83e6a3ffa60642e30d0698c6b55937ffb50a32de0f7304befd396aa473ab",
+          "imported_sha256": "5f6f83e6a3ffa60642e30d0698c6b55937ffb50a32de0f7304befd396aa473ab",
+          "adapted": false
+        },
+        {
+          "path": "examples/query-identity.example.json",
+          "source_sha256": "4645915696a3f1ec566629d9674f290bde6277a335048837ca8a2e7e4ff5e77a",
+          "imported_sha256": "4645915696a3f1ec566629d9674f290bde6277a335048837ca8a2e7e4ff5e77a",
+          "adapted": false
+        },
+        {
+          "path": "examples/run-request.example.json",
+          "source_sha256": "48074961037c52b770263dc95ff4b7fb5df67b8c721c8447c2c2cbce64302227",
+          "imported_sha256": "48074961037c52b770263dc95ff4b7fb5df67b8c721c8447c2c2cbce64302227",
+          "adapted": false
+        },
+        {
+          "path": "examples/run-request.local-io.example.json",
+          "source_sha256": "7ef7f57e23f93c2c6565067878f118019953440a3099d5dd30f623fdcf3ff44e",
+          "imported_sha256": "7ef7f57e23f93c2c6565067878f118019953440a3099d5dd30f623fdcf3ff44e",
+          "adapted": false
+        },
+        {
+          "path": "examples/topology.example.json",
+          "source_sha256": "bf7dc7776205547cb75f87f170d507210e84ae14dab7b852ac02f0ee321a6b7e",
+          "imported_sha256": "bf7dc7776205547cb75f87f170d507210e84ae14dab7b852ac02f0ee321a6b7e",
+          "adapted": false
+        },
+        {
+          "path": "examples/trace-catalog.example.json",
+          "source_sha256": "179ede14cdecc88dd20bf2a1f77d5cf9df8b9d5c003f7bd96168e39d3e8a4484",
+          "imported_sha256": "c158f78b317a793533701bca5e670168d5519ee6a6e153e66b84014d20b6f7b3",
+          "adapted": true
+        },
+        {
+          "path": "examples/transition.example.json",
+          "source_sha256": "77053f83a857f4ffa094592bfd3e27cf187b574642b9cf58d1f5508f86f5bc3b",
+          "imported_sha256": "77053f83a857f4ffa094592bfd3e27cf187b574642b9cf58d1f5508f86f5bc3b",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/Makefile",
+          "source_sha256": "33c6838afb3c741476c7da5570c27f87bebd4e734d18df56cb1aac49a5bf038b",
+          "imported_sha256": "33c6838afb3c741476c7da5570c27f87bebd4e734d18df56cb1aac49a5bf038b",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/README.md",
+          "source_sha256": "218242c63eaf88a75668ebe7950744159facfee65d66f878287e08f566468214",
+          "imported_sha256": "218242c63eaf88a75668ebe7950744159facfee65d66f878287e08f566468214",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/citracer_pg.control",
+          "source_sha256": "26069c7b2e60bc0e5e54edb52413e9add7073423cf4ddc0101bbcd6b75e785a7",
+          "imported_sha256": "26069c7b2e60bc0e5e54edb52413e9add7073423cf4ddc0101bbcd6b75e785a7",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/include/citracer_pg.h",
+          "source_sha256": "b6317976d32c6d4ae9cc84729da9188f0d155f602f54e9cf34d217475b9036ea",
+          "imported_sha256": "b6317976d32c6d4ae9cc84729da9188f0d155f602f54e9cf34d217475b9036ea",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/sql/citracer_pg--0.10.0.sql",
+          "source_sha256": "b04b5d74d91add4537d8b29f0b3702f2d66909547080a6f6dd014d013501f027",
+          "imported_sha256": "b04b5d74d91add4537d8b29f0b3702f2d66909547080a6f6dd014d013501f027",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/sql/citracer_pg--0.2.0--0.3.0.sql",
+          "source_sha256": "f4a6f7999bd73b874187b3c025bf0f5c89fdaab0035d54567794f76c4a9240f5",
+          "imported_sha256": "f4a6f7999bd73b874187b3c025bf0f5c89fdaab0035d54567794f76c4a9240f5",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/sql/citracer_pg--0.2.0.sql",
+          "source_sha256": "b6aee7c7f185229326402d71af78f8332b813afa9735cf258822c112a6a9aa9f",
+          "imported_sha256": "b6aee7c7f185229326402d71af78f8332b813afa9735cf258822c112a6a9aa9f",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/sql/citracer_pg--0.3.0--0.4.0.sql",
+          "source_sha256": "c493fd1d5f0d380090e4775566db6006d64cce7781eaa37f6496debb06d80185",
+          "imported_sha256": "c493fd1d5f0d380090e4775566db6006d64cce7781eaa37f6496debb06d80185",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/sql/citracer_pg--0.3.0.sql",
+          "source_sha256": "b6aee7c7f185229326402d71af78f8332b813afa9735cf258822c112a6a9aa9f",
+          "imported_sha256": "b6aee7c7f185229326402d71af78f8332b813afa9735cf258822c112a6a9aa9f",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/sql/citracer_pg--0.4.0--0.5.0.sql",
+          "source_sha256": "3b1baa96f97a34fc7653d0914791d6fa32f816804887d9aaa3c00b8dbb47a193",
+          "imported_sha256": "3b1baa96f97a34fc7653d0914791d6fa32f816804887d9aaa3c00b8dbb47a193",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/sql/citracer_pg--0.4.0.sql",
+          "source_sha256": "889e53beca01aae6cbd480a7ec6fc740b9a1584d4eccc4b10a948c5ce8a3e9de",
+          "imported_sha256": "889e53beca01aae6cbd480a7ec6fc740b9a1584d4eccc4b10a948c5ce8a3e9de",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/sql/citracer_pg--0.5.0--0.6.0.sql",
+          "source_sha256": "c3bb9041958ee9567f564de8d473c976eb67e8f4bd2c2de128da611e19731257",
+          "imported_sha256": "c3bb9041958ee9567f564de8d473c976eb67e8f4bd2c2de128da611e19731257",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/sql/citracer_pg--0.5.0.sql",
+          "source_sha256": "889e53beca01aae6cbd480a7ec6fc740b9a1584d4eccc4b10a948c5ce8a3e9de",
+          "imported_sha256": "889e53beca01aae6cbd480a7ec6fc740b9a1584d4eccc4b10a948c5ce8a3e9de",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/sql/citracer_pg--0.6.0--0.7.0.sql",
+          "source_sha256": "04a108ef75688307fe5337190b7b10e237b35ec2bf76240d8d05a13873e3e320",
+          "imported_sha256": "04a108ef75688307fe5337190b7b10e237b35ec2bf76240d8d05a13873e3e320",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/sql/citracer_pg--0.6.0.sql",
+          "source_sha256": "889e53beca01aae6cbd480a7ec6fc740b9a1584d4eccc4b10a948c5ce8a3e9de",
+          "imported_sha256": "889e53beca01aae6cbd480a7ec6fc740b9a1584d4eccc4b10a948c5ce8a3e9de",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/sql/citracer_pg--0.7.0--0.8.0.sql",
+          "source_sha256": "ce3d6e017a2756dc8984b70ac4ad674874f035190070946b273424108462ff93",
+          "imported_sha256": "ce3d6e017a2756dc8984b70ac4ad674874f035190070946b273424108462ff93",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/sql/citracer_pg--0.7.0.sql",
+          "source_sha256": "889e53beca01aae6cbd480a7ec6fc740b9a1584d4eccc4b10a948c5ce8a3e9de",
+          "imported_sha256": "889e53beca01aae6cbd480a7ec6fc740b9a1584d4eccc4b10a948c5ce8a3e9de",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/sql/citracer_pg--0.8.0--0.9.0.sql",
+          "source_sha256": "83491b2743c0610896befbaa0955fba08b59b7728b5a9e0cfe19edb26cfd2f87",
+          "imported_sha256": "83491b2743c0610896befbaa0955fba08b59b7728b5a9e0cfe19edb26cfd2f87",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/sql/citracer_pg--0.8.0.sql",
+          "source_sha256": "889e53beca01aae6cbd480a7ec6fc740b9a1584d4eccc4b10a948c5ce8a3e9de",
+          "imported_sha256": "889e53beca01aae6cbd480a7ec6fc740b9a1584d4eccc4b10a948c5ce8a3e9de",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/sql/citracer_pg--0.9.0--0.10.0.sql",
+          "source_sha256": "f37ed135714338563981995db2d5d2f7a74271ad93bb29e51d53432609deaad6",
+          "imported_sha256": "f37ed135714338563981995db2d5d2f7a74271ad93bb29e51d53432609deaad6",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/sql/citracer_pg--0.9.0.sql",
+          "source_sha256": "b04b5d74d91add4537d8b29f0b3702f2d66909547080a6f6dd014d013501f027",
+          "imported_sha256": "b04b5d74d91add4537d8b29f0b3702f2d66909547080a6f6dd014d013501f027",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/src/background_worker.c",
+          "source_sha256": "31917b2fd575acadebb8a6d415e22d0bfddf24fd73b6069c2e03c4e22b20ceeb",
+          "imported_sha256": "31917b2fd575acadebb8a6d415e22d0bfddf24fd73b6069c2e03c4e22b20ceeb",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/src/citracer_pg.c",
+          "source_sha256": "67a46f002f05b60aea0a587321e325dc4afec4dc34f22901f4d26da28499b647",
+          "imported_sha256": "67a46f002f05b60aea0a587321e325dc4afec4dc34f22901f4d26da28499b647",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/src/citus_fetch.c",
+          "source_sha256": "34064a813a1d60e2e2bc6aa5aa1745e8c9574a85a0f8b8f4b0491278113f713c",
+          "imported_sha256": "34064a813a1d60e2e2bc6aa5aa1745e8c9574a85a0f8b8f4b0491278113f713c",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/src/citus_identity.c",
+          "source_sha256": "a528f69db4ba04f0e395ac6529d4b1e1c8b1beb36376c623558e19823e933c53",
+          "imported_sha256": "a528f69db4ba04f0e395ac6529d4b1e1c8b1beb36376c623558e19823e933c53",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/src/config.c",
+          "source_sha256": "6b9f1f08c4ebc22c4bda1b413889d7bd3251026987261925ba16420704ffca51",
+          "imported_sha256": "6b9f1f08c4ebc22c4bda1b413889d7bd3251026987261925ba16420704ffca51",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/src/event.c",
+          "source_sha256": "9485121a4c5c660f99fc55e225e81df60a352507aea04b7e3e8c5cc563f43808",
+          "imported_sha256": "9485121a4c5c660f99fc55e225e81df60a352507aea04b7e3e8c5cc563f43808",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/src/executor_timing.c",
+          "source_sha256": "6eef59fcc8e451c8b514e3ae3208a66395250f0c1136dba0fefa55583613c1af",
+          "imported_sha256": "6eef59fcc8e451c8b514e3ae3208a66395250f0c1136dba0fefa55583613c1af",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/src/fdw_network.c",
+          "source_sha256": "ca6156871d2b36253362b940fcaaeb502744bc896f70b79e5b55434076074f99",
+          "imported_sha256": "ca6156871d2b36253362b940fcaaeb502744bc896f70b79e5b55434076074f99",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/src/hooks.c",
+          "source_sha256": "82c0706212b8cf7e1c839af04001a48d36e060d8686f6f134a24c0859cd8c529",
+          "imported_sha256": "82c0706212b8cf7e1c839af04001a48d36e060d8686f6f134a24c0859cd8c529",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/src/shared_queue.c",
+          "source_sha256": "cd3fcf1af505a2130035bebb4b33c488f4b2b792fa65a5f889563577da9dd48e",
+          "imported_sha256": "cd3fcf1af505a2130035bebb4b33c488f4b2b792fa65a5f889563577da9dd48e",
+          "adapted": false
+        },
+        {
+          "path": "extensions/citracer_pg/src/tcp_info.c",
+          "source_sha256": "c75ad3f163029b07b7b4d79947e380196ebae77d9617f7f68ccb80d2a0e19add",
+          "imported_sha256": "c75ad3f163029b07b7b4d79947e380196ebae77d9617f7f68ccb80d2a0e19add",
+          "adapted": false
+        },
+        {
+          "path": "openapi/citracer-controller.openapi.yaml",
+          "source_sha256": "4aa8ee2646f3430e3a614d51854b91fa6ab9057db8c19ad1c583e31c568dadaf",
+          "imported_sha256": "4aa8ee2646f3430e3a614d51854b91fa6ab9057db8c19ad1c583e31c568dadaf",
+          "adapted": false
+        },
+        {
+          "path": "pyproject.toml",
+          "source_sha256": "aaad1f4bb0563351c8dc6ff5f5620053d44ad1523068e723d8e732cd99f9381f",
+          "imported_sha256": "aaad1f4bb0563351c8dc6ff5f5620053d44ad1523068e723d8e732cd99f9381f",
+          "adapted": false
+        },
+        {
+          "path": "schemas/comparison-request.schema.json",
+          "source_sha256": "9e99533f60d850835653678f9d0cf927e7177ab396b3159e47075dd4bb92894c",
+          "imported_sha256": "9e99533f60d850835653678f9d0cf927e7177ab396b3159e47075dd4bb92894c",
+          "adapted": false
+        },
+        {
+          "path": "schemas/context-snapshot.schema.json",
+          "source_sha256": "ec5feaf7e856ffc00177854970f47e1f9a1233e2c0fb3335d3d6d56751acd371",
+          "imported_sha256": "ec5feaf7e856ffc00177854970f47e1f9a1233e2c0fb3335d3d6d56751acd371",
+          "adapted": false
+        },
+        {
+          "path": "schemas/diff-evaluation-manifest.schema.json",
+          "source_sha256": "3c63e58bd8d279170480ef2290346f651ddcf75e9cfd22c126d8b94235c85513",
+          "imported_sha256": "3c63e58bd8d279170480ef2290346f651ddcf75e9cfd22c126d8b94235c85513",
+          "adapted": false
+        },
+        {
+          "path": "schemas/episode-memory.schema.json",
+          "source_sha256": "af8c40761d379566b2179637eee9d361a05fa0d23f47eab159d68266e08fdb1b",
+          "imported_sha256": "af8c40761d379566b2179637eee9d361a05fa0d23f47eab159d68266e08fdb1b",
+          "adapted": false
+        },
+        {
+          "path": "schemas/fcm-model.schema.json",
+          "source_sha256": "e6a399e7833f4adb11404cdcbaa0dc2b9cf5b98527946f15a846acb4745e5a94",
+          "imported_sha256": "e6a399e7833f4adb11404cdcbaa0dc2b9cf5b98527946f15a846acb4745e5a94",
+          "adapted": false
+        },
+        {
+          "path": "schemas/intervention-record.schema.json",
+          "source_sha256": "d59bb486715c66f5268f9214d4151ca436937a459a78d317680542a9edc75262",
+          "imported_sha256": "d59bb486715c66f5268f9214d4151ca436937a459a78d317680542a9edc75262",
+          "adapted": false
+        },
+        {
+          "path": "schemas/postgres-executor-lifecycle-event.schema.json",
+          "source_sha256": "fd42aa812d02073754c5ca571ede8a8f24dec69194c6f51bc6ab5b20b8c39e3e",
+          "imported_sha256": "fd42aa812d02073754c5ca571ede8a8f24dec69194c6f51bc6ab5b20b8c39e3e",
+          "adapted": false
+        },
+        {
+          "path": "schemas/postgres-plan-event.schema.json",
+          "source_sha256": "8e865f33c1e46587ac827ed2eae356531fa43173f88c60655514933020fa6acd",
+          "imported_sha256": "8e865f33c1e46587ac827ed2eae356531fa43173f88c60655514933020fa6acd",
+          "adapted": false
+        },
+        {
+          "path": "schemas/postgres-plan-queue-status.schema.json",
+          "source_sha256": "2c0fb891b4f147db89a3febe9c527edb24618b15382656a7bd276a0c754803af",
+          "imported_sha256": "2c0fb891b4f147db89a3febe9c527edb24618b15382656a7bd276a0c754803af",
+          "adapted": false
+        },
+        {
+          "path": "schemas/retrieval-result.schema.json",
+          "source_sha256": "eb817c77266c350f3d72e08dd0aa2ca2ffac0d0bc53ed84c0cff3cf83c7df4a7",
+          "imported_sha256": "eb817c77266c350f3d72e08dd0aa2ca2ffac0d0bc53ed84c0cff3cf83c7df4a7",
+          "adapted": false
+        },
+        {
+          "path": "schemas/run-request.schema.json",
+          "source_sha256": "a4a988b3992668e22b85c59ac26698894919af2133860e20163fd27429a0d3e6",
+          "imported_sha256": "a4a988b3992668e22b85c59ac26698894919af2133860e20163fd27429a0d3e6",
+          "adapted": false
+        },
+        {
+          "path": "schemas/run-state.schema.json",
+          "source_sha256": "82141a664973ab36b77c93cc117efb4451bfc3c064281204b2267d1acc1c8308",
+          "imported_sha256": "82141a664973ab36b77c93cc117efb4451bfc3c064281204b2267d1acc1c8308",
+          "adapted": false
+        },
+        {
+          "path": "schemas/trace-diff-result.schema.json",
+          "source_sha256": "9b7525fe4cc30e37a0d7a28cf8bf00ae8e1a18d9a35b4ece6b5efa91ff8247ad",
+          "imported_sha256": "9b7525fe4cc30e37a0d7a28cf8bf00ae8e1a18d9a35b4ece6b5efa91ff8247ad",
+          "adapted": false
+        },
+        {
+          "path": "schemas/trace-document.schema.json",
+          "source_sha256": "f7ffa0f7c2b621bafea2d69366895707dd938a6f0275a0b9c58636f949ef9fc1",
+          "imported_sha256": "f7ffa0f7c2b621bafea2d69366895707dd938a6f0275a0b9c58636f949ef9fc1",
+          "adapted": false
+        },
+        {
+          "path": "schemas/transition-manifest.schema.json",
+          "source_sha256": "addcea4a973b2a92c01284979d9be225a74cdbaa1437409f0ea2761e183d75db",
+          "imported_sha256": "addcea4a973b2a92c01284979d9be225a74cdbaa1437409f0ea2761e183d75db",
+          "adapted": false
+        },
+        {
+          "path": "scripts/analyze_campaign.py",
+          "source_sha256": "607dc36b466e48953342770475be8cf5ab5961eeb005c4bf29448335e14d13ab",
+          "imported_sha256": "607dc36b466e48953342770475be8cf5ab5961eeb005c4bf29448335e14d13ab",
+          "adapted": false
+        },
+        {
+          "path": "scripts/audit_corpus_boundary_relations.py",
+          "source_sha256": "ccb9e7609db434782e2c761992be55ec3a2d1195858bb30e87f9ec70f209e821",
+          "imported_sha256": "ccb9e7609db434782e2c761992be55ec3a2d1195858bb30e87f9ec70f209e821",
+          "adapted": false
+        },
+        {
+          "path": "scripts/audit_corpus_diff_correctness.py",
+          "source_sha256": "4815705e2ca36493ed9faf63330bcf11549552b6ab7df06bcb50e0ac964505b1",
+          "imported_sha256": "4815705e2ca36493ed9faf63330bcf11549552b6ab7df06bcb50e0ac964505b1",
+          "adapted": false
+        },
+        {
+          "path": "scripts/audit_tir_redundancy.py",
+          "source_sha256": "f58a8668c00d9203d5ab7a2cf0108c46574aa1794a841ecede391024790e8970",
+          "imported_sha256": "403acbe88c867988b15022c1812e98afd8c08bd2dbc9b642c2a70dcdbf6dca8b",
+          "adapted": true
+        },
+        {
+          "path": "scripts/build_capture_document.py",
+          "source_sha256": "a9a6938096eb8e01706cd56fc10880f76941e37d81d950ffd9823b22c624643b",
+          "imported_sha256": "a9a6938096eb8e01706cd56fc10880f76941e37d81d950ffd9823b22c624643b",
+          "adapted": false
+        },
+        {
+          "path": "scripts/build_trace_catalog.py",
+          "source_sha256": "dd4c161bb281b1bdfaafe225572d4df707f54ca605deab03b89d2347a8b962c1",
+          "imported_sha256": "dd4c161bb281b1bdfaafe225572d4df707f54ca605deab03b89d2347a8b962c1",
+          "adapted": false
+        },
+        {
+          "path": "scripts/compact_campaign.py",
+          "source_sha256": "24865246b90e07d494f01e6cc85eb3ba1eb9272c40b4dde3d708f9af7719809b",
+          "imported_sha256": "24865246b90e07d494f01e6cc85eb3ba1eb9272c40b4dde3d708f9af7719809b",
+          "adapted": false
+        },
+        {
+          "path": "scripts/merge_campaign_analyses.py",
+          "source_sha256": "2aaf882fc47ea871a3c921467662b67065feecaca22b135e7f2aa641a39f518f",
+          "imported_sha256": "2aaf882fc47ea871a3c921467662b67065feecaca22b135e7f2aa641a39f518f",
+          "adapted": false
+        },
+        {
+          "path": "scripts/run_readiness_panel.py",
+          "source_sha256": "13da02a25149334e02e07c1a24056add7cb9c6dd2b89235378b5df97b64b43c3",
+          "imported_sha256": "13da02a25149334e02e07c1a24056add7cb9c6dd2b89235378b5df97b64b43c3",
+          "adapted": false
+        },
+        {
+          "path": "scripts/run_regime_pilot.py",
+          "source_sha256": "7625fd89e9a964df538834a9bc7a77db1a45b2dd71784a362ef1ce2266cfe7fe",
+          "imported_sha256": "7625fd89e9a964df538834a9bc7a77db1a45b2dd71784a362ef1ce2266cfe7fe",
+          "adapted": false
+        },
+        {
+          "path": "scripts/verify_bundles.py",
+          "source_sha256": "b922bb02b6a353d4b7449609f853a6838fb535c10fe672591a49df3f7284cac8",
+          "imported_sha256": "b922bb02b6a353d4b7449609f853a6838fb535c10fe672591a49df3f7284cac8",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/__init__.py",
+          "source_sha256": "1a76a67d8c8d39176d0cd3465626081d8f9b336083f7de806858698808982f03",
+          "imported_sha256": "1a76a67d8c8d39176d0cd3465626081d8f9b336083f7de806858698808982f03",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/__main__.py",
+          "source_sha256": "1f35bb757adb53a927532aed27ab9e0ef0e6f73f06b40f2b4a76d6fa88434d77",
+          "imported_sha256": "1f35bb757adb53a927532aed27ab9e0ef0e6f73f06b40f2b4a76d6fa88434d77",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/agent/__init__.py",
+          "source_sha256": "19d1180228fad105aa9dc3a796cfa86857d3f9a40c1a561ada5ec6e59595f60f",
+          "imported_sha256": "19d1180228fad105aa9dc3a796cfa86857d3f9a40c1a561ada5ec6e59595f60f",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/agent/assemble.py",
+          "source_sha256": "0b897f256e6d5bb821e47fd6f7198583190ea538d02383618e2288ed9261cc44",
+          "imported_sha256": "0b897f256e6d5bb821e47fd6f7198583190ea538d02383618e2288ed9261cc44",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/agent/citus_json.py",
+          "source_sha256": "9cbf471583979347937759df34b123bfff02231f209b5132eaa553dd705737d9",
+          "imported_sha256": "9cbf471583979347937759df34b123bfff02231f209b5132eaa553dd705737d9",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/agent/cli.py",
+          "source_sha256": "71b77bbf474347d121769636f696b091a3fd181e6279c37f226b009648dcf5fe",
+          "imported_sha256": "71b77bbf474347d121769636f696b091a3fd181e6279c37f226b009648dcf5fe",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/agent/client.py",
+          "source_sha256": "371e94dc5cb4cf219931cd363df178263b2b37d5ff08f7bb0865fc058d5d2061",
+          "imported_sha256": "371e94dc5cb4cf219931cd363df178263b2b37d5ff08f7bb0865fc058d5d2061",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/agent/collectors.py",
+          "source_sha256": "67ee8ea1696e6d3566e9d47db1103b628d2b2e0898b7e17ba00883e15eea7efe",
+          "imported_sha256": "67ee8ea1696e6d3566e9d47db1103b628d2b2e0898b7e17ba00883e15eea7efe",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/agent/config.py",
+          "source_sha256": "4037240f511ab851873be4f8d1583746ed4614a2b1c3d3d6f1b875d24c17d2e6",
+          "imported_sha256": "4037240f511ab851873be4f8d1583746ed4614a2b1c3d3d6f1b875d24c17d2e6",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/agent/hardware.py",
+          "source_sha256": "94e506d9fa21becb450de93a5449b3a9ddecca9259a513b5a48a312104897448",
+          "imported_sha256": "94e506d9fa21becb450de93a5449b3a9ddecca9259a513b5a48a312104897448",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/agent/http.py",
+          "source_sha256": "981df9e17b37651db1d37d3453ad0763db4d8c476007db5a4011df62222fe594",
+          "imported_sha256": "981df9e17b37651db1d37d3453ad0763db4d8c476007db5a4011df62222fe594",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/agent/plan_compare.py",
+          "source_sha256": "6c7e3baf7d77e83a464b3d9c916a04190f61bb54a8e06ffc97856ba5fde160f0",
+          "imported_sha256": "6c7e3baf7d77e83a464b3d9c916a04190f61bb54a8e06ffc97856ba5fde160f0",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/agent/postgres_logs.py",
+          "source_sha256": "ebdf7eff742c1d3b532d475ae7cda598b154d9d93fb791ef1ffee0bb34ea800b",
+          "imported_sha256": "ebdf7eff742c1d3b532d475ae7cda598b154d9d93fb791ef1ffee0bb34ea800b",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/agent/protocol.py",
+          "source_sha256": "4a8b07e3901052ee0d347e49e0fe1066c1df347784f47d2bda30607cf01aad3e",
+          "imported_sha256": "4a8b07e3901052ee0d347e49e0fe1066c1df347784f47d2bda30607cf01aad3e",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/agent/runtime.py",
+          "source_sha256": "1d1c8d99e2be1e28f08df757feb39c862c9d2bac797d4eeaded35c81d2ed60bd",
+          "imported_sha256": "1d1c8d99e2be1e28f08df757feb39c862c9d2bac797d4eeaded35c81d2ed60bd",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/__init__.py",
+          "source_sha256": "72f5d6a06b5d6b12daf56a30d0fa09526fb4c714281c00503016636d6d874ff8",
+          "imported_sha256": "72f5d6a06b5d6b12daf56a30d0fa09526fb4c714281c00503016636d6d874ff8",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/accounting.py",
+          "source_sha256": "e9546ba21d65f64b5011fa0abb21361c8d79fae7ff70efec36add0aadc24a67e",
+          "imported_sha256": "e9546ba21d65f64b5011fa0abb21361c8d79fae7ff70efec36add0aadc24a67e",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/boundary_accounting.py",
+          "source_sha256": "996a4cc4a96e990ef774faf22ad9613560ad0e7c253f943e2e01c0c50335d368",
+          "imported_sha256": "996a4cc4a96e990ef774faf22ad9613560ad0e7c253f943e2e01c0c50335d368",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/boundary_contract.py",
+          "source_sha256": "dd60d4685a308f314269e02ae69d5b4a0f4b517bed6151d5f63b9eaa76b6cfff",
+          "imported_sha256": "dd60d4685a308f314269e02ae69d5b4a0f4b517bed6151d5f63b9eaa76b6cfff",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/coordinator_accounting.py",
+          "source_sha256": "fffb35c3108b10ac125ddff8de3cec8c7101eeb33084a29b3a93c21a5a977c70",
+          "imported_sha256": "fffb35c3108b10ac125ddff8de3cec8c7101eeb33084a29b3a93c21a5a977c70",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/corpus_audit.py",
+          "source_sha256": "443d5c9c45dec1d9d35d7de89d52654383ee395cafc65cc4412b032b18ef832e",
+          "imported_sha256": "443d5c9c45dec1d9d35d7de89d52654383ee395cafc65cc4412b032b18ef832e",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/corpus_dataset.py",
+          "source_sha256": "587a558b3b4e80f47aa31601678420142e86bbf62f912e969beba399e19583d0",
+          "imported_sha256": "587a558b3b4e80f47aa31601678420142e86bbf62f912e969beba399e19583d0",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/diagnosis.py",
+          "source_sha256": "65875dd03c48df705b505f55eee5081e107f65e6f24956a447ef8ccc07a0eeaa",
+          "imported_sha256": "65875dd03c48df705b505f55eee5081e107f65e6f24956a447ef8ccc07a0eeaa",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/diagnostic_metrics.py",
+          "source_sha256": "34d88c79f5661665aae5e73f3953613d6339dc30f2e875408b56da4f5849b7ea",
+          "imported_sha256": "34d88c79f5661665aae5e73f3953613d6339dc30f2e875408b56da4f5849b7ea",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/diff_evaluation.py",
+          "source_sha256": "284ae57b780369918068562ce298df11a657fa1a6dfdb1d7060218c69bd8892d",
+          "imported_sha256": "284ae57b780369918068562ce298df11a657fa1a6dfdb1d7060218c69bd8892d",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/fcm.py",
+          "source_sha256": "eb0a853cab2a216df6019c6849e2acad0e9022353a3032613960318bfa5d044e",
+          "imported_sha256": "eb0a853cab2a216df6019c6849e2acad0e9022353a3032613960318bfa5d044e",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/local_processing.py",
+          "source_sha256": "3f805fb25aed33ee57c2c62a20172a740cb6e958a1ff8c8ff79218a1202f29fd",
+          "imported_sha256": "3f805fb25aed33ee57c2c62a20172a740cb6e958a1ff8c8ff79218a1202f29fd",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/measurement_contract.py",
+          "source_sha256": "4129fb6195295c961f801614b7e4f233d55e1e40782d733a6929c07b954bce0c",
+          "imported_sha256": "4129fb6195295c961f801614b7e4f233d55e1e40782d733a6929c07b954bce0c",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/metric_catalog.py",
+          "source_sha256": "cc22a624fe843a8cc62c3010855d6bb688c85af04de3379846650a5f509e2ae9",
+          "imported_sha256": "cc22a624fe843a8cc62c3010855d6bb688c85af04de3379846650a5f509e2ae9",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/physical_trace_view.py",
+          "source_sha256": "1758f68fad67f1aa72dca9107ce27a6316205a4fea441a974d04cfdc75b98ed4",
+          "imported_sha256": "1758f68fad67f1aa72dca9107ce27a6316205a4fea441a974d04cfdc75b98ed4",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/plan_templates.py",
+          "source_sha256": "0da56a010556d3d95ccd0510983dcc43eabb676abd287b85d12c5966eec9f649",
+          "imported_sha256": "0da56a010556d3d95ccd0510983dcc43eabb676abd287b85d12c5966eec9f649",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/regime.py",
+          "source_sha256": "86e05293364d5859e6c31a084752707e89cca3d363233b4986c7f443bf0bbb09",
+          "imported_sha256": "86e05293364d5859e6c31a084752707e89cca3d363233b4986c7f443bf0bbb09",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/regime_clustering.py",
+          "source_sha256": "1261179879a904714db6944a0e51fac683c9aa97fd6d5819965c5b5debfef609",
+          "imported_sha256": "1261179879a904714db6944a0e51fac683c9aa97fd6d5819965c5b5debfef609",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/regime_features.py",
+          "source_sha256": "73b99c086cecc13fe76e4a7cb6e7c97f64a74e2818a4b5051136f21455c254af",
+          "imported_sha256": "73b99c086cecc13fe76e4a7cb6e7c97f64a74e2818a4b5051136f21455c254af",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/trace_ir.py",
+          "source_sha256": "779dd26fd13773e3f685d4cbc0e2bce9c7d6a7b95b87f382faaec145c7c1a5c0",
+          "imported_sha256": "779dd26fd13773e3f685d4cbc0e2bce9c7d6a7b95b87f382faaec145c7c1a5c0",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/trace_ir_schema.py",
+          "source_sha256": "46c522ab7eb2cd510a81b5226ebd075456a4f945f9a03ac297e9a1e236836901",
+          "imported_sha256": "46c522ab7eb2cd510a81b5226ebd075456a4f945f9a03ac297e9a1e236836901",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/trace_terminology.py",
+          "source_sha256": "024af9cbdb99a147e3e345798e1fd3e1baa67c1fbf2efdc41add3560a1277a0f",
+          "imported_sha256": "024af9cbdb99a147e3e345798e1fd3e1baa67c1fbf2efdc41add3560a1277a0f",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/analysis/trace_view.py",
+          "source_sha256": "dc06b409ace10a24abfc1f9e4598929be5b1a3d684a37d706adcf1ef83f331be",
+          "imported_sha256": "dc06b409ace10a24abfc1f9e4598929be5b1a3d684a37d706adcf1ef83f331be",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/cli.py",
+          "source_sha256": "7624095f81c2e145debde131651dd5614067a6cd487ee368f9a5f95615fe6f87",
+          "imported_sha256": "7624095f81c2e145debde131651dd5614067a6cd487ee368f9a5f95615fe6f87",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/comparison/__init__.py",
+          "source_sha256": "a4b4e3c83eecf62098433862e4d2331aad394fabbc3b100f33424cf7f2993a47",
+          "imported_sha256": "a4b4e3c83eecf62098433862e4d2331aad394fabbc3b100f33424cf7f2993a47",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/comparison/account_diff.py",
+          "source_sha256": "930340f0e0847a54c08501ac4de47802249e5586d8c706920afa336c4276185c",
+          "imported_sha256": "930340f0e0847a54c08501ac4de47802249e5586d8c706920afa336c4276185c",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/comparison/episode.py",
+          "source_sha256": "0ab80c779c39d79c08a5d913e273994b6fdb77718785f5ecc6456bafa81d4338",
+          "imported_sha256": "0ab80c779c39d79c08a5d913e273994b6fdb77718785f5ecc6456bafa81d4338",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/comparison/intervention.py",
+          "source_sha256": "5f19d955e65f4fa636d1f57d0ad391d5944c9f73d3419f1d9c81d93357275d46",
+          "imported_sha256": "5f19d955e65f4fa636d1f57d0ad391d5944c9f73d3419f1d9c81d93357275d46",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/comparison/intervention_contract.py",
+          "source_sha256": "1ee8025510d7fe869ef1ccf646ff88eabefb9b79a8aa3ccd00d3c6476456dbb4",
+          "imported_sha256": "1ee8025510d7fe869ef1ccf646ff88eabefb9b79a8aa3ccd00d3c6476456dbb4",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/comparison/memory.py",
+          "source_sha256": "9350f8014d74b70b28098fcc3d2bf2fc7726fefa237cd612e2f9c92e45439a1c",
+          "imported_sha256": "9350f8014d74b70b28098fcc3d2bf2fc7726fefa237cd612e2f9c92e45439a1c",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/comparison/trace_diff.py",
+          "source_sha256": "9f596fb1d6e98abc79d425485b0000844f2d175b5f6d74012ba82c60dc8fed70",
+          "imported_sha256": "9f596fb1d6e98abc79d425485b0000844f2d175b5f6d74012ba82c60dc8fed70",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/comparison/transition_analysis.py",
+          "source_sha256": "8951fdba508772c5eef1c61705fe7570e2cf94b79ebcb42c509aa6374477c48f",
+          "imported_sha256": "8951fdba508772c5eef1c61705fe7570e2cf94b79ebcb42c509aa6374477c48f",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/comparison/transition_contract.py",
+          "source_sha256": "ed01f18fae7cb78cebdc1e279dd5dcbe01ab396e4e55cd948b9fbccabd596e83",
+          "imported_sha256": "ed01f18fae7cb78cebdc1e279dd5dcbe01ab396e4e55cd948b9fbccabd596e83",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/comparison/trial_diff.py",
+          "source_sha256": "b29a9320abc23534e0b1b8c7f0f11c8b2470601374ea1e4002e59eea74ceb6b4",
+          "imported_sha256": "b29a9320abc23534e0b1b8c7f0f11c8b2470601374ea1e4002e59eea74ceb6b4",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/control/__init__.py",
+          "source_sha256": "ce530324f046abf61e4eabe4e310dc9b41c9e92998647c2023e61aacb20dc85f",
+          "imported_sha256": "ce530324f046abf61e4eabe4e310dc9b41c9e92998647c2023e61aacb20dc85f",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/control/catalog_builder.py",
+          "source_sha256": "c23b01fdb9b9a39e697446cc672d475c4fcd4f585cea5c5ca84e12b181210b09",
+          "imported_sha256": "c23b01fdb9b9a39e697446cc672d475c4fcd4f585cea5c5ca84e12b181210b09",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/control/cli.py",
+          "source_sha256": "0810c095035b1c57f28df2a76535a1d7e842f1d561e8ac3f2fe08422d8de1ad8",
+          "imported_sha256": "0810c095035b1c57f28df2a76535a1d7e842f1d561e8ac3f2fe08422d8de1ad8",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/control/config.py",
+          "source_sha256": "5edfdbceb5c44766acbbaafdf55dac12fb453e65375cf460623cc2b973a09612",
+          "imported_sha256": "5edfdbceb5c44766acbbaafdf55dac12fb453e65375cf460623cc2b973a09612",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/control/examples.py",
+          "source_sha256": "be8d6092c915e9056edda88ec7af8bcea67cc2b30d8dc952a99f5e820e86dee1",
+          "imported_sha256": "be8d6092c915e9056edda88ec7af8bcea67cc2b30d8dc952a99f5e820e86dee1",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/control/execution.py",
+          "source_sha256": "49972c62e21304c51d5844580f46616abf989c5d1ce5d1868279598e88f4be4c",
+          "imported_sha256": "49972c62e21304c51d5844580f46616abf989c5d1ce5d1868279598e88f4be4c",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/control/http.py",
+          "source_sha256": "2bdc92ccdb2a6fa7e8b4970b36a0d2de9458c8417736d4a5ad67753158d7d936",
+          "imported_sha256": "2bdc92ccdb2a6fa7e8b4970b36a0d2de9458c8417736d4a5ad67753158d7d936",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/control/runtime.py",
+          "source_sha256": "6756b1ff1c72626f71f50a37647b353f963b4eeeb5bfd4c865d92f2b599d0e35",
+          "imported_sha256": "6756b1ff1c72626f71f50a37647b353f963b4eeeb5bfd4c865d92f2b599d0e35",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/control/sql_contract.py",
+          "source_sha256": "062396b4ff3bc3247a4727d4519dbae5f2d63fd020200ea16f280d7a65fe3002",
+          "imported_sha256": "062396b4ff3bc3247a4727d4519dbae5f2d63fd020200ea16f280d7a65fe3002",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/control/store.py",
+          "source_sha256": "f5c2bee3ae16b660660a829aba336953098d242fb3f61d3b22b64ec04c4a5524",
+          "imported_sha256": "f5c2bee3ae16b660660a829aba336953098d242fb3f61d3b22b64ec04c4a5524",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/control/views.py",
+          "source_sha256": "a46a53ea7b825e4639aa1ce842cc21d94f8f0a66cd451557ec654b8717ea80f3",
+          "imported_sha256": "a46a53ea7b825e4639aa1ce842cc21d94f8f0a66cd451557ec654b8717ea80f3",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/core/__init__.py",
+          "source_sha256": "dd346587ce833de68a13c9fb84d740451bfef014f112fc25311deff9422c8437",
+          "imported_sha256": "dd346587ce833de68a13c9fb84d740451bfef014f112fc25311deff9422c8437",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/core/artifacts.py",
+          "source_sha256": "dc58c18fb029b30f0907203bf285903d6987f260cee415086f4aa955a88fcb8f",
+          "imported_sha256": "dc58c18fb029b30f0907203bf285903d6987f260cee415086f4aa955a88fcb8f",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/core/clock.py",
+          "source_sha256": "51afe81228ed25a3bf4bc0108dfa5d406e71b2ab65876359a5e69ad82575e3af",
+          "imported_sha256": "51afe81228ed25a3bf4bc0108dfa5d406e71b2ab65876359a5e69ad82575e3af",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/core/data_volume.py",
+          "source_sha256": "4a9adb79aca4a0c92b7f6d8a211feafbc613c585106fdded4b1642506c939653",
+          "imported_sha256": "4a9adb79aca4a0c92b7f6d8a211feafbc613c585106fdded4b1642506c939653",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/core/edge_semantics.py",
+          "source_sha256": "c7b8213063bc7b3474fec6a542353a7cde9e9adb0407464b8bed87d1eee05ea3",
+          "imported_sha256": "c7b8213063bc7b3474fec6a542353a7cde9e9adb0407464b8bed87d1eee05ea3",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/core/evidence.py",
+          "source_sha256": "b9336f7a050eaab43ab8570c7aede54a567305450d91e4f3732df87664991050",
+          "imported_sha256": "b9336f7a050eaab43ab8570c7aede54a567305450d91e4f3732df87664991050",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/core/model.py",
+          "source_sha256": "97ebb7aaa2e8b85a8da4f3a13900841db6f99ac1de837fa548a530387ab47f88",
+          "imported_sha256": "97ebb7aaa2e8b85a8da4f3a13900841db6f99ac1de837fa548a530387ab47f88",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/core/plan_rows.py",
+          "source_sha256": "f960ad37e139e051ce3e433ca55ac2ef5ca9ff05e392a8ce2011ea27063a3ff6",
+          "imported_sha256": "f960ad37e139e051ce3e433ca55ac2ef5ca9ff05e392a8ce2011ea27063a3ff6",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/core/sql.py",
+          "source_sha256": "d418e2c18954cd3b854304e5c7844eb75bb0f7abb568e723fe68f2b551056842",
+          "imported_sha256": "d418e2c18954cd3b854304e5c7844eb75bb0f7abb568e723fe68f2b551056842",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/core/units.py",
+          "source_sha256": "7585fe7e565f0988916a6c51af9035d06031f2520106d9f64c9a001a26888576",
+          "imported_sha256": "7585fe7e565f0988916a6c51af9035d06031f2520106d9f64c9a001a26888576",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/output/__init__.py",
+          "source_sha256": "b5272b6e23f63f3cf9a6713b400db09518b298b835168914fabf7b6b6ec70b30",
+          "imported_sha256": "b5272b6e23f63f3cf9a6713b400db09518b298b835168914fabf7b6b6ec70b30",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/output/text.py",
+          "source_sha256": "36d4fc06f09c88f954ca898cc749d02fea7af36ef4a904a7d98efffaddce431b",
+          "imported_sha256": "36d4fc06f09c88f954ca898cc749d02fea7af36ef4a904a7d98efffaddce431b",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/reconstruction/__init__.py",
+          "source_sha256": "af78506f9354202ce6a9c2d3e25da49e9e3dd243fd2379d5f4f8d79c553fd6e7",
+          "imported_sha256": "af78506f9354202ce6a9c2d3e25da49e9e3dd243fd2379d5f4f8d79c553fd6e7",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/reconstruction/broadcast.py",
+          "source_sha256": "86a3bc0b98a1f6be7aa1850450edf5d2758c4334840fba7c498dc129f89cbff2",
+          "imported_sha256": "86a3bc0b98a1f6be7aa1850450edf5d2758c4334840fba7c498dc129f89cbff2",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/reconstruction/canonical_trace.py",
+          "source_sha256": "420f607f6becc7fab572408117f3e92cf7ec3ffab7b5ef0cb4c1718d045e1de4",
+          "imported_sha256": "420f607f6becc7fab572408117f3e92cf7ec3ffab7b5ef0cb4c1718d045e1de4",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/reconstruction/correlation.py",
+          "source_sha256": "d9a8cc2a0a6a671063541e143809afa9d6173930fe3ec0c64e9251fe2d87367e",
+          "imported_sha256": "d9a8cc2a0a6a671063541e143809afa9d6173930fe3ec0c64e9251fe2d87367e",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/reconstruction/critical_path.py",
+          "source_sha256": "4cf7417e068c8118ab437ca55c4e27a16fcb5ce1bc2c66ceb77fc99e4648cb25",
+          "imported_sha256": "4cf7417e068c8118ab437ca55c4e27a16fcb5ce1bc2c66ceb77fc99e4648cb25",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/reconstruction/distributed_stages.py",
+          "source_sha256": "ba0445dca959ff91d0062b1c5d48392adb11d5f11e96eac9386e9c6cbc23351e",
+          "imported_sha256": "ba0445dca959ff91d0062b1c5d48392adb11d5f11e96eac9386e9c6cbc23351e",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/reconstruction/fdw_identity.py",
+          "source_sha256": "0c0ba59a46157b0e97f72150f0c04d7385812c52e65a109ce436c4e63b6390c7",
+          "imported_sha256": "0c0ba59a46157b0e97f72150f0c04d7385812c52e65a109ce436c4e63b6390c7",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/reconstruction/intermediate_graph.py",
+          "source_sha256": "5142f531ec7b607c97678a3c09e9f0446c1e8e2afe9399cff51eaead5c327021",
+          "imported_sha256": "5142f531ec7b607c97678a3c09e9f0446c1e8e2afe9399cff51eaead5c327021",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/reconstruction/intermediate_results.py",
+          "source_sha256": "8ff3c201c5279d55201b08cf9ae94987144122be02db1731e6bd3794d820a545",
+          "imported_sha256": "8ff3c201c5279d55201b08cf9ae94987144122be02db1731e6bd3794d820a545",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/reconstruction/logical.py",
+          "source_sha256": "47d016f6aa5232b568038e2863658db06f4a007833b609517ff110698d653189",
+          "imported_sha256": "47d016f6aa5232b568038e2863658db06f4a007833b609517ff110698d653189",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/reconstruction/physical.py",
+          "source_sha256": "9f6b03795151ff048efb549a0d3f4c023010852dced174162035576ac09325a4",
+          "imported_sha256": "9f6b03795151ff048efb549a0d3f4c023010852dced174162035576ac09325a4",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/reconstruction/plans.py",
+          "source_sha256": "682d6326cfa88bb73cc2f6f869e78cf4cfb9e7104cf692ffcfc94e5a597ab3a9",
+          "imported_sha256": "682d6326cfa88bb73cc2f6f869e78cf4cfb9e7104cf692ffcfc94e5a597ab3a9",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/reconstruction/stage_identity.py",
+          "source_sha256": "94463ccb8217c967207dd5fefe71b0f1fac671e66cbebd495b92fe4aeb305cde",
+          "imported_sha256": "94463ccb8217c967207dd5fefe71b0f1fac671e66cbebd495b92fe4aeb305cde",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/reconstruction/timeline.py",
+          "source_sha256": "6f6ce77bedf1362cb7a8bae40f4af6d12efb74a991273bf97606cff1e2b2521d",
+          "imported_sha256": "6f6ce77bedf1362cb7a8bae40f4af6d12efb74a991273bf97606cff1e2b2521d",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/trace/__init__.py",
+          "source_sha256": "05c4ef3dfc2f1ba8f8fa8a0566ce9804fc23fc5d9385e414b1a8a2469c493b46",
+          "imported_sha256": "05c4ef3dfc2f1ba8f8fa8a0566ce9804fc23fc5d9385e414b1a8a2469c493b46",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/trace/context.py",
+          "source_sha256": "dfe5b91968ed2ca8389883d48f66c12a0d8b961818d2e2fe7e124a30bdfc2371",
+          "imported_sha256": "dfe5b91968ed2ca8389883d48f66c12a0d8b961818d2e2fe7e124a30bdfc2371",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/trace/coverage.py",
+          "source_sha256": "4dc33f2dbdd3e6b37ecc1686d488b5e402037bff3111b9511da06d2c09217ed7",
+          "imported_sha256": "4dc33f2dbdd3e6b37ecc1686d488b5e402037bff3111b9511da06d2c09217ed7",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/trace/document.py",
+          "source_sha256": "9285be0b2eb259073e5e33993d34fa0102cce13ce59cf3289cb70ec45002bc0d",
+          "imported_sha256": "9285be0b2eb259073e5e33993d34fa0102cce13ce59cf3289cb70ec45002bc0d",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/trace/evidence_ledger.py",
+          "source_sha256": "895da045734fff04e1c966d26fdb9a8ceb7756c70f1d3111cd062b654d2570c7",
+          "imported_sha256": "895da045734fff04e1c966d26fdb9a8ceb7756c70f1d3111cd062b654d2570c7",
+          "adapted": false
+        },
+        {
+          "path": "src/citracer/trace/snapshot.py",
+          "source_sha256": "639da9ff417c08179e827a5faabd1657abaebafdf79b8262494780dafedc5c45",
+          "imported_sha256": "639da9ff417c08179e827a5faabd1657abaebafdf79b8262494780dafedc5c45",
+          "adapted": false
+        },
+        {
+          "path": "tests/__init__.py",
+          "source_sha256": "261a3a661b331269b21ebb3a1f5cd50c85c82ca3eb510ba7efc36e7cc62bc05c",
+          "imported_sha256": "261a3a661b331269b21ebb3a1f5cd50c85c82ca3eb510ba7efc36e7cc62bc05c",
+          "adapted": false
+        },
+        {
+          "path": "tests/contracts/README.md",
+          "source_sha256": "7181946224050fc71a2df3ac0bc926db2e4a2e2624ff2f669fb978a370809ecc",
+          "imported_sha256": "7181946224050fc71a2df3ac0bc926db2e4a2e2624ff2f669fb978a370809ecc",
+          "adapted": false
+        },
+        {
+          "path": "tests/contracts/citus-repartition-sql.json",
+          "source_sha256": "a490ddf206e83882b5248f70fd6e134d84fd14ac7525c73bf54b226c4413fe11",
+          "imported_sha256": "a490ddf206e83882b5248f70fd6e134d84fd14ac7525c73bf54b226c4413fe11",
+          "adapted": false
+        },
+        {
+          "path": "tests/contracts/gac-postgres-fdw-four-region-plan.json",
+          "source_sha256": "e72f08523b857beea3fb95da4263f7dc854a32e3b125464641f5fd71e48fcb61",
+          "imported_sha256": "e72f08523b857beea3fb95da4263f7dc854a32e3b125464641f5fd71e48fcb61",
+          "adapted": false
+        },
+        {
+          "path": "tests/contracts/gac-postgres-fdw-plan.json",
+          "source_sha256": "1d2fc4a96db54d357b365531a86e83f64fd9a4a0e9501877abb1c160236b06c6",
+          "imported_sha256": "1d2fc4a96db54d357b365531a86e83f64fd9a4a0e9501877abb1c160236b06c6",
+          "adapted": false
+        },
+        {
+          "path": "tests/contracts/regional-citus-repartition-plan.json",
+          "source_sha256": "0fa6a5b4e69ce57b6fc79d4e160a8ad29c7ed9b77817e451c33ac3ba408d2c7d",
+          "imported_sha256": "0fa6a5b4e69ce57b6fc79d4e160a8ad29c7ed9b77817e451c33ac3ba408d2c7d",
+          "adapted": false
+        },
+        {
+          "path": "tests/contracts/tcp_info_layout_probe.c",
+          "source_sha256": "6444ae82d1cd8a7c3885ffe6b9e1eb05d1d24f4f35e6c1b02d5a2fd5c56a7de5",
+          "imported_sha256": "6444ae82d1cd8a7c3885ffe6b9e1eb05d1d24f4f35e6c1b02d5a2fd5c56a7de5",
+          "adapted": false
+        },
+        {
+          "path": "tests/contracts/worker-postgres-plan.json",
+          "source_sha256": "292c90fbc2c3882e3af25140cffac0ee5e0ae01255f6d6703f391de6a13c91fc",
+          "imported_sha256": "292c90fbc2c3882e3af25140cffac0ee5e0ae01255f6d6703f391de6a13c91fc",
+          "adapted": false
+        },
+        {
+          "path": "tests/fixtures.py",
+          "source_sha256": "6c1d42a6994c5e8efe848f04c98a333650f32a0279f922caaa1ce6a4725aa6e7",
+          "imported_sha256": "6c1d42a6994c5e8efe848f04c98a333650f32a0279f922caaa1ce6a4725aa6e7",
+          "adapted": false
+        },
+        {
+          "path": "tests/native/README.md",
+          "source_sha256": "ca5aa08b76ae5b876b5a7ebef1072372c1fab49f8e35c4309a78aac130fb8ef7",
+          "imported_sha256": "ca5aa08b76ae5b876b5a7ebef1072372c1fab49f8e35c4309a78aac130fb8ef7",
+          "adapted": false
+        },
+        {
+          "path": "tests/native/status_writer_harness.c",
+          "source_sha256": "f6dce04480d29b1b3c868d6a8c5790318eebde12316df62951eadde35bc1d5dd",
+          "imported_sha256": "f6dce04480d29b1b3c868d6a8c5790318eebde12316df62951eadde35bc1d5dd",
+          "adapted": false
+        },
+        {
+          "path": "tests/native/writer_reload_harness.c",
+          "source_sha256": "f6203a4dc98d849a41de5b221b804b7e489413ca5ffd481b08fb09cc3318cc0c",
+          "imported_sha256": "f6203a4dc98d849a41de5b221b804b7e489413ca5ffd481b08fb09cc3318cc0c",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_account_diff.py",
+          "source_sha256": "0b2272b9b7d4d359c9051e7dc1c02793ab8fc24f33b01c71468c59d960d04008",
+          "imported_sha256": "0b2272b9b7d4d359c9051e7dc1c02793ab8fc24f33b01c71468c59d960d04008",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_accounting.py",
+          "source_sha256": "f94652e1b5f264b073717d3974cc1db7dd3ddf93fc92152cca4d1c5c46668a2f",
+          "imported_sha256": "f94652e1b5f264b073717d3974cc1db7dd3ddf93fc92152cca4d1c5c46668a2f",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_agent.py",
+          "source_sha256": "ff465a5978d3a16adfe490d5b0ea40e44bfe617fe3dbcff72709c25799112774",
+          "imported_sha256": "ff465a5978d3a16adfe490d5b0ea40e44bfe617fe3dbcff72709c25799112774",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_agent_archive_memory.py",
+          "source_sha256": "7c9826000d86175d9b8fc4a16b1f9aa8b5a809a3de2c173fec8d8da8245eb40c",
+          "imported_sha256": "7c9826000d86175d9b8fc4a16b1f9aa8b5a809a3de2c173fec8d8da8245eb40c",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_analyze_campaign.py",
+          "source_sha256": "6e7784e740c0515e314e56a58c5f320afffdfdb3acee435a678e8b29720dbe82",
+          "imported_sha256": "6e7784e740c0515e314e56a58c5f320afffdfdb3acee435a678e8b29720dbe82",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_audit_corpus_boundary_relations.py",
+          "source_sha256": "ebc7d9affdda3d887d21b543d5b81ead2a9987f5c9fb92e1709d115de6bf2fe9",
+          "imported_sha256": "ebc7d9affdda3d887d21b543d5b81ead2a9987f5c9fb92e1709d115de6bf2fe9",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_audit_corpus_diff_correctness.py",
+          "source_sha256": "79a50aa6bd0a620b294d7745949b8ee4dc2eba8a63c0fd13745ae4a748a22985",
+          "imported_sha256": "79a50aa6bd0a620b294d7745949b8ee4dc2eba8a63c0fd13745ae4a748a22985",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_broadcast.py",
+          "source_sha256": "732fbd5b918cb216b96db5186f3f204d434fb8a8ce0a7537782c347cbe9dda2a",
+          "imported_sha256": "732fbd5b918cb216b96db5186f3f204d434fb8a8ce0a7537782c347cbe9dda2a",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_catalog_builder.py",
+          "source_sha256": "6527f8670bd30ff41f4627252d2adab698a52414b51c43de6e7c6b0b66327207",
+          "imported_sha256": "6527f8670bd30ff41f4627252d2adab698a52414b51c43de6e7c6b0b66327207",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_clock.py",
+          "source_sha256": "da9bbe7efeb62ef54c687194c79e16825e96653e9f5806e2a9d2a150c311b6e2",
+          "imported_sha256": "da9bbe7efeb62ef54c687194c79e16825e96653e9f5806e2a9d2a150c311b6e2",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_compact_campaign.py",
+          "source_sha256": "f8d60907faf91d628c5e063c837c4abab342d43e6fbe964db57b209673d6c410",
+          "imported_sha256": "f8d60907faf91d628c5e063c837c4abab342d43e6fbe964db57b209673d6c410",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_contract_failures.py",
+          "source_sha256": "235aefad12538a035eafcd5249f46cdcfe14e172b471bed796f4689a7871e851",
+          "imported_sha256": "235aefad12538a035eafcd5249f46cdcfe14e172b471bed796f4689a7871e851",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_control.py",
+          "source_sha256": "d647ee057943ccdcfa635fe5803bcba6d6f485f61cbc83a1d95bd1741bdf2b39",
+          "imported_sha256": "d647ee057943ccdcfa635fe5803bcba6d6f485f61cbc83a1d95bd1741bdf2b39",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_coordinator_account_diff.py",
+          "source_sha256": "c5baebc9e6346f604b563193363a17928add8b683cef49b5bb0c2480332723b4",
+          "imported_sha256": "c5baebc9e6346f604b563193363a17928add8b683cef49b5bb0c2480332723b4",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_coordinator_tasks.py",
+          "source_sha256": "ebe2b56fadf2e19a539170a55b75a6897e3437e21f84d6327ed0d8cb30aaedb0",
+          "imported_sha256": "ebe2b56fadf2e19a539170a55b75a6897e3437e21f84d6327ed0d8cb30aaedb0",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_corpus_audit.py",
+          "source_sha256": "61c18b385a0f7bbfa7e6bd461f005b0b076996972b66dcd479c2a652947c706c",
+          "imported_sha256": "61c18b385a0f7bbfa7e6bd461f005b0b076996972b66dcd479c2a652947c706c",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_corpus_dataset.py",
+          "source_sha256": "68f08016661fd9bfd3ebc507afefbd0fd59b10b46c42167565311aecd46aae6e",
+          "imported_sha256": "68f08016661fd9bfd3ebc507afefbd0fd59b10b46c42167565311aecd46aae6e",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_correlation.py",
+          "source_sha256": "464cca1f6819bb0681f064ebc12b297c9bf8e53a7f1b11502582cf2d81d272cc",
+          "imported_sha256": "464cca1f6819bb0681f064ebc12b297c9bf8e53a7f1b11502582cf2d81d272cc",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_diagnosis.py",
+          "source_sha256": "2e7aedb481185500c4d32db590163be6b9562a51f4e3d927e66f1e2f9279caed",
+          "imported_sha256": "2e7aedb481185500c4d32db590163be6b9562a51f4e3d927e66f1e2f9279caed",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_diagnostic_metrics.py",
+          "source_sha256": "e57388abfaf9657998cac2955cca2bdb321524a1e0003dc508a87980257d5d46",
+          "imported_sha256": "e57388abfaf9657998cac2955cca2bdb321524a1e0003dc508a87980257d5d46",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_diff_evaluation.py",
+          "source_sha256": "db702adaa9647d12c5741fb97f2637e15c71aa98623398aabe7305a4b733f769",
+          "imported_sha256": "db702adaa9647d12c5741fb97f2637e15c71aa98623398aabe7305a4b733f769",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_distributed_stages.py",
+          "source_sha256": "acc2f17a605f86ee5afd6b16a6d88ad52d14e45ef1f8b71c3ea380eef9e403a3",
+          "imported_sha256": "acc2f17a605f86ee5afd6b16a6d88ad52d14e45ef1f8b71c3ea380eef9e403a3",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_document.py",
+          "source_sha256": "415f671b32ad4dc5c8bea55a656ec1e00a02153a97a688f3078ee6282f00fd50",
+          "imported_sha256": "415f671b32ad4dc5c8bea55a656ec1e00a02153a97a688f3078ee6282f00fd50",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_edge_semantics.py",
+          "source_sha256": "c355b20b5df73142c6ca8e81b90b3219743d66cde8534484b87cbea547e7430b",
+          "imported_sha256": "c355b20b5df73142c6ca8e81b90b3219743d66cde8534484b87cbea547e7430b",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_episode.py",
+          "source_sha256": "4913121690db385209d5bb7b38a2813751bf7d3b5bf41f92f5216cc2f92ef66b",
+          "imported_sha256": "4913121690db385209d5bb7b38a2813751bf7d3b5bf41f92f5216cc2f92ef66b",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_execution_streaming.py",
+          "source_sha256": "f1d9286232cf463fa9bb313153d84d03055edb3a8389082a609adc425c2ad13b",
+          "imported_sha256": "f1d9286232cf463fa9bb313153d84d03055edb3a8389082a609adc425c2ad13b",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_executor_segments.py",
+          "source_sha256": "e7fcf738cce8cbe8116d6e8cdf36e0a28595d3a5f85222d95122976bc1654270",
+          "imported_sha256": "e7fcf738cce8cbe8116d6e8cdf36e0a28595d3a5f85222d95122976bc1654270",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_executor_timing_propagation.py",
+          "source_sha256": "0c0092989dec91ab475e5d96eb3ef14d70475b00e1b0546ee4a998a7e668c81b",
+          "imported_sha256": "0c0092989dec91ab475e5d96eb3ef14d70475b00e1b0546ee4a998a7e668c81b",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_fcm.py",
+          "source_sha256": "e800d9e9aa7d3895520cd67061eee0c78a4510c31962eea359d6e0313ec44184",
+          "imported_sha256": "e800d9e9aa7d3895520cd67061eee0c78a4510c31962eea359d6e0313ec44184",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_fdw_identity.py",
+          "source_sha256": "c4a810ed45a93a7e95d2dc29e7128dba5da430f26c07d89a47c8c0b626ccf548",
+          "imported_sha256": "c4a810ed45a93a7e95d2dc29e7128dba5da430f26c07d89a47c8c0b626ccf548",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_intermediate_graph.py",
+          "source_sha256": "faa8a1e3d343ce4b2e36ba569ca67ded22bc5b4d43d7eb18bc895f29e9869f55",
+          "imported_sha256": "faa8a1e3d343ce4b2e36ba569ca67ded22bc5b4d43d7eb18bc895f29e9869f55",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_intermediate_results.py",
+          "source_sha256": "2953494c0c9de0faf445888b5855d87b1084a3e365fb1eea88a1df5c711b8699",
+          "imported_sha256": "2953494c0c9de0faf445888b5855d87b1084a3e365fb1eea88a1df5c711b8699",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_intervention.py",
+          "source_sha256": "dc2ab3a232cb540f7fb78190b4ed22699609fe1f980f020719391c16cbe1d782",
+          "imported_sha256": "dc2ab3a232cb540f7fb78190b4ed22699609fe1f980f020719391c16cbe1d782",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_local_processing.py",
+          "source_sha256": "92d282c35e0206b8917f2526b17b24430ddbb4dc06f7d1318d2baebbf22fc2ec",
+          "imported_sha256": "92d282c35e0206b8917f2526b17b24430ddbb4dc06f7d1318d2baebbf22fc2ec",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_local_resource_catalog.py",
+          "source_sha256": "82b1f4a917f649e0d7b9e2dae69ed7e344cb73051487b0ecf7e1827fc7292efb",
+          "imported_sha256": "82b1f4a917f649e0d7b9e2dae69ed7e344cb73051487b0ecf7e1827fc7292efb",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_memory.py",
+          "source_sha256": "01d804cd2964c00f650a574e28ecab78f69bc14941badf4aeda5a313b983eb00",
+          "imported_sha256": "01d804cd2964c00f650a574e28ecab78f69bc14941badf4aeda5a313b983eb00",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_merge_campaign_analyses.py",
+          "source_sha256": "96a85cf58e225e84deed2e3dd85cce3da77c83f08afab38b53fc4d90022c4a97",
+          "imported_sha256": "96a85cf58e225e84deed2e3dd85cce3da77c83f08afab38b53fc4d90022c4a97",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_metric_catalog.py",
+          "source_sha256": "8a7b411f040af084c04e76d5e5c48a079e95932659afc4bc1e4dcc2f75c8da1c",
+          "imported_sha256": "8a7b411f040af084c04e76d5e5c48a079e95932659afc4bc1e4dcc2f75c8da1c",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_package_imports.py",
+          "source_sha256": "9394f5426a45d3d47c878471d342c432461b3c63b5022039edb4afd0d6fe8f12",
+          "imported_sha256": "9394f5426a45d3d47c878471d342c432461b3c63b5022039edb4afd0d6fe8f12",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_physical_trace_view.py",
+          "source_sha256": "26783b32c4ca0eaae99a0feedc47ab649d37d997198217d03b166b78e0390d51",
+          "imported_sha256": "26783b32c4ca0eaae99a0feedc47ab649d37d997198217d03b166b78e0390d51",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_plan_rows.py",
+          "source_sha256": "23085d8a8ab555cb5e02517bbddcd5d56279f5b00d675ce4b2e658176c168d37",
+          "imported_sha256": "23085d8a8ab555cb5e02517bbddcd5d56279f5b00d675ce4b2e658176c168d37",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_plan_templates.py",
+          "source_sha256": "c6d29f46e9638e073157926ade8170045c9188bd8d1d1c1685bbeb7c8860949d",
+          "imported_sha256": "c6d29f46e9638e073157926ade8170045c9188bd8d1d1c1685bbeb7c8860949d",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_portability_contracts.py",
+          "source_sha256": "e44987f3383b3a32282d84ab2dbad494ae60dccd9f9fa8df410c2fc6c369dada",
+          "imported_sha256": "e44987f3383b3a32282d84ab2dbad494ae60dccd9f9fa8df410c2fc6c369dada",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_readiness_panel.py",
+          "source_sha256": "8180a27d01d3ccceed19bc209bf4f82c01dfb589779840ebe7fefaeca90086af",
+          "imported_sha256": "b02bda5b2e7a48528064e8c315e2b2ff067ddafb2ed466daa20dfcb4ed9dd537",
+          "adapted": true
+        },
+        {
+          "path": "tests/test_regime_clustering.py",
+          "source_sha256": "68d76b8921fc6e390971a9e09e367438ba1aa4ed56fd23ab7145a66d4dc3eac6",
+          "imported_sha256": "68d76b8921fc6e390971a9e09e367438ba1aa4ed56fd23ab7145a66d4dc3eac6",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_regime_features.py",
+          "source_sha256": "006571d5895ca83f8cf64a6b5c24d210e5f8875d6adf677845429b0ed6f5b82a",
+          "imported_sha256": "006571d5895ca83f8cf64a6b5c24d210e5f8875d6adf677845429b0ed6f5b82a",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_regional_plan_identity.py",
+          "source_sha256": "a8479b635674e657c62a136e1c4a85377ca3844c0abc93ddc74b0a6cba160258",
+          "imported_sha256": "a8479b635674e657c62a136e1c4a85377ca3844c0abc93ddc74b0a6cba160258",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_replay_retention.py",
+          "source_sha256": "075d8b84fc183065719bd64182f4ff16c210a451bacd1ee1491b846738515af8",
+          "imported_sha256": "075d8b84fc183065719bd64182f4ff16c210a451bacd1ee1491b846738515af8",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_serial_worker_attribution.py",
+          "source_sha256": "a9909b66140b11670d29a06f904400109adea946b33f90239aba8685d85c17f3",
+          "imported_sha256": "a9909b66140b11670d29a06f904400109adea946b33f90239aba8685d85c17f3",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_stage_identity.py",
+          "source_sha256": "93baca7a23b797b61a3e665b6b92f5456dc3e2ecb0c94ba3e3657cbe0ed18877",
+          "imported_sha256": "93baca7a23b797b61a3e665b6b92f5456dc3e2ecb0c94ba3e3657cbe0ed18877",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_statement_settings_ownership.py",
+          "source_sha256": "e5021cb87facb8a940eeb0534479c4889054de33a098d4b37152f7e0ce83b7ad",
+          "imported_sha256": "e5021cb87facb8a940eeb0534479c4889054de33a098d4b37152f7e0ce83b7ad",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_status_writer_memory.py",
+          "source_sha256": "954e6b4219831125c0ac9ad208d6521abadb194430b0db2f1d4829bf472802f6",
+          "imported_sha256": "954e6b4219831125c0ac9ad208d6521abadb194430b0db2f1d4829bf472802f6",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_timeline.py",
+          "source_sha256": "aaaeea2ac2c1a49d439758563c5799ae134a8b0984b369c0ba4c69589e671e66",
+          "imported_sha256": "aaaeea2ac2c1a49d439758563c5799ae134a8b0984b369c0ba4c69589e671e66",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_tir_redundancy_audit.py",
+          "source_sha256": "78af45a07bca6a184cccf01b206b2f3fd3de9ca6f1a556c0ec902643fea0e0a3",
+          "imported_sha256": "78af45a07bca6a184cccf01b206b2f3fd3de9ca6f1a556c0ec902643fea0e0a3",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_trace_diff.py",
+          "source_sha256": "6b81774b99a76a21ef14f1ef16dfa248f1f1d2746a8085cbb6f44e12f6a9475f",
+          "imported_sha256": "6b81774b99a76a21ef14f1ef16dfa248f1f1d2746a8085cbb6f44e12f6a9475f",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_trace_ir.py",
+          "source_sha256": "1be5fe4bc6eddf704d858d656ef0cf829ff38f3b0daf8f647f1a0539185251c9",
+          "imported_sha256": "1be5fe4bc6eddf704d858d656ef0cf829ff38f3b0daf8f647f1a0539185251c9",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_trace_terminology.py",
+          "source_sha256": "9f1ea13332d1703bd45e140502620b697f53303be0c2c7ebd40adbbc23407954",
+          "imported_sha256": "9f1ea13332d1703bd45e140502620b697f53303be0c2c7ebd40adbbc23407954",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_trace_view.py",
+          "source_sha256": "3b4fae0db98e2d8581428db3b6b06401ca6014723e10d43a81220c00411f356c",
+          "imported_sha256": "3b4fae0db98e2d8581428db3b6b06401ca6014723e10d43a81220c00411f356c",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_trial_diff.py",
+          "source_sha256": "76ef34e82c8a8ae23168381d6c68ca159f0862a6b8df3e76429c5426512eb5e2",
+          "imported_sha256": "76ef34e82c8a8ae23168381d6c68ca159f0862a6b8df3e76429c5426512eb5e2",
+          "adapted": false
+        },
+        {
+          "path": "uv.lock",
+          "source_sha256": "78b69da1fd53ac6685960f9690725f89d6425708048773e71d914b0b84893e47",
+          "imported_sha256": "78b69da1fd53ac6685960f9690725f89d6425708048773e71d914b0b84893e47",
+          "adapted": false
+        }
+      ],
+      "license_files": [],
+      "license_note": "No standalone LICENSE/COPYING/NOTICE file was present in the selected source repository; no new license is assigned by this import.",
+      "excluded_categories": [
+        "Git metadata",
+        "generated artifacts",
+        "installed dependencies",
+        "historical experiments",
+        "large captured trace catalogs"
+      ],
+      "added_files": [
+        {
+          "path": "AGENTS.md",
+          "sha256": "3de1154d7441c8d696b3ac1ee0c687a244895460d42e3a6a567cb0c1f1c52e47"
+        },
+        {
+          "path": "README.md",
+          "sha256": "ca89e25e4de211b23233b42666be006027665ab7a66334dccec716d4dfdb3875"
+        },
+        {
+          "path": "docs/README.md",
+          "sha256": "f1f71b4d318a59bb03616876dec2f4d38a41765a68741d7587d90cd34ba668f7"
+        },
+        {
+          "path": "examples/traces/synthetic-contract.json",
+          "sha256": "1798ffae9a3172493ef25a16ff84a3ecd9324e8efaaf7ca806433598f3e7cbca"
+        }
+      ]
+    },
+    {
+      "source_repository": "citracer-ui",
+      "destination": "citracer-ui",
+      "source_commit": "aff930ea44bd68e0754045da619d6018033474e2",
+      "source_dirty_paths": [],
+      "files": [
+        {
+          "path": ".gitignore",
+          "source_sha256": "5969d3add568ae33cec80b689f9160f0d2a0708becd17147238bfc0c342c4c8f",
+          "imported_sha256": "5969d3add568ae33cec80b689f9160f0d2a0708becd17147238bfc0c342c4c8f",
+          "adapted": false
+        },
+        {
+          "path": "docs/README.md",
+          "source_sha256": "2373107211d4d3ef5e1a0d5cfbe155639f0dfb0972bf2c3e2842d3f9e2645c33",
+          "imported_sha256": "6c560eae5c97fd0d62230d491eba4d463cc5338118deda02638821b1c857eba9",
+          "adapted": true
+        },
+        {
+          "path": "docs/current-ui-capabilities.md",
+          "source_sha256": "1dfa07d15d5fea4d9601824adf7ec91f2ddfc487a0b4636552def3255f466d18",
+          "imported_sha256": "1dfa07d15d5fea4d9601824adf7ec91f2ddfc487a0b4636552def3255f466d18",
+          "adapted": false
+        },
+        {
+          "path": "docs/evidence-and-metrics.md",
+          "source_sha256": "d93350abaa8d2e47aceeba2a32980a036216b2900bed31169b1918e15b3f391c",
+          "imported_sha256": "d93350abaa8d2e47aceeba2a32980a036216b2900bed31169b1918e15b3f391c",
+          "adapted": false
+        },
+        {
+          "path": "docs/execution-graph.md",
+          "source_sha256": "230d68f96ab01853158a6f7d31561370bde370f379862b863024637f998d050f",
+          "imported_sha256": "230d68f96ab01853158a6f7d31561370bde370f379862b863024637f998d050f",
+          "adapted": false
+        },
+        {
+          "path": "docs/temporal-metrics-and-diff.md",
+          "source_sha256": "7c42bd9e0f54a40a23c01e9c0071b2dc757e2ab49e39d8c684956242440a8ec3",
+          "imported_sha256": "7c42bd9e0f54a40a23c01e9c0071b2dc757e2ab49e39d8c684956242440a8ec3",
+          "adapted": false
+        },
+        {
+          "path": "docs/time-semantics.md",
+          "source_sha256": "6f6bcc55b2e2814968356960ebe24a7373045e36d7846ae42832f1eee505da1b",
+          "imported_sha256": "6f6bcc55b2e2814968356960ebe24a7373045e36d7846ae42832f1eee505da1b",
+          "adapted": false
+        },
+        {
+          "path": "docs/visual-design-system.md",
+          "source_sha256": "b5f46bcc6e7da946b666da7dea427112a7bd041f7ccdcf7b6f41025161f9138d",
+          "imported_sha256": "b5f46bcc6e7da946b666da7dea427112a7bd041f7ccdcf7b6f41025161f9138d",
+          "adapted": false
+        },
+        {
+          "path": "docs/workbench-views.md",
+          "source_sha256": "51ffdfded86e7553cb6db3441e909dd1e056e56f3ed69647c31acec942e0fed8",
+          "imported_sha256": "51ffdfded86e7553cb6db3441e909dd1e056e56f3ed69647c31acec942e0fed8",
+          "adapted": false
+        },
+        {
+          "path": "index.html",
+          "source_sha256": "0579553d2957693e99f8f98be8feda7b9d25bbab46fb735734df73718c9b0875",
+          "imported_sha256": "0579553d2957693e99f8f98be8feda7b9d25bbab46fb735734df73718c9b0875",
+          "adapted": false
+        },
+        {
+          "path": "package-lock.json",
+          "source_sha256": "9cf10f845a1ff860cd1ae5f9a53a8eec6de5218be4dc213106252f43798d477b",
+          "imported_sha256": "9cf10f845a1ff860cd1ae5f9a53a8eec6de5218be4dc213106252f43798d477b",
+          "adapted": false
+        },
+        {
+          "path": "package.json",
+          "source_sha256": "fef0dda4fd348f494420facd2c257e5b5495dfaa07aaa2ee8ea888a22e335dc8",
+          "imported_sha256": "fef0dda4fd348f494420facd2c257e5b5495dfaa07aaa2ee8ea888a22e335dc8",
+          "adapted": false
+        },
+        {
+          "path": "playwright.config.ts",
+          "source_sha256": "ed86aa6572799cf609182503b0e47909c1b94e6654441ae10dc6bde232a4521a",
+          "imported_sha256": "2183edcc2812392c4aee03a3cef677747fd7f176024ad161d7ff4518e62f0e6e",
+          "adapted": true
+        },
+        {
+          "path": "scripts/dev-local.sh",
+          "source_sha256": "2f4a1178dda8f3037428cc5cdc70e877242dd687f7afff0b652d2cf8cd2ee317",
+          "imported_sha256": "a1c1ef8cedadb6aac537a9815364ce8c8f77255d11a1058bf7168a502eab323c",
+          "adapted": true
+        },
+        {
+          "path": "src/App.tsx",
+          "source_sha256": "3818c27313f614682caa46a19ec11848bc2aa55432dced2ac4716dd9bef2a07f",
+          "imported_sha256": "3818c27313f614682caa46a19ec11848bc2aa55432dced2ac4716dd9bef2a07f",
+          "adapted": false
+        },
+        {
+          "path": "src/components/CaptureAccessPanel.tsx",
+          "source_sha256": "32f5fc593e72e54e50fd1a2f97dd04ae47e89096ffb8cf4b014ce7f61003141a",
+          "imported_sha256": "32f5fc593e72e54e50fd1a2f97dd04ae47e89096ffb8cf4b014ce7f61003141a",
+          "adapted": false
+        },
+        {
+          "path": "src/components/DataSourceDialog.tsx",
+          "source_sha256": "28bc835ee2e8ed77bbf5597991e1b703872a7aeb707e83383ebc7c4f8e715ac0",
+          "imported_sha256": "28bc835ee2e8ed77bbf5597991e1b703872a7aeb707e83383ebc7c4f8e715ac0",
+          "adapted": false
+        },
+        {
+          "path": "src/components/DiffView.tsx",
+          "source_sha256": "3c725c6bd412f99e17ee67cd2fbbf4252a222cd6100024f4d7f757e0f971a0b8",
+          "imported_sha256": "3c725c6bd412f99e17ee67cd2fbbf4252a222cd6100024f4d7f757e0f971a0b8",
+          "adapted": false
+        },
+        {
+          "path": "src/components/ExecutionAccountView.tsx",
+          "source_sha256": "f4d104381186ec554be1c857c1e4c806f6e9ea3e1ed03a52befd7d72cebe6d1e",
+          "imported_sha256": "f4d104381186ec554be1c857c1e4c806f6e9ea3e1ed03a52befd7d72cebe6d1e",
+          "adapted": false
+        },
+        {
+          "path": "src/components/ExecutionGraph.tsx",
+          "source_sha256": "fc4ed82e5fe8502ba824e22f7f9fd0c22f0fcbc459a6b516898700fddde16ec0",
+          "imported_sha256": "fc4ed82e5fe8502ba824e22f7f9fd0c22f0fcbc459a6b516898700fddde16ec0",
+          "adapted": false
+        },
+        {
+          "path": "src/components/GraphRenderContext.ts",
+          "source_sha256": "6a46183dc70681578f0997c7a67c9b9a5c8626772b8f804c941b98ef7172fe62",
+          "imported_sha256": "6a46183dc70681578f0997c7a67c9b9a5c8626772b8f804c941b98ef7172fe62",
+          "adapted": false
+        },
+        {
+          "path": "src/components/Inspector.tsx",
+          "source_sha256": "2f7938b779afafd2cbb3b25b1528189c0dcff4d6f5ea4fcd1e41287bb0b3e25d",
+          "imported_sha256": "2f7938b779afafd2cbb3b25b1528189c0dcff4d6f5ea4fcd1e41287bb0b3e25d",
+          "adapted": false
+        },
+        {
+          "path": "src/components/LocalProcessingView.tsx",
+          "source_sha256": "635793e298cba7ce87324f5b46efdc990c70bae6efa8c78ab8dfc1d602dd45b5",
+          "imported_sha256": "635793e298cba7ce87324f5b46efdc990c70bae6efa8c78ab8dfc1d602dd45b5",
+          "adapted": false
+        },
+        {
+          "path": "src/components/MetricsView.tsx",
+          "source_sha256": "0f8601c47e41b7b2d6ed927b1e7bb1190b8ad2cbac1c866ed739da0bcd00e223",
+          "imported_sha256": "0f8601c47e41b7b2d6ed927b1e7bb1190b8ad2cbac1c866ed739da0bcd00e223",
+          "adapted": false
+        },
+        {
+          "path": "src/components/PlacementEdge.tsx",
+          "source_sha256": "b3c84a935c682f15370d1a95fe336d2215c4eecc5dee1588b91127515281194c",
+          "imported_sha256": "b3c84a935c682f15370d1a95fe336d2215c4eecc5dee1588b91127515281194c",
+          "adapted": false
+        },
+        {
+          "path": "src/components/PlacementView.tsx",
+          "source_sha256": "1847c50ce532c03c67779a21c466481f304bd8fda97f8b96d2ff2b52868190ad",
+          "imported_sha256": "1847c50ce532c03c67779a21c466481f304bd8fda97f8b96d2ff2b52868190ad",
+          "adapted": false
+        },
+        {
+          "path": "src/components/QueryPathNavigator.tsx",
+          "source_sha256": "4fc0693d10845c2324a4b1836f1b9fe99e62b04afbeb43229f77528c6f3f43ec",
+          "imported_sha256": "4fc0693d10845c2324a4b1836f1b9fe99e62b04afbeb43229f77528c6f3f43ec",
+          "adapted": false
+        },
+        {
+          "path": "src/components/RawDataView.tsx",
+          "source_sha256": "af890167625d49948e7900706b92ae87428ddc53ce46b2f1730bfaccdeb3d969",
+          "imported_sha256": "af890167625d49948e7900706b92ae87428ddc53ce46b2f1730bfaccdeb3d969",
+          "adapted": false
+        },
+        {
+          "path": "src/components/SqlCodeEditor.tsx",
+          "source_sha256": "6e4664d5db9e4299b4fb623d4fde9d849ac22d29ed5e0a451c4e37cb7c84cfa6",
+          "imported_sha256": "6e4664d5db9e4299b4fb623d4fde9d849ac22d29ed5e0a451c4e37cb7c84cfa6",
+          "adapted": false
+        },
+        {
+          "path": "src/components/StageFlowView.tsx",
+          "source_sha256": "a91beea2e0ec1eca23bc07d34791f02de5bdb73efcfa64fb3735773ea729d3ab",
+          "imported_sha256": "a91beea2e0ec1eca23bc07d34791f02de5bdb73efcfa64fb3735773ea729d3ab",
+          "adapted": false
+        },
+        {
+          "path": "src/components/TextPlanView.tsx",
+          "source_sha256": "b0c046a76381d56fd28de5476279407932ba771dfc0d7c07e54bb7cee9fb93de",
+          "imported_sha256": "b0c046a76381d56fd28de5476279407932ba771dfc0d7c07e54bb7cee9fb93de",
+          "adapted": false
+        },
+        {
+          "path": "src/components/TraceBoundary.tsx",
+          "source_sha256": "1b5ac619603debe34d2a92108c84c47c06315c4b207d2891fbf0a7ffd56118d6",
+          "imported_sha256": "1b5ac619603debe34d2a92108c84c47c06315c4b207d2891fbf0a7ffd56118d6",
+          "adapted": false
+        },
+        {
+          "path": "src/components/TraceEdge.tsx",
+          "source_sha256": "6503b03e218e9d58439072f01985c0781ec0cb2d2f5d5d702ee5fffa9be434af",
+          "imported_sha256": "6503b03e218e9d58439072f01985c0781ec0cb2d2f5d5d702ee5fffa9be434af",
+          "adapted": false
+        },
+        {
+          "path": "src/components/TraceGroup.tsx",
+          "source_sha256": "3c14818b417b4eaf0f9814c68b2348d30835c5ed1a936124ae0c5d1693dc7404",
+          "imported_sha256": "3c14818b417b4eaf0f9814c68b2348d30835c5ed1a936124ae0c5d1693dc7404",
+          "adapted": false
+        },
+        {
+          "path": "src/components/TraceNode.tsx",
+          "source_sha256": "465733f2d0cb577f248f3a6c26da9be7e49e02007cb4ebabb5bd8aaf92124189",
+          "imported_sha256": "465733f2d0cb577f248f3a6c26da9be7e49e02007cb4ebabb5bd8aaf92124189",
+          "adapted": false
+        },
+        {
+          "path": "src/components/ViewErrorBoundary.tsx",
+          "source_sha256": "db858c7e2cdc57e7a5ec9beeae96bafc79e66d5b45d9b175bfd5db3c00559ae6",
+          "imported_sha256": "db858c7e2cdc57e7a5ec9beeae96bafc79e66d5b45d9b175bfd5db3c00559ae6",
+          "adapted": false
+        },
+        {
+          "path": "src/components/WorkspaceDetailsDialog.tsx",
+          "source_sha256": "dd2dd930e6970f06b719cc2b4ff70a635f81eab1deae2e898e3daf4b4acfc819",
+          "imported_sha256": "dd2dd930e6970f06b719cc2b4ff70a635f81eab1deae2e898e3daf4b4acfc819",
+          "adapted": false
+        },
+        {
+          "path": "src/components/WorkspaceLauncher.tsx",
+          "source_sha256": "5ceb7e69076468366fccb48e91fb3f423649d3c7fae24ee6ea1934cd1b622778",
+          "imported_sha256": "5ceb7e69076468366fccb48e91fb3f423649d3c7fae24ee6ea1934cd1b622778",
+          "adapted": false
+        },
+        {
+          "path": "src/components/useRafPanePan.ts",
+          "source_sha256": "bdb89f4476e3f39a0692cf4cdff2f741da09d7fa483d57032e5ec6f9d8c6a44c",
+          "imported_sha256": "bdb89f4476e3f39a0692cf4cdff2f741da09d7fa483d57032e5ec6f9d8c6a44c",
+          "adapted": false
+        },
+        {
+          "path": "src/data/demo.ts",
+          "source_sha256": "cf2b577e2ff1f058acc67d7d57c7f45a13bab31266a787bb94216877dba19d07",
+          "imported_sha256": "cf2b577e2ff1f058acc67d7d57c7f45a13bab31266a787bb94216877dba19d07",
+          "adapted": false
+        },
+        {
+          "path": "src/lib/api.ts",
+          "source_sha256": "3f3284b955a47980522df485b842f6cb944b721cfb39590fbbc6a8aea43958a9",
+          "imported_sha256": "3f3284b955a47980522df485b842f6cb944b721cfb39590fbbc6a8aea43958a9",
+          "adapted": false
+        },
+        {
+          "path": "src/lib/dataVolume.ts",
+          "source_sha256": "69f4f776abc2ae9cb510f6d77ff382767a2ce60ffdb45abf98bfbc4edc401bfe",
+          "imported_sha256": "69f4f776abc2ae9cb510f6d77ff382767a2ce60ffdb45abf98bfbc4edc401bfe",
+          "adapted": false
+        },
+        {
+          "path": "src/lib/edgeLabels.ts",
+          "source_sha256": "a4a70e5331af7696f5c74d59f4aeed872e1e8295605ace547551d39e4133552e",
+          "imported_sha256": "a4a70e5331af7696f5c74d59f4aeed872e1e8295605ace547551d39e4133552e",
+          "adapted": false
+        },
+        {
+          "path": "src/lib/format.ts",
+          "source_sha256": "e5230695706475353ee361bdeec124e9e71667ce3e180a43bcde7b36336a8469",
+          "imported_sha256": "e5230695706475353ee361bdeec124e9e71667ce3e180a43bcde7b36336a8469",
+          "adapted": false
+        },
+        {
+          "path": "src/lib/layout.ts",
+          "source_sha256": "b501c47aaec03a9f1888556527bc4172f6dc92cec91eec2ed8f2a50f9467b08e",
+          "imported_sha256": "b501c47aaec03a9f1888556527bc4172f6dc92cec91eec2ed8f2a50f9467b08e",
+          "adapted": false
+        },
+        {
+          "path": "src/lib/lenses.ts",
+          "source_sha256": "415ba443803b01a57063c4e66d0069c8b36e9c0a05b2aa98a8b87fbac03df242",
+          "imported_sha256": "415ba443803b01a57063c4e66d0069c8b36e9c0a05b2aa98a8b87fbac03df242",
+          "adapted": false
+        },
+        {
+          "path": "src/lib/metricHelp.ts",
+          "source_sha256": "1f0a57ac90abd80e60d260949620d473bbab59e3ce03f18701386924c4bfa922",
+          "imported_sha256": "1f0a57ac90abd80e60d260949620d473bbab59e3ce03f18701386924c4bfa922",
+          "adapted": false
+        },
+        {
+          "path": "src/lib/planRows.ts",
+          "source_sha256": "2a221532992e2ab1238282c3c8508fc79bede1a3b072a363b059baab0f32ca2b",
+          "imported_sha256": "2a221532992e2ab1238282c3c8508fc79bede1a3b072a363b059baab0f32ca2b",
+          "adapted": false
+        },
+        {
+          "path": "src/lib/projection.ts",
+          "source_sha256": "31db814223daf2af545d7564ce202a59364021bb9b1e250fdc6995caa6901628",
+          "imported_sha256": "31db814223daf2af545d7564ce202a59364021bb9b1e250fdc6995caa6901628",
+          "adapted": false
+        },
+        {
+          "path": "src/lib/svg.ts",
+          "source_sha256": "68bc545757136c8a912ecf4790dea041c391c709778e3b7c231a00c63bf11ce4",
+          "imported_sha256": "68bc545757136c8a912ecf4790dea041c391c709778e3b7c231a00c63bf11ce4",
+          "adapted": false
+        },
+        {
+          "path": "src/lib/textPlan.ts",
+          "source_sha256": "c6b3f365b8ddc64fe23424b5e92d728ddd1d5aa6720d778dcec0138f99255d13",
+          "imported_sha256": "c6b3f365b8ddc64fe23424b5e92d728ddd1d5aa6720d778dcec0138f99255d13",
+          "adapted": false
+        },
+        {
+          "path": "src/lib/traceExamples.ts",
+          "source_sha256": "8469a5255c6538e4f00a01976dd0a8571af7810a244ffaa4ea2e85b9e0fae138",
+          "imported_sha256": "8469a5255c6538e4f00a01976dd0a8571af7810a244ffaa4ea2e85b9e0fae138",
+          "adapted": false
+        },
+        {
+          "path": "src/lib/workspace.ts",
+          "source_sha256": "3e94612f4ecc8142dcb4000d5ee440877657a22a82ee7665b498f4b06cc2d184",
+          "imported_sha256": "3e94612f4ecc8142dcb4000d5ee440877657a22a82ee7665b498f4b06cc2d184",
+          "adapted": false
+        },
+        {
+          "path": "src/main.tsx",
+          "source_sha256": "ccbefe7be6c69706a1bb01c4c3f20492eb002435af6ba7e5a6d45f7c6aa3a140",
+          "imported_sha256": "ccbefe7be6c69706a1bb01c4c3f20492eb002435af6ba7e5a6d45f7c6aa3a140",
+          "adapted": false
+        },
+        {
+          "path": "src/styles.css",
+          "source_sha256": "f70bd8322d5236a21004786f12dcfc56c8ed54e01adb0e0041ce770fe5ee9340",
+          "imported_sha256": "f70bd8322d5236a21004786f12dcfc56c8ed54e01adb0e0041ce770fe5ee9340",
+          "adapted": false
+        },
+        {
+          "path": "src/types/citracer.ts",
+          "source_sha256": "c1086fa4e0ae591813a0e557667bee096f7ec246e4ac64d6aa161f9cd1be0ff0",
+          "imported_sha256": "c1086fa4e0ae591813a0e557667bee096f7ec246e4ac64d6aa161f9cd1be0ff0",
+          "adapted": false
+        },
+        {
+          "path": "src/types/elkjs.d.ts",
+          "source_sha256": "5a98e370562a50bde59cf6578ed50720e5904208f1ead8915f4f19d5d6d854a4",
+          "imported_sha256": "5a98e370562a50bde59cf6578ed50720e5904208f1ead8915f4f19d5d6d854a4",
+          "adapted": false
+        },
+        {
+          "path": "src/vite-env.d.ts",
+          "source_sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
+          "imported_sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
+          "adapted": false
+        },
+        {
+          "path": "tests/catalog-execution-performance.spec.ts",
+          "source_sha256": "4ac707d560f4cac65d6715dfe95d22b0601c2f30a8ad98af615f70cf1dcac472",
+          "imported_sha256": "4ac707d560f4cac65d6715dfe95d22b0601c2f30a8ad98af615f70cf1dcac472",
+          "adapted": false
+        },
+        {
+          "path": "tests/catalog-fdw-identity.spec.ts",
+          "source_sha256": "68fd400934bbe82880f073f219cc9265dc48f91864ef37eb2f6e1317ca72bd98",
+          "imported_sha256": "68fd400934bbe82880f073f219cc9265dc48f91864ef37eb2f6e1317ca72bd98",
+          "adapted": false
+        },
+        {
+          "path": "tests/catalog-fdw-network.spec.ts",
+          "source_sha256": "35dffd5aac7b1d0e440e5c8e15115f2a72fa60f6068b3436c90e56a7f64c0852",
+          "imported_sha256": "35dffd5aac7b1d0e440e5c8e15115f2a72fa60f6068b3436c90e56a7f64c0852",
+          "adapted": false
+        },
+        {
+          "path": "tests/catalog-multi-statement-fdw.spec.ts",
+          "source_sha256": "28b3d135b6610557281fafe0f2dd50b0f268b08693ef44c1945269e4716b2835",
+          "imported_sha256": "28b3d135b6610557281fafe0f2dd50b0f268b08693ef44c1945269e4716b2835",
+          "adapted": false
+        },
+        {
+          "path": "tests/catalog-quick-pushdown.spec.ts",
+          "source_sha256": "f730b9e5b4ca13a190ad03acdf27edce3922cccdc3cfc8e5271e5c52dcd36318",
+          "imported_sha256": "f730b9e5b4ca13a190ad03acdf27edce3922cccdc3cfc8e5271e5c52dcd36318",
+          "adapted": false
+        },
+        {
+          "path": "tests/catalog-repartition-stages.spec.ts",
+          "source_sha256": "971a0a79af77f190d5cf6a5b8ed8b812c0dcea5922df0c9e3fa0b4625077ee71",
+          "imported_sha256": "971a0a79af77f190d5cf6a5b8ed8b812c0dcea5922df0c9e3fa0b4625077ee71",
+          "adapted": false
+        },
+        {
+          "path": "tests/catalog-worker-group-classification.spec.ts",
+          "source_sha256": "c4b1a48104365a73f915bf6739e9e06ee1550b58d2e696da8564178b0cab8170",
+          "imported_sha256": "c4b1a48104365a73f915bf6739e9e06ee1550b58d2e696da8564178b0cab8170",
+          "adapted": false
+        },
+        {
+          "path": "tests/launcher-degraded.spec.ts",
+          "source_sha256": "93a969a76638b4b0f5e58e52e85f679f508fb1828f7013151ff5eb3f43579225",
+          "imported_sha256": "93a969a76638b4b0f5e58e52e85f679f508fb1828f7013151ff5eb3f43579225",
+          "adapted": false
+        },
+        {
+          "path": "tests/live-workbench.spec.ts",
+          "source_sha256": "1726c4753928ef86034308a60953380e4304a7e3930eb239dc07fdba65023fb0",
+          "imported_sha256": "1726c4753928ef86034308a60953380e4304a7e3930eb239dc07fdba65023fb0",
+          "adapted": false
+        },
+        {
+          "path": "tests/local-processing.spec.ts",
+          "source_sha256": "caff6a6c0899cccd9ec9e30fbfd28789284976b5385388b7b144f7fad07e85d5",
+          "imported_sha256": "caff6a6c0899cccd9ec9e30fbfd28789284976b5385388b7b144f7fad07e85d5",
+          "adapted": false
+        },
+        {
+          "path": "tests/workbench.spec.ts",
+          "source_sha256": "d33dd71357e12fe3447a52d5dfe48fcd14fcd1b02b0057b075c6985ad14eaab5",
+          "imported_sha256": "d33dd71357e12fe3447a52d5dfe48fcd14fcd1b02b0057b075c6985ad14eaab5",
+          "adapted": false
+        },
+        {
+          "path": "tsconfig.app.json",
+          "source_sha256": "a53a6c4cd51f632faf7e656b8f3f1e7c0a2e7694be9ef151a17976f34e20ac1f",
+          "imported_sha256": "a53a6c4cd51f632faf7e656b8f3f1e7c0a2e7694be9ef151a17976f34e20ac1f",
+          "adapted": false
+        },
+        {
+          "path": "tsconfig.json",
+          "source_sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808",
+          "imported_sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808",
+          "adapted": false
+        },
+        {
+          "path": "tsconfig.node.json",
+          "source_sha256": "19500080dc7fc29b007d5d7573623bfca79206d4618faba0b1760f263bd4cb7d",
+          "imported_sha256": "19500080dc7fc29b007d5d7573623bfca79206d4618faba0b1760f263bd4cb7d",
+          "adapted": false
+        },
+        {
+          "path": "vite.config.ts",
+          "source_sha256": "1e7a89fb60dc9bb5c7ba601524b65be5c94cd18279ce85f5cca439bd738ff1cc",
+          "imported_sha256": "1e7a89fb60dc9bb5c7ba601524b65be5c94cd18279ce85f5cca439bd738ff1cc",
+          "adapted": false
+        }
+      ],
+      "license_files": [],
+      "license_note": "No standalone LICENSE/COPYING/NOTICE file was present in the selected source repository; no new license is assigned by this import.",
+      "excluded_categories": [
+        "Git metadata",
+        "generated artifacts",
+        "installed dependencies",
+        "historical experiments",
+        "large captured trace catalogs"
+      ],
+      "added_files": [
+        {
+          "path": "AGENTS.md",
+          "sha256": "5049a92c29bd200ad389bef6e83165e126a0498997c65f81fcc1c7ec833b90a2"
+        },
+        {
+          "path": "README.md",
+          "sha256": "32c2a19f472ea4ccce716eaa0c5a5c498a1905e776f568b2aa2a65a4ed3bc091"
+        }
+      ]
+    },
+    {
+      "source_repository": "master-regimes-infra",
+      "destination": "infra",
+      "source_commit": "e364fcccf0a7cd7fe06576a1e6925ac84c2a11ad",
+      "source_dirty_paths": [],
+      "files": [
+        {
+          "path": ".gitignore",
+          "source_sha256": "949749729a78aa21bfb68c852f878ed6c092fd107690a6bb81543ede36dc0c74",
+          "imported_sha256": "5e6938be26bb57eb382fcb064afcb84d9510cc0a7f46f44f96d565f7e9f530a5",
+          "adapted": true
+        },
+        {
+          "path": ".python-version",
+          "source_sha256": "11418a5b37ee3358335edfaf2c728355c3a955d040aee91fa881842b8891cb9c",
+          "imported_sha256": "11418a5b37ee3358335edfaf2c728355c3a955d040aee91fa881842b8891cb9c",
+          "adapted": false
+        },
+        {
+          "path": "ansible/ansible.cfg",
+          "source_sha256": "f966e4ab47e99178c6c42b819e8be94986db6a0227b7ec701707f95c4fe080a4",
+          "imported_sha256": "f966e4ab47e99178c6c42b819e8be94986db6a0227b7ec701707f95c4fe080a4",
+          "adapted": false
+        },
+        {
+          "path": "ansible/inventory/terraform_inventory.py",
+          "source_sha256": "adb4a0ae57121c6d9c87d90740fdd710eb9d049e06b327ecd6b17d5e962f6ba8",
+          "imported_sha256": "adb4a0ae57121c6d9c87d90740fdd710eb9d049e06b327ecd6b17d5e962f6ba8",
+          "adapted": false
+        },
+        {
+          "path": "ansible/playbooks/deploy-citracer-agent.yml",
+          "source_sha256": "d2946cb8734ea353d535873c049db586b6102b8683c8a3b8f2f3aba2f30755cc",
+          "imported_sha256": "d2946cb8734ea353d535873c049db586b6102b8683c8a3b8f2f3aba2f30755cc",
+          "adapted": false
+        },
+        {
+          "path": "ansible/playbooks/deploy-citracer-controller.yml",
+          "source_sha256": "84ad9345a74e42be58d6ebbdc20705ab21c93a21f5265abae36cf8dedb68f25c",
+          "imported_sha256": "84ad9345a74e42be58d6ebbdc20705ab21c93a21f5265abae36cf8dedb68f25c",
+          "adapted": false
+        },
+        {
+          "path": "ansible/playbooks/deploy-citracer-pg.yml",
+          "source_sha256": "ae08117a3cf79402018cacc4c5bbfa95fd6d49b34d3149cfc8094c3651b1cbc2",
+          "imported_sha256": "ae08117a3cf79402018cacc4c5bbfa95fd6d49b34d3149cfc8094c3651b1cbc2",
+          "adapted": false
+        },
+        {
+          "path": "ansible/playbooks/reinstall-postgresql.yml",
+          "source_sha256": "93a3d7751238916eb38f9b8fa46980cf113d0d1073412d6cefcdab53a76d2938",
+          "imported_sha256": "93a3d7751238916eb38f9b8fa46980cf113d0d1073412d6cefcdab53a76d2938",
+          "adapted": false
+        },
+        {
+          "path": "ansible/playbooks/site.yml",
+          "source_sha256": "d884e2867def7c4f538bc442a3a8f27be66405656f0ac9e85eb877fc5eb36aa6",
+          "imported_sha256": "438166b5fd0ef0fc3b1bfd0ae73021823804a3213d5cd1e9a4b4e50c5b8ca00a",
+          "adapted": true
+        },
+        {
+          "path": "ansible/playbooks/update-citracer-agent-source.yml",
+          "source_sha256": "8bfd5459950a46ebeaaf3fc9ecf4ac4ee832cd69ec1cf5622de5311d93ec326f",
+          "imported_sha256": "8bfd5459950a46ebeaaf3fc9ecf4ac4ee832cd69ec1cf5622de5311d93ec326f",
+          "adapted": false
+        },
+        {
+          "path": "ansible/playbooks/update-citracer-controller-source.yml",
+          "source_sha256": "c9c0036b5ac7d45a74929b67a79ccc48245647089b1cd772a427a18b9c1fc56a",
+          "imported_sha256": "c9c0036b5ac7d45a74929b67a79ccc48245647089b1cd772a427a18b9c1fc56a",
+          "adapted": false
+        },
+        {
+          "path": "ansible/playbooks/verify-citus.yml",
+          "source_sha256": "1c0739f4f89a8cfc4ef66db829cd165308af5bfe86e6a5da8399058afa9ed162",
+          "imported_sha256": "1c0739f4f89a8cfc4ef66db829cd165308af5bfe86e6a5da8399058afa9ed162",
+          "adapted": false
+        },
+        {
+          "path": "ansible/requirements.yml",
+          "source_sha256": "ae05fcd2854ad4d12f825223d2a0e23c2e04602fbe1e31d70190a762a0dd02c1",
+          "imported_sha256": "ae05fcd2854ad4d12f825223d2a0e23c2e04602fbe1e31d70190a762a0dd02c1",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/analytics_node/defaults/main.yml",
+          "source_sha256": "518bb08397575d8c5bbeb7f68a3266c076417c9e382ffffdaa84aa668a0644b2",
+          "imported_sha256": "518bb08397575d8c5bbeb7f68a3266c076417c9e382ffffdaa84aa668a0644b2",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/analytics_node/handlers/main.yml",
+          "source_sha256": "a1805a6fda069466e37704c306b0f7c8a3ac37810e2e4731625fc83e4bccabc8",
+          "imported_sha256": "a1805a6fda069466e37704c306b0f7c8a3ac37810e2e4731625fc83e4bccabc8",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/analytics_node/tasks/main.yml",
+          "source_sha256": "6b562b1ce710743eafdfa5d22600c897d526a9de4158071572b1e867c55857d1",
+          "imported_sha256": "ef3c198ea406a200e891c1fa2cc2aa2fe051b68bd4a16d081ca70cc60f8810a8",
+          "adapted": true
+        },
+        {
+          "path": "ansible/roles/analytics_node/tasks/postgresql.yml",
+          "source_sha256": "7da4666cc163eff2f1bd2c09271fe08f2744889a127ea43468489de2c6f07b31",
+          "imported_sha256": "7da4666cc163eff2f1bd2c09271fe08f2744889a127ea43468489de2c6f07b31",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/analytics_node/templates/env.j2",
+          "source_sha256": "14929e96584209243861dcab7158ba7ee4eff44095d1ce83666977f4ca3eef52",
+          "imported_sha256": "14929e96584209243861dcab7158ba7ee4eff44095d1ce83666977f4ca3eef52",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/analytics_node/templates/pgbouncer.ini.j2",
+          "source_sha256": "37d58f8ed467470eefa5506e87daefc4e4af990e3be1c1cc38ec20d02457a317",
+          "imported_sha256": "37d58f8ed467470eefa5506e87daefc4e4af990e3be1c1cc38ec20d02457a317",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/analytics_node/templates/server-cert.cnf.j2",
+          "source_sha256": "295382252a9663c9307106d3eef08842b14702b55bf89f1298289b0ed437a587",
+          "imported_sha256": "295382252a9663c9307106d3eef08842b14702b55bf89f1298289b0ed437a587",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/analytics_node/templates/userlist.txt.j2",
+          "source_sha256": "c53de9aac7057d031435b8b9dd604994c8b5291a87469806e66718e4542673fa",
+          "imported_sha256": "c53de9aac7057d031435b8b9dd604994c8b5291a87469806e66718e4542673fa",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_agent/defaults/main.yml",
+          "source_sha256": "335384004ecc35c6ed01416c30517f1b81acb824a410e65168250d409bbef27f",
+          "imported_sha256": "335384004ecc35c6ed01416c30517f1b81acb824a410e65168250d409bbef27f",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_agent/handlers/main.yml",
+          "source_sha256": "b914784c3deb61d8fa2ef940744bce7f8e068e3ad75adfe724d894e7c761ca13",
+          "imported_sha256": "b914784c3deb61d8fa2ef940744bce7f8e068e3ad75adfe724d894e7c761ca13",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_agent/tasks/main.yml",
+          "source_sha256": "a671693414a4d78b13bcf05bf1a23ca70d523ce2eb6df13e06bd6ce46ece9b61",
+          "imported_sha256": "a671693414a4d78b13bcf05bf1a23ca70d523ce2eb6df13e06bd6ce46ece9b61",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_agent/templates/agent.env.j2",
+          "source_sha256": "f1e15d8c29f6c3d60d4f8f99f90efbb992978d11dd64c11a8fb7aa2bee482078",
+          "imported_sha256": "f1e15d8c29f6c3d60d4f8f99f90efbb992978d11dd64c11a8fb7aa2bee482078",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_agent/templates/agent.json.j2",
+          "source_sha256": "53ce296e6df6d3e79ee567ced13d880fe5fe6b264b31111088a8da7136879035",
+          "imported_sha256": "53ce296e6df6d3e79ee567ced13d880fe5fe6b264b31111088a8da7136879035",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_agent/templates/citracer-agent.service.j2",
+          "source_sha256": "9ae15ab8edd52755719ad29d0972d257aa33f21977ee503a57260ddd34608485",
+          "imported_sha256": "9ae15ab8edd52755719ad29d0972d257aa33f21977ee503a57260ddd34608485",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_agent/templates/nodes.json.j2",
+          "source_sha256": "556357d68afb9575c5fade616416aab13ebdef92206a87270844951a31d1aff2",
+          "imported_sha256": "556357d68afb9575c5fade616416aab13ebdef92206a87270844951a31d1aff2",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_controller/defaults/main.yml",
+          "source_sha256": "d15ee89b20d939166dd637cc09ae21be926994bf0334e9a597243cb23bea24f1",
+          "imported_sha256": "d15ee89b20d939166dd637cc09ae21be926994bf0334e9a597243cb23bea24f1",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_controller/handlers/main.yml",
+          "source_sha256": "f3c50fc47e16924292abf007e373233b04da69a31d6ab046c4c9b2e59b8d7160",
+          "imported_sha256": "f3c50fc47e16924292abf007e373233b04da69a31d6ab046c4c9b2e59b8d7160",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_controller/tasks/main.yml",
+          "source_sha256": "eb3a52005ae9d0962965bdb5391a19597ebf9d4957b0d07a1c77d4333131e80e",
+          "imported_sha256": "eb3a52005ae9d0962965bdb5391a19597ebf9d4957b0d07a1c77d4333131e80e",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_controller/templates/citracer-controller.service.j2",
+          "source_sha256": "e342bb6d4440f6b9c6c0e45b71410cd34df331394b15457f963b399e74f4fd5c",
+          "imported_sha256": "e342bb6d4440f6b9c6c0e45b71410cd34df331394b15457f963b399e74f4fd5c",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_controller/templates/controller.env.j2",
+          "source_sha256": "95f7b4a0da3dc2e1732a0bb56689e53954e21c0f24521a44cac40d9f9904ba2e",
+          "imported_sha256": "95f7b4a0da3dc2e1732a0bb56689e53954e21c0f24521a44cac40d9f9904ba2e",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_controller/templates/controller.json.j2",
+          "source_sha256": "df7793c867eb1464a13efe6ec43aced767ada95c6ed8a6f869c9f0aa36318bf9",
+          "imported_sha256": "df7793c867eb1464a13efe6ec43aced767ada95c6ed8a6f869c9f0aa36318bf9",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_controller/templates/nodes.json.j2",
+          "source_sha256": "1b7da06477448c7edefa4b50ef925c937e8d1d2916055fac2527057c92ce3eb4",
+          "imported_sha256": "1b7da06477448c7edefa4b50ef925c937e8d1d2916055fac2527057c92ce3eb4",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_pg/defaults/main.yml",
+          "source_sha256": "cb0d33bc8a1804d0db75a7fed7c07f12af3de0ec552b921ccf5903f0a55327c5",
+          "imported_sha256": "cb0d33bc8a1804d0db75a7fed7c07f12af3de0ec552b921ccf5903f0a55327c5",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_pg/handlers/main.yml",
+          "source_sha256": "e44b13ab8f9b732a0ef0f56b4ba1be2d0e2763541b31ec91da3ebbb435e0fc19",
+          "imported_sha256": "e44b13ab8f9b732a0ef0f56b4ba1be2d0e2763541b31ec91da3ebbb435e0fc19",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_pg/tasks/main.yml",
+          "source_sha256": "6011dd9bcaf741f8173826a67d2570a0de0db61b4936c2ce6fbebdc493ad67ff",
+          "imported_sha256": "6011dd9bcaf741f8173826a67d2570a0de0db61b4936c2ce6fbebdc493ad67ff",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/citracer_pg/templates/citracer-pg.conf.j2",
+          "source_sha256": "333577595301036c438ec9ec902bead387075de54a123ea5c45c0a2158aaadff",
+          "imported_sha256": "333577595301036c438ec9ec902bead387075de54a123ea5c45c0a2158aaadff",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/common/defaults/main.yml",
+          "source_sha256": "39fafb9effd7225dbab7b6704dc5f97af9e9cb4e83418f1077428a646129e9f1",
+          "imported_sha256": "39fafb9effd7225dbab7b6704dc5f97af9e9cb4e83418f1077428a646129e9f1",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/common/tasks/main.yml",
+          "source_sha256": "ab124e71a1dc0cb0e71084e2b9f6180c03052045f3d8ef887f8a44f90d8bb098",
+          "imported_sha256": "ab124e71a1dc0cb0e71084e2b9f6180c03052045f3d8ef887f8a44f90d8bb098",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/db_readonly_user/defaults/main.yml",
+          "source_sha256": "08556c9f3550799e3bcc67a2b9f388d99df4b24c9a2fd6fdf329d82f88485a7b",
+          "imported_sha256": "08556c9f3550799e3bcc67a2b9f388d99df4b24c9a2fd6fdf329d82f88485a7b",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/db_readonly_user/tasks/main.yml",
+          "source_sha256": "9a102d84a1b011547d61fe62e089e7097e72c1975928c6130f80800617b51f9e",
+          "imported_sha256": "9a102d84a1b011547d61fe62e089e7097e72c1975928c6130f80800617b51f9e",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/pgbouncer/defaults/main.yml",
+          "source_sha256": "d713e743312d4275c8237223419d75a8c31275a1c9bce9a7a9db2123a40681ff",
+          "imported_sha256": "d713e743312d4275c8237223419d75a8c31275a1c9bce9a7a9db2123a40681ff",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/pgbouncer/handlers/main.yml",
+          "source_sha256": "3f572e5d5ee2d1538607847546857395117cb766c58f2b50990f98f1ae92f8fa",
+          "imported_sha256": "3f572e5d5ee2d1538607847546857395117cb766c58f2b50990f98f1ae92f8fa",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/pgbouncer/tasks/main.yml",
+          "source_sha256": "90b74ba8160e75bd081416e5f3002757b1f60b05f1cdc66d1b1ff890e5f354d0",
+          "imported_sha256": "90b74ba8160e75bd081416e5f3002757b1f60b05f1cdc66d1b1ff890e5f354d0",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/pgbouncer/templates/pgbouncer.ini.j2",
+          "source_sha256": "15db73f0d7ef40386db7ac43fd83338cfd87bb8117bb1286699b42567f9d7167",
+          "imported_sha256": "15db73f0d7ef40386db7ac43fd83338cfd87bb8117bb1286699b42567f9d7167",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/pgbouncer/templates/userlist.txt.j2",
+          "source_sha256": "99050fcaa61f413ffa8ce95b131cadef8b697da4cfcff233d82942f11d0f8dc6",
+          "imported_sha256": "99050fcaa61f413ffa8ce95b131cadef8b697da4cfcff233d82942f11d0f8dc6",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/postgresql_citus/defaults/main.yml",
+          "source_sha256": "e230f0fac280d95b795dd0f9dd4c2c9cd0bf221bdc9a37bd9f0071e86112efc7",
+          "imported_sha256": "e230f0fac280d95b795dd0f9dd4c2c9cd0bf221bdc9a37bd9f0071e86112efc7",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/postgresql_citus/handlers/main.yml",
+          "source_sha256": "b7b29782ae0805f5e3c0e33bf42fd683492350e6894b69e1363e2e1a19b3a7da",
+          "imported_sha256": "b7b29782ae0805f5e3c0e33bf42fd683492350e6894b69e1363e2e1a19b3a7da",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/postgresql_citus/tasks/main.yml",
+          "source_sha256": "768b523cdd245002f56b3a253063bcf871b2f7851b70bcf7cd6c663c082c334c",
+          "imported_sha256": "768b523cdd245002f56b3a253063bcf871b2f7851b70bcf7cd6c663c082c334c",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/postgresql_citus/templates/pgpass.j2",
+          "source_sha256": "28a13fa153e1d8238dd0636c93fd5c7d5aa59683dafc2ae70ebfbef072a9d991",
+          "imported_sha256": "28a13fa153e1d8238dd0636c93fd5c7d5aa59683dafc2ae70ebfbef072a9d991",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/postgresql_citus/templates/server-cert.cnf.j2",
+          "source_sha256": "32bbb80e73c8bc82625fa1e4d751f98b2aafb2ecd00cb7520f558459740645f1",
+          "imported_sha256": "32bbb80e73c8bc82625fa1e4d751f98b2aafb2ecd00cb7520f558459740645f1",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/ssh_access/handlers/main.yml",
+          "source_sha256": "ad91ff230386106dcc8be3f070ac3a36f32ad38f4454174552a4109cceafd771",
+          "imported_sha256": "ad91ff230386106dcc8be3f070ac3a36f32ad38f4454174552a4109cceafd771",
+          "adapted": false
+        },
+        {
+          "path": "ansible/roles/ssh_access/tasks/main.yml",
+          "source_sha256": "47a900e65d0974f5d07264d0ad24aa10983252651b9da715feab36f7f24f88ea",
+          "imported_sha256": "47a900e65d0974f5d07264d0ad24aa10983252651b9da715feab36f7f24f88ea",
+          "adapted": false
+        },
+        {
+          "path": "common-scripts/ansible_shim.py",
+          "source_sha256": "45cda980616169d8348680108ebfc102e30aa23e904262fcfc4b4784e4c1bfec",
+          "imported_sha256": "45cda980616169d8348680108ebfc102e30aa23e904262fcfc4b4784e4c1bfec",
+          "adapted": false
+        },
+        {
+          "path": "common-scripts/collect_single_eu_manifest.py",
+          "source_sha256": "336849274743182a1736935a89146248dbd828902099aeb9dd6d892da24a461f",
+          "imported_sha256": "14f5342ef0043381a5b09336f42c570c5b6084430a34c7981523fccf82e3159e",
+          "adapted": true
+        },
+        {
+          "path": "common-scripts/configure_env.sh",
+          "source_sha256": "07e81a7eaffc5387c366c8f048bfa7e38f651f451f63b19b5142d8079187b364",
+          "imported_sha256": "0041d945223c3ee5099f28d25c3a1cf93f8f7b6f90f1d2c504057d3922241f06",
+          "adapted": true
+        },
+        {
+          "path": "common-scripts/destroy_apac_extension.sh",
+          "source_sha256": "0be7d15789d8fd0ffc9a978cc1ad1837499b166c5d79cf07208736a84bdfd1f4",
+          "imported_sha256": "99c3b770b31b69d003f65cdb609be7bfe2586edea77a3f964e8d5718d2350c39",
+          "adapted": true
+        },
+        {
+          "path": "common-scripts/destroy_eu_us_gac_vhp_shared_vpc.sh",
+          "source_sha256": "4dd4dbb217dfb99cf6f47dc7aa0de85c2109dac43a41fd3b7e492ca4f89a1e8a",
+          "imported_sha256": "b3ea64d01312c1b72523e9e818af5638b45f3a6d62af003bb06e5672f289e994",
+          "adapted": true
+        },
+        {
+          "path": "common-scripts/extend_eu_us_gac_with_apac.sh",
+          "source_sha256": "c28fb227c9ee530472d2ca57016cf19d1fd1125fb023cebd88c3108f04ebd6ae",
+          "imported_sha256": "3a80111643f12b3529c567f02852841b83e3db50126c8125a3075ccc19ed3ce3",
+          "adapted": true
+        },
+        {
+          "path": "common-scripts/package_citracer_controller.py",
+          "source_sha256": "6b8896fa1be2cc787fc542b514d6aa33042f35026844e7d95ced184f7a36f6a9",
+          "imported_sha256": "6b8896fa1be2cc787fc542b514d6aa33042f35026844e7d95ced184f7a36f6a9",
+          "adapted": false
+        },
+        {
+          "path": "common-scripts/run_ansible.sh",
+          "source_sha256": "064042acb116fd9657452d02cd654468387ee2ce62dafbbe5dd7dbf8f6b8e25b",
+          "imported_sha256": "064042acb116fd9657452d02cd654468387ee2ce62dafbbe5dd7dbf8f6b8e25b",
+          "adapted": false
+        },
+        {
+          "path": "common-scripts/single_eu_doctor.sh",
+          "source_sha256": "14842e4a1012a765d50404a12853f4ee5ffc4a6d9953a321a3466f8f9e061117",
+          "imported_sha256": "6862f6eed60dbb2ba335526206f3b1a408b271c057a7b182f3d2f5777d354696",
+          "adapted": true
+        },
+        {
+          "path": "common-scripts/terraform_ssh_hosts.py",
+          "source_sha256": "8f096749fea68d9d9d96087072d05fe368643a37de432003ce6611a11c35b94f",
+          "imported_sha256": "8f096749fea68d9d9d96087072d05fe368643a37de432003ce6611a11c35b94f",
+          "adapted": false
+        },
+        {
+          "path": "common-scripts/up_eu_us_gac_vhp_shared_vpc.sh",
+          "source_sha256": "52e4e6c8a40e632dd0235cdf92c226332ab4e043133b32ce74468c34bf843adf",
+          "imported_sha256": "475fd7f624d4c8a359ce12bf804561422d4ed8586bd5bc0bce550a5db1f98f2b",
+          "adapted": true
+        },
+        {
+          "path": "common-scripts/wait_for_cloud_init_hosts.sh",
+          "source_sha256": "57f67148786399bf60102959d2b3f0913ef06c2a11c79495bc305b532e215a24",
+          "imported_sha256": "57f67148786399bf60102959d2b3f0913ef06c2a11c79495bc305b532e215a24",
+          "adapted": false
+        },
+        {
+          "path": "common-scripts/wait_for_ssh_hosts.sh",
+          "source_sha256": "04d3f89e90e20d8a0eb948f5d094e1e7361ddf580e603bf2686c8bbf12a795b3",
+          "imported_sha256": "04d3f89e90e20d8a0eb948f5d094e1e7361ddf580e603bf2686c8bbf12a795b3",
+          "adapted": false
+        },
+        {
+          "path": "configs/systems/README.md",
+          "source_sha256": "1ecb2d41011433a9b0efe46edc9eaee29007750ff0dbdfe33d76c8a1c99277bb",
+          "imported_sha256": "1ecb2d41011433a9b0efe46edc9eaee29007750ff0dbdfe33d76c8a1c99277bb",
+          "adapted": false
+        },
+        {
+          "path": "configs/systems/eu-us-apac-gac-vps.yml",
+          "source_sha256": "2c8860ff3ab46de8e426ff25ba5a96bb9f1223dfa494419fc8b8d46baaf846ef",
+          "imported_sha256": "66a2b0b4912143ea1f8c48a4096a75c02898e65f883d52d1286db19c0ea9d122",
+          "adapted": true
+        },
+        {
+          "path": "configs/systems/eu-us-gac-vps.yml",
+          "source_sha256": "33a9998ce501a284d1ab6a6549c3b414772ca7756fa3c34ec5cd346520829385",
+          "imported_sha256": "575efd8a30507daf5dcf8129a734fc91098693b47043e74c5b59b9f2de1a1cde",
+          "adapted": true
+        },
+        {
+          "path": "configs/systems/eu-vps-single.yml",
+          "source_sha256": "c285b297b20e074c42fde6bdb276c84adabba334026064628f36e7cf8dc2eb89",
+          "imported_sha256": "92d0f5c1f774d7341487e69379b48f8e253687bd392d11b4d8b6e289a7c085c0",
+          "adapted": true
+        },
+        {
+          "path": "pyproject.toml",
+          "source_sha256": "0b0dd54f9716c9896e096c3ae52e851d211e3f2853cb8110b55cb5944e3677ac",
+          "imported_sha256": "0b0dd54f9716c9896e096c3ae52e851d211e3f2853cb8110b55cb5944e3677ac",
+          "adapted": false
+        },
+        {
+          "path": "src/master_regimes_infra/__init__.py",
+          "source_sha256": "ef07d2d7f976679fbe8e868f18a5fbfd0c7be3be35eff6cb9d2c580bd4f77f63",
+          "imported_sha256": "ef07d2d7f976679fbe8e868f18a5fbfd0c7be3be35eff6cb9d2c580bd4f77f63",
+          "adapted": false
+        },
+        {
+          "path": "src/master_regimes_infra/cli.py",
+          "source_sha256": "9dba719c0924d9df9b7c0d1428c903f1b5a6f9944370510564c257375bf1f56b",
+          "imported_sha256": "9dba719c0924d9df9b7c0d1428c903f1b5a6f9944370510564c257375bf1f56b",
+          "adapted": false
+        },
+        {
+          "path": "src/master_regimes_infra/render.py",
+          "source_sha256": "0057d903ba8ff986aaf13b509b12cea9bf2eb9175faf148aee845c29902d368b",
+          "imported_sha256": "0057d903ba8ff986aaf13b509b12cea9bf2eb9175faf148aee845c29902d368b",
+          "adapted": false
+        },
+        {
+          "path": "src/master_regimes_infra/temporal_probe.py",
+          "source_sha256": "6ccfbea974ed2580543dbc128ef8aa409bee2687eb03839c9e9930c9bbd74745",
+          "imported_sha256": "6ccfbea974ed2580543dbc128ef8aa409bee2687eb03839c9e9930c9bbd74745",
+          "adapted": false
+        },
+        {
+          "path": "src/master_regimes_infra/worker_plan_probe.py",
+          "source_sha256": "e7a2e8aa6b473f3eefb8d2fa85c2f7c82c1748fc17761a0f8cf804606e341a09",
+          "imported_sha256": "e7a2e8aa6b473f3eefb8d2fa85c2f7c82c1748fc17761a0f8cf804606e341a09",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/apac/main.tf",
+          "source_sha256": "4927c9487e229e24ee490d9d8515bf2f725bf202eba27ef8d5d426dfdf9e0cb2",
+          "imported_sha256": "4927c9487e229e24ee490d9d8515bf2f725bf202eba27ef8d5d426dfdf9e0cb2",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/apac/outputs.tf",
+          "source_sha256": "5cbfd4ec5de3f1a36b2201b3832009a62ee264fba11fd7388da3930f1ccf3c43",
+          "imported_sha256": "5cbfd4ec5de3f1a36b2201b3832009a62ee264fba11fd7388da3930f1ccf3c43",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/apac/providers.tf",
+          "source_sha256": "68adaa10afd738589aad947b2ae92edf62a852be599a822ef743029081e3a383",
+          "imported_sha256": "68adaa10afd738589aad947b2ae92edf62a852be599a822ef743029081e3a383",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/apac/terraform.tfvars.example",
+          "source_sha256": "6a21a92caa40de9f3e37d97de1e9c166a67f83c0384f9afc69cb50a906cbcc27",
+          "imported_sha256": "6a21a92caa40de9f3e37d97de1e9c166a67f83c0384f9afc69cb50a906cbcc27",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/apac/variables.tf",
+          "source_sha256": "a37f091644eea9c64cda69253b1523e1d8a67597302fda88f57e36f54baa3ddc",
+          "imported_sha256": "a37f091644eea9c64cda69253b1523e1d8a67597302fda88f57e36f54baa3ddc",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/apac/versions.tf",
+          "source_sha256": "9d9ee4acb38d3be4d6aed64e16b898d2ab15a8c8420be9e497478de30abe84a6",
+          "imported_sha256": "9d9ee4acb38d3be4d6aed64e16b898d2ab15a8c8420be9e497478de30abe84a6",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/eu/main.tf",
+          "source_sha256": "9848b3887b58ca60b45b6425762913e6f62ee74324bbd0ba25f2f7f31675b8a0",
+          "imported_sha256": "9848b3887b58ca60b45b6425762913e6f62ee74324bbd0ba25f2f7f31675b8a0",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/eu/outputs.tf",
+          "source_sha256": "09967e535ee7363aed9bb9027a7f61f444461166fff5a136db178bd6b331ae7a",
+          "imported_sha256": "09967e535ee7363aed9bb9027a7f61f444461166fff5a136db178bd6b331ae7a",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/eu/providers.tf",
+          "source_sha256": "6b8c0a993ce67ceca19c5bd37a257cc5df03b7c582578909de87efdb47268a9a",
+          "imported_sha256": "6b8c0a993ce67ceca19c5bd37a257cc5df03b7c582578909de87efdb47268a9a",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/eu/terraform.tfvars.example",
+          "source_sha256": "0fa86723d2ddce97f1019f4d94bb2fdff88b1fe06fda0c5e20233833879ab4b5",
+          "imported_sha256": "0fa86723d2ddce97f1019f4d94bb2fdff88b1fe06fda0c5e20233833879ab4b5",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/eu/variables.tf",
+          "source_sha256": "0c8446064e08d15c0a3df0973c680982966e85429bd41067c27e412d0392cbed",
+          "imported_sha256": "0c8446064e08d15c0a3df0973c680982966e85429bd41067c27e412d0392cbed",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/eu/versions.tf",
+          "source_sha256": "4d79a8ee7cf0cca9d48a0cef7fc3473cd60133655a1010ccc6ee93bcbe2340c9",
+          "imported_sha256": "4d79a8ee7cf0cca9d48a0cef7fc3473cd60133655a1010ccc6ee93bcbe2340c9",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/us/main.tf",
+          "source_sha256": "fdc5ad4eb3797ac49b2edb56ac8478c8303ea8dd4ad8bface39b765f2952bffe",
+          "imported_sha256": "fdc5ad4eb3797ac49b2edb56ac8478c8303ea8dd4ad8bface39b765f2952bffe",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/us/outputs.tf",
+          "source_sha256": "5cbfd4ec5de3f1a36b2201b3832009a62ee264fba11fd7388da3930f1ccf3c43",
+          "imported_sha256": "5cbfd4ec5de3f1a36b2201b3832009a62ee264fba11fd7388da3930f1ccf3c43",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/us/providers.tf",
+          "source_sha256": "6b8c0a993ce67ceca19c5bd37a257cc5df03b7c582578909de87efdb47268a9a",
+          "imported_sha256": "6b8c0a993ce67ceca19c5bd37a257cc5df03b7c582578909de87efdb47268a9a",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/us/terraform.tfvars.example",
+          "source_sha256": "f4f711f9f3b8a5d4abdd987ae1ca40dfffb6eba7840349f8429442cf65089b84",
+          "imported_sha256": "f4f711f9f3b8a5d4abdd987ae1ca40dfffb6eba7840349f8429442cf65089b84",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/us/variables.tf",
+          "source_sha256": "9d4be55cf77a9caccff8f9b49cd3640e0e988719d3e6fdae54b888bfb8cbb17d",
+          "imported_sha256": "9d4be55cf77a9caccff8f9b49cd3640e0e988719d3e6fdae54b888bfb8cbb17d",
+          "adapted": false
+        },
+        {
+          "path": "terraform/envs/us/versions.tf",
+          "source_sha256": "4d79a8ee7cf0cca9d48a0cef7fc3473cd60133655a1010ccc6ee93bcbe2340c9",
+          "imported_sha256": "4d79a8ee7cf0cca9d48a0cef7fc3473cd60133655a1010ccc6ee93bcbe2340c9",
+          "adapted": false
+        },
+        {
+          "path": "terraform/modules/region/main.tf",
+          "source_sha256": "202ce16cf0e0c4986c793843a6ccd979ead061e6df4f708bc5d4389259d84a72",
+          "imported_sha256": "202ce16cf0e0c4986c793843a6ccd979ead061e6df4f708bc5d4389259d84a72",
+          "adapted": false
+        },
+        {
+          "path": "terraform/modules/region/outputs.tf",
+          "source_sha256": "14e16bfa5a051825a7b6f935d29adb80830366d6b58925bbb8d8caefad7d8fa8",
+          "imported_sha256": "14e16bfa5a051825a7b6f935d29adb80830366d6b58925bbb8d8caefad7d8fa8",
+          "adapted": false
+        },
+        {
+          "path": "terraform/modules/region/templates/backend.yaml.tftpl",
+          "source_sha256": "ca1d603047f06f58cd819dd6ba7869be8f3e9d463c96db6e970b1b39f964099f",
+          "imported_sha256": "ca1d603047f06f58cd819dd6ba7869be8f3e9d463c96db6e970b1b39f964099f",
+          "adapted": false
+        },
+        {
+          "path": "terraform/modules/region/templates/citus-coordinator.yaml.tftpl",
+          "source_sha256": "856521f94757651b31646c68e44d6c8a56073953492f4cc63e54caede69fc96b",
+          "imported_sha256": "856521f94757651b31646c68e44d6c8a56073953492f4cc63e54caede69fc96b",
+          "adapted": false
+        },
+        {
+          "path": "terraform/modules/region/templates/citus-worker.yaml.tftpl",
+          "source_sha256": "a544918a864ec8cd4d66293dda148b212590180b43cd0fceb02dbf71ddcce286",
+          "imported_sha256": "a544918a864ec8cd4d66293dda148b212590180b43cd0fceb02dbf71ddcce286",
+          "adapted": false
+        },
+        {
+          "path": "terraform/modules/region/templates/global-analytics-client.yaml.tftpl",
+          "source_sha256": "ed70092bb6b629a98e90a4b3d71253208e1b624e97b5fad9bda901da52d807d5",
+          "imported_sha256": "ed70092bb6b629a98e90a4b3d71253208e1b624e97b5fad9bda901da52d807d5",
+          "adapted": false
+        },
+        {
+          "path": "terraform/modules/region/templates/web-portal.yaml.tftpl",
+          "source_sha256": "56a28c63663aab7716b5b0618f73233b8d4d420852a2e5eae0d5cf6cc8af5082",
+          "imported_sha256": "56a28c63663aab7716b5b0618f73233b8d4d420852a2e5eae0d5cf6cc8af5082",
+          "adapted": false
+        },
+        {
+          "path": "terraform/modules/region/variables.tf",
+          "source_sha256": "9004fe999f711425f5eb907c474d4318261180997c3e3906cf6619a2986dc47d",
+          "imported_sha256": "9004fe999f711425f5eb907c474d4318261180997c3e3906cf6619a2986dc47d",
+          "adapted": false
+        },
+        {
+          "path": "terraform/modules/route53_latency_dns/main.tf",
+          "source_sha256": "2a185ae3897bbfd15f50d5c011179ea895659c89eb6be66a300276707fe41bd9",
+          "imported_sha256": "2a185ae3897bbfd15f50d5c011179ea895659c89eb6be66a300276707fe41bd9",
+          "adapted": false
+        },
+        {
+          "path": "terraform/modules/route53_latency_dns/outputs.tf",
+          "source_sha256": "44610b44a5b455da8fef4d2a1bfacba1a16721ca4af72f563311eaf5a3f7e751",
+          "imported_sha256": "44610b44a5b455da8fef4d2a1bfacba1a16721ca4af72f563311eaf5a3f7e751",
+          "adapted": false
+        },
+        {
+          "path": "terraform/modules/route53_latency_dns/variables.tf",
+          "source_sha256": "adf35208a51eea208514f08bd331df54c1220da3e1d158b58ec8d462663a28ae",
+          "imported_sha256": "adf35208a51eea208514f08bd331df54c1220da3e1d158b58ec8d462663a28ae",
+          "adapted": false
+        },
+        {
+          "path": "terraform/route53/main.tf",
+          "source_sha256": "5f791017db2915320e498f4595cdee989a9e110e42f639b0566be65fe80657a6",
+          "imported_sha256": "5f791017db2915320e498f4595cdee989a9e110e42f639b0566be65fe80657a6",
+          "adapted": false
+        },
+        {
+          "path": "terraform/route53/outputs.tf",
+          "source_sha256": "928ca9672d13343b06479a4e6db938fdb9ead89d1fbe27a747cb35824a54ced9",
+          "imported_sha256": "928ca9672d13343b06479a4e6db938fdb9ead89d1fbe27a747cb35824a54ced9",
+          "adapted": false
+        },
+        {
+          "path": "terraform/route53/providers.tf",
+          "source_sha256": "9488ac9868020e838f1b9266a1a4b77e379af880f91156e89213bedba4e7c67d",
+          "imported_sha256": "9488ac9868020e838f1b9266a1a4b77e379af880f91156e89213bedba4e7c67d",
+          "adapted": false
+        },
+        {
+          "path": "terraform/route53/terraform.tfvars.example",
+          "source_sha256": "b906f5e19794877abea1d93b49af4e1d06371b3ebe65f16505876c9b7aa2532c",
+          "imported_sha256": "b906f5e19794877abea1d93b49af4e1d06371b3ebe65f16505876c9b7aa2532c",
+          "adapted": false
+        },
+        {
+          "path": "terraform/route53/variables.tf",
+          "source_sha256": "fb27ca4a774ac0870a4ad5cdd4d9c40336e5c9eed75896bd3f77ceebbd62a538",
+          "imported_sha256": "fb27ca4a774ac0870a4ad5cdd4d9c40336e5c9eed75896bd3f77ceebbd62a538",
+          "adapted": false
+        },
+        {
+          "path": "terraform/route53/versions.tf",
+          "source_sha256": "1830aeab9cca863580e1c0f98cf32e541272437707319820ea4f5c64cb906cb0",
+          "imported_sha256": "1830aeab9cca863580e1c0f98cf32e541272437707319820ea4f5c64cb906cb0",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_citracer_agent_contract.py",
+          "source_sha256": "75f9cf44f5662b8e78dd0c57fb74404d6cc691f2b696d1d40f5dbf66b87a8a94",
+          "imported_sha256": "75f9cf44f5662b8e78dd0c57fb74404d6cc691f2b696d1d40f5dbf66b87a8a94",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_db_readonly_user.py",
+          "source_sha256": "059ac310cb24acb06df52e72677c7bd4d56f4017f90a425ff1d4e53fe9f317d8",
+          "imported_sha256": "059ac310cb24acb06df52e72677c7bd4d56f4017f90a425ff1d4e53fe9f317d8",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_imports.py",
+          "source_sha256": "142028760117b6e7af03750d1e6f0c94364ab72f44446af694b1d0d959f8ffe4",
+          "imported_sha256": "142028760117b6e7af03750d1e6f0c94364ab72f44446af694b1d0d959f8ffe4",
+          "adapted": false
+        },
+        {
+          "path": "tests/test_n3_topology.py",
+          "source_sha256": "919be26d5dd135726508e1da1e16914eacf570235f1bc0e5a330962ea2f499ac",
+          "imported_sha256": "919be26d5dd135726508e1da1e16914eacf570235f1bc0e5a330962ea2f499ac",
+          "adapted": false
+        },
+        {
+          "path": "uv.lock",
+          "source_sha256": "fc014e0dba7b62ce5dce89410a04ad0845ab4864e8bb32a10d4a242f83eb7ddd",
+          "imported_sha256": "fc014e0dba7b62ce5dce89410a04ad0845ab4864e8bb32a10d4a242f83eb7ddd",
+          "adapted": false
+        }
+      ],
+      "license_files": [],
+      "license_note": "No standalone LICENSE/COPYING/NOTICE file was present in the selected source repository; no new license is assigned by this import.",
+      "excluded_categories": [
+        "Git metadata",
+        "generated artifacts",
+        "installed dependencies",
+        "historical experiments",
+        "large captured trace catalogs",
+        "legacy benchmark/datagen/client/portal installers and experiment runners"
+      ],
+      "added_files": [
+        {
+          "path": "AGENTS.md",
+          "sha256": "558540421e857f389b9305f8386e3a44c633751b9c2f00880efa644dcae33a9b"
+        },
+        {
+          "path": "Makefile",
+          "sha256": "f891169b7c00836c03d5e087856ec7b82baf5cff7ff4303f69df45944c30c7e2"
+        },
+        {
+          "path": "README.md",
+          "sha256": "5f2f8da3bf9a872ef64668064637ebee7e18f5d0167cffda20bbd1c9b5a1ccf7"
+        },
+        {
+          "path": "common-scripts/state_ownership.py",
+          "sha256": "14218816fc5d4f243179addf5c632bab45b2a2cb0c4409d20beafc8d8324d22c"
+        },
+        {
+          "path": "terraform/envs/apac/.terraform.lock.hcl",
+          "sha256": "70baa396257ae0c5a21b62b8cec1f753c475fb4619844a2aae617d36a86bb792"
+        },
+        {
+          "path": "terraform/envs/eu/.terraform.lock.hcl",
+          "sha256": "c909045670962dbc4ca094f59e6458c0e79023b243c469f34353271503e0bd53"
+        },
+        {
+          "path": "terraform/envs/us/.terraform.lock.hcl",
+          "sha256": "c909045670962dbc4ca094f59e6458c0e79023b243c469f34353271503e0bd53"
+        },
+        {
+          "path": "tests/test_state_ownership.py",
+          "sha256": "6faeb4f27ff2348c3e8792beca2a2d6bdbf528dc49bcc18f5e2200d2e994fb90"
+        }
+      ]
+    }
+  ],
+  "policy": "Selected tracked source files only; no nested Git, state, credentials, generated artifacts or installed dependencies. Source hashes precede monorepo adaptations."
+}

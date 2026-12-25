@@ -1,0 +1,543 @@
+{
+  "captured_at_unix": 1795578830.7450747,
+  "nodes": {
+    "eu-analytics-1": {
+      "db": {
+        "version": "PostgreSQL 18.4 (Ubuntu 18.4-1.pgdg22.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+        "work_mem": "4MB",
+        "max_parallel_workers_per_gather": "2",
+        "hash_mem_multiplier": "2",
+        "role_settings": [
+          {
+            "db": null,
+            "role": "citracer_trace",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=15min"
+            ]
+          },
+          {
+            "db": null,
+            "role": "prof_demo",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=30s",
+              "idle_in_transaction_session_timeout=60s"
+            ]
+          }
+        ],
+        "live25_schemas": []
+      },
+      "tc_qdisc": [
+        "qdisc noqueue 0: dev lo root refcnt 2 ",
+        "qdisc fq 0: dev enp1s0 root refcnt 2 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 3028b initial_quantum 15140b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop ",
+        "qdisc mq 0: dev enp8s0 root ",
+        "qdisc fq 0: dev enp8s0 parent :1 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 2928b initial_quantum 14640b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop "
+      ]
+    },
+    "eu-coord-1": {
+      "db": {
+        "version": "PostgreSQL 18.4 (Ubuntu 18.4-1.pgdg22.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+        "work_mem": "64kB",
+        "max_parallel_workers_per_gather": "2",
+        "hash_mem_multiplier": "2",
+        "role_settings": [
+          {
+            "db": "app",
+            "role": "postgres",
+            "cfg": [
+              "auto_explain.log_min_duration=0",
+              "auto_explain.log_analyze=on",
+              "auto_explain.log_format=json",
+              "auto_explain.log_verbose=on",
+              "auto_explain.log_buffers=on",
+              "auto_explain.log_nested_statements=on",
+              "auto_explain.log_timing=off",
+              "citus.explain_all_tasks=on",
+              "session_preload_libraries=auto_explain"
+            ]
+          },
+          {
+            "db": null,
+            "role": "citracer_trace",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=15min"
+            ]
+          },
+          {
+            "db": null,
+            "role": "postgres",
+            "cfg": [
+              "work_mem=64kB"
+            ]
+          },
+          {
+            "db": null,
+            "role": "prof_demo",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=30s",
+              "idle_in_transaction_session_timeout=60s"
+            ]
+          }
+        ],
+        "live25_schemas": []
+      },
+      "tc_qdisc": [
+        "qdisc noqueue 0: dev lo root refcnt 2 ",
+        "qdisc fq 0: dev enp1s0 root refcnt 2 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 3028b initial_quantum 15140b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop ",
+        "qdisc mq 0: dev enp8s0 root ",
+        "qdisc fq 0: dev enp8s0 parent :1 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 2928b initial_quantum 14640b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop "
+      ]
+    },
+    "us-coord-1": {
+      "db": {
+        "version": "PostgreSQL 18.4 (Ubuntu 18.4-1.pgdg22.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+        "work_mem": "64kB",
+        "max_parallel_workers_per_gather": "2",
+        "hash_mem_multiplier": "2",
+        "role_settings": [
+          {
+            "db": "app",
+            "role": "postgres",
+            "cfg": [
+              "auto_explain.log_min_duration=0",
+              "auto_explain.log_analyze=on",
+              "auto_explain.log_format=json",
+              "auto_explain.log_verbose=on",
+              "auto_explain.log_buffers=on",
+              "auto_explain.log_nested_statements=on",
+              "auto_explain.log_timing=off",
+              "citus.explain_all_tasks=on",
+              "session_preload_libraries=auto_explain"
+            ]
+          },
+          {
+            "db": null,
+            "role": "citracer_trace",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=15min"
+            ]
+          },
+          {
+            "db": null,
+            "role": "postgres",
+            "cfg": [
+              "work_mem=64kB"
+            ]
+          },
+          {
+            "db": null,
+            "role": "prof_demo",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=30s",
+              "idle_in_transaction_session_timeout=60s"
+            ]
+          }
+        ],
+        "live25_schemas": []
+      },
+      "tc_qdisc": [
+        "qdisc noqueue 0: dev lo root refcnt 2 ",
+        "qdisc fq 0: dev enp1s0 root refcnt 2 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 3028b initial_quantum 15140b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop ",
+        "qdisc mq 0: dev enp8s0 root ",
+        "qdisc fq 0: dev enp8s0 parent :1 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 2928b initial_quantum 14640b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop "
+      ]
+    },
+    "apac-coord-1": {
+      "db": {
+        "version": "PostgreSQL 18.4 (Ubuntu 18.4-1.pgdg22.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+        "work_mem": "64kB",
+        "max_parallel_workers_per_gather": "2",
+        "hash_mem_multiplier": "2",
+        "role_settings": [
+          {
+            "db": "app",
+            "role": "postgres",
+            "cfg": [
+              "auto_explain.log_min_duration=0",
+              "auto_explain.log_analyze=on",
+              "auto_explain.log_format=json",
+              "auto_explain.log_verbose=on",
+              "auto_explain.log_buffers=on",
+              "auto_explain.log_nested_statements=on",
+              "auto_explain.log_timing=off",
+              "citus.explain_all_tasks=on",
+              "session_preload_libraries=auto_explain"
+            ]
+          },
+          {
+            "db": null,
+            "role": "citracer_trace",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=15min"
+            ]
+          },
+          {
+            "db": null,
+            "role": "postgres",
+            "cfg": [
+              "work_mem=64kB"
+            ]
+          },
+          {
+            "db": null,
+            "role": "prof_demo",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=30s",
+              "idle_in_transaction_session_timeout=60s"
+            ]
+          }
+        ],
+        "live25_schemas": []
+      },
+      "tc_qdisc": [
+        "qdisc noqueue 0: dev lo root refcnt 2 ",
+        "qdisc fq 0: dev enp1s0 root refcnt 2 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 3028b initial_quantum 15140b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop ",
+        "qdisc mq 0: dev enp8s0 root ",
+        "qdisc fq 0: dev enp8s0 parent :1 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 2928b initial_quantum 14640b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop "
+      ]
+    },
+    "eu-worker-1": {
+      "db": {
+        "version": "PostgreSQL 18.4 (Ubuntu 18.4-1.pgdg22.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+        "work_mem": "64kB",
+        "max_parallel_workers_per_gather": "2",
+        "hash_mem_multiplier": "2",
+        "role_settings": [
+          {
+            "db": "app",
+            "role": "postgres",
+            "cfg": [
+              "auto_explain.log_min_duration=0",
+              "auto_explain.log_analyze=on",
+              "auto_explain.log_format=json",
+              "auto_explain.log_verbose=on",
+              "auto_explain.log_buffers=on",
+              "auto_explain.log_nested_statements=on",
+              "auto_explain.log_timing=off",
+              "citus.explain_all_tasks=on",
+              "session_preload_libraries=auto_explain"
+            ]
+          },
+          {
+            "db": null,
+            "role": "citracer_trace",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=15min"
+            ]
+          },
+          {
+            "db": null,
+            "role": "postgres",
+            "cfg": [
+              "work_mem=64kB"
+            ]
+          },
+          {
+            "db": null,
+            "role": "prof_demo",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=30s",
+              "idle_in_transaction_session_timeout=60s"
+            ]
+          }
+        ],
+        "live25_schemas": []
+      },
+      "tc_qdisc": [
+        "qdisc noqueue 0: dev lo root refcnt 2 ",
+        "qdisc fq 0: dev enp1s0 root refcnt 2 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 3028b initial_quantum 15140b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop ",
+        "qdisc mq 0: dev enp8s0 root ",
+        "qdisc fq 0: dev enp8s0 parent :1 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 2928b initial_quantum 14640b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop "
+      ]
+    },
+    "eu-worker-2": {
+      "db": {
+        "version": "PostgreSQL 18.4 (Ubuntu 18.4-1.pgdg22.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+        "work_mem": "64kB",
+        "max_parallel_workers_per_gather": "2",
+        "hash_mem_multiplier": "2",
+        "role_settings": [
+          {
+            "db": "app",
+            "role": "postgres",
+            "cfg": [
+              "auto_explain.log_min_duration=0",
+              "auto_explain.log_analyze=on",
+              "auto_explain.log_format=json",
+              "auto_explain.log_verbose=on",
+              "auto_explain.log_buffers=on",
+              "auto_explain.log_nested_statements=on",
+              "auto_explain.log_timing=off",
+              "citus.explain_all_tasks=on",
+              "session_preload_libraries=auto_explain"
+            ]
+          },
+          {
+            "db": null,
+            "role": "citracer_trace",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=15min"
+            ]
+          },
+          {
+            "db": null,
+            "role": "postgres",
+            "cfg": [
+              "work_mem=64kB"
+            ]
+          },
+          {
+            "db": null,
+            "role": "prof_demo",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=30s",
+              "idle_in_transaction_session_timeout=60s"
+            ]
+          }
+        ],
+        "live25_schemas": []
+      },
+      "tc_qdisc": [
+        "qdisc noqueue 0: dev lo root refcnt 2 ",
+        "qdisc fq 0: dev enp1s0 root refcnt 2 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 3028b initial_quantum 15140b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop ",
+        "qdisc mq 0: dev enp8s0 root ",
+        "qdisc fq 0: dev enp8s0 parent :1 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 2928b initial_quantum 14640b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop "
+      ]
+    },
+    "us-worker-1": {
+      "db": {
+        "version": "PostgreSQL 18.4 (Ubuntu 18.4-1.pgdg22.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+        "work_mem": "64kB",
+        "max_parallel_workers_per_gather": "2",
+        "hash_mem_multiplier": "2",
+        "role_settings": [
+          {
+            "db": "app",
+            "role": "postgres",
+            "cfg": [
+              "auto_explain.log_min_duration=0",
+              "auto_explain.log_analyze=on",
+              "auto_explain.log_format=json",
+              "auto_explain.log_verbose=on",
+              "auto_explain.log_buffers=on",
+              "auto_explain.log_nested_statements=on",
+              "auto_explain.log_timing=off",
+              "citus.explain_all_tasks=on",
+              "session_preload_libraries=auto_explain"
+            ]
+          },
+          {
+            "db": null,
+            "role": "citracer_trace",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=15min"
+            ]
+          },
+          {
+            "db": null,
+            "role": "postgres",
+            "cfg": [
+              "work_mem=64kB"
+            ]
+          },
+          {
+            "db": null,
+            "role": "prof_demo",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=30s",
+              "idle_in_transaction_session_timeout=60s"
+            ]
+          }
+        ],
+        "live25_schemas": []
+      },
+      "tc_qdisc": [
+        "qdisc noqueue 0: dev lo root refcnt 2 ",
+        "qdisc fq 0: dev enp1s0 root refcnt 2 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 3028b initial_quantum 15140b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop ",
+        "qdisc mq 0: dev enp8s0 root ",
+        "qdisc fq 0: dev enp8s0 parent :1 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 2928b initial_quantum 14640b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop "
+      ]
+    },
+    "us-worker-2": {
+      "db": {
+        "version": "PostgreSQL 18.4 (Ubuntu 18.4-1.pgdg22.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+        "work_mem": "64kB",
+        "max_parallel_workers_per_gather": "2",
+        "hash_mem_multiplier": "2",
+        "role_settings": [
+          {
+            "db": "app",
+            "role": "postgres",
+            "cfg": [
+              "auto_explain.log_min_duration=0",
+              "auto_explain.log_analyze=on",
+              "auto_explain.log_format=json",
+              "auto_explain.log_verbose=on",
+              "auto_explain.log_buffers=on",
+              "auto_explain.log_nested_statements=on",
+              "auto_explain.log_timing=off",
+              "citus.explain_all_tasks=on",
+              "session_preload_libraries=auto_explain"
+            ]
+          },
+          {
+            "db": null,
+            "role": "citracer_trace",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=15min"
+            ]
+          },
+          {
+            "db": null,
+            "role": "postgres",
+            "cfg": [
+              "work_mem=64kB"
+            ]
+          },
+          {
+            "db": null,
+            "role": "prof_demo",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=30s",
+              "idle_in_transaction_session_timeout=60s"
+            ]
+          }
+        ],
+        "live25_schemas": []
+      },
+      "tc_qdisc": [
+        "qdisc noqueue 0: dev lo root refcnt 2 ",
+        "qdisc fq 0: dev enp1s0 root refcnt 2 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 3028b initial_quantum 15140b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop ",
+        "qdisc mq 0: dev enp8s0 root ",
+        "qdisc fq 0: dev enp8s0 parent :1 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 2928b initial_quantum 14640b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop "
+      ]
+    },
+    "apac-worker-1": {
+      "db": {
+        "version": "PostgreSQL 18.4 (Ubuntu 18.4-1.pgdg22.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+        "work_mem": "64kB",
+        "max_parallel_workers_per_gather": "2",
+        "hash_mem_multiplier": "2",
+        "role_settings": [
+          {
+            "db": "app",
+            "role": "postgres",
+            "cfg": [
+              "auto_explain.log_min_duration=0",
+              "auto_explain.log_analyze=on",
+              "auto_explain.log_format=json",
+              "auto_explain.log_verbose=on",
+              "auto_explain.log_buffers=on",
+              "auto_explain.log_nested_statements=on",
+              "auto_explain.log_timing=off",
+              "citus.explain_all_tasks=on",
+              "session_preload_libraries=auto_explain"
+            ]
+          },
+          {
+            "db": null,
+            "role": "citracer_trace",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=15min"
+            ]
+          },
+          {
+            "db": null,
+            "role": "postgres",
+            "cfg": [
+              "work_mem=64kB"
+            ]
+          },
+          {
+            "db": null,
+            "role": "prof_demo",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=30s",
+              "idle_in_transaction_session_timeout=60s"
+            ]
+          }
+        ],
+        "live25_schemas": []
+      },
+      "tc_qdisc": [
+        "qdisc noqueue 0: dev lo root refcnt 2 ",
+        "qdisc fq 0: dev enp1s0 root refcnt 2 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 3028b initial_quantum 15140b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop ",
+        "qdisc mq 0: dev enp8s0 root ",
+        "qdisc fq 0: dev enp8s0 parent :1 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 2928b initial_quantum 14640b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop "
+      ]
+    },
+    "apac-worker-2": {
+      "db": {
+        "version": "PostgreSQL 18.4 (Ubuntu 18.4-1.pgdg22.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+        "work_mem": "64kB",
+        "max_parallel_workers_per_gather": "2",
+        "hash_mem_multiplier": "2",
+        "role_settings": [
+          {
+            "db": "app",
+            "role": "postgres",
+            "cfg": [
+              "auto_explain.log_min_duration=0",
+              "auto_explain.log_analyze=on",
+              "auto_explain.log_format=json",
+              "auto_explain.log_verbose=on",
+              "auto_explain.log_buffers=on",
+              "auto_explain.log_nested_statements=on",
+              "auto_explain.log_timing=off",
+              "citus.explain_all_tasks=on",
+              "session_preload_libraries=auto_explain"
+            ]
+          },
+          {
+            "db": null,
+            "role": "citracer_trace",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=15min"
+            ]
+          },
+          {
+            "db": null,
+            "role": "postgres",
+            "cfg": [
+              "work_mem=64kB"
+            ]
+          },
+          {
+            "db": null,
+            "role": "prof_demo",
+            "cfg": [
+              "default_transaction_read_only=on",
+              "statement_timeout=30s",
+              "idle_in_transaction_session_timeout=60s"
+            ]
+          }
+        ],
+        "live25_schemas": []
+      },
+      "tc_qdisc": [
+        "qdisc noqueue 0: dev lo root refcnt 2 ",
+        "qdisc fq 0: dev enp1s0 root refcnt 2 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 3028b initial_quantum 15140b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop ",
+        "qdisc mq 0: dev enp8s0 root ",
+        "qdisc fq 0: dev enp8s0 parent :1 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 2928b initial_quantum 14640b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop "
+      ]
+    }
+  }
+}

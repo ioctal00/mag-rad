@@ -1,0 +1,4134 @@
+[
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b1:aggregate:S1",
+    "before_capture_id": "live:measured:b1:aggregate:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S1",
+    "diff": "diffs/0001.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b1:aggregate:S0:live:measured:b1:aggregate:S1",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 1,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 565248,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b1:aggregate:S2",
+    "before_capture_id": "live:measured:b1:aggregate:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S2",
+    "diff": "diffs/0002.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b1:aggregate:S0:live:measured:b1:aggregate:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 1,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 98304
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b1:aggregate:S12",
+    "before_capture_id": "live:measured:b1:aggregate:S0",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S12",
+    "diff": "diffs/0003.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 2,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b1:aggregate:S0:live:measured:b1:aggregate:S12",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 1,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 565248,
+      "eu-worker-2": 98304
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b1:aggregate:S2",
+    "before_capture_id": "live:measured:b1:aggregate:S1",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S1_to_S2",
+    "diff": "diffs/0004.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:disappearance": 1,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 1,
+      "worker_total:disappearance": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b1:aggregate:S1:live:measured:b1:aggregate:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 1,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 98304
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 565248,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 32,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 2,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b2:aggregate:S0",
+    "before_capture_id": "live:measured:b1:aggregate:S0",
+    "claims": {
+      "exact_unchanged": 3,
+      "superseded_channel": 1
+    },
+    "contrast": "adjacent_S0",
+    "diff": "diffs/0005.json.gz",
+    "family": "aggregate",
+    "kind": "live_repeat",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:unchanged": 32,
+      "worker_total:unchanged": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 32,
+      "worker_total:exact_unchanged": 2
+    },
+    "pair_id": "live_repeat:live:measured:b1:aggregate:S0:live:measured:b2:aggregate:S0",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 1,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b2:aggregate:S1",
+    "before_capture_id": "live:measured:b2:aggregate:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S1",
+    "diff": "diffs/0006.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b2:aggregate:S0:live:measured:b2:aggregate:S1",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 2,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 565248,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b2:aggregate:S2",
+    "before_capture_id": "live:measured:b2:aggregate:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S2",
+    "diff": "diffs/0007.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b2:aggregate:S0:live:measured:b2:aggregate:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 2,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 98304
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b2:aggregate:S12",
+    "before_capture_id": "live:measured:b2:aggregate:S0",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S12",
+    "diff": "diffs/0008.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 2,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b2:aggregate:S0:live:measured:b2:aggregate:S12",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 2,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 565248,
+      "eu-worker-2": 98304
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b2:aggregate:S2",
+    "before_capture_id": "live:measured:b2:aggregate:S1",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S1_to_S2",
+    "diff": "diffs/0009.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:disappearance": 1,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 1,
+      "worker_total:disappearance": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b2:aggregate:S1:live:measured:b2:aggregate:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 2,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 98304
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 565248,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 32,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 2,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b3:aggregate:S0",
+    "before_capture_id": "live:measured:b2:aggregate:S0",
+    "claims": {
+      "exact_unchanged": 3,
+      "superseded_channel": 1
+    },
+    "contrast": "adjacent_S0",
+    "diff": "diffs/0010.json.gz",
+    "family": "aggregate",
+    "kind": "live_repeat",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:unchanged": 32,
+      "worker_total:unchanged": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 32,
+      "worker_total:exact_unchanged": 2
+    },
+    "pair_id": "live_repeat:live:measured:b2:aggregate:S0:live:measured:b3:aggregate:S0",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 2,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b3:aggregate:S1",
+    "before_capture_id": "live:measured:b3:aggregate:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S1",
+    "diff": "diffs/0011.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b3:aggregate:S0:live:measured:b3:aggregate:S1",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 3,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 565248,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b3:aggregate:S2",
+    "before_capture_id": "live:measured:b3:aggregate:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S2",
+    "diff": "diffs/0012.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b3:aggregate:S0:live:measured:b3:aggregate:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 3,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 98304
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b3:aggregate:S12",
+    "before_capture_id": "live:measured:b3:aggregate:S0",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S12",
+    "diff": "diffs/0013.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 2,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b3:aggregate:S0:live:measured:b3:aggregate:S12",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 3,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 565248,
+      "eu-worker-2": 98304
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b3:aggregate:S2",
+    "before_capture_id": "live:measured:b3:aggregate:S1",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S1_to_S2",
+    "diff": "diffs/0014.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:disappearance": 1,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 1,
+      "worker_total:disappearance": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b3:aggregate:S1:live:measured:b3:aggregate:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 3,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 98304
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 565248,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 32,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 2,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b4:aggregate:S0",
+    "before_capture_id": "live:measured:b3:aggregate:S0",
+    "claims": {
+      "exact_unchanged": 3,
+      "superseded_channel": 1
+    },
+    "contrast": "adjacent_S0",
+    "diff": "diffs/0015.json.gz",
+    "family": "aggregate",
+    "kind": "live_repeat",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:unchanged": 32,
+      "worker_total:unchanged": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 32,
+      "worker_total:exact_unchanged": 2
+    },
+    "pair_id": "live_repeat:live:measured:b3:aggregate:S0:live:measured:b4:aggregate:S0",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 3,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b4:aggregate:S1",
+    "before_capture_id": "live:measured:b4:aggregate:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S1",
+    "diff": "diffs/0016.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b4:aggregate:S0:live:measured:b4:aggregate:S1",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 4,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 565248,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b4:aggregate:S2",
+    "before_capture_id": "live:measured:b4:aggregate:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S2",
+    "diff": "diffs/0017.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b4:aggregate:S0:live:measured:b4:aggregate:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 4,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 98304
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b4:aggregate:S12",
+    "before_capture_id": "live:measured:b4:aggregate:S0",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S12",
+    "diff": "diffs/0018.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 2,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b4:aggregate:S0:live:measured:b4:aggregate:S12",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 4,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 565248,
+      "eu-worker-2": 98304
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b4:aggregate:S2",
+    "before_capture_id": "live:measured:b4:aggregate:S1",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S1_to_S2",
+    "diff": "diffs/0019.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:disappearance": 1,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 1,
+      "worker_total:disappearance": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b4:aggregate:S1:live:measured:b4:aggregate:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 4,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 98304
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 565248,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 32,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 2,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b5:aggregate:S0",
+    "before_capture_id": "live:measured:b4:aggregate:S0",
+    "claims": {
+      "exact_unchanged": 3,
+      "superseded_channel": 1
+    },
+    "contrast": "adjacent_S0",
+    "diff": "diffs/0020.json.gz",
+    "family": "aggregate",
+    "kind": "live_repeat",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:unchanged": 32,
+      "worker_total:unchanged": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 32,
+      "worker_total:exact_unchanged": 2
+    },
+    "pair_id": "live_repeat:live:measured:b4:aggregate:S0:live:measured:b5:aggregate:S0",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 4,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b5:aggregate:S1",
+    "before_capture_id": "live:measured:b5:aggregate:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S1",
+    "diff": "diffs/0021.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b5:aggregate:S0:live:measured:b5:aggregate:S1",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 5,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 565248,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b5:aggregate:S2",
+    "before_capture_id": "live:measured:b5:aggregate:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S2",
+    "diff": "diffs/0022.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b5:aggregate:S0:live:measured:b5:aggregate:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 5,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 98304
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b5:aggregate:S12",
+    "before_capture_id": "live:measured:b5:aggregate:S0",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S12",
+    "diff": "diffs/0023.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 2,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b5:aggregate:S0:live:measured:b5:aggregate:S12",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 5,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 565248,
+      "eu-worker-2": 98304
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b5:aggregate:S2",
+    "before_capture_id": "live:measured:b5:aggregate:S1",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S1_to_S2",
+    "diff": "diffs/0024.json.gz",
+    "family": "aggregate",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:disappearance": 1,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 1,
+      "worker_total:disappearance": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b5:aggregate:S1:live:measured:b5:aggregate:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 5,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 98304
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 565248,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b1:ordered_per_entity:S1",
+    "before_capture_id": "live:measured:b1:ordered_per_entity:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S1",
+    "diff": "diffs/0025.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b1:ordered_per_entity:S0:live:measured:b1:ordered_per_entity:S1",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 1,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 221184,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b1:ordered_per_entity:S2",
+    "before_capture_id": "live:measured:b1:ordered_per_entity:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S2",
+    "diff": "diffs/0026.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b1:ordered_per_entity:S0:live:measured:b1:ordered_per_entity:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 1,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 114688
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b1:ordered_per_entity:S12",
+    "before_capture_id": "live:measured:b1:ordered_per_entity:S0",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S12",
+    "diff": "diffs/0027.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 2,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b1:ordered_per_entity:S0:live:measured:b1:ordered_per_entity:S12",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 1,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 221184,
+      "eu-worker-2": 114688
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b1:ordered_per_entity:S2",
+    "before_capture_id": "live:measured:b1:ordered_per_entity:S1",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S1_to_S2",
+    "diff": "diffs/0028.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:disappearance": 1,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 1,
+      "worker_total:disappearance": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b1:ordered_per_entity:S1:live:measured:b1:ordered_per_entity:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 1,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 114688
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 221184,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 32,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 2,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b2:ordered_per_entity:S0",
+    "before_capture_id": "live:measured:b1:ordered_per_entity:S0",
+    "claims": {
+      "exact_unchanged": 3,
+      "superseded_channel": 1
+    },
+    "contrast": "adjacent_S0",
+    "diff": "diffs/0029.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_repeat",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:unchanged": 32,
+      "worker_total:unchanged": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 32,
+      "worker_total:exact_unchanged": 2
+    },
+    "pair_id": "live_repeat:live:measured:b1:ordered_per_entity:S0:live:measured:b2:ordered_per_entity:S0",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 1,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b2:ordered_per_entity:S1",
+    "before_capture_id": "live:measured:b2:ordered_per_entity:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S1",
+    "diff": "diffs/0030.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b2:ordered_per_entity:S0:live:measured:b2:ordered_per_entity:S1",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 2,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 221184,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b2:ordered_per_entity:S2",
+    "before_capture_id": "live:measured:b2:ordered_per_entity:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S2",
+    "diff": "diffs/0031.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b2:ordered_per_entity:S0:live:measured:b2:ordered_per_entity:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 2,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 114688
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b2:ordered_per_entity:S12",
+    "before_capture_id": "live:measured:b2:ordered_per_entity:S0",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S12",
+    "diff": "diffs/0032.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 2,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b2:ordered_per_entity:S0:live:measured:b2:ordered_per_entity:S12",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 2,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 221184,
+      "eu-worker-2": 114688
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b2:ordered_per_entity:S2",
+    "before_capture_id": "live:measured:b2:ordered_per_entity:S1",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S1_to_S2",
+    "diff": "diffs/0033.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:disappearance": 1,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 1,
+      "worker_total:disappearance": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b2:ordered_per_entity:S1:live:measured:b2:ordered_per_entity:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 2,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 114688
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 221184,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 32,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 2,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b3:ordered_per_entity:S0",
+    "before_capture_id": "live:measured:b2:ordered_per_entity:S0",
+    "claims": {
+      "exact_unchanged": 3,
+      "superseded_channel": 1
+    },
+    "contrast": "adjacent_S0",
+    "diff": "diffs/0034.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_repeat",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:unchanged": 32,
+      "worker_total:unchanged": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 32,
+      "worker_total:exact_unchanged": 2
+    },
+    "pair_id": "live_repeat:live:measured:b2:ordered_per_entity:S0:live:measured:b3:ordered_per_entity:S0",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 2,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b3:ordered_per_entity:S1",
+    "before_capture_id": "live:measured:b3:ordered_per_entity:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S1",
+    "diff": "diffs/0035.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b3:ordered_per_entity:S0:live:measured:b3:ordered_per_entity:S1",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 3,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 221184,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b3:ordered_per_entity:S2",
+    "before_capture_id": "live:measured:b3:ordered_per_entity:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S2",
+    "diff": "diffs/0036.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b3:ordered_per_entity:S0:live:measured:b3:ordered_per_entity:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 3,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 114688
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b3:ordered_per_entity:S12",
+    "before_capture_id": "live:measured:b3:ordered_per_entity:S0",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S12",
+    "diff": "diffs/0037.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 2,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b3:ordered_per_entity:S0:live:measured:b3:ordered_per_entity:S12",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 3,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 221184,
+      "eu-worker-2": 114688
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b3:ordered_per_entity:S2",
+    "before_capture_id": "live:measured:b3:ordered_per_entity:S1",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S1_to_S2",
+    "diff": "diffs/0038.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:disappearance": 1,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 1,
+      "worker_total:disappearance": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b3:ordered_per_entity:S1:live:measured:b3:ordered_per_entity:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 3,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 114688
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 221184,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 32,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 2,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b4:ordered_per_entity:S0",
+    "before_capture_id": "live:measured:b3:ordered_per_entity:S0",
+    "claims": {
+      "exact_unchanged": 3,
+      "superseded_channel": 1
+    },
+    "contrast": "adjacent_S0",
+    "diff": "diffs/0039.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_repeat",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:unchanged": 32,
+      "worker_total:unchanged": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 32,
+      "worker_total:exact_unchanged": 2
+    },
+    "pair_id": "live_repeat:live:measured:b3:ordered_per_entity:S0:live:measured:b4:ordered_per_entity:S0",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 3,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b4:ordered_per_entity:S1",
+    "before_capture_id": "live:measured:b4:ordered_per_entity:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S1",
+    "diff": "diffs/0040.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b4:ordered_per_entity:S0:live:measured:b4:ordered_per_entity:S1",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 4,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 221184,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b4:ordered_per_entity:S2",
+    "before_capture_id": "live:measured:b4:ordered_per_entity:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S2",
+    "diff": "diffs/0041.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b4:ordered_per_entity:S0:live:measured:b4:ordered_per_entity:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 4,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 114688
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b4:ordered_per_entity:S12",
+    "before_capture_id": "live:measured:b4:ordered_per_entity:S0",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S12",
+    "diff": "diffs/0042.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 2,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b4:ordered_per_entity:S0:live:measured:b4:ordered_per_entity:S12",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 4,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 221184,
+      "eu-worker-2": 114688
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b4:ordered_per_entity:S2",
+    "before_capture_id": "live:measured:b4:ordered_per_entity:S1",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S1_to_S2",
+    "diff": "diffs/0043.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:disappearance": 1,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 1,
+      "worker_total:disappearance": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b4:ordered_per_entity:S1:live:measured:b4:ordered_per_entity:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 4,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 114688
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 221184,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 32,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 2,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b5:ordered_per_entity:S0",
+    "before_capture_id": "live:measured:b4:ordered_per_entity:S0",
+    "claims": {
+      "exact_unchanged": 3,
+      "superseded_channel": 1
+    },
+    "contrast": "adjacent_S0",
+    "diff": "diffs/0044.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_repeat",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:unchanged": 32,
+      "worker_total:unchanged": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 32,
+      "worker_total:exact_unchanged": 2
+    },
+    "pair_id": "live_repeat:live:measured:b4:ordered_per_entity:S0:live:measured:b5:ordered_per_entity:S0",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 4,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b5:ordered_per_entity:S1",
+    "before_capture_id": "live:measured:b5:ordered_per_entity:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S1",
+    "diff": "diffs/0045.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b5:ordered_per_entity:S0:live:measured:b5:ordered_per_entity:S1",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 5,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 221184,
+      "eu-worker-2": 0
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1
+        },
+        "exact_changes": 0,
+        "known_changes": 1,
+        "known_unchanged": 31,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 1
+        },
+        "exact_changes": 1,
+        "known_changes": 1,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b5:ordered_per_entity:S2",
+    "before_capture_id": "live:measured:b5:ordered_per_entity:S0",
+    "claims": {
+      "exact": 1,
+      "exact_unchanged": 2,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S2",
+    "diff": "diffs/0046.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:unchanged": 31,
+      "worker_total:appearance": 1,
+      "worker_total:unchanged": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 31,
+      "worker_statement:unresolved_statement_scope": 1,
+      "worker_total:exact": 1,
+      "worker_total:exact_unchanged": 1
+    },
+    "pair_id": "live_intervention:live:measured:b5:ordered_per_entity:S0:live:measured:b5:ordered_per_entity:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 5,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 114688
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b5:ordered_per_entity:S12",
+    "before_capture_id": "live:measured:b5:ordered_per_entity:S0",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S0_to_S12",
+    "diff": "diffs/0047.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 2,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 2
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b5:ordered_per_entity:S0:live:measured:b5:ordered_per_entity:S12",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 5,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 221184,
+      "eu-worker-2": 114688
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 0
+    }
+  },
+  {
+    "accuracy": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 1,
+        "reference_coverage": {
+          "comparable": 1
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2
+        },
+        "exact_changes": 0,
+        "known_changes": 2,
+        "known_unchanged": 30,
+        "reference_coverage": {
+          "comparable": 32
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      }
+    },
+    "after_capture_id": "live:measured:b5:ordered_per_entity:S2",
+    "before_capture_id": "live:measured:b5:ordered_per_entity:S1",
+    "claims": {
+      "exact": 2,
+      "exact_unchanged": 1,
+      "superseded_channel": 1
+    },
+    "contrast": "S1_to_S2",
+    "diff": "diffs/0048.json.gz",
+    "family": "ordered_per_entity",
+    "kind": "live_intervention",
+    "measured_patterns": {
+      "regional_statement:unchanged": 1,
+      "worker_statement:appearance": 1,
+      "worker_statement:disappearance": 1,
+      "worker_statement:unchanged": 30,
+      "worker_total:appearance": 1,
+      "worker_total:disappearance": 1
+    },
+    "outcomes": {
+      "regional_statement:exact_unchanged": 1,
+      "worker_statement:statement_scope_not_reported": 30,
+      "worker_statement:unresolved_statement_scope": 2,
+      "worker_total:exact": 2
+    },
+    "pair_id": "live_intervention:live:measured:b5:ordered_per_entity:S1:live:measured:b5:ordered_per_entity:S2",
+    "population": "live_measured",
+    "reference_counts": {
+      "regional_statement:comparable": 1,
+      "worker_statement:comparable": 32,
+      "worker_total:comparable": 2
+    },
+    "repetition": 5,
+    "result_signature_compatibility": {
+      "different_fields": [],
+      "status": "equal"
+    },
+    "status": "evaluated",
+    "unmapped_predictions": [],
+    "worker_after_bytes": {
+      "eu-worker-1": 0,
+      "eu-worker-2": 114688
+    },
+    "worker_before_bytes": {
+      "eu-worker-1": 221184,
+      "eu-worker-2": 0
+    }
+  }
+]

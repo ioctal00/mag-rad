@@ -1,0 +1,24 @@
+[Unit]
+Description=Citracer node-local trace collector
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User={{ citracer_agent_user }}
+Group={{ citracer_agent_group }}
+SupplementaryGroups=postgres
+EnvironmentFile={{ citracer_agent_config_dir }}/agent.env
+ExecStart=/usr/bin/python3 -m citracer.agent.cli serve --config {{ citracer_agent_config_dir }}/agent.json
+Restart=on-failure
+RestartSec=2s
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths={{ citracer_agent_spool_dir }} {{ citracer_agent_hook_spool_dir if (citracer_agent_enable_hook_collector | bool) else '' }}
+ReadOnlyPaths={{ citracer_agent_log_path }} {{ citracer_agent_config_dir }} {{ citracer_agent_install_dir }}
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

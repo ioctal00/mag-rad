@@ -1,0 +1,7 @@
+{
+  "protocol_sha256": "b43b1d44291614c0975bbd202153313942c32638f5b8a1c76ef9556f661488cc",
+  "raw_audit_scope": "selected cases and first conflict witness, not all 1000 traces",
+  "script_sha256": "36cb357dd4bfd2c085f4896829cca25564c510227cb7a964981994cf464d3415",
+  "source_sha256": "bb4ef953fc3f81bf8846ebb61652f08e7e0d25cb24c2d63e1cd89e0e22607644",
+  "trace_ref_base": "retained corpus campaigns/merged-analysis"
+}

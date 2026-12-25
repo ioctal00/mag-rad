@@ -1,0 +1,35 @@
+{
+  "baseline": "c08d665fa4a8e5f3fb203dbfe0afbf4eb8ecc52778afde60efe6588981a02e66",
+  "files": {
+    "local/tpch-sf1-dopuna-1201/sql/q17.sql": "a3212128b6f72dedc3ab82b30ae47750e313f68bf2598e0c687c76c42439c05c",
+    "local/tpch-sf1-dopuna-1201/sql/q2.sql": "b450d97964d1c120eb6652ce755c61f678565806922aa5133a28c4696da7f7d4",
+    "local/tpch-sf1-dopuna-1201/sql/q20.sql": "f97397c021fcb45ba611c2dda1f4fe94c6963b84edb8c8e67e2ad7e4f804a2d3",
+    "local/tpch-sf1-dopuna-1201/sql/q21.sql": "52da1eef227e07e231e5ff818b6241a970ab940bb6803a38388006d52317d5d6",
+    "local/tpch-sf1-prenos/oracle/main/q02.json": "b9d7f12b8b49bdb3dfcd55455c47ccf042c5e03e1623a833873f75f55f5dd9ba",
+    "local/tpch-sf1-prenos/oracle/main/q05.json": "84b5d1500263d6e1d83c0f20d1f9ffec4ae32341496f3066f135fefd9e766f65",
+    "local/tpch-sf1-prenos/oracle/main/q07.json": "d4f733b3d91c74278904a6f3b67b2e5b31ea9594787817cc27694ae8f2b434d2",
+    "local/tpch-sf1-prenos/oracle/main/q08.json": "eb91e864a48e7f8401bfc7169dee0c9f8cbad7cddca68fd41b501fbd990dd44a",
+    "local/tpch-sf1-prenos/oracle/main/q11.json": "1a93f3fe429de27a02ec036707d6ac6b7d6f38f34cc1f4494ef91a0b9f0d073d",
+    "local/tpch-sf1-prenos/oracle/main/q16.json": "ac23d38f1ee4c05cf613743274c696114d80c17eea1a031cd1e2169989172bc7",
+    "local/tpch-sf1-prenos/oracle/main/q17.json": "53f3bf38b99e0f5b1e59227fa198abae15cc76fa12856f77beee3dd4020473e7",
+    "local/tpch-sf1-prenos/oracle/main/q20.json": "bffa95b2eb149f4027d9501499f4e507be7a7afa69ac04e64f739a863c240061",
+    "local/tpch-sf1-prenos/oracle/main/q21.json": "957013f07e41e8dc0bed4591c7ad0c4e5150ad391f214e6e3e285f350cbc385e",
+    "local/tpch-sf1-prenos/sql/main/global/q02.sql": "0abf97dcbb6e26dc3e4f07311ad959d81cd43c75d0f3c3aee9100050099df68e",
+    "local/tpch-sf1-prenos/sql/main/global/q05.sql": "7870085cc54389d56639279062131b92548646fb19e4aef3dc4f5e52576840a2",
+    "local/tpch-sf1-prenos/sql/main/global/q07.sql": "66691d01eaad69dad5aa339a9d9180cb75d6012a5f49cca3d188e321f7e0c813",
+    "local/tpch-sf1-prenos/sql/main/global/q08.sql": "94b1cd832c09db27b3a568c1f237aba2f1fa3fa1c5477f5050c083f0f976a135",
+    "local/tpch-sf1-prenos/sql/main/global/q11.sql": "319043748a6b9175412a0fb3dbded0c0b7b58432769809a309a729d3dd8b9c7e",
+    "local/tpch-sf1-prenos/sql/main/global/q16.sql": "3d887c7dc3c79b812aee6d1f7d80a539c190512a2f02b64ef0f4ccada4aa4f3e",
+    "local/tpch-sf1-prenos/sql/main/global/q17.sql": "c98fb608a9b4f1716482221f16650d789dd58a627dd8e7c5658e71badd36d17f",
+    "local/tpch-sf1-prenos/sql/main/global/q20.sql": "935ce6b3b86a49bfdd892cd8b919eafac477e4dcc947b25d5251a8295424b311",
+    "local/tpch-sf1-prenos/sql/main/global/q21.sql": "4424b1223403e884b29918e04521112a0ebf3ebd205caa4ef7a5cc14bf16614c"
+  },
+  "population": "e7cb71d02167618b209107af219ce888bef257f441f502aab438f9d57164473a",
+  "settings": {
+    "enable_partitionwise_aggregate": "on",
+    "enable_partitionwise_join": "on",
+    "jit": "off",
+    "max_parallel_workers_per_gather": "0",
+    "work_mem": "64MB"
+  }
+}

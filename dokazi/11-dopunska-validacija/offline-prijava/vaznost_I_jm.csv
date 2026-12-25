@@ -1,0 +1,49 @@
+fcm_prototip,km_ekvivalent,arhetip,n_dom,sum_u,pokazatelj,grupa,mu_z,I_jm,abs_v_fcm,abs_v_km,I_sirovi_omjer,centar_fizicki_fcm,rang_I,rang_v_fcm
+C0,C2,prolazni tok,722,682.199000,DRF=W/R_g,regionalna redukcija,-0.416791,0.416791,0.484561,0.403554,0.113976,1.204265,2,2
+C0,C2,prolazni tok,722,682.199000,T_w/W,privremeni upis (spill),-0.361498,0.361498,0.394362,0.393118,0.323704,0.009706,4,4
+C0,C2,prolazni tok,722,682.199000,"T_w,max/W",privremeni upis (spill),-0.360578,0.360578,0.393269,0.392136,0.324110,0.008478,5,5
+C0,C2,prolazni tok,722,682.199000,T_c/W,privremeni upis (spill),0.405462,0.405462,0.434448,0.457058,0.083304,46.605241,3,3
+C0,C2,prolazni tok,722,682.199000,ISF_W,neravnomjernost,-0.257193,0.257193,0.288553,0.290268,0.257193,0.033579,7,7
+C0,C2,prolazni tok,722,682.199000,C/(K_f S_f),FDW dohvat,0.446848,0.446848,0.497888,0.465885,0.452157,0.968502,1,1
+C0,C2,prolazni tok,722,682.199000,R_f/C,GAC filter,-0.334089,0.334089,0.361618,0.365361,0.334089,0.008086,6,6
+C0,C2,prolazni tok,722,682.199000,D_rep/W,repartition,-0.240704,0.240704,0.255869,0.235673,0.240455,0.002714,8,8
+C1,C0,neravnomjerni workeri,73,79.028000,DRF=W/R_g,regionalna redukcija,-0.120200,0.120200,0.450001,0.519616,0.016925,1.400676,8,5
+C1,C0,neravnomjerni workeri,73,79.028000,T_w/W,privremeni upis (spill),-0.218014,0.218014,0.381287,0.400885,0.190910,0.029444,5,6
+C1,C0,neravnomjerni workeri,73,79.028000,"T_w,max/W",privremeni upis (spill),-0.216818,0.216818,0.380251,0.399921,0.189278,0.025277,6,7
+C1,C0,neravnomjerni workeri,73,79.028000,T_c/W,privremeni upis (spill),-1.451123,1.451123,1.795011,1.646050,0.481776,0.094071,3,3
+C1,C0,neravnomjerni workeri,73,79.028000,ISF_W,neravnomjernost,2.665488,2.665488,3.401697,3.455814,2.665488,0.980219,1,1
+C1,C0,neravnomjerni workeri,73,79.028000,C/(K_f S_f),FDW dohvat,-0.990687,0.990687,1.132888,1.018123,1.093882,0.347281,4,4
+C1,C0,neravnomjerni workeri,73,79.028000,R_f/C,GAC filter,1.800317,1.800317,2.462380,1.930354,1.800317,0.708671,2,2
+C1,C0,neravnomjerni workeri,73,79.028000,D_rep/W,repartition,-0.154471,0.154471,0.245562,0.258658,0.153963,0.012808,7,8
+C2,C1,GAC odbacuje redove,73,102.257000,DRF=W/R_g,regionalna redukcija,-0.089900,0.089900,0.409013,0.487454,0.011267,1.656422,7,3
+C2,C1,GAC odbacuje redove,73,102.257000,T_w/W,privremeni upis (spill),-0.186204,0.186204,0.366751,0.400885,0.168796,0.051841,4,4
+C2,C1,GAC odbacuje redove,73,102.257000,"T_w,max/W",privremeni upis (spill),-0.185404,0.185404,0.365692,0.399921,0.166830,0.044397,5,6
+C2,C1,GAC odbacuje redove,73,102.257000,T_c/W,privremeni upis (spill),0.200687,0.200687,0.365971,0.329214,0.273865,41.396053,2,5
+C2,C1,GAC odbacuje redove,73,102.257000,ISF_W,neravnomjernost,-0.075345,0.075345,0.265302,0.247525,0.075345,0.039544,8,7
+C2,C1,GAC odbacuje redove,73,102.257000,C/(K_f S_f),FDW dohvat,0.194794,0.194794,0.457925,0.463724,0.187424,0.950296,3,2
+C2,C1,GAC odbacuje redove,73,102.257000,R_f/C,GAC filter,1.376435,1.376435,2.093482,2.422933,1.376435,0.617154,1,1
+C2,C1,GAC odbacuje redove,73,102.257000,D_rep/W,repartition,-0.132342,0.132342,0.229331,0.258658,0.131552,0.028909,6,8
+C3,C4,repartition i dvostruki upis,70,75.484000,DRF=W/R_g,regionalna redukcija,0.107037,0.107037,0.173750,0.158605,0.035723,3.749417,7,7
+C3,C4,repartition i dvostruki upis,70,75.484000,T_w/W,privremeni upis (spill),2.305368,2.305368,2.767554,2.816353,2.685112,108.002187,3,3
+C3,C4,repartition i dvostruki upis,70,75.484000,"T_w,max/W",privremeni upis (spill),2.328850,2.328850,2.796790,2.853186,2.666360,56.796301,2,2
+C3,C4,repartition i dvostruki upis,70,75.484000,T_c/W,privremeni upis (spill),0.288680,0.288680,0.465800,0.425237,0.058993,49.199330,4,5
+C3,C4,repartition i dvostruki upis,70,75.484000,ISF_W,neravnomjernost,-0.224687,0.224687,0.361831,0.375200,0.224687,0.014782,6,6
+C3,C4,repartition i dvostruki upis,70,75.484000,C/(K_f S_f),FDW dohvat,0.279605,0.279605,0.507209,0.424775,0.285163,0.972773,5,4
+C3,C4,repartition i dvostruki upis,70,75.484000,R_f/C,GAC filter,0.074549,0.074549,0.083127,0.509344,0.074549,0.077175,8,8
+C3,C4,repartition i dvostruki upis,70,75.484000,D_rep/W,repartition,2.995051,2.995051,3.796222,3.864179,2.989461,50.438840,1,1
+C4,C3,dvostruki privremeni upis,77,91.218000,DRF=W/R_g,regionalna redukcija,0.303288,0.303288,0.051228,0.145700,0.108441,7.278503,3,8
+C4,C3,dvostruki privremeni upis,77,91.218000,T_w/W,privremeni upis (spill),1.520974,1.520974,2.062909,2.219622,0.889937,37.398986,1,1
+C4,C3,dvostruki privremeni upis,77,91.218000,"T_w,max/W",privremeni upis (spill),1.490235,1.490235,2.013802,2.177440,0.901851,20.396763,2,2
+C4,C3,dvostruki privremeni upis,77,91.218000,T_c/W,privremeni upis (spill),0.063300,0.063300,0.212792,0.191810,0.230223,31.714625,8,5
+C4,C3,dvostruki privremeni upis,77,91.218000,ISF_W,neravnomjernost,-0.064601,0.064601,0.203534,0.219121,0.064601,0.055389,7,7
+C4,C3,dvostruki privremeni upis,77,91.218000,C/(K_f S_f),FDW dohvat,0.110619,0.110619,0.387145,0.377919,0.102793,0.918461,5,3
+C4,C3,dvostruki privremeni upis,77,91.218000,R_f/C,GAC filter,-0.174947,0.174947,0.329943,0.373681,0.174947,0.015944,4,4
+C4,C3,dvostruki privremeni upis,77,91.218000,D_rep/W,repartition,-0.075382,0.075382,0.210274,0.258658,0.074573,0.048141,6,6
+C5,C5,snažna redukcija u regionu,165,149.814000,DRF=W/R_g,regionalna redukcija,1.784089,1.784089,2.029447,2.111544,0.433744,1094.947789,2,2
+C5,C5,snažna redukcija u regionu,165,149.814000,T_w/W,privremeni upis (spill),-0.199420,0.199420,0.332860,0.136689,0.204810,0.105969,5,5
+C5,C5,snažna redukcija u regionu,165,149.814000,"T_w,max/W",privremeni upis (spill),-0.197901,0.197901,0.330670,0.138071,0.202970,0.091864,6,6
+C5,C5,snažna redukcija u regionu,165,149.814000,T_c/W,privremeni upis (spill),-1.401830,1.401830,1.636403,1.677304,0.482027,0.430933,3,3
+C5,C5,snažna redukcija u regionu,165,149.814000,ISF_W,neravnomjernost,-0.030925,0.030925,0.160924,0.048839,0.030925,0.066319,8,8
+C5,C5,snažna redukcija u regionu,165,149.814000,C/(K_f S_f),FDW dohvat,-1.853386,1.853386,2.173431,2.155225,1.816130,0.057750,1,1
+C5,C5,snažna redukcija u regionu,165,149.814000,R_f/C,GAC filter,-0.298891,0.298891,0.385281,0.394211,0.298891,0.002215,4,4
+C5,C5,snažna redukcija u regionu,165,149.814000,D_rep/W,repartition,-0.195269,0.195269,0.250320,0.258658,0.194886,0.008136,7,7

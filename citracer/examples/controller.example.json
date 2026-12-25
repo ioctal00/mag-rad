@@ -1,0 +1,33 @@
+{
+  "server_id": "gac-citracer-controller",
+  "data_dir": "/var/lib/citracer-controller",
+  "nodes_file": "/etc/citracer-controller/nodes.json",
+  "trace_catalog_file": "trace-catalog.example.json",
+  "bind_host": "10.7.144.10",
+  "port": 8750,
+  "public_base_url": "http://10.7.144.10:8750",
+  "auth_required": true,
+  "regional_database": "app",
+  "require_hook_capture": true,
+  "activity_sampling": true,
+  "max_concurrent_runs": 1,
+  "max_queued_runs": 16,
+  "max_result_bytes": 67108864,
+  "auto_explain_crosscheck": false,
+  "cors_allowed_origins": ["https://trace.example.invalid"],
+  "targets": [
+    {
+      "target_id": "gac",
+      "node_id": "gac-1",
+      "database": "analytics",
+      "label": "GAC coordinator",
+      "node_role": "gac",
+      "description": "Global PostgreSQL entry point with FDW mappings to the regional Citus coordinators.",
+      "default": true,
+      "distributed_trace_supported": true,
+      "postgres_service": "citracer-gac",
+      "read_only": true,
+      "max_query_seconds": 300
+    }
+  ]
+}

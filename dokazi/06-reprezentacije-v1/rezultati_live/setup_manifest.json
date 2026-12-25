@@ -1,0 +1,33 @@
+{
+  "region_counts": {
+    "eu": {
+      "l1_ev_s1": 120000,
+      "l1_ev_s2": 300000,
+      "l2_ship": 50000,
+      "l2_scans": 175000,
+      "l2_4x_ship": 200000
+    },
+    "us": {
+      "l1_ev_s1": 120000,
+      "l1_ev_s2": 300000,
+      "l2_ship": 50000,
+      "l2_scans": 175000,
+      "l2_4x_ship": 200000
+    },
+    "apac": {
+      "l1_ev_s1": 120000,
+      "l1_ev_s2": 300000,
+      "l2_ship": 50000,
+      "l2_scans": 175000,
+      "l2_4x_ship": 200000
+    }
+  },
+  "equivalence_diffs": {
+    "LQ1_partial_vs_detail": 0,
+    "LQ2_partial_vs_detail": 0,
+    "LQ5_rep_vs_col_partial": 0,
+    "LQ5_rep_partial_vs_detail": 0,
+    "LQ6_rep_vs_col_partial": 0,
+    "L2c_q1_skew_vs_unif": 0
+  }
+}

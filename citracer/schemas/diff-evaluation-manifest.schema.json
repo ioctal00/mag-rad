@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://citracer.dev/schemas/diff-evaluation-manifest.schema.json",
+  "title": "Citracer diff evaluation manifest",
+  "type": "object",
+  "required": ["schema_version", "cases"],
+  "properties": {
+    "schema_version": {
+      "const": "citracer-diff-evaluation-manifest-v1"
+    },
+    "evaluation_id": {"type": "string"},
+    "label": {"type": "string"},
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/case"}
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "execution": {
+      "type": "object",
+      "required": ["trace"],
+      "properties": {
+        "trace": {"type": "string"},
+        "execution_id": {"type": "string"},
+        "label": {"type": "string"},
+        "query_identity": {"type": "object"}
+      },
+      "additionalProperties": true
+    },
+    "state": {
+      "type": "object",
+      "required": ["state_id", "executions"],
+      "properties": {
+        "state_id": {"type": "string"},
+        "label": {"type": "string"},
+        "executions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/execution"}
+        }
+      },
+      "additionalProperties": false
+    },
+    "transition": {
+      "type": "object",
+      "required": ["from", "to"],
+      "properties": {
+        "from": {"type": "string"},
+        "to": {"type": "string"},
+        "declared_action": {"type": ["object", "null"]}
+      },
+      "additionalProperties": false
+    },
+    "expectations": {
+      "type": "object",
+      "properties": {
+        "trace_complete": {"type": "boolean"},
+        "result_status": {
+          "enum": ["equivalent", "not_equivalent", "not_checked", "indeterminate", "any"]
+        },
+        "morphology": {"enum": ["changed", "stable", "any"]},
+        "context": {"enum": ["changed", "stable", "any"]},
+        "reconciliation": {"enum": ["consistent", "mismatch", "any"]},
+        "required_boundary_kinds": {"type": "array", "items": {"type": "string"}},
+        "changed_boundary_kinds": {"type": "array", "items": {"type": "string"}},
+        "stable_boundary_kinds": {"type": "array", "items": {"type": "string"}},
+        "negative_control": {"type": "boolean"}
+      },
+      "additionalProperties": false
+    },
+    "case": {
+      "type": "object",
+      "required": ["case_id", "states"],
+      "properties": {
+        "case_id": {"type": "string"},
+        "family": {"type": "string"},
+        "episode_id": {"type": "string"},
+        "label": {"type": "string"},
+        "logical_question_id": {"type": "string"},
+        "states": {
+          "type": "array",
+          "minItems": 2,
+          "items": {"$ref": "#/$defs/state"}
+        },
+        "transitions": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/transition"}
+        },
+        "comparison": {
+          "type": "object",
+          "properties": {
+            "from_state": {"type": "string"},
+            "to_state": {"type": "string"},
+            "before_execution_id": {"type": "string"},
+            "after_execution_id": {"type": "string"},
+            "declared_action": {"type": ["object", "null"]}
+          },
+          "additionalProperties": false
+        },
+        "expectations": {"$ref": "#/$defs/expectations"}
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,146 @@
+blok,status,mehanizam,okruzenje,n_familija,sql_familije,metoda,zadovoljeno_pct,zadovoljeno,izjednaceno,ukupno
+F2_A_ACCESS,potvrđujući test,pristup tabeli (Index vs Seq),obim podataka 4x,3,A1_q6_shipdate|A2_q12_receipt|A3_q14_part,8D profil,0.0,0,0,36
+F2_A_ACCESS,potvrđujući test,pristup tabeli (Index vs Seq),obim podataka 4x,3,A1_q6_shipdate|A2_q12_receipt|A3_q14_part,KM tvrdo,0.0,0,36,36
+F2_A_ACCESS,potvrđujući test,pristup tabeli (Index vs Seq),obim podataka 4x,3,A1_q6_shipdate|A2_q12_receipt|A3_q14_part,KM meko,0.0,0,0,36
+F2_A_ACCESS,potvrđujući test,pristup tabeli (Index vs Seq),obim podataka 4x,3,A1_q6_shipdate|A2_q12_receipt|A3_q14_part,FCM meko,0.0,0,0,36
+F2_A_ACCESS,potvrđujući test,pristup tabeli (Index vs Seq),obim podataka 4x,3,A1_q6_shipdate|A2_q12_receipt|A3_q14_part,KM tvrdo (K=12),0.0,0,36,36
+F2_B_JOIN,potvrđujući test,unutrasnji JOIN tok (20x),obim podataka 4x,3,B1_q3_col|B2_q5_supp|B3_q10_part,8D profil,0.0,0,0,36
+F2_B_JOIN,potvrđujući test,unutrasnji JOIN tok (20x),obim podataka 4x,3,B1_q3_col|B2_q5_supp|B3_q10_part,KM tvrdo,0.0,0,36,36
+F2_B_JOIN,potvrđujući test,unutrasnji JOIN tok (20x),obim podataka 4x,3,B1_q3_col|B2_q5_supp|B3_q10_part,KM meko,0.0,0,0,36
+F2_B_JOIN,potvrđujući test,unutrasnji JOIN tok (20x),obim podataka 4x,3,B1_q3_col|B2_q5_supp|B3_q10_part,FCM meko,0.0,0,0,36
+F2_B_JOIN,potvrđujući test,unutrasnji JOIN tok (20x),obim podataka 4x,3,B1_q3_col|B2_q5_supp|B3_q10_part,KM tvrdo (K=12),0.0,0,36,36
+F2_C_SKEW,potvrđujući test,neravnomjernost workera (50/50 vs 91/9),obim podataka 4x,3,C1_q1_agg|C2_q3_join|C3_q6_detail,8D profil,100.0,36,0,36
+F2_C_SKEW,potvrđujući test,neravnomjernost workera (50/50 vs 91/9),obim podataka 4x,3,C1_q1_agg|C2_q3_join|C3_q6_detail,KM tvrdo,33.33,12,24,36
+F2_C_SKEW,potvrđujući test,neravnomjernost workera (50/50 vs 91/9),obim podataka 4x,3,C1_q1_agg|C2_q3_join|C3_q6_detail,KM meko,100.0,36,0,36
+F2_C_SKEW,potvrđujući test,neravnomjernost workera (50/50 vs 91/9),obim podataka 4x,3,C1_q1_agg|C2_q3_join|C3_q6_detail,FCM meko,100.0,36,0,36
+F2_C_SKEW,potvrđujući test,neravnomjernost workera (50/50 vs 91/9),obim podataka 4x,3,C1_q1_agg|C2_q3_join|C3_q6_detail,KM tvrdo (K=12),100.0,36,0,36
+F2_D_WIDTH,potvrđujući test,sirina FDW prenosa (26x),obim podataka 4x,3,D1_q1_proj|D2_q6_proj|D3_q12_proj,8D profil,0.0,0,0,36
+F2_D_WIDTH,potvrđujući test,sirina FDW prenosa (26x),obim podataka 4x,3,D1_q1_proj|D2_q6_proj|D3_q12_proj,KM tvrdo,0.0,0,36,36
+F2_D_WIDTH,potvrđujući test,sirina FDW prenosa (26x),obim podataka 4x,3,D1_q1_proj|D2_q6_proj|D3_q12_proj,KM meko,0.0,0,0,36
+F2_D_WIDTH,potvrđujući test,sirina FDW prenosa (26x),obim podataka 4x,3,D1_q1_proj|D2_q6_proj|D3_q12_proj,FCM meko,0.0,0,0,36
+F2_D_WIDTH,potvrđujući test,sirina FDW prenosa (26x),obim podataka 4x,3,D1_q1_proj|D2_q6_proj|D3_q12_proj,KM tvrdo (K=12),0.0,0,36,36
+F2_DF1_FILTER,potvrđujući test,kasni lokalni GAC filter (Rf/C),obim podataka 4x,1,DF1_late_filter,8D profil,100.0,12,0,12
+F2_DF1_FILTER,potvrđujući test,kasni lokalni GAC filter (Rf/C),obim podataka 4x,1,DF1_late_filter,KM tvrdo,100.0,12,0,12
+F2_DF1_FILTER,potvrđujući test,kasni lokalni GAC filter (Rf/C),obim podataka 4x,1,DF1_late_filter,KM meko,100.0,12,0,12
+F2_DF1_FILTER,potvrđujući test,kasni lokalni GAC filter (Rf/C),obim podataka 4x,1,DF1_late_filter,FCM meko,100.0,12,0,12
+F2_DF1_FILTER,potvrđujući test,kasni lokalni GAC filter (Rf/C),obim podataka 4x,1,DF1_late_filter,KM tvrdo (K=12),100.0,12,0,12
+F2_DF2_FETCH,potvrđujući test,FDW fetch_size (10k vs 50),obim podataka 4x,1,DF2_fetch_size,8D profil,100.0,12,0,12
+F2_DF2_FETCH,potvrđujući test,FDW fetch_size (10k vs 50),obim podataka 4x,1,DF2_fetch_size,KM tvrdo,0.0,0,12,12
+F2_DF2_FETCH,potvrđujući test,FDW fetch_size (10k vs 50),obim podataka 4x,1,DF2_fetch_size,KM meko,100.0,12,0,12
+F2_DF2_FETCH,potvrđujući test,FDW fetch_size (10k vs 50),obim podataka 4x,1,DF2_fetch_size,FCM meko,100.0,12,0,12
+F2_DF2_FETCH,potvrđujući test,FDW fetch_size (10k vs 50),obim podataka 4x,1,DF2_fetch_size,KM tvrdo (K=12),0.0,0,12,12
+L1_WSP_SCALE_COND,naknadna sinteza,worker_spill OFF vs ON (uz aktivan repartition+reg_agg),obim podataka 4x (S1 vs S2),3,E_rep_agg_1|E_rep_agg_2|E_rep_agg_3,8D profil,100.0,36,0,36
+L1_WSP_SCALE_COND,naknadna sinteza,worker_spill OFF vs ON (uz aktivan repartition+reg_agg),obim podataka 4x (S1 vs S2),3,E_rep_agg_1|E_rep_agg_2|E_rep_agg_3,KM tvrdo,100.0,36,0,36
+L1_WSP_SCALE_COND,naknadna sinteza,worker_spill OFF vs ON (uz aktivan repartition+reg_agg),obim podataka 4x (S1 vs S2),3,E_rep_agg_1|E_rep_agg_2|E_rep_agg_3,KM meko,100.0,36,0,36
+L1_WSP_SCALE_COND,naknadna sinteza,worker_spill OFF vs ON (uz aktivan repartition+reg_agg),obim podataka 4x (S1 vs S2),3,E_rep_agg_1|E_rep_agg_2|E_rep_agg_3,FCM meko,100.0,36,0,36
+L1_WSP_SCALE_COND,naknadna sinteza,worker_spill OFF vs ON (uz aktivan repartition+reg_agg),obim podataka 4x (S1 vs S2),3,E_rep_agg_1|E_rep_agg_2|E_rep_agg_3,KM tvrdo (K=12),100.0,36,0,36
+L2_AGG_SCALE,naknadna sinteza,"mjesto agregacije (regionalna vs GAC, bez spilla)",obim podataka 4x (1x vs 4x),1,LQ1,8D profil,75.0,9,0,12
+L2_AGG_SCALE,naknadna sinteza,"mjesto agregacije (regionalna vs GAC, bez spilla)",obim podataka 4x (1x vs 4x),1,LQ1,KM tvrdo,0.0,0,12,12
+L2_AGG_SCALE,naknadna sinteza,"mjesto agregacije (regionalna vs GAC, bez spilla)",obim podataka 4x (1x vs 4x),1,LQ1,KM meko,75.0,9,0,12
+L2_AGG_SCALE,naknadna sinteza,"mjesto agregacije (regionalna vs GAC, bez spilla)",obim podataka 4x (1x vs 4x),1,LQ1,FCM meko,75.0,9,0,12
+L2_AGG_SCALE,naknadna sinteza,"mjesto agregacije (regionalna vs GAC, bez spilla)",obim podataka 4x (1x vs 4x),1,LQ1,KM tvrdo (K=12),0.0,0,12,12
+L2_AGG_WAN,naknadna sinteza,"mjesto agregacije (regionalna vs GAC, bez spilla)",WAN kasnjenje (0 vs 40 ms),1,LQ1,8D profil,100.0,12,0,12
+L2_AGG_WAN,naknadna sinteza,"mjesto agregacije (regionalna vs GAC, bez spilla)",WAN kasnjenje (0 vs 40 ms),1,LQ1,KM tvrdo,0.0,0,12,12
+L2_AGG_WAN,naknadna sinteza,"mjesto agregacije (regionalna vs GAC, bez spilla)",WAN kasnjenje (0 vs 40 ms),1,LQ1,KM meko,100.0,12,0,12
+L2_AGG_WAN,naknadna sinteza,"mjesto agregacije (regionalna vs GAC, bez spilla)",WAN kasnjenje (0 vs 40 ms),1,LQ1,FCM meko,100.0,12,0,12
+L2_AGG_WAN,naknadna sinteza,"mjesto agregacije (regionalna vs GAC, bez spilla)",WAN kasnjenje (0 vs 40 ms),1,LQ1,KM tvrdo (K=12),0.0,0,12,12
+RETRO_LOG_AGG_SCALE,naknadna sinteza,"mjesto agregacije (regionalna vs GAC, bez spilla)",obim podataka 31x (pilot 4k vs main 125k),6,q01|q02|q03|q04|q05|q06,8D profil,100.0,48,0,48
+RETRO_LOG_AGG_SCALE,naknadna sinteza,"mjesto agregacije (regionalna vs GAC, bez spilla)",obim podataka 31x (pilot 4k vs main 125k),6,q01|q02|q03|q04|q05|q06,KM tvrdo,75.0,36,8,48
+RETRO_LOG_AGG_SCALE,naknadna sinteza,"mjesto agregacije (regionalna vs GAC, bez spilla)",obim podataka 31x (pilot 4k vs main 125k),6,q01|q02|q03|q04|q05|q06,KM meko,95.83,46,0,48
+RETRO_LOG_AGG_SCALE,naknadna sinteza,"mjesto agregacije (regionalna vs GAC, bez spilla)",obim podataka 31x (pilot 4k vs main 125k),6,q01|q02|q03|q04|q05|q06,FCM meko,95.83,46,0,48
+RETRO_LOG_AGG_SCALE,naknadna sinteza,"mjesto agregacije (regionalna vs GAC, bez spilla)",obim podataka 31x (pilot 4k vs main 125k),6,q01|q02|q03|q04|q05|q06,KM tvrdo (K=12),75.0,36,8,48
+RETRO_MIX_SKEW_SCALE,naknadna sinteza,"neravnomjernost workera (50/50 vs 90/10, bez spilla)","obim podataka 16x (100k vs 1,6M)",4,coordinator_local_join|derived_side_join|existence|ordered_statistic,8D profil,100.0,16,0,16
+RETRO_MIX_SKEW_SCALE,naknadna sinteza,"neravnomjernost workera (50/50 vs 90/10, bez spilla)","obim podataka 16x (100k vs 1,6M)",4,coordinator_local_join|derived_side_join|existence|ordered_statistic,KM tvrdo,25.0,4,12,16
+RETRO_MIX_SKEW_SCALE,naknadna sinteza,"neravnomjernost workera (50/50 vs 90/10, bez spilla)","obim podataka 16x (100k vs 1,6M)",4,coordinator_local_join|derived_side_join|existence|ordered_statistic,KM meko,81.25,13,0,16
+RETRO_MIX_SKEW_SCALE,naknadna sinteza,"neravnomjernost workera (50/50 vs 90/10, bez spilla)","obim podataka 16x (100k vs 1,6M)",4,coordinator_local_join|derived_side_join|existence|ordered_statistic,FCM meko,87.5,14,0,16
+RETRO_MIX_SKEW_SCALE,naknadna sinteza,"neravnomjernost workera (50/50 vs 90/10, bez spilla)","obim podataka 16x (100k vs 1,6M)",4,coordinator_local_join|derived_side_join|existence|ordered_statistic,KM tvrdo (K=12),100.0,16,0,16
+RETRO_MIX_CSP_SCALE,naknadna sinteza,"privremeni upis koordinatora (OFF vs ON, bez skew/wsp)","obim podataka 16x (100k vs 1,6M)",4,coordinator_local_join|derived_side_join|existence|ordered_statistic,8D profil,68.75,11,0,16
+RETRO_MIX_CSP_SCALE,naknadna sinteza,"privremeni upis koordinatora (OFF vs ON, bez skew/wsp)","obim podataka 16x (100k vs 1,6M)",4,coordinator_local_join|derived_side_join|existence|ordered_statistic,KM tvrdo,0.0,0,16,16
+RETRO_MIX_CSP_SCALE,naknadna sinteza,"privremeni upis koordinatora (OFF vs ON, bez skew/wsp)","obim podataka 16x (100k vs 1,6M)",4,coordinator_local_join|derived_side_join|existence|ordered_statistic,KM meko,56.25,9,0,16
+RETRO_MIX_CSP_SCALE,naknadna sinteza,"privremeni upis koordinatora (OFF vs ON, bez skew/wsp)","obim podataka 16x (100k vs 1,6M)",4,coordinator_local_join|derived_side_join|existence|ordered_statistic,FCM meko,56.25,9,0,16
+RETRO_MIX_CSP_SCALE,naknadna sinteza,"privremeni upis koordinatora (OFF vs ON, bez skew/wsp)","obim podataka 16x (100k vs 1,6M)",4,coordinator_local_join|derived_side_join|existence|ordered_statistic,KM tvrdo (K=12),0.0,0,16,16
+RETRO_MIX_CSP_SCALE_COND_SKEW,naknadna sinteza,privremeni upis koordinatora OFF vs ON (uz aktivan skew),"obim podataka 16x (100k vs 1,6M)",4,coordinator_local_join|derived_side_join|existence|ordered_statistic,8D profil,68.75,11,0,16
+RETRO_MIX_CSP_SCALE_COND_SKEW,naknadna sinteza,privremeni upis koordinatora OFF vs ON (uz aktivan skew),"obim podataka 16x (100k vs 1,6M)",4,coordinator_local_join|derived_side_join|existence|ordered_statistic,KM tvrdo,6.25,1,14,16
+RETRO_MIX_CSP_SCALE_COND_SKEW,naknadna sinteza,privremeni upis koordinatora OFF vs ON (uz aktivan skew),"obim podataka 16x (100k vs 1,6M)",4,coordinator_local_join|derived_side_join|existence|ordered_statistic,KM meko,68.75,11,0,16
+RETRO_MIX_CSP_SCALE_COND_SKEW,naknadna sinteza,privremeni upis koordinatora OFF vs ON (uz aktivan skew),"obim podataka 16x (100k vs 1,6M)",4,coordinator_local_join|derived_side_join|existence|ordered_statistic,FCM meko,68.75,11,0,16
+RETRO_MIX_CSP_SCALE_COND_SKEW,naknadna sinteza,privremeni upis koordinatora OFF vs ON (uz aktivan skew),"obim podataka 16x (100k vs 1,6M)",4,coordinator_local_join|derived_side_join|existence|ordered_statistic,KM tvrdo (K=12),0.0,0,16,16
+RETRO_MIX_WSP_SCALE,naknadna sinteza,"privremeni upis workera (OFF vs ON, bez skew/csp)","obim podataka 16x (100k vs 1,6M)",1,existence,8D profil,100.0,4,0,4
+RETRO_MIX_WSP_SCALE,naknadna sinteza,"privremeni upis workera (OFF vs ON, bez skew/csp)","obim podataka 16x (100k vs 1,6M)",1,existence,KM tvrdo,100.0,4,0,4
+RETRO_MIX_WSP_SCALE,naknadna sinteza,"privremeni upis workera (OFF vs ON, bez skew/csp)","obim podataka 16x (100k vs 1,6M)",1,existence,KM meko,100.0,4,0,4
+RETRO_MIX_WSP_SCALE,naknadna sinteza,"privremeni upis workera (OFF vs ON, bez skew/csp)","obim podataka 16x (100k vs 1,6M)",1,existence,FCM meko,100.0,4,0,4
+RETRO_MIX_WSP_SCALE,naknadna sinteza,"privremeni upis workera (OFF vs ON, bez skew/csp)","obim podataka 16x (100k vs 1,6M)",1,existence,KM tvrdo (K=12),100.0,4,0,4
+RETRO_TOPO_FETCH_R3W6,naknadna sinteza,FDW fetch_size (mali vs veliki),promjena topologije (2->6 workera),1,TOPO_FETCH,8D profil,66.67,8,0,12
+RETRO_TOPO_FETCH_R3W6,naknadna sinteza,FDW fetch_size (mali vs veliki),promjena topologije (2->6 workera),1,TOPO_FETCH,KM tvrdo,0.0,0,12,12
+RETRO_TOPO_FETCH_R3W6,naknadna sinteza,FDW fetch_size (mali vs veliki),promjena topologije (2->6 workera),1,TOPO_FETCH,KM meko,66.67,8,0,12
+RETRO_TOPO_FETCH_R3W6,naknadna sinteza,FDW fetch_size (mali vs veliki),promjena topologije (2->6 workera),1,TOPO_FETCH,FCM meko,66.67,8,0,12
+RETRO_TOPO_FETCH_R3W6,naknadna sinteza,FDW fetch_size (mali vs veliki),promjena topologije (2->6 workera),1,TOPO_FETCH,KM tvrdo (K=12),0.0,0,12,12
+RETRO_TOPO_FETCH_R4W2,naknadna sinteza,FDW fetch_size (mali vs veliki),promjena topologije (3->4 regiona),1,TOPO_FETCH,8D profil,33.33,4,0,12
+RETRO_TOPO_FETCH_R4W2,naknadna sinteza,FDW fetch_size (mali vs veliki),promjena topologije (3->4 regiona),1,TOPO_FETCH,KM tvrdo,0.0,0,12,12
+RETRO_TOPO_FETCH_R4W2,naknadna sinteza,FDW fetch_size (mali vs veliki),promjena topologije (3->4 regiona),1,TOPO_FETCH,KM meko,66.67,8,0,12
+RETRO_TOPO_FETCH_R4W2,naknadna sinteza,FDW fetch_size (mali vs veliki),promjena topologije (3->4 regiona),1,TOPO_FETCH,FCM meko,33.33,4,0,12
+RETRO_TOPO_FETCH_R4W2,naknadna sinteza,FDW fetch_size (mali vs veliki),promjena topologije (3->4 regiona),1,TOPO_FETCH,KM tvrdo (K=12),0.0,0,12,12
+RETRO_TOPO_CSP_R3W6,naknadna sinteza,privremeni upis koordinatora (ON vs OFF),promjena topologije (2->6 workera),1,TOPO_CSP,8D profil,100.0,4,0,4
+RETRO_TOPO_CSP_R3W6,naknadna sinteza,privremeni upis koordinatora (ON vs OFF),promjena topologije (2->6 workera),1,TOPO_CSP,KM tvrdo,0.0,0,4,4
+RETRO_TOPO_CSP_R3W6,naknadna sinteza,privremeni upis koordinatora (ON vs OFF),promjena topologije (2->6 workera),1,TOPO_CSP,KM meko,100.0,4,0,4
+RETRO_TOPO_CSP_R3W6,naknadna sinteza,privremeni upis koordinatora (ON vs OFF),promjena topologije (2->6 workera),1,TOPO_CSP,FCM meko,100.0,4,0,4
+RETRO_TOPO_CSP_R3W6,naknadna sinteza,privremeni upis koordinatora (ON vs OFF),promjena topologije (2->6 workera),1,TOPO_CSP,KM tvrdo (K=12),0.0,0,4,4
+RETRO_TOPO_CSP_R4W2,naknadna sinteza,privremeni upis koordinatora (ON vs OFF),promjena topologije (3->4 regiona),1,TOPO_CSP,8D profil,100.0,4,0,4
+RETRO_TOPO_CSP_R4W2,naknadna sinteza,privremeni upis koordinatora (ON vs OFF),promjena topologije (3->4 regiona),1,TOPO_CSP,KM tvrdo,0.0,0,4,4
+RETRO_TOPO_CSP_R4W2,naknadna sinteza,privremeni upis koordinatora (ON vs OFF),promjena topologije (3->4 regiona),1,TOPO_CSP,KM meko,100.0,4,0,4
+RETRO_TOPO_CSP_R4W2,naknadna sinteza,privremeni upis koordinatora (ON vs OFF),promjena topologije (3->4 regiona),1,TOPO_CSP,FCM meko,100.0,4,0,4
+RETRO_TOPO_CSP_R4W2,naknadna sinteza,privremeni upis koordinatora (ON vs OFF),promjena topologije (3->4 regiona),1,TOPO_CSP,KM tvrdo (K=12),0.0,0,4,4
+RETRO_TOPO_REP_SPILL_R3W6,naknadna sinteza,spill ON vs OFF (uz aktivan repartition),promjena topologije (2->6 workera),1,TOPO_REP_SPILL,8D profil,100.0,4,0,4
+RETRO_TOPO_REP_SPILL_R3W6,naknadna sinteza,spill ON vs OFF (uz aktivan repartition),promjena topologije (2->6 workera),1,TOPO_REP_SPILL,KM tvrdo,100.0,4,0,4
+RETRO_TOPO_REP_SPILL_R3W6,naknadna sinteza,spill ON vs OFF (uz aktivan repartition),promjena topologije (2->6 workera),1,TOPO_REP_SPILL,KM meko,100.0,4,0,4
+RETRO_TOPO_REP_SPILL_R3W6,naknadna sinteza,spill ON vs OFF (uz aktivan repartition),promjena topologije (2->6 workera),1,TOPO_REP_SPILL,FCM meko,100.0,4,0,4
+RETRO_TOPO_REP_SPILL_R3W6,naknadna sinteza,spill ON vs OFF (uz aktivan repartition),promjena topologije (2->6 workera),1,TOPO_REP_SPILL,KM tvrdo (K=12),100.0,4,0,4
+RETRO_TOPO_REP_SPILL_R4W2,naknadna sinteza,spill ON vs OFF (uz aktivan repartition),promjena topologije (3->4 regiona),1,TOPO_REP_SPILL,8D profil,100.0,4,0,4
+RETRO_TOPO_REP_SPILL_R4W2,naknadna sinteza,spill ON vs OFF (uz aktivan repartition),promjena topologije (3->4 regiona),1,TOPO_REP_SPILL,KM tvrdo,100.0,4,0,4
+RETRO_TOPO_REP_SPILL_R4W2,naknadna sinteza,spill ON vs OFF (uz aktivan repartition),promjena topologije (3->4 regiona),1,TOPO_REP_SPILL,KM meko,100.0,4,0,4
+RETRO_TOPO_REP_SPILL_R4W2,naknadna sinteza,spill ON vs OFF (uz aktivan repartition),promjena topologije (3->4 regiona),1,TOPO_REP_SPILL,FCM meko,100.0,4,0,4
+RETRO_TOPO_REP_SPILL_R4W2,naknadna sinteza,spill ON vs OFF (uz aktivan repartition),promjena topologije (3->4 regiona),1,TOPO_REP_SPILL,KM tvrdo (K=12),100.0,4,0,4
+RETRO_TOPO_SKEW_R3W6,naknadna sinteza,neravnomjernost workera (rasprseni vs vruci shardovi),promjena topologije (2->6 workera),1,TOPO_SKEW,8D profil,100.0,4,0,4
+RETRO_TOPO_SKEW_R3W6,naknadna sinteza,neravnomjernost workera (rasprseni vs vruci shardovi),promjena topologije (2->6 workera),1,TOPO_SKEW,KM tvrdo,0.0,0,4,4
+RETRO_TOPO_SKEW_R3W6,naknadna sinteza,neravnomjernost workera (rasprseni vs vruci shardovi),promjena topologije (2->6 workera),1,TOPO_SKEW,KM meko,100.0,4,0,4
+RETRO_TOPO_SKEW_R3W6,naknadna sinteza,neravnomjernost workera (rasprseni vs vruci shardovi),promjena topologije (2->6 workera),1,TOPO_SKEW,FCM meko,100.0,4,0,4
+RETRO_TOPO_SKEW_R3W6,naknadna sinteza,neravnomjernost workera (rasprseni vs vruci shardovi),promjena topologije (2->6 workera),1,TOPO_SKEW,KM tvrdo (K=12),100.0,4,0,4
+RETRO_TOPO_SKEW_R4W2,naknadna sinteza,neravnomjernost workera (rasprseni vs vruci shardovi),promjena topologije (3->4 regiona),1,TOPO_SKEW,8D profil,100.0,4,0,4
+RETRO_TOPO_SKEW_R4W2,naknadna sinteza,neravnomjernost workera (rasprseni vs vruci shardovi),promjena topologije (3->4 regiona),1,TOPO_SKEW,KM tvrdo,0.0,0,4,4
+RETRO_TOPO_SKEW_R4W2,naknadna sinteza,neravnomjernost workera (rasprseni vs vruci shardovi),promjena topologije (3->4 regiona),1,TOPO_SKEW,KM meko,100.0,4,0,4
+RETRO_TOPO_SKEW_R4W2,naknadna sinteza,neravnomjernost workera (rasprseni vs vruci shardovi),promjena topologije (3->4 regiona),1,TOPO_SKEW,FCM meko,100.0,4,0,4
+RETRO_TOPO_SKEW_R4W2,naknadna sinteza,neravnomjernost workera (rasprseni vs vruci shardovi),promjena topologije (3->4 regiona),1,TOPO_SKEW,KM tvrdo (K=12),100.0,4,0,4
+RETRO_TOPO_HOT_CSP_R3W6,naknadna sinteza,upis koordinatora ON vs OFF (uz aktivan skew),promjena topologije (2->6 workera),1,TOPO_HOT_CSP,8D profil,100.0,4,0,4
+RETRO_TOPO_HOT_CSP_R3W6,naknadna sinteza,upis koordinatora ON vs OFF (uz aktivan skew),promjena topologije (2->6 workera),1,TOPO_HOT_CSP,KM tvrdo,0.0,0,4,4
+RETRO_TOPO_HOT_CSP_R3W6,naknadna sinteza,upis koordinatora ON vs OFF (uz aktivan skew),promjena topologije (2->6 workera),1,TOPO_HOT_CSP,KM meko,100.0,4,0,4
+RETRO_TOPO_HOT_CSP_R3W6,naknadna sinteza,upis koordinatora ON vs OFF (uz aktivan skew),promjena topologije (2->6 workera),1,TOPO_HOT_CSP,FCM meko,100.0,4,0,4
+RETRO_TOPO_HOT_CSP_R3W6,naknadna sinteza,upis koordinatora ON vs OFF (uz aktivan skew),promjena topologije (2->6 workera),1,TOPO_HOT_CSP,KM tvrdo (K=12),0.0,0,4,4
+RETRO_TOPO_HOT_CSP_R4W2,naknadna sinteza,upis koordinatora ON vs OFF (uz aktivan skew),promjena topologije (3->4 regiona),1,TOPO_HOT_CSP,8D profil,100.0,4,0,4
+RETRO_TOPO_HOT_CSP_R4W2,naknadna sinteza,upis koordinatora ON vs OFF (uz aktivan skew),promjena topologije (3->4 regiona),1,TOPO_HOT_CSP,KM tvrdo,0.0,0,4,4
+RETRO_TOPO_HOT_CSP_R4W2,naknadna sinteza,upis koordinatora ON vs OFF (uz aktivan skew),promjena topologije (3->4 regiona),1,TOPO_HOT_CSP,KM meko,100.0,4,0,4
+RETRO_TOPO_HOT_CSP_R4W2,naknadna sinteza,upis koordinatora ON vs OFF (uz aktivan skew),promjena topologije (3->4 regiona),1,TOPO_HOT_CSP,FCM meko,100.0,4,0,4
+RETRO_TOPO_HOT_CSP_R4W2,naknadna sinteza,upis koordinatora ON vs OFF (uz aktivan skew),promjena topologije (3->4 regiona),1,TOPO_HOT_CSP,KM tvrdo (K=12),0.0,0,4,4
+RETRO_TOPO_REP_VS_COL_R3W6,naknadna sinteza,repartition+spill vs kolocirana reg. agregacija (slozeni),promjena topologije (2->6 workera),1,TOPO_REP_VS_COL,8D profil,100.0,4,0,4
+RETRO_TOPO_REP_VS_COL_R3W6,naknadna sinteza,repartition+spill vs kolocirana reg. agregacija (slozeni),promjena topologije (2->6 workera),1,TOPO_REP_VS_COL,KM tvrdo,100.0,4,0,4
+RETRO_TOPO_REP_VS_COL_R3W6,naknadna sinteza,repartition+spill vs kolocirana reg. agregacija (slozeni),promjena topologije (2->6 workera),1,TOPO_REP_VS_COL,KM meko,100.0,4,0,4
+RETRO_TOPO_REP_VS_COL_R3W6,naknadna sinteza,repartition+spill vs kolocirana reg. agregacija (slozeni),promjena topologije (2->6 workera),1,TOPO_REP_VS_COL,FCM meko,100.0,4,0,4
+RETRO_TOPO_REP_VS_COL_R3W6,naknadna sinteza,repartition+spill vs kolocirana reg. agregacija (slozeni),promjena topologije (2->6 workera),1,TOPO_REP_VS_COL,KM tvrdo (K=12),100.0,4,0,4
+RETRO_TOPO_REP_VS_COL_R4W2,naknadna sinteza,repartition+spill vs kolocirana reg. agregacija (slozeni),promjena topologije (3->4 regiona),1,TOPO_REP_VS_COL,8D profil,100.0,4,0,4
+RETRO_TOPO_REP_VS_COL_R4W2,naknadna sinteza,repartition+spill vs kolocirana reg. agregacija (slozeni),promjena topologije (3->4 regiona),1,TOPO_REP_VS_COL,KM tvrdo,100.0,4,0,4
+RETRO_TOPO_REP_VS_COL_R4W2,naknadna sinteza,repartition+spill vs kolocirana reg. agregacija (slozeni),promjena topologije (3->4 regiona),1,TOPO_REP_VS_COL,KM meko,100.0,4,0,4
+RETRO_TOPO_REP_VS_COL_R4W2,naknadna sinteza,repartition+spill vs kolocirana reg. agregacija (slozeni),promjena topologije (3->4 regiona),1,TOPO_REP_VS_COL,FCM meko,100.0,4,0,4
+RETRO_TOPO_REP_VS_COL_R4W2,naknadna sinteza,repartition+spill vs kolocirana reg. agregacija (slozeni),promjena topologije (3->4 regiona),1,TOPO_REP_VS_COL,KM tvrdo (K=12),100.0,4,0,4
+RETRO_H3P_SCALE,naknadna sinteza,3 razlicita rezima (reg_agg vs gac_fanin vs repartition_join),obim podataka 4x (100k vs 400k),3,gac_fanin_vs_repartition_join|regional_aggregate_vs_gac_fanin|regional_aggregate_vs_repartition_join,8D profil,100.0,24,0,24
+RETRO_H3P_SCALE,naknadna sinteza,3 razlicita rezima (reg_agg vs gac_fanin vs repartition_join),obim podataka 4x (100k vs 400k),3,gac_fanin_vs_repartition_join|regional_aggregate_vs_gac_fanin|regional_aggregate_vs_repartition_join,KM tvrdo,66.67,16,8,24
+RETRO_H3P_SCALE,naknadna sinteza,3 razlicita rezima (reg_agg vs gac_fanin vs repartition_join),obim podataka 4x (100k vs 400k),3,gac_fanin_vs_repartition_join|regional_aggregate_vs_gac_fanin|regional_aggregate_vs_repartition_join,KM meko,100.0,24,0,24
+RETRO_H3P_SCALE,naknadna sinteza,3 razlicita rezima (reg_agg vs gac_fanin vs repartition_join),obim podataka 4x (100k vs 400k),3,gac_fanin_vs_repartition_join|regional_aggregate_vs_gac_fanin|regional_aggregate_vs_repartition_join,FCM meko,100.0,24,0,24
+RETRO_H3P_SCALE,naknadna sinteza,3 razlicita rezima (reg_agg vs gac_fanin vs repartition_join),obim podataka 4x (100k vs 400k),3,gac_fanin_vs_repartition_join|regional_aggregate_vs_gac_fanin|regional_aggregate_vs_repartition_join,KM tvrdo (K=12),100.0,24,0,24
+RETRO_H3P_EUSHARE,naknadna sinteza,3 razlicita rezima (reg_agg vs gac_fanin vs repartition_join),regionalni udio EU (50% vs 90%),3,gac_fanin_vs_repartition_join|regional_aggregate_vs_gac_fanin|regional_aggregate_vs_repartition_join,8D profil,100.0,24,0,24
+RETRO_H3P_EUSHARE,naknadna sinteza,3 razlicita rezima (reg_agg vs gac_fanin vs repartition_join),regionalni udio EU (50% vs 90%),3,gac_fanin_vs_repartition_join|regional_aggregate_vs_gac_fanin|regional_aggregate_vs_repartition_join,KM tvrdo,66.67,16,8,24
+RETRO_H3P_EUSHARE,naknadna sinteza,3 razlicita rezima (reg_agg vs gac_fanin vs repartition_join),regionalni udio EU (50% vs 90%),3,gac_fanin_vs_repartition_join|regional_aggregate_vs_gac_fanin|regional_aggregate_vs_repartition_join,KM meko,100.0,24,0,24
+RETRO_H3P_EUSHARE,naknadna sinteza,3 razlicita rezima (reg_agg vs gac_fanin vs repartition_join),regionalni udio EU (50% vs 90%),3,gac_fanin_vs_repartition_join|regional_aggregate_vs_gac_fanin|regional_aggregate_vs_repartition_join,FCM meko,100.0,24,0,24
+RETRO_H3P_EUSHARE,naknadna sinteza,3 razlicita rezima (reg_agg vs gac_fanin vs repartition_join),regionalni udio EU (50% vs 90%),3,gac_fanin_vs_repartition_join|regional_aggregate_vs_gac_fanin|regional_aggregate_vs_repartition_join,KM tvrdo (K=12),100.0,24,0,24
+RETRO_H3P_WAN,naknadna sinteza,3 razlicita rezima (reg_agg vs gac_fanin vs repartition_join),WAN kasnjenje (0 vs 60 ms),3,gac_fanin_vs_repartition_join|regional_aggregate_vs_gac_fanin|regional_aggregate_vs_repartition_join,8D profil,100.0,24,0,24
+RETRO_H3P_WAN,naknadna sinteza,3 razlicita rezima (reg_agg vs gac_fanin vs repartition_join),WAN kasnjenje (0 vs 60 ms),3,gac_fanin_vs_repartition_join|regional_aggregate_vs_gac_fanin|regional_aggregate_vs_repartition_join,KM tvrdo,66.67,16,8,24
+RETRO_H3P_WAN,naknadna sinteza,3 razlicita rezima (reg_agg vs gac_fanin vs repartition_join),WAN kasnjenje (0 vs 60 ms),3,gac_fanin_vs_repartition_join|regional_aggregate_vs_gac_fanin|regional_aggregate_vs_repartition_join,KM meko,100.0,24,0,24
+RETRO_H3P_WAN,naknadna sinteza,3 razlicita rezima (reg_agg vs gac_fanin vs repartition_join),WAN kasnjenje (0 vs 60 ms),3,gac_fanin_vs_repartition_join|regional_aggregate_vs_gac_fanin|regional_aggregate_vs_repartition_join,FCM meko,100.0,24,0,24
+RETRO_H3P_WAN,naknadna sinteza,3 razlicita rezima (reg_agg vs gac_fanin vs repartition_join),WAN kasnjenje (0 vs 60 ms),3,gac_fanin_vs_repartition_join|regional_aggregate_vs_gac_fanin|regional_aggregate_vs_repartition_join,KM tvrdo (K=12),100.0,24,0,24

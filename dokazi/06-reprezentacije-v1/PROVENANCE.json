@@ -1,0 +1,274 @@
+{
+  "package_id": "dokazi/06-reprezentacije-v1",
+  "created_utc": "2026-11-25T10:18:09Z",
+  "git": {
+    "head_commit": "95179fc13519b30522a5708135ff26dff1307c0f",
+    "branch": "novi-eksperimenti",
+    "base_commit_main": "ee9c87bbf4ca20e924e1f07728b98409f8df7ace",
+    "status_note": "Package assembled on branch novi-eksperimenti at closure of experimental phase (zero live reruns, zero retraining)."
+  },
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.11.4",
+      "pandas": "3.0.2",
+      "sklearn": null
+    },
+    "verification_script_requires": "Python 3 standard library only (zero third-party dependencies)"
+  },
+  "experimental_closure_statement": "Experimental phase closed prior to manuscript integration. No additional live runs, no v1.2 retraining, no rebalancing on L1-L3, and no post-hoc alteration of hypothesis thresholds.",
+  "historical_packages_policy": {
+    "01-tehnicka-validacija": "ACTIVE source of truth for Part 1 (Chapter 6 and Appendix B.1); unaffected by legacy T_c omission.",
+    "02-h4-kompaktan-izlaz": "ACTIVE source of truth for H4 (Chapter 8); unaffected by legacy T_c omission.",
+    "03-h1-pokazatelji": "HISTORICAL REFERENCE (exploratory/initial H1 phase; individual probes unaffected, merged legacy scripts partially affected by T_c omission).",
+    "04-h2-grupisanje": "HISTORICAL REFERENCE (exploratory/initial H2 phase; path-clustering-v2 and h2-offline-sensitivity-v1 affected by legacy regional_plan-only T_c omission on corpus/mixture).",
+    "05-h3-ponavljanje": "HISTORICAL REFERENCE (initial H3 controlled panel; raw traces remain part of D2_retro_panel_h3_panel; 0 internal spills on h3_panel itself, legacy projected 6D model superseded by 06-reprezentacije-v1).",
+    "06-reprezentacije-v1": "ACTIVE source of truth for Part 2 unified protocol (Chapters 7, 9, 10, 11, 12, 13, Appendix B.2/B.3), extended T_c = T_c_outer + T_c_internal, frozen v1.0 & v1.1 models, offline D1/D2, and prospective live L1-L3."
+  },
+  "reproducibility_levels": {
+    "level_1_result_verification": {
+      "description": "Verify SHA-256 integrity of all packaged artifacts, frozen protocol/model lockfiles, and every numerical claim in Chapters 5, 7, 9, 10, 11, 12, 13, and Appendix B using only Python 3 stdlib.",
+      "requires_external_archives": false,
+      "commands": [
+        "(cd dokazi/06-reprezentacije-v1 && sha256sum -c SHA256SUMS)",
+        "python3 dokazi/06-reprezentacije-v1/verify_reprezentacije_v1.py"
+      ]
+    },
+    "level_2_full_raw_reproduction": {
+      "description": "Re-extract inventories from external multi-gigabyte offline archives (~2.5 GiB under ~/eldin/ archive) and 324+29 live capture.tar.gz archives (1.9 GiB under local/live-reprezentacije-v1/), refit frozen models on D1_dev, and re-run prospective evaluation + final offline audit.",
+      "requires_external_archives": true,
+      "external_live_archive_summary": {
+        "main_archives": 324,
+        "pilot_archives": 29,
+        "total_archives": 353,
+        "total_bytes": 2022073343,
+        "total_gib": 1.883
+      },
+      "commands": [
+        "python3 benchmarks/reprezentacije-v1/inventar/build_inventory.py",
+        "python3 benchmarks/reprezentacije-v1/cjevovod/verify_inventory_regression.py",
+        "python3 benchmarks/reprezentacije-v1/cjevovod/run_h1_offline.py",
+        "python3 benchmarks/reprezentacije-v1/cjevovod/run_h2_offline.py",
+        "python3 benchmarks/reprezentacije-v1/cjevovod/freeze_and_run_h3_retro.py",
+        "python3 benchmarks/reprezentacije-v1/cjevovod/audit_and_freeze_v1_1.py",
+        "python3 benchmarks/reprezentacije-v1/live/evaluate_live_prospective.py",
+        "python3 benchmarks/reprezentacije-v1/cjevovod/run_final_offline_audit.py",
+        "python3 benchmarks/reprezentacije-v1/cjevovod/extract_prototypes_k6.py"
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "protokol/regime_definition.md",
+      "source": "benchmarks/reprezentacije-v1/protokol/regime_definition.md",
+      "bytes": 10776,
+      "sha256": "424737bf8a0a85f2d33a569580404899e4a0109c910a28c1246aedf0d4c825b7"
+    },
+    {
+      "path": "protokol/experiment_protocol.md",
+      "source": "benchmarks/reprezentacije-v1/protokol/experiment_protocol.md",
+      "bytes": 14507,
+      "sha256": "d7c24f63e9c3085f7890df6322e321a5b5432f3ecb81026d5f263aee17fd54dc"
+    },
+    {
+      "path": "protokol/live_manifest.md",
+      "source": "benchmarks/reprezentacije-v1/protokol/live_manifest.md",
+      "bytes": 7222,
+      "sha256": "61ffce0b86c440683a758d95b084a2616d10b65ed9a9e9a8f3a8e39df1a937bd"
+    },
+    {
+      "path": "protokol/implementation_manifest.md",
+      "source": "benchmarks/reprezentacije-v1/protokol/implementation_manifest.md",
+      "bytes": 7682,
+      "sha256": "e19b97440684fa6edeef00e2ae0ce9d5baeeeec332e9f4796faacef7c4e1bdda"
+    },
+    {
+      "path": "protokol/PROTOCOL_SHA256SUMS",
+      "source": "benchmarks/reprezentacije-v1/protokol/PROTOCOL_SHA256SUMS",
+      "bytes": 352,
+      "sha256": "73c67449284588146c14d0aa36f1402d79683593cf7a81f696af2b0c1df6a7cf"
+    },
+    {
+      "path": "protokol/protocol_v1_1_addendum.md",
+      "source": "benchmarks/reprezentacije-v1/protokol/protocol_v1_1_addendum.md",
+      "bytes": 5338,
+      "sha256": "b5dbbb02e91182b5ecc42292f23ee45439717def33a3268869a10433d645cfb5"
+    },
+    {
+      "path": "protokol/PROTOCOL_V1_1_SHA256SUMS",
+      "source": "benchmarks/reprezentacije-v1/protokol/PROTOCOL_V1_1_SHA256SUMS",
+      "bytes": 92,
+      "sha256": "26b127f03757165b049d282a6bf7f145b3d5e76c7676b36a7f0b58c0355a3c8f"
+    },
+    {
+      "path": "inventar/execution_inventory.csv",
+      "source": "benchmarks/reprezentacije-v1/inventar/execution_inventory.csv",
+      "bytes": 1236523,
+      "sha256": "53f8e53efead629f48097c01644c26de0dc2cbc2b15e129b20a66654f554f5cd"
+    },
+    {
+      "path": "inventar/path_inventory.csv",
+      "source": "benchmarks/reprezentacije-v1/inventar/path_inventory.csv",
+      "bytes": 3266893,
+      "sha256": "7922b56cff98fc83568db06b7aaeb7d43496ebeb1aff27e4bcb3c118e9ad9c57"
+    },
+    {
+      "path": "inventar/regime_coverage.csv",
+      "source": "benchmarks/reprezentacije-v1/inventar/regime_coverage.csv",
+      "bytes": 39004,
+      "sha256": "646d9010c4d5d64839eb2519f061ba24499482f2513978ed992dd8f28911a365"
+    },
+    {
+      "path": "inventar/pair_manifest.csv",
+      "source": "benchmarks/reprezentacije-v1/inventar/pair_manifest.csv",
+      "bytes": 415544,
+      "sha256": "cd7fe888caae978253b430e1aae713e3032c1a35a42193eb8cf2fb47cc50faef"
+    },
+    {
+      "path": "inventar/feature_contract.md",
+      "source": "benchmarks/reprezentacije-v1/inventar/feature_contract.md",
+      "bytes": 9918,
+      "sha256": "f21d0bd972135b46af51bab6348af7874a13fee7ff5adc01b1468606ecbb2132"
+    },
+    {
+      "path": "inventar/coverage_report.md",
+      "source": "benchmarks/reprezentacije-v1/inventar/coverage_report.md",
+      "bytes": 16784,
+      "sha256": "642ee912903b1b9514e67059c08cf9688a45539de119fa65301ea5a95bd21414"
+    },
+    {
+      "path": "inventar/regression_audit.json",
+      "source": "benchmarks/reprezentacije-v1/cjevovod/regression_audit.json",
+      "bytes": 1150,
+      "sha256": "ab98a558d7b053c292da54b4c2febc86b13e77ca715be57bbea0da4bd6851199"
+    },
+    {
+      "path": "modeli/model_freeze.json",
+      "source": "benchmarks/reprezentacije-v1/cjevovod/model_freeze.json",
+      "bytes": 243546,
+      "sha256": "794a11469aaf484b62fa3f1addc342723a07fc46bfaeae53cd2862727482fc5f"
+    },
+    {
+      "path": "modeli/MODEL_FREEZE.sha256",
+      "source": "benchmarks/reprezentacije-v1/cjevovod/MODEL_FREEZE.sha256",
+      "bytes": 84,
+      "sha256": "308dbed32edd50d4d129f438cebc2db4bea17a15dd7ff674077b0ecec0a26656"
+    },
+    {
+      "path": "modeli/model_freeze_v1_1_zscore.json",
+      "source": "benchmarks/reprezentacije-v1/cjevovod/model_freeze_v1_1_zscore.json",
+      "bytes": 254207,
+      "sha256": "4863ffc6412ee880c5a9a596d53e643ef49b5099543ccba7013a115bdbf5e0fa"
+    },
+    {
+      "path": "modeli/MODEL_FREEZE_V1_1.sha256",
+      "source": "benchmarks/reprezentacije-v1/cjevovod/MODEL_FREEZE_V1_1.sha256",
+      "bytes": 96,
+      "sha256": "e786d8ab27830120376759e19528cb2647da79e6a17a35b8b1683ddb1e9c3355"
+    },
+    {
+      "path": "modeli/learned_prototypes_k6.json",
+      "source": "benchmarks/reprezentacije-v1/cjevovod/rezultati_offline/learned_prototypes_k6.json",
+      "bytes": 64687,
+      "sha256": "6a59734d2a3cb76571c219a92314b5f1645457a4dd5561803822fe27ebb7b131"
+    },
+    {
+      "path": "rezultati_offline/h1_offline_results.json",
+      "source": "benchmarks/reprezentacije-v1/cjevovod/rezultati_offline/h1_offline_results.json",
+      "bytes": 114091,
+      "sha256": "a5dde625876b4a10fc1d85ef3298e19365c066f1226f426071231648a76b1e02"
+    },
+    {
+      "path": "rezultati_offline/h2_offline_results.json",
+      "source": "benchmarks/reprezentacije-v1/cjevovod/rezultati_offline/h2_offline_results.json",
+      "bytes": 958448,
+      "sha256": "679767f54efc7624173b9c422e42fa0bd8908b414eefc3a538f98e890d134ec4"
+    },
+    {
+      "path": "rezultati_offline/h3_retro_results.json",
+      "source": "benchmarks/reprezentacije-v1/cjevovod/rezultati_offline/h3_retro_results.json",
+      "bytes": 325314,
+      "sha256": "5e80e36fdf456e3f8483a7f6fdf64a179c50a572bfbdd49c9874c656691861aa"
+    },
+    {
+      "path": "rezultati_offline/h3_verdict_audit_v1_0_and_v1_1.json",
+      "source": "benchmarks/reprezentacije-v1/cjevovod/rezultati_offline/h3_verdict_audit_v1_0_and_v1_1.json",
+      "bytes": 296950,
+      "sha256": "b9ea914acab897701116f06b4401fb5fad0323e436b755a4151c0964d5acb2f2"
+    },
+    {
+      "path": "rezultati_offline/h3_verdict_audit_tables.md",
+      "source": "benchmarks/reprezentacije-v1/cjevovod/rezultati_offline/h3_verdict_audit_tables.md",
+      "bytes": 18461,
+      "sha256": "f3609a28345383a0e4db7324fa343616805542886ce9bb7e447a90f642df055e"
+    },
+    {
+      "path": "rezultati_offline/OFFLINE_RESULTS_SUMMARY.md",
+      "source": "benchmarks/reprezentacije-v1/cjevovod/OFFLINE_RESULTS_SUMMARY.md",
+      "bytes": 17821,
+      "sha256": "0ea06f078f8726bf6502abc2f61e5fdfe206caac093d703731a94db70ff0e8d3"
+    },
+    {
+      "path": "rezultati_live/live_prospective_results.json",
+      "source": "benchmarks/reprezentacije-v1/cjevovod/rezultati_live/live_prospective_results.json",
+      "bytes": 248495,
+      "sha256": "9450b053097453d67fa3160c443db2180c870faf46588d24fef3ac0a0845788f"
+    },
+    {
+      "path": "rezultati_live/final_offline_audit.json",
+      "source": "benchmarks/reprezentacije-v1/cjevovod/rezultati_live/final_offline_audit.json",
+      "bytes": 192474,
+      "sha256": "3acf284ef9bfa268a3b4e72bb1e5a0219ddc1f7efd0e5cb88ca3d1c51988ce43"
+    },
+    {
+      "path": "rezultati_live/LIVE_RESULTS_SUMMARY.md",
+      "source": "benchmarks/reprezentacije-v1/cjevovod/LIVE_RESULTS_SUMMARY.md",
+      "bytes": 44562,
+      "sha256": "78d8e3b397650aca1e0ace0f96e0ae6fad6d4a5397ac1c6038b5269b5d0cdf58"
+    },
+    {
+      "path": "rezultati_live/campaign_plan.json",
+      "source": "local/live-reprezentacije-v1/main/campaign_plan.json",
+      "bytes": 68066,
+      "sha256": "62c988858521821e463e6c511c9e248e247d52ceab822ed62afe351ed4f4bc87"
+    },
+    {
+      "path": "rezultati_live/block_audits.json",
+      "source": "local/live-reprezentacije-v1/main/block_audits.json",
+      "bytes": 39895,
+      "sha256": "1d81f221f6bb6299988e3689a7cc2a7bb2f8388a8f9d0a13b6d67c44b62c5295"
+    },
+    {
+      "path": "rezultati_live/setup_manifest.json",
+      "source": "local/live-reprezentacije-v1/setup_manifest.json",
+      "bytes": 699,
+      "sha256": "c2c63ed9b94190a5ebb3069527981b6eb3158cf2018c6bf012501f10ff3e3815"
+    },
+    {
+      "path": "rezultati_live/before_cluster_state.json",
+      "source": "local/live-reprezentacije-v1/before_cluster_state.json",
+      "bytes": 20635,
+      "sha256": "08ad90e1d056a7896114fed7268a7b9ff8a6dca974ce45c07bfa6c08d8bfc07f"
+    },
+    {
+      "path": "rezultati_live/restoration_verified.json",
+      "source": "local/live-reprezentacije-v1/restoration_verified.json",
+      "bytes": 3219,
+      "sha256": "f4a5f7d60855cc832fe15af056750667b849f834942b240d026269bd7246c207"
+    },
+    {
+      "path": "rezultati_live/pilot_mechanism_audit.json",
+      "source": "local/live-reprezentacije-v1/pilot/pilot_mechanism_audit.json",
+      "bytes": 39380,
+      "sha256": "8a3966231f0469bd786edc41c16a1fb8ff372557e9e8332770aca8be94145a9d"
+    },
+    {
+      "path": "rezultati_live/LIVE_TRACE_INDEX.csv",
+      "source": "generated from local/live-reprezentacije-v1/{main/runs,pilot}/*/capture.tar.gz",
+      "bytes": 57401,
+      "sha256": "103794b0e1322f1986bb21b6b22e2dc6233651f4e6e812db0140483c75799496"
+    }
+  ]
+}

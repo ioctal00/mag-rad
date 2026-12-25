@@ -1,0 +1,7 @@
+label,sql,max_events,admitted,reason,budget,full,complete,expected,matched,account
+L3-edge31,6c153e9157b428285bb878dc03f29f3272b5a30b70c92640a4acfc0b27044f76,31,31,window_budget,1,0,False,32,16,partial
+L3-edge32,6c153e9157b428285bb878dc03f29f3272b5a30b70c92640a4acfc0b27044f76,32,32,,0,0,True,32,32,complete
+L3-final,6c153e9157b428285bb878dc03f29f3272b5a30b70c92640a4acfc0b27044f76,16384,32,,0,0,True,32,32,complete
+L3-low,6c153e9157b428285bb878dc03f29f3272b5a30b70c92640a4acfc0b27044f76,2,2,window_budget,30,0,False,32,16,partial
+L3-normal,6c153e9157b428285bb878dc03f29f3272b5a30b70c92640a4acfc0b27044f76,16384,32,,0,0,True,32,32,complete
+L3-restored,6c153e9157b428285bb878dc03f29f3272b5a30b70c92640a4acfc0b27044f76,16384,32,,0,0,True,32,32,complete

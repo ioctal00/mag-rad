@@ -1,0 +1,43 @@
+[
+  {
+    "Plan": {
+      "Actual Loops": 1,
+      "Actual Rows": 200000.0,
+      "Async Capable": false,
+      "Custom Plan Provider": "Citus Adaptive",
+      "Distributed Query": {
+        "Job": {
+          "Dependent Jobs": [
+            {
+              "Map Task Count": 32,
+              "Merge Task Count": 12
+            },
+            {
+              "Map Task Count": 32,
+              "Merge Task Count": 12
+            }
+          ],
+          "Task Count": 12,
+          "Tasks Shown": "None, not supported for re-partition queries",
+          "Tuple data received from nodes": "10 MB"
+        }
+      },
+      "Node Type": "Custom Scan",
+      "Output": [
+        "remote_scan.event_id",
+        "remote_scan.tenant_id",
+        "remote_scan.user_id",
+        "remote_scan.value",
+        "remote_scan.created_at",
+        "remote_scan.user_segment",
+        "remote_scan.user_status"
+      ],
+      "Plan Rows": 100000,
+      "Plan Width": 104,
+      "Shared Hit Blocks": 123,
+      "Shared Read Blocks": 0,
+      "Temp Read Blocks": 1700,
+      "Temp Written Blocks": 1700
+    }
+  }
+]

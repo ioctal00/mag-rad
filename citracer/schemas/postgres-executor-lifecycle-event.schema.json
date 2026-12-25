@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://citracer.local/schemas/postgres-executor-lifecycle-event.schema.json",
+  "title": "Citracer PostgreSQL executor lifecycle event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "source", "node_id", "node_role", "logical_region",
+    "trace_id", "capture_mode", "capture_window_id",
+    "capture_window_generation", "application_name", "source_text_sha256",
+    "database_oid", "user_oid", "backend_pid", "query_id", "global_pid",
+    "nesting_level", "backend_statement_sequence",
+    "parent_backend_statement_sequence", "started_at_unix",
+    "observed_at_unix", "status", "reason"
+  ],
+  "properties": {
+    "schema_version": {"const": 2},
+    "source": {"const": "postgres_executor_lifecycle"},
+    "node_id": {"type": "string"},
+    "node_role": {"type": "string"},
+    "logical_region": {"type": "string"},
+    "trace_id": {"type": ["string", "null"]},
+    "capture_mode": {
+      "enum": ["exact_session", "exact_fdw_marker", "exact_propagated", "candidate_window"]
+    },
+    "capture_window_id": {"type": ["string", "null"]},
+    "capture_window_generation": {"type": "integer", "minimum": 0},
+    "application_name": {"type": ["string", "null"]},
+    "source_text_sha256": {"type": ["string", "null"]},
+    "database_oid": {"type": "integer", "minimum": 0},
+    "user_oid": {"type": "integer", "minimum": 0},
+    "backend_pid": {"type": "integer", "minimum": 1},
+    "backend_started_at_unix": {"type": "number"},
+    "query_id": {"type": "integer"},
+    "global_pid": {"type": ["integer", "null"], "minimum": 0},
+    "nesting_level": {"type": "integer", "minimum": 0},
+    "backend_statement_sequence": {"type": "integer", "minimum": 1},
+    "parent_backend_statement_sequence": {"type": ["integer", "null"], "minimum": 1},
+    "parent_link_status": {"enum": ["explicit_root", "captured_parent", "incomplete"]},
+    "executor_timing": {
+      "type": ["object", "null"],
+      "description": "Opaque opt-in executor segments, possibly partial on start or error; no timing validation or inference."
+    },
+    "started_at_unix": {"type": "number"},
+    "observed_at_unix": {"type": "number"},
+    "status": {"enum": ["started", "completed", "aborted"]},
+    "reason": {"type": ["string", "null"]}
+  }
+}

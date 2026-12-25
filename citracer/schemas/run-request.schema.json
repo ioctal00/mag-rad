@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://citracer.local/schemas/run-request.schema.json",
+  "title": "Citracer interactive run request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["target_id", "sql"],
+  "properties": {
+    "target_id": {"type": "string", "minLength": 1, "maxLength": 64},
+    "sql": {"type": "string", "minLength": 1},
+    "label": {"type": "string", "maxLength": 128},
+    "logical_question_id": {"type": "string", "maxLength": 128},
+    "query_variant_id": {"type": "string", "maxLength": 128},
+    "dataset_snapshot_id": {"type": "string", "minLength": 1, "maxLength": 256},
+    "result_semantics": {
+      "type": "string",
+      "enum": ["ordered", "unordered_multiset", "scalar", "row_count_only"],
+      "description": "Optional result-equivalence semantics. When omitted, Citracer infers scalar, outer ORDER BY, or relational multiset semantics."
+    },
+    "session_settings": {
+      "type": "object",
+      "description": "Allowlisted PostgreSQL settings applied with SET LOCAL to this traced transaction.",
+      "maxProperties": 32,
+      "additionalProperties": {"type": ["string", "number", "boolean"], "maxLength": 128}
+    },
+    "timeout_seconds": {"type": "number", "minimum": 1}
+  }
+}

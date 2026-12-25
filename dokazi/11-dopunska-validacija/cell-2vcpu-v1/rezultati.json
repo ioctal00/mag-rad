@@ -1,0 +1,226 @@
+{
+  "experiment_id": "cell-2vcpu-v1",
+  "cell_name": "eu-us-gac-2c",
+  "hardware": {
+    "nodes": 7,
+    "topology": "1 GAC + 2 regions (EU, US), each 1 coordinator + 2 workers",
+    "instance_type": "vhf-2c-2gb (2 vCPU, 2 GB RAM, AMS VPC)",
+    "postgres_version": "18.4",
+    "citus_version": "14.0",
+    "max_parallel_workers_per_gather": 2,
+    "citracer_max_window_events": 16384,
+    "regional_auto_explain": false
+  },
+  "dataset": {
+    "total_events": 1000000,
+    "per_region": "500,000 events + 20,000 users + 20,000 global_users (32 shards/table, 16/16 across 2 workers)"
+  },
+  "validation_totals": {
+    "reported_experiment_traces_E1_E2_E3_E5": 21,
+    "reported_overhead_full_traces_E4": 12,
+    "reported_traces_total": 33,
+    "valid_and_complete": 33,
+    "issue_count_total": 0,
+    "unattributed_tcp_bytes_all_distributed_traces": 0
+  },
+  "exp1_local_parallelism_gather_merge": {
+    "agg_500k_rows": {
+      "serial_0w_gac_actual_ms": [
+        588.44,
+        556.92,
+        640.34
+      ],
+      "serial_0w_median_ms": 588.44,
+      "parallel_2w_gac_actual_ms": [
+        315.5,
+        410.94,
+        292.51
+      ],
+      "parallel_2w_median_ms": 315.5,
+      "speedup_ratio": 1.87,
+      "workers_planned_launched": "2 / 2 on all 3 runs",
+      "valid_complete_all": true
+    },
+    "real_disk_spill_300k_rows_work_mem_1mb": {
+      "serial_0w": {
+        "gac_actual_ms": 288.79,
+        "temp_written_blocks_max": 2706,
+        "plan_mechanism": "HashAggregate (9 batches, Disk Usage 14,864 kB)",
+        "valid_complete": true
+      },
+      "parallel_2w": {
+        "gac_actual_ms": 239.07,
+        "workers_planned_launched": "2 / 2 (Gather Merge)",
+        "temp_written_blocks_max": 1467,
+        "worker_0_temp_blocks": 229,
+        "worker_1_temp_blocks": 246,
+        "leader_plus_workers_cumulative_root_blocks": 1467,
+        "naive_sum_overcount_if_uncorrected": 7810,
+        "plan_mechanism": "Parallel external merge-sort (Worker 0: 229 blks, Worker 1: 246 blks, Leader: 992 blks) + Gather Merge -> streaming GroupAggregate",
+        "valid_complete": true
+      }
+    }
+  },
+  "exp2_running_example_eu_us": {
+    "gac_join": {
+      "gac_actual_ms": [
+        1556.3,
+        1548.0,
+        1831.02
+      ],
+      "gac_actual_median_ms": 1556.3,
+      "fdw_bytes_median": 9151520,
+      "fdw_rows": 290000,
+      "gac_temp_blocks_median": 4170,
+      "unattributed_tcp_bytes": 0,
+      "regional_avg_concurrency_median": 2.31,
+      "regional_peak_concurrency": 4,
+      "worker_avg_concurrency_median": 1.45,
+      "worker_peak_concurrency": 5,
+      "worker_executions_per_run": 128
+    },
+    "regional_pushdown": {
+      "gac_actual_ms": [
+        279.25,
+        398.65,
+        351.6
+      ],
+      "gac_actual_median_ms": 351.6,
+      "fdw_bytes_median": 1584,
+      "fdw_rows": 22,
+      "gac_temp_blocks_median": 0,
+      "unattributed_tcp_bytes": 0,
+      "regional_avg_concurrency_median": 1.97,
+      "regional_peak_concurrency": 2,
+      "worker_avg_concurrency_median": 6.39,
+      "worker_peak_concurrency": 14,
+      "worker_executions_per_run": 64
+    },
+    "speedup_ratio": 4.43,
+    "fdw_byte_reduction_ratio": 5777.5
+  },
+  "exp3_h4_hidden_repartition_eu": {
+    "colocated": {
+      "gac_actual_ms": [
+        154.73,
+        127.26,
+        145.07
+      ],
+      "gac_actual_median_ms": 145.07,
+      "fdw_bytes": 838,
+      "fdw_rows": 11,
+      "repartition_bytes": 0,
+      "temp_blocks_max": 0,
+      "unattributed_tcp_bytes": 0,
+      "worker_avg_concurrency_median": 4.81,
+      "worker_peak_concurrency": 10
+    },
+    "repartition": {
+      "gac_actual_ms": [
+        8671.35,
+        8793.6,
+        8549.67
+      ],
+      "gac_actual_median_ms": 8671.35,
+      "fdw_bytes": 838,
+      "fdw_rows": 11,
+      "repartition_bytes": 31969228,
+      "repartition_mb_decimal": 31.97,
+      "repartition_to_fdw_ratio": 38149.4,
+      "repartition_fragments_observed": "768 / 768 (100% complete)",
+      "coord_temp_blocks_max": 4252,
+      "coord_temp_blocks_semantics": "peak single coordinator statement (statement_temp_written_blocks_max); inner repartition Custom Scan and outer Limit/Function Scan each materialize 4,252 blocks, plus 729 blocks in one local Merge Join task in r1 and r3",
+      "coord_temp_mb_decimal": 34.83,
+      "repartition_subplan_share_formula": "Subplan Duration / regional_execution.duration_ms (eq. h_s in Ch. 8 / dokazi/02-h4-kompaktan-izlaz protocol)",
+      "repartition_subplan_share_pct_runs": [
+        94.25,
+        94.0,
+        94.19
+      ],
+      "repartition_subplan_share_median_pct": 94.19,
+      "unattributed_tcp_bytes": 0,
+      "worker_avg_concurrency_median": 5.8,
+      "worker_peak_concurrency": 15
+    },
+    "slowdown_ratio": 59.77
+  },
+  "exp4_paired_overhead_2vcpu": {
+    "isolated_6_abba_blocks_no_reg_auto_explain": {
+      "idle_median_ms": 2508.16,
+      "full_median_ms": 2673.88,
+      "block_delta_median_pct": 7.47,
+      "block_deltas_pct": [
+        -3.35,
+        10.83,
+        8.86,
+        13.17,
+        -3.67,
+        6.08
+      ],
+      "comparison_1vcpu_four_mode_no_reg_auto_explain_pct": "+11.58% (idle->full) / +12.17% (vanilla->full)"
+    },
+    "concurrent_6_abba_blocks_4_pgbench_clients_20s_window": {
+      "sql_idle_median_ms": 5028.2,
+      "sql_full_median_ms": 5612.8,
+      "sql_e2e_full_median_ms": 7367.7,
+      "sql_block_delta_median_pct": 11.45,
+      "sql_block_deltas_pct": [
+        1.84,
+        5.82,
+        -6.59,
+        20.06,
+        32.58,
+        17.08
+      ],
+      "pgbench_tps_idle_median": 12627.3,
+      "pgbench_tps_full_median": 11926.6,
+      "pgbench_tps_block_delta_median_pct": -5.28,
+      "pgbench_tps_block_deltas_pct": [
+        -5.64,
+        -4.91,
+        0.01,
+        -8.8,
+        -8.88,
+        -4.35
+      ],
+      "pgbench_p50_idle_median_ms": 0.267,
+      "pgbench_p50_full_median_ms": 0.274,
+      "pgbench_p95_idle_median_ms": 0.544,
+      "pgbench_p95_full_median_ms": 0.607,
+      "pgbench_p95_abs_delta_ms": 0.063,
+      "pgbench_p95_block_delta_median_pct": 13.46,
+      "pgbench_p95_block_deltas_pct": [
+        20.0,
+        5.78,
+        0.18,
+        13.91,
+        16.15,
+        13.01
+      ],
+      "pgbench_p99_idle_median_ms": 0.768,
+      "pgbench_p99_full_median_ms": 0.933,
+      "comparison_1vcpu_paired_panel": "1-vCPU paired panel (with regional auto_explain, 12 blocks, 30s): TPS -5.28% [-11.16%, -4.04%], p95 +5.48% [+0.77%, +16.11%], SQL +5.41% (+210 ms, 7.38 s E2E); 1-vCPU isolated 4-mode without regional auto_explain: SQL +12.17% (fdw_flow) / +11.58% (gac_finalize), idle pgbench 10,463.5 TPS"
+    }
+  },
+  "exp5_multicore_concurrency_isolation_eu": {
+    "background_load": {
+      "transactions": 29759,
+      "failed": 0,
+      "latency_avg_ms": 2.686,
+      "tps": 3722.623692
+    },
+    "traced_query_actual_total_ms": 380.37,
+    "traced_query_client_wall_ms": 468.0,
+    "valid": true,
+    "complete": true,
+    "issue_count": 0,
+    "regional_executions": 1,
+    "worker_executions": 32,
+    "worker_base_rows": 500000.0,
+    "fdw_bytes": 194,
+    "unattributed_tcp_bytes": 0,
+    "worker_avg_concurrency": 7.06,
+    "worker_peak_concurrency": 14,
+    "foreign_event_contamination": 0
+  }
+}

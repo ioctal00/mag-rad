@@ -1,0 +1,21 @@
+{
+  "server_id": "local-trace-catalog",
+  "data_dir": "/tmp/citracer-catalog-controller",
+  "trace_catalog_file": "trace-catalog.example.json",
+  "bind_host": "127.0.0.1",
+  "port": 8750,
+  "public_base_url": "http://127.0.0.1:8750",
+  "auth_required": false,
+  "max_concurrent_runs": 1,
+  "max_queued_runs": 16,
+  "max_result_bytes": 67108864,
+  "cors_allowed_origins": [
+    "http://127.0.0.1:4174",
+    "http://localhost:4174",
+    "http://127.0.0.1:4175",
+    "http://localhost:4175"
+  ],
+  "targets": [],
+  "live_capture": false,
+  "probe_targets_on_startup": false
+}

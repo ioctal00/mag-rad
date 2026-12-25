@@ -1,0 +1,91 @@
+{
+  "id": "wan-2w-eu-us-wan-2c-v1",
+  "status": "frozen_before_first_measured_run",
+  "created_utc": "2026-12-07T05:30Z",
+  "question": "With the same topology as cell-2vcpu-v1 (GAC + EU and US, 1 coordinator + 2 workers each, 2 vCPU), do E2, E3 and E4 keep their findings when the GAC <-> US path is the real AMS-EWR WAN instead of the AMS VPC? Not written into the manuscript.",
+  "pair": {
+    "reference": "dokazi/11-dopunska-validacija/cell-2vcpu-v1 (cell eu-us-gac-2c, AMS VPC, PostgreSQL 18.4)",
+    "reference_scripts": "local/cell-2vcpu-20261202/run_2vcpu_experiments.py (EXP 2, 3, 4) and run_2vcpu_part2.py (metrics)",
+    "differences": [
+      "GAC <-> US over public WAN inside WireGuard (RTT about 78 ms) instead of the AMS VPC (about 0.4 ms)",
+      "PostgreSQL 18.7 instead of 18.4",
+      "W2 runs on the US region (tenants 101-125) instead of EU (tenants 1-25): same SQL shape, different generated rows"
+    ]
+  },
+  "cell": {
+    "id": "eu-us-wan-2c",
+    "topology": "GAC + EU (Vultr ams, 1 coordinator + 2 workers) + US (Vultr ewr, 1 coordinator + 2 workers), 7 x vhf-2c-2gb; worker-3 of each region removed from Citus and destroyed on 2026-12-07 before the data load",
+    "fdw_servers": "eu_citus and us_citus on the GAC, fetch_size 1000 at server level (same as cell-2vcpu-v1, checked from its E2 traces: K_f,US = 126 + 21)"
+  },
+  "dataset": "citus-datagen cacbfdd, 100 tenants/region (EU 1-100, US 101-200), 200 users and 5000 events per tenant, global_users on, seed 42, 32 shards per table, 16/16 per worker; CSV identical to cell-2vcpu-v1",
+  "seed": 20261208,
+  "blocks": {
+    "W1_e2_fetch_size": {
+      "purpose": "E2 running example (GAC join versus regional pushdown) over the real WAN, with the US fetch count varied by the server fetch_size.",
+      "sql": "EXP 2 sql_gac_join and sql_pushdown, unchanged",
+      "session_settings": {
+        "citracer.capture_executor_segments": "on"
+      },
+      "states": {
+        "gac_join_fs5000": {
+          "fetch_size": 5000,
+          "expected_kf_us": 31
+        },
+        "gac_join_fs1000": {
+          "fetch_size": 1000,
+          "expected_kf_us": 147,
+          "note": "direct pair of cell-2vcpu-v1 E2"
+        },
+        "gac_join_fs500": {
+          "fetch_size": 500,
+          "expected_kf_us": 292
+        },
+        "pushdown": {
+          "fetch_size": 1000,
+          "expected_kf_us": 1
+        }
+      },
+      "fetch_size_change": "ALTER SERVER eu_citus and us_citus OPTIONS (SET fetch_size) before each run; restored to 1000 after the block",
+      "warmups": 1,
+      "repetitions": 3,
+      "order": "warmups in state order, then per round shuffled with the seed",
+      "nftables": "GAC input hook on wg0, ip saddr = us-coord-1 private address, tcp sport 5432 (same rules as wan-replikacija B2), read before and after every W1 run plus one idle window",
+      "predictions": [
+        "all states return the same 11-row result (pushdown carries 22 FDW rows, 11 per region)",
+        "t_ost,US grows linearly with K_f,US within one batch size and at least one RTT per extra fetch",
+        "pushdown speedup over gac_join at fetch_size 1000 far above the LAN 4.43x",
+        "nft payload - TCP_INFO is a constant per run independent of K_f; K_f contrasts agree within 0.1%"
+      ]
+    },
+    "W2_e3_h4_us": {
+      "purpose": "E3 H4 pair (colocated versus repartition) on the US region, so the tiny FDW output crosses the real WAN.",
+      "sql": "EXP 3 SQL with fdw_us instead of fdw_eu and WHERE e.tenant_id BETWEEN 101 AND 125 instead of <= 25 (the first 25 tenants of the region)",
+      "session_settings": {
+        "citracer.capture_executor_segments": "on"
+      },
+      "warmups": 1,
+      "repetitions": 3,
+      "order": "per round shuffled with the seed",
+      "predictions": [
+        "same result hash and the same small FDW bytes in both states",
+        "repartition much slower; the repartition subplan h_s carries most of the regional time; network wait stays small"
+      ]
+    },
+    "W3_e4_overhead": {
+      "purpose": "E4 isolated paired overhead over the real WAN.",
+      "sql": "EXP 4 sql_ov_fdw, unchanged (fetch_size 1000, as in cell-2vcpu-v1)",
+      "idle_arm": "psql on the GAC with SET work_mem = '4MB', time from psql start to end of CSV output (as cell-2vcpu-v1)",
+      "full_arm": "controller run without session settings, execution.duration_ms (as cell-2vcpu-v1)",
+      "warmups": 1,
+      "blocks": 6,
+      "order": "odd blocks idle first, even blocks full first",
+      "primary_outcome": "median over blocks of 100*(full/idle-1); 95% percentile bootstrap interval from 10000 resamples of whole blocks with the seed",
+      "known_limit": "the arms do not share the same time boundary (psql process and local connection are inside the idle arm only)"
+    }
+  },
+  "acceptance": "every measured trace valid=true, complete=true, issue_count=0, zero transport loss; expected row counts; constant result hash within a state; K_f,US within +/-3 of the plan in W1; no netem qdisc before and after",
+  "skipped": "E1 (local Gather Merge) and E5 (pgbench isolation): unrelated to the WAN",
+  "corrections_before_measured_runs": [
+    "2026-12-07T05:20Z: expected result rows fixed before any measured run. E2 returns 11 rows (the 22 in cell-2vcpu-v1 are the FDW rows of pushdown); E4 returns 8 rows (even tenant_id gives buckets 0, 2, 4, 6 per region). The first warmup W1-gac_join_fs5000-w completed on the cell but was stopped by the 22-row guard and is journaled as failed; it is re-run."
+  ]
+}

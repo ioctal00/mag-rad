@@ -1,0 +1,35 @@
+---
+citracer_controller_enabled: false
+citracer_controller_source_archive: "{{ lookup('env', 'CITRACER_CONTROLLER_SOURCE_ARCHIVE') }}"
+citracer_controller_install_dir: /opt/citracer-controller
+citracer_controller_config_dir: /etc/citracer-controller
+citracer_controller_data_dir: /var/lib/citracer-controller
+citracer_controller_user: citracer_controller
+citracer_controller_group: citracer_controller
+citracer_controller_server_id: "{{ inventory_hostname }}"
+citracer_controller_bind_host: "{{ private_ip | default('127.0.0.1') }}"
+citracer_controller_port: 8750
+citracer_controller_public_base_url: ""
+citracer_controller_api_token: "{{ lookup('env', 'CITRACER_SERVER_TOKEN') }}"
+citracer_controller_agent_token: "{{ lookup('env', 'CITRACER_AGENT_TOKEN') }}"
+citracer_controller_database_password: "{{ lookup('env', 'MASTER_REGIMES_POSTGRES_ADMIN_PASSWORD') }}"
+citracer_controller_database_role: postgres
+citracer_controller_database: analytics
+citracer_controller_regional_database: app
+citracer_controller_require_hook_capture: true
+citracer_controller_activity_sampling: true
+citracer_controller_max_query_seconds: 300
+citracer_controller_max_queued_runs: 16
+citracer_controller_max_result_bytes: 67108864
+citracer_controller_auto_explain_crosscheck: false
+citracer_controller_auth_required: >-
+  {{ (lookup('env', 'CITRACER_CONTROLLER_AUTH_REQUIRED') | default('true', true)) | bool }}
+citracer_controller_probe_targets_on_startup: true
+citracer_controller_target_probe_timeout_seconds: 3
+citracer_controller_cors_allowed_origins: []
+citracer_controller_client_cidr: >-
+  {{ (hostvars[groups.get('web_portals', [])[0]].private_ip ~ '/32')
+     if groups.get('web_portals', []) | length > 0 else
+     (private_ip ~ '/32') }}
+citracer_controller_agent_port: 8743
+citracer_controller_trace_catalog_file: "{{ citracer_controller_install_dir }}/examples/trace-catalog.example.json"

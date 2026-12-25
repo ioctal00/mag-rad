@@ -1,0 +1,3006 @@
+{
+  "background_executions": 4,
+  "conclusion": "No superiority in tested execution-path attribution. Additional byte observations are distinct from reconstruction of native identities.",
+  "main": {
+    "analyzer_sha256": "4630dabf6af7d832567ffcf2d962c01d371c7f9dccfa1d422d094cc6e9a279b7",
+    "cases": [
+      {
+        "arm": "native",
+        "case": "append_branches",
+        "end_to_end": {
+          "native_fetch_order": {
+            "exact": 64,
+            "group": 0,
+            "n": 64,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 0,
+            "group": 64,
+            "n": 64,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "exchange": {
+          "fetch_events": 0,
+          "linked_producer_target_fragments": 0,
+          "local_fragments": 0,
+          "native_bound_fetches": 0,
+          "native_bound_producers": 0,
+          "producer_events": 0,
+          "reference_file_bytes_known": 0,
+          "source_endpoint_mismatches": 0
+        },
+        "fdw": {
+          "native_initializer_order": [
+            {
+              "C": 2,
+              "E": 0,
+              "G": 0,
+              "N": 2,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "append_branches",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 2,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ],
+          "native_sql_session": [
+            {
+              "C": 0,
+              "E": 0,
+              "G": 2,
+              "N": 2,
+              "U": 2,
+              "U0": 0,
+              "adjudicated_accuracy": null,
+              "case": "append_branches",
+              "coverage": 0.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 2,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ]
+        },
+        "graph_translation": null,
+        "initializer_basis": "pg18_simple_serial_append",
+        "native_controls": {
+          "target_capture_off": true,
+          "target_trace_empty": true,
+          "worker_capture_off": true,
+          "worker_references": 64,
+          "worker_trace_empty": true
+        },
+        "native_inline_plans": 64,
+        "native_tasks": 64,
+        "production": {},
+        "required_log_nodes": [
+          "eu-analytics-1",
+          "eu-coord-1",
+          "eu-worker-1",
+          "eu-worker-2"
+        ],
+        "simultaneous_worker_samples": 0,
+        "unused_log_issues": [],
+        "worker_reference_exact": 64,
+        "worker_scores": {
+          "native_fetch_order": {
+            "exact": 64,
+            "group": 0,
+            "n": 64,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 0,
+            "group": 64,
+            "n": 64,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "workers_with_native_task_record": 64
+      },
+      {
+        "arm": "native",
+        "case": "concurrent_identical",
+        "end_to_end": {
+          "native_fetch_order": {
+            "exact": 4,
+            "group": 0,
+            "n": 4,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 4,
+            "group": 0,
+            "n": 4,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "exchange": {
+          "fetch_events": 0,
+          "linked_producer_target_fragments": 0,
+          "local_fragments": 0,
+          "native_bound_fetches": 0,
+          "native_bound_producers": 0,
+          "producer_events": 0,
+          "reference_file_bytes_known": 0,
+          "source_endpoint_mismatches": 0
+        },
+        "fdw": {
+          "native_initializer_order": [
+            {
+              "C": 2,
+              "E": 0,
+              "G": 0,
+              "N": 2,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "concurrent_identical",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 2,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ],
+          "native_sql_session": [
+            {
+              "C": 2,
+              "E": 0,
+              "G": 0,
+              "N": 2,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "concurrent_identical",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 2,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ]
+        },
+        "graph_translation": null,
+        "initializer_basis": "pg18_cte_or_unique_sql",
+        "native_controls": {
+          "target_capture_off": true,
+          "target_trace_empty": true,
+          "worker_capture_off": true,
+          "worker_references": 4,
+          "worker_trace_empty": true
+        },
+        "native_inline_plans": 4,
+        "native_tasks": 4,
+        "production": {},
+        "required_log_nodes": [
+          "eu-analytics-1",
+          "eu-coord-1",
+          "eu-worker-1",
+          "eu-worker-2",
+          "us-coord-1",
+          "us-worker-1",
+          "us-worker-2"
+        ],
+        "simultaneous_worker_samples": 0,
+        "unused_log_issues": [],
+        "worker_reference_exact": 4,
+        "worker_scores": {
+          "native_fetch_order": {
+            "exact": 4,
+            "group": 0,
+            "n": 4,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 4,
+            "group": 0,
+            "n": 4,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "workers_with_native_task_record": 4
+      },
+      {
+        "arm": "native",
+        "case": "multi_region",
+        "end_to_end": {
+          "native_fetch_order": {
+            "exact": 66,
+            "group": 0,
+            "n": 66,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 2,
+            "group": 64,
+            "n": 66,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "exchange": {
+          "fetch_events": 0,
+          "linked_producer_target_fragments": 0,
+          "local_fragments": 0,
+          "native_bound_fetches": 0,
+          "native_bound_producers": 0,
+          "producer_events": 0,
+          "reference_file_bytes_known": 0,
+          "source_endpoint_mismatches": 0
+        },
+        "fdw": {
+          "native_initializer_order": [
+            {
+              "C": 3,
+              "E": 0,
+              "G": 0,
+              "N": 3,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "multi_region",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 3,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ],
+          "native_sql_session": [
+            {
+              "C": 1,
+              "E": 0,
+              "G": 2,
+              "N": 3,
+              "U": 2,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "multi_region",
+              "coverage": 0.3333333333333333,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 3,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ]
+        },
+        "graph_translation": null,
+        "initializer_basis": "pg18_cte_or_unique_sql",
+        "native_controls": {
+          "target_capture_off": true,
+          "target_trace_empty": true,
+          "worker_capture_off": true,
+          "worker_references": 66,
+          "worker_trace_empty": true
+        },
+        "native_inline_plans": 66,
+        "native_tasks": 66,
+        "production": {},
+        "required_log_nodes": [
+          "eu-analytics-1",
+          "eu-coord-1",
+          "eu-worker-1",
+          "eu-worker-2",
+          "us-coord-1",
+          "us-worker-1",
+          "us-worker-2"
+        ],
+        "simultaneous_worker_samples": 0,
+        "unused_log_issues": [],
+        "worker_reference_exact": 66,
+        "worker_scores": {
+          "native_fetch_order": {
+            "exact": 66,
+            "group": 0,
+            "n": 66,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 2,
+            "group": 64,
+            "n": 66,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "workers_with_native_task_record": 66
+      },
+      {
+        "arm": "native",
+        "case": "repartition",
+        "end_to_end": {
+          "native_fetch_order": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "exchange": {
+          "fetch_events": 768,
+          "linked_producer_target_fragments": 768,
+          "local_fragments": 256,
+          "native_bound_fetches": 768,
+          "native_bound_producers": 64,
+          "producer_events": 64,
+          "reference_file_bytes_known": 0,
+          "source_endpoint_mismatches": 0
+        },
+        "fdw": {
+          "native_initializer_order": [
+            {
+              "C": 1,
+              "E": 0,
+              "G": 0,
+              "N": 1,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "repartition",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 1,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ],
+          "native_sql_session": [
+            {
+              "C": 1,
+              "E": 0,
+              "G": 0,
+              "N": 1,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "repartition",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 1,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ]
+        },
+        "graph_translation": null,
+        "initializer_basis": "pg18_cte_or_unique_sql",
+        "native_controls": {
+          "target_capture_off": true,
+          "target_trace_empty": true,
+          "worker_capture_off": true,
+          "worker_references": 72,
+          "worker_trace_empty": true
+        },
+        "native_inline_plans": 1,
+        "native_tasks": 1,
+        "production": {},
+        "required_log_nodes": [
+          "eu-analytics-1",
+          "eu-coord-1",
+          "eu-worker-1",
+          "eu-worker-2"
+        ],
+        "simultaneous_worker_samples": 0,
+        "unused_log_issues": [],
+        "worker_reference_exact": 72,
+        "worker_scores": {
+          "native_fetch_order": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "workers_with_native_task_record": 0
+      },
+      {
+        "arm": "full",
+        "case": "append_branches",
+        "end_to_end": {
+          "citracer": {
+            "exact": 64,
+            "group": 0,
+            "n": 64,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_fetch_order": {
+            "exact": 64,
+            "group": 0,
+            "n": 64,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 0,
+            "group": 64,
+            "n": 64,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "exchange": {
+          "fetch_events": 0,
+          "linked_producer_target_fragments": 0,
+          "local_fragments": 0,
+          "native_bound_fetches": 0,
+          "native_bound_producers": 0,
+          "producer_events": 0,
+          "reference_file_bytes_known": 0,
+          "source_endpoint_mismatches": 0
+        },
+        "fdw": {
+          "citracer": [
+            {
+              "C": 2,
+              "E": 0,
+              "G": 0,
+              "N": 2,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "append_branches",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 2,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ],
+          "native_initializer_order": [
+            {
+              "C": 2,
+              "E": 0,
+              "G": 0,
+              "N": 2,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "append_branches",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 2,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ],
+          "native_sql_session": [
+            {
+              "C": 0,
+              "E": 0,
+              "G": 2,
+              "N": 2,
+              "U": 2,
+              "U0": 0,
+              "adjudicated_accuracy": null,
+              "case": "append_branches",
+              "coverage": 0.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 2,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ]
+        },
+        "graph_translation": {
+          "graph_workers": 64,
+          "translated": 64,
+          "unverifiable_graph_nodes": []
+        },
+        "initializer_basis": "pg18_simple_serial_append",
+        "native_controls": null,
+        "native_inline_plans": 64,
+        "native_tasks": 64,
+        "production": {
+          "capture_quality": {
+            "invalid_nodes": [],
+            "loss_nodes": [],
+            "nodes": 10
+          },
+          "exchange_agreement": {
+            "different_producer_node": 0,
+            "file_bytes": {
+              "different": 0,
+              "equal": 0,
+              "nonunique": 0,
+              "unknown_measurement": 0,
+              "unknown_reference": 0
+            },
+            "measured_file_bytes": 0,
+            "missing_from_production": 0,
+            "native_fetches": 0,
+            "production_fetches": 0,
+            "same_producer_node": 0,
+            "same_target_backend_and_fragment_ids": 0,
+            "unexpected_production": 0,
+            "unknown_producer_node": 0
+          },
+          "fdw_bytes": 58799,
+          "fetch_events": 0,
+          "ordinary_task_worker_links": 64,
+          "producer_events": 0,
+          "repartition_stage_worker_links": 0,
+          "target_batches": 0,
+          "task_containment": {
+            "correct_owner_sql_endpoint": 64,
+            "missing_details": [],
+            "missing_from_graph": 0,
+            "reference_tasks": 64,
+            "runtime_tasks_outside_plan_reference": 0,
+            "unmatched_details": [],
+            "unmatched_plan_tasks": 0
+          },
+          "tasks": 64,
+          "worker_links": 64
+        },
+        "required_log_nodes": [
+          "eu-analytics-1",
+          "eu-coord-1",
+          "eu-worker-1",
+          "eu-worker-2"
+        ],
+        "simultaneous_worker_samples": 0,
+        "unused_log_issues": [],
+        "worker_reference_exact": 64,
+        "worker_scores": {
+          "citracer": {
+            "exact": 64,
+            "group": 0,
+            "n": 64,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_fetch_order": {
+            "exact": 64,
+            "group": 0,
+            "n": 64,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 0,
+            "group": 64,
+            "n": 64,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "workers_with_native_task_record": 64
+      },
+      {
+        "arm": "full",
+        "case": "concurrent_identical",
+        "end_to_end": {
+          "citracer": {
+            "exact": 4,
+            "group": 0,
+            "n": 4,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_fetch_order": {
+            "exact": 4,
+            "group": 0,
+            "n": 4,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 4,
+            "group": 0,
+            "n": 4,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "exchange": {
+          "fetch_events": 0,
+          "linked_producer_target_fragments": 0,
+          "local_fragments": 0,
+          "native_bound_fetches": 0,
+          "native_bound_producers": 0,
+          "producer_events": 0,
+          "reference_file_bytes_known": 0,
+          "source_endpoint_mismatches": 0
+        },
+        "fdw": {
+          "citracer": [
+            {
+              "C": 2,
+              "E": 0,
+              "G": 0,
+              "N": 2,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "concurrent_identical",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 2,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ],
+          "native_initializer_order": [
+            {
+              "C": 2,
+              "E": 0,
+              "G": 0,
+              "N": 2,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "concurrent_identical",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 2,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ],
+          "native_sql_session": [
+            {
+              "C": 2,
+              "E": 0,
+              "G": 0,
+              "N": 2,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "concurrent_identical",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 2,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ]
+        },
+        "graph_translation": {
+          "graph_workers": 4,
+          "translated": 4,
+          "unverifiable_graph_nodes": []
+        },
+        "initializer_basis": "pg18_cte_or_unique_sql",
+        "native_controls": null,
+        "native_inline_plans": 4,
+        "native_tasks": 4,
+        "production": {
+          "capture_quality": {
+            "invalid_nodes": [],
+            "loss_nodes": [],
+            "nodes": 10
+          },
+          "exchange_agreement": {
+            "different_producer_node": 0,
+            "file_bytes": {
+              "different": 0,
+              "equal": 0,
+              "nonunique": 0,
+              "unknown_measurement": 0,
+              "unknown_reference": 0
+            },
+            "measured_file_bytes": 0,
+            "missing_from_production": 0,
+            "native_fetches": 0,
+            "production_fetches": 0,
+            "same_producer_node": 0,
+            "same_target_backend_and_fragment_ids": 0,
+            "unexpected_production": 0,
+            "unknown_producer_node": 0
+          },
+          "fdw_bytes": 248712,
+          "fetch_events": 0,
+          "ordinary_task_worker_links": 4,
+          "producer_events": 0,
+          "repartition_stage_worker_links": 0,
+          "target_batches": 0,
+          "task_containment": {
+            "correct_owner_sql_endpoint": 4,
+            "missing_details": [],
+            "missing_from_graph": 0,
+            "reference_tasks": 4,
+            "runtime_tasks_outside_plan_reference": 0,
+            "unmatched_details": [],
+            "unmatched_plan_tasks": 0
+          },
+          "tasks": 4,
+          "worker_links": 4
+        },
+        "required_log_nodes": [
+          "eu-analytics-1",
+          "eu-coord-1",
+          "eu-worker-1",
+          "eu-worker-2",
+          "us-coord-1",
+          "us-worker-1",
+          "us-worker-2"
+        ],
+        "simultaneous_worker_samples": 0,
+        "unused_log_issues": [],
+        "worker_reference_exact": 4,
+        "worker_scores": {
+          "citracer": {
+            "exact": 4,
+            "group": 0,
+            "n": 4,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_fetch_order": {
+            "exact": 4,
+            "group": 0,
+            "n": 4,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 4,
+            "group": 0,
+            "n": 4,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "workers_with_native_task_record": 4
+      },
+      {
+        "arm": "full",
+        "case": "multi_region",
+        "end_to_end": {
+          "citracer": {
+            "exact": 66,
+            "group": 0,
+            "n": 66,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_fetch_order": {
+            "exact": 66,
+            "group": 0,
+            "n": 66,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 2,
+            "group": 64,
+            "n": 66,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "exchange": {
+          "fetch_events": 0,
+          "linked_producer_target_fragments": 0,
+          "local_fragments": 0,
+          "native_bound_fetches": 0,
+          "native_bound_producers": 0,
+          "producer_events": 0,
+          "reference_file_bytes_known": 0,
+          "source_endpoint_mismatches": 0
+        },
+        "fdw": {
+          "citracer": [
+            {
+              "C": 3,
+              "E": 0,
+              "G": 0,
+              "N": 3,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "multi_region",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 3,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ],
+          "native_initializer_order": [
+            {
+              "C": 3,
+              "E": 0,
+              "G": 0,
+              "N": 3,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "multi_region",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 3,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ],
+          "native_sql_session": [
+            {
+              "C": 1,
+              "E": 0,
+              "G": 2,
+              "N": 3,
+              "U": 2,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "multi_region",
+              "coverage": 0.3333333333333333,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 3,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ]
+        },
+        "graph_translation": {
+          "graph_workers": 66,
+          "translated": 66,
+          "unverifiable_graph_nodes": []
+        },
+        "initializer_basis": "pg18_cte_or_unique_sql",
+        "native_controls": null,
+        "native_inline_plans": 66,
+        "native_tasks": 66,
+        "production": {
+          "capture_quality": {
+            "invalid_nodes": [],
+            "loss_nodes": [],
+            "nodes": 10
+          },
+          "exchange_agreement": {
+            "different_producer_node": 0,
+            "file_bytes": {
+              "different": 0,
+              "equal": 0,
+              "nonunique": 0,
+              "unknown_measurement": 0,
+              "unknown_reference": 0
+            },
+            "measured_file_bytes": 0,
+            "missing_from_production": 0,
+            "native_fetches": 0,
+            "production_fetches": 0,
+            "same_producer_node": 0,
+            "same_target_backend_and_fragment_ids": 0,
+            "unexpected_production": 0,
+            "unknown_producer_node": 0
+          },
+          "fdw_bytes": 71867,
+          "fetch_events": 0,
+          "ordinary_task_worker_links": 66,
+          "producer_events": 0,
+          "repartition_stage_worker_links": 0,
+          "target_batches": 0,
+          "task_containment": {
+            "correct_owner_sql_endpoint": 66,
+            "missing_details": [],
+            "missing_from_graph": 0,
+            "reference_tasks": 66,
+            "runtime_tasks_outside_plan_reference": 0,
+            "unmatched_details": [],
+            "unmatched_plan_tasks": 0
+          },
+          "tasks": 66,
+          "worker_links": 66
+        },
+        "required_log_nodes": [
+          "eu-analytics-1",
+          "eu-coord-1",
+          "eu-worker-1",
+          "eu-worker-2",
+          "us-coord-1",
+          "us-worker-1",
+          "us-worker-2"
+        ],
+        "simultaneous_worker_samples": 0,
+        "unused_log_issues": [],
+        "worker_reference_exact": 66,
+        "worker_scores": {
+          "citracer": {
+            "exact": 66,
+            "group": 0,
+            "n": 66,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_fetch_order": {
+            "exact": 66,
+            "group": 0,
+            "n": 66,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 2,
+            "group": 64,
+            "n": 66,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "workers_with_native_task_record": 66
+      },
+      {
+        "arm": "full",
+        "case": "repartition",
+        "end_to_end": {
+          "citracer": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_fetch_order": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "exchange": {
+          "fetch_events": 768,
+          "linked_producer_target_fragments": 768,
+          "local_fragments": 256,
+          "native_bound_fetches": 768,
+          "native_bound_producers": 64,
+          "producer_events": 64,
+          "reference_file_bytes_known": 0,
+          "source_endpoint_mismatches": 0
+        },
+        "fdw": {
+          "citracer": [
+            {
+              "C": 1,
+              "E": 0,
+              "G": 0,
+              "N": 1,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "repartition",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 1,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ],
+          "native_initializer_order": [
+            {
+              "C": 1,
+              "E": 0,
+              "G": 0,
+              "N": 1,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "repartition",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 1,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ],
+          "native_sql_session": [
+            {
+              "C": 1,
+              "E": 0,
+              "G": 0,
+              "N": 1,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "repartition",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 1,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ]
+        },
+        "graph_translation": {
+          "graph_workers": 72,
+          "translated": 72,
+          "unverifiable_graph_nodes": []
+        },
+        "initializer_basis": "pg18_cte_or_unique_sql",
+        "native_controls": null,
+        "native_inline_plans": 1,
+        "native_tasks": 1,
+        "production": {
+          "capture_quality": {
+            "invalid_nodes": [],
+            "loss_nodes": [],
+            "nodes": 10
+          },
+          "exchange_agreement": {
+            "different_producer_node": 0,
+            "file_bytes": {
+              "different": 0,
+              "equal": 0,
+              "nonunique": 0,
+              "unknown_measurement": 0,
+              "unknown_reference": 768
+            },
+            "measured_file_bytes": 768,
+            "missing_from_production": 0,
+            "native_fetches": 768,
+            "production_fetches": 768,
+            "same_producer_node": 768,
+            "same_target_backend_and_fragment_ids": 768,
+            "unexpected_production": 0,
+            "unknown_producer_node": 0
+          },
+          "fdw_bytes": 824994,
+          "fetch_events": 768,
+          "ordinary_task_worker_links": 0,
+          "producer_events": 64,
+          "repartition_stage_worker_links": 72,
+          "target_batches": 768,
+          "task_containment": {
+            "correct_owner_sql_endpoint": 1,
+            "missing_details": [],
+            "missing_from_graph": 0,
+            "reference_tasks": 1,
+            "runtime_tasks_outside_plan_reference": 0,
+            "unmatched_details": [],
+            "unmatched_plan_tasks": 0
+          },
+          "tasks": 1,
+          "worker_links": 72
+        },
+        "required_log_nodes": [
+          "eu-analytics-1",
+          "eu-coord-1",
+          "eu-worker-1",
+          "eu-worker-2"
+        ],
+        "simultaneous_worker_samples": 0,
+        "unused_log_issues": [
+          "us-coord-1"
+        ],
+        "worker_reference_exact": 72,
+        "worker_scores": {
+          "citracer": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_fetch_order": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "workers_with_native_task_record": 0
+      }
+    ],
+    "failures": [],
+    "restoration_verified": true,
+    "source_sha256": {
+      "code/PROTOCOL.md": "e207b7acafe5e88961a47770f08411fe4dea8340d494f27989f8d6bf1163328e",
+      "code/analyze.py": "c211e8c548d373503c1c17a2532864bb0a33ef380b86dcec507082e09da013a4",
+      "code/reference_observer.c": "e35d292c70e3a7d84ff890cfb29dcde6dfab5403710312264fa6300ce00c13ce",
+      "code/run.py": "f2449fde880e8cefd63c964e8316ffb436b0e0b2c13b4be6742384397654f1dc",
+      "code/test_comparison.py": "e9b947e6920e34533251d976ec128ab6f462e03562ab5cf9a0765d9a930f53e0",
+      "completion.json": "a11ee94034461cacbe5288c90ef64503e909af47df765be428cbc1096cc4dd1d",
+      "controller-health.json": "690529d07420e61e9399efc3ae1708f14fb50fc53346bce3b8f9f6b66317e12a",
+      "created-view.sql": "42dab9111ce82d2bc96e3aa0ab6396b986382967756d42770f95a5207cbdead4",
+      "environment-after.json": "c78ee78cf074507ce4ae9477151ea2c274dc1c084e47ca45377800bd7add8ebd",
+      "environment-before.json": "c78ee78cf074507ce4ae9477151ea2c274dc1c084e47ca45377800bd7add8ebd",
+      "environment-test.json": "753d2f15e254c030bffca3e94a385bab394818e1483add0fad8cbf3bf26ca73b",
+      "foreign-catalog.json": "9d2a2f76af5d7d9c97aace8ac3b95fecec6050551fcd632d27dca057f692b568",
+      "full/append_branches/artifact-index.json": "5fa9a9d5a7bac3238fa7714a7ff35f703630f58a66ecfcb31423a86215fceb26",
+      "full/append_branches/capture/node-health.json": "0ec95eed5d3c73f75b030221786a3bc6c0a0064ca97874a201dea1cc357b11ea",
+      "full/append_branches/capture/nodes/apac-coord-1/20261017T100033.779471Z--native-v3-append-branches--apac-coord-1/capture-manifest.json": "758c30f76820ac068124ed20e5da94f123fd079a939cd6788ede1d91506177a9",
+      "full/append_branches/capture/nodes/apac-coord-1/20261017T100033.779471Z--native-v3-append-branches--apac-coord-1/postgres-hook-events.json": "e8178f2713bea5da00b3eb06b582f5afaf4a4d5aa28198e604df68ee487a23b0",
+      "full/append_branches/capture/nodes/apac-worker-1/20261017T100033.779471Z--native-v3-append-branches--apac-worker-1/capture-manifest.json": "6d95bc783af440f7c209136590dcd2d72e36237d232493d09892240910cc53df",
+      "full/append_branches/capture/nodes/apac-worker-1/20261017T100033.779471Z--native-v3-append-branches--apac-worker-1/postgres-hook-events.json": "3c8b2698ec90452f31b2a83cf6e5296e0aaacd4f559a513232f4a245f6fe6f25",
+      "full/append_branches/capture/nodes/apac-worker-2/20261017T100033.779471Z--native-v3-append-branches--apac-worker-2/capture-manifest.json": "47ab7414f72b4063d275882c387f5d319fad94885a6714b1285430f8323ed00c",
+      "full/append_branches/capture/nodes/apac-worker-2/20261017T100033.779471Z--native-v3-append-branches--apac-worker-2/postgres-hook-events.json": "bb0d5388895c6bd5918ffec941beb0395347d430e56b0486c7e069368af434b4",
+      "full/append_branches/capture/nodes/distributed-capture.json": "19946320d3e7d4080822ecf0219f59154bd8fa17e689e52af6f9df5e72978022",
+      "full/append_branches/capture/nodes/eu-analytics-1/20261017T100033.779471Z--native-v3-append-branches--eu-analytics-1/capture-manifest.json": "5fc7274a1eebebde4422acf9bb4b36dadcd358852da1609ab6e589258cdb45d8",
+      "full/append_branches/capture/nodes/eu-analytics-1/20261017T100033.779471Z--native-v3-append-branches--eu-analytics-1/postgres-hook-events.json": "bcffa6a5de9ea07f3ef3f91d0ce3932270d6caae4dd0fa0991f9cc949dd63b7b",
+      "full/append_branches/capture/nodes/eu-coord-1/20261017T100033.779471Z--native-v3-append-branches--eu-coord-1/capture-manifest.json": "337195958668a2ed716fa90bd40e6cddd79dc6613de711b7800b9b4e8c7af7d2",
+      "full/append_branches/capture/nodes/eu-coord-1/20261017T100033.779471Z--native-v3-append-branches--eu-coord-1/postgres-hook-events.json": "0f9662226727b0b7e69216f3246dd16e47ed672e9708ca51dc62d00e58cd682d",
+      "full/append_branches/capture/nodes/eu-worker-1/20261017T100033.779471Z--native-v3-append-branches--eu-worker-1/capture-manifest.json": "864b1a9ec8388ef3fc007515e2bfc1fa5eaf53268fd3777c1c2a6ab359914ee0",
+      "full/append_branches/capture/nodes/eu-worker-1/20261017T100033.779471Z--native-v3-append-branches--eu-worker-1/postgres-hook-events.json": "98a3d7aba7ed6572836357a5b2ce29456d9bbae05446a0c164faabe133243639",
+      "full/append_branches/capture/nodes/eu-worker-2/20261017T100033.779471Z--native-v3-append-branches--eu-worker-2/capture-manifest.json": "acff9959cae2f51f4d3c539d3dcd3c5e6a983d712a7686c2e042b53edb96e11d",
+      "full/append_branches/capture/nodes/eu-worker-2/20261017T100033.779471Z--native-v3-append-branches--eu-worker-2/postgres-hook-events.json": "b6c6cda1615507923c421c38765d8f67ee4cbcb80387caf6e78c1ae86ea23d5e",
+      "full/append_branches/capture/nodes/us-coord-1/20261017T100033.779471Z--native-v3-append-branches--us-coord-1/capture-manifest.json": "78793fe0502943e6f15c538148b796b70082bf324958aac3c4ff85e94fa67f3d",
+      "full/append_branches/capture/nodes/us-coord-1/20261017T100033.779471Z--native-v3-append-branches--us-coord-1/postgres-hook-events.json": "6d68c1b963e855059b8f3bd21df309830c75405a0fb767e954d14e12f116484e",
+      "full/append_branches/capture/nodes/us-worker-1/20261017T100033.779471Z--native-v3-append-branches--us-worker-1/capture-manifest.json": "628e45e7ce205c8ff68b58911b80b2a88c1961c84f953a46c3f38e479c1df0d5",
+      "full/append_branches/capture/nodes/us-worker-1/20261017T100033.779471Z--native-v3-append-branches--us-worker-1/postgres-hook-events.json": "0bc6366ba27ff5bb3ca20e59da49a89bbc4e6b1d241ec35e49354fdd5e8e8f23",
+      "full/append_branches/capture/nodes/us-worker-2/20261017T100033.779471Z--native-v3-append-branches--us-worker-2/capture-manifest.json": "4468dfdaf40e52f13e098b52346eaa3d67cf6fd0331c7d2dbde50f805d998535",
+      "full/append_branches/capture/nodes/us-worker-2/20261017T100033.779471Z--native-v3-append-branches--us-worker-2/postgres-hook-events.json": "55c2b8e51d9ecbb270efdfa871e465e3db813a16c3fd42741e7f84ad46d92b32",
+      "full/append_branches/execution/execution.json": "102ae6744057c3cd17873a54eb8147c57a490ed8b30645a2b5a2e8f44f1803fe",
+      "full/append_branches/execution/session.sql": "ca37f99d0955fa73791e789cf9078bd6289af3f1ff6b2915d3316327a6ca5d58",
+      "full/append_branches/execution/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "full/append_branches/log-starts.json": "a1f390cf891a180449cdb34e5a5cdd333e389338da2d2793bfc4d16cc7eb3ea7",
+      "full/append_branches/logs/eu-analytics-1.json": "b64a6c60f964a3b61edc4c13006f04d8b242bb9884444e97631dee3c837c1b21",
+      "full/append_branches/logs/eu-analytics-1.log": "d590c761c837e84c0241494ae7d28c56db9e500789cc93dd5d0ca757358d81de",
+      "full/append_branches/logs/eu-coord-1.json": "df25f2ee7dced2b012a74826256d06bb144faa70c0807a02a50894c0e885d87d",
+      "full/append_branches/logs/eu-coord-1.log": "4ad249ffec88b3da2dd5c6fbf235bbf7e1d8b7d349d79a901db6ddc527bfed99",
+      "full/append_branches/logs/eu-worker-1.json": "bd8412f94c2e844d70bd65990517fad91a6507514febcfa14471a4e585cd2b1c",
+      "full/append_branches/logs/eu-worker-1.log": "611787a557cd2b3f7251166b2da79c1412f34ec8ded1216c4fa457c3053997e4",
+      "full/append_branches/logs/eu-worker-2.json": "8b5c798075eaafdc2ed831af56967c97852cc1c475cc8f0015b55a1343862476",
+      "full/append_branches/logs/eu-worker-2.log": "dcd4da89db59ac97b790c1ef0bc608cfda86976a815d3927b8d3023e72e7cbf9",
+      "full/append_branches/logs/us-coord-1.json": "40a3ae8d5207cc1231f0fbacc9627569d33077336eb32b28cd3956aa20d1ec7d",
+      "full/append_branches/logs/us-coord-1.log": "e1c49f4d6205c04d5fa69b0d81b0150376632683b726f926ab9cbf320409904f",
+      "full/append_branches/logs/us-worker-1.json": "3a2908fed228e76d9cde86513b6c571809ae3d7c36c8836b2ab921bb00b5e3f9",
+      "full/append_branches/logs/us-worker-1.log": "f4132899f49725fba1a4474bb7b8093cd19e182e394b5a05883a7fa25118a120",
+      "full/append_branches/logs/us-worker-2.json": "fe26aba6650a66933030f8d404c3a696bc11a03d13af5ca1a0282e7ec79b655e",
+      "full/append_branches/logs/us-worker-2.log": "cc9f4a884c9673d4ddd986cb9a21bc73b666e9cd2408b470ca8b0520b463fba5",
+      "full/append_branches/request.json": "99194209f31bd27fe81afc0808926a936a5330b04c443ff999c41b49088140b0",
+      "full/append_branches/source/collector-bundle.json": "f87077de877c5bc3da22f13c0aba34b592898daca0bd1575b198b6aa59d83752",
+      "full/append_branches/sql.sql": "8fb88365ca23773a65101057db5c55bdefbac1252f685224859354a8c3779128",
+      "full/append_branches/state.json": "83ea1c5e8542722a4fcdd6c1709c4043b0fe184e0665cc2e0e3f78b3a61a8dc9",
+      "full/append_branches/submitted.json": "328347d21aec4efc83dafb4c50257df757b3bc9ca1dec0baa06365e20e34ec29",
+      "full/append_branches/trace/trace-document.json": "12d62082b14ac59147e0406fbd533238c5bb13e44e8b3ee2dd9592bd6b26d4db",
+      "full/append_branches/views/operator-graph.json": "a7be3ec97f6e0a18d3bfcf4b1dbdd869261b154a1e37f15e550de77a70d5432a",
+      "full/append_branches/worker-concurrency.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "full/concurrent_identical/artifact-index.json": "42c41e7ac3a5a0ff542910245ca9a4856f6b1c9bafaa02db3296e530fae62bf0",
+      "full/concurrent_identical/capture/node-health.json": "45e49279d72d5703426c53b9899ee72d23a87af2a63b49d574fd168c944b15bb",
+      "full/concurrent_identical/capture/nodes/apac-coord-1/20261017T100107.390215Z--native-v3-concurrent-identical--apac-coord-1/capture-manifest.json": "6a8b2cd3c1f0a5416d936b92eac6d292bdf7453acad787a89a9401aa982e79a3",
+      "full/concurrent_identical/capture/nodes/apac-coord-1/20261017T100107.390215Z--native-v3-concurrent-identical--apac-coord-1/postgres-hook-events.json": "6442da5f68bc139f6d1ed9f46362803c835a9fc1b497941051a76c3c448c1acc",
+      "full/concurrent_identical/capture/nodes/apac-worker-1/20261017T100107.390215Z--native-v3-concurrent-identical--apac-worker-1/capture-manifest.json": "530d2a0b07890bf89990bf254f98b826dfba21d8ef8adf5b4b5fd4cab128a54f",
+      "full/concurrent_identical/capture/nodes/apac-worker-1/20261017T100107.390215Z--native-v3-concurrent-identical--apac-worker-1/postgres-hook-events.json": "05673015d1edfda6ebf2a117563d69c8afa71834bc7002cc9827dc778f8736d3",
+      "full/concurrent_identical/capture/nodes/apac-worker-2/20261017T100107.390215Z--native-v3-concurrent-identical--apac-worker-2/capture-manifest.json": "2caae1e7ce32836861bfb129443173ccea148a59ec2b2db8d872287eb7437e8b",
+      "full/concurrent_identical/capture/nodes/apac-worker-2/20261017T100107.390215Z--native-v3-concurrent-identical--apac-worker-2/postgres-hook-events.json": "05025efdf849df414fd423c6d05fc9ec553d26ebc386ed1445ccec86f471c978",
+      "full/concurrent_identical/capture/nodes/distributed-capture.json": "efbb3b807b942deb72a7705e6d1b6955d8fbd5b7eed5c902bd31a0649624baa4",
+      "full/concurrent_identical/capture/nodes/eu-analytics-1/20261017T100107.390215Z--native-v3-concurrent-identical--eu-analytics-1/capture-manifest.json": "4fe1bba5a379fd5f13b464aa407cea7e26c8533d2af6c4baf9d3644e6e93503e",
+      "full/concurrent_identical/capture/nodes/eu-analytics-1/20261017T100107.390215Z--native-v3-concurrent-identical--eu-analytics-1/postgres-hook-events.json": "2b78af5e8212b66cb700b07d8688c2c489543bcbf5d0e92dcb58938ae0152050",
+      "full/concurrent_identical/capture/nodes/eu-coord-1/20261017T100107.390215Z--native-v3-concurrent-identical--eu-coord-1/capture-manifest.json": "f15725d7f4a31c0f1513f0646d5b0e0ed96730e53b6af23c98f42ac46357fbbc",
+      "full/concurrent_identical/capture/nodes/eu-coord-1/20261017T100107.390215Z--native-v3-concurrent-identical--eu-coord-1/postgres-hook-events.json": "f56f1df24db47ee3147aa5d8082f303b913b444c52687bb68e4d0c8c3212e5e6",
+      "full/concurrent_identical/capture/nodes/eu-worker-1/20261017T100107.390215Z--native-v3-concurrent-identical--eu-worker-1/capture-manifest.json": "eb69456567e781c44aebff13208f3923dd585c99b756bb2cc97aa506ab713a90",
+      "full/concurrent_identical/capture/nodes/eu-worker-1/20261017T100107.390215Z--native-v3-concurrent-identical--eu-worker-1/postgres-hook-events.json": "f32477307b34415648472b9b407aa317b6009648b81e708beb7fcde6f091a24e",
+      "full/concurrent_identical/capture/nodes/eu-worker-2/20261017T100107.390215Z--native-v3-concurrent-identical--eu-worker-2/capture-manifest.json": "c77d5d427857987e2e08cade4f696266dea5871aaf14d3dc4eeb1f1f3ddcecab",
+      "full/concurrent_identical/capture/nodes/eu-worker-2/20261017T100107.390215Z--native-v3-concurrent-identical--eu-worker-2/postgres-hook-events.json": "8c4ec4422013047857c21f84960c0058b55ae7d3c8bf1b85746f2147f31e2187",
+      "full/concurrent_identical/capture/nodes/us-coord-1/20261017T100107.390215Z--native-v3-concurrent-identical--us-coord-1/capture-manifest.json": "16d3cd7606a510b653646274f332cd775c2a03b8ac5ec4a32df21fe880a55498",
+      "full/concurrent_identical/capture/nodes/us-coord-1/20261017T100107.390215Z--native-v3-concurrent-identical--us-coord-1/postgres-hook-events.json": "5a118778064717939a353f868e94f67829286ade5d062d2e0bd370624db82c75",
+      "full/concurrent_identical/capture/nodes/us-worker-1/20261017T100107.390215Z--native-v3-concurrent-identical--us-worker-1/capture-manifest.json": "22e42616d3e9a6755a6aa45ea0b1f68e6fc0efcb20d8da8af0d0d370cb3ca0c8",
+      "full/concurrent_identical/capture/nodes/us-worker-1/20261017T100107.390215Z--native-v3-concurrent-identical--us-worker-1/postgres-hook-events.json": "843833f0b824a0a5a0718fa005dacf4417d219bde099a8388884d894a99b9cfd",
+      "full/concurrent_identical/capture/nodes/us-worker-2/20261017T100107.390215Z--native-v3-concurrent-identical--us-worker-2/capture-manifest.json": "ba94702d447b7635669f07bb002273364c65288bf928c449f1f5dee90f77ba41",
+      "full/concurrent_identical/capture/nodes/us-worker-2/20261017T100107.390215Z--native-v3-concurrent-identical--us-worker-2/postgres-hook-events.json": "8f05d8b9056e7c85eefb60457ffa18b6206a9a27b882f739ad911f8c81406e0c",
+      "full/concurrent_identical/execution/execution.json": "675c7481a4887afb0dfcae95df708d7b1727232b6376ae4256c3ad9149281302",
+      "full/concurrent_identical/execution/session.sql": "b5ba2631147035f28c4992ac046f7959ff2de035944d4722ec71d467224ff795",
+      "full/concurrent_identical/execution/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "full/concurrent_identical/log-starts.json": "c037c4097a27d5138b9c0dcc160ffeddc7bfbf6980e5638bbbfde13665640c9f",
+      "full/concurrent_identical/logs/eu-analytics-1.json": "7196a4eae1b195a4517b60414f7bed3979f463b6220e6c00f0e9649023ae502d",
+      "full/concurrent_identical/logs/eu-analytics-1.log": "10b91a094fc946671e31cd5746a6b37197c91c69706d4e9e9f76c7f6b4d318e4",
+      "full/concurrent_identical/logs/eu-coord-1.json": "937938fa4038ee5a387527c7db5ed9c048c2675d2265372c172aab46302b4fb7",
+      "full/concurrent_identical/logs/eu-coord-1.log": "d2f39e022508fb22eb6b6fa04c300a306c3c0d65e500b1df5de9f48f56f4b258",
+      "full/concurrent_identical/logs/eu-worker-1.json": "8c4b7f8016930e9f2fdcc67d5a5bbed281fff194544f71207669708fd8822a81",
+      "full/concurrent_identical/logs/eu-worker-1.log": "74892084875f73370d0e0e5b0d0d04afc95e8cd07c4c5e2ad9514238bdca8001",
+      "full/concurrent_identical/logs/eu-worker-2.json": "bb0dbb7dee3b493f54acaca83f932813b75d7bce44ed50766f767568c720f23a",
+      "full/concurrent_identical/logs/eu-worker-2.log": "c6971828d3e7f0fbfc78bc79f9884706400d4e1d31206a86fcefa7153c90ae01",
+      "full/concurrent_identical/logs/us-coord-1.json": "a593763fd4e347bf0455b7afdc04a15f201d2cd34b9c622063e2359a206bc253",
+      "full/concurrent_identical/logs/us-coord-1.log": "f5fbaf496812106a0154c7d2ee33f6f184ce067352f7220e32076ff302317fcf",
+      "full/concurrent_identical/logs/us-worker-1.json": "887cab75455680bca729764e81d2fb16e512245218973041182448de1622f890",
+      "full/concurrent_identical/logs/us-worker-1.log": "6d62185044f0c87935126a07c0385e5f45db60a6c7617fc41c6b58d12c966ce1",
+      "full/concurrent_identical/logs/us-worker-2.json": "bd9bc5f2faf3717746ea2d15ce4c83d4c58a37ed3e39ba0bec8c70a1500ec6e8",
+      "full/concurrent_identical/logs/us-worker-2.log": "392d5b564870905b1203cf8dca16b7f13587b8442dc8af7b70432fd408992faf",
+      "full/concurrent_identical/noise-session.json": "2a0eac6d0b9c7533c7c87a9b1b284b63d97ee2c26c5b59964bc5fd6267a9d68f",
+      "full/concurrent_identical/request.json": "b143ba6ec76a776f6daefb1af1293129b3f2f48082f1a07ea787bf73a721153e",
+      "full/concurrent_identical/source/collector-bundle.json": "c32efc4a9c60732ded61bffab30ddf07bfb253fc52642697a8cbe504a30ee100",
+      "full/concurrent_identical/sql.sql": "c9a8c38048c1a1625a6164b2d6c1e99ad6fbd17c64105348711a437473fc558e",
+      "full/concurrent_identical/state.json": "9887ed522da00d47b8bc8e5f5845be662773d9b773bb495cc38242c39f9570d4",
+      "full/concurrent_identical/submitted.json": "0fec452db8c3083e689ba084911ab56bc31b9b703388519d678607a4fb8506ac",
+      "full/concurrent_identical/trace/trace-document.json": "8890d307d7bde6df24a37cec18fe54f64c3de25ec81a6b52b078f0c6f409704d",
+      "full/concurrent_identical/views/operator-graph.json": "1051ab443f7d87b532699b82c9e9badda9d8815b91fb0b82b9c7973cdfce76c0",
+      "full/concurrent_identical/worker-concurrency.json": "3f893b4dcacc4a3f77ca38dd0980966035b900ed57a30e6dd989bfb54dee46a1",
+      "full/multi_region/artifact-index.json": "ae5420dcff16e057eba717cd27f09c736977caca1ca3a37e8087d0421abe8ab5",
+      "full/multi_region/capture/node-health.json": "757291f3cded19d251548622e2a951c2048efeba678650cfeaee50112fda4adb",
+      "full/multi_region/capture/nodes/apac-coord-1/20261017T100000.454304Z--native-v3-multi-region--apac-coord-1/capture-manifest.json": "c6a92b51599d86e437ae782e4b397307c5aaef18d1bfde04071bf4f14d0ad9a0",
+      "full/multi_region/capture/nodes/apac-coord-1/20261017T100000.454304Z--native-v3-multi-region--apac-coord-1/postgres-hook-events.json": "085679d20c58d2474c60d995a3bda89133dfba13d61d666367018759f976f434",
+      "full/multi_region/capture/nodes/apac-worker-1/20261017T100000.454304Z--native-v3-multi-region--apac-worker-1/capture-manifest.json": "b81af1bb21bb82a84538bc768180452f0fad44f53f86e180330c326ce2da7f00",
+      "full/multi_region/capture/nodes/apac-worker-1/20261017T100000.454304Z--native-v3-multi-region--apac-worker-1/postgres-hook-events.json": "eb541400324bbff89cbcb5c86b2c6aa269be5c4ea9b06363f1bc3695b9b3465d",
+      "full/multi_region/capture/nodes/apac-worker-2/20261017T100000.454304Z--native-v3-multi-region--apac-worker-2/capture-manifest.json": "a9283590464eedf7486fcf3fd22c041f50fb7a0425c48683642c364050299647",
+      "full/multi_region/capture/nodes/apac-worker-2/20261017T100000.454304Z--native-v3-multi-region--apac-worker-2/postgres-hook-events.json": "2675568ddc39d4368f1d75910ec3591840486a79875cc79ff020edb5ae55ad05",
+      "full/multi_region/capture/nodes/distributed-capture.json": "0b7e9a70589e8a5b204b001a96d68a7c9ef07a86dd8362cd3f14781365a24bff",
+      "full/multi_region/capture/nodes/eu-analytics-1/20261017T100000.454304Z--native-v3-multi-region--eu-analytics-1/capture-manifest.json": "277895d5324a85b4b1c0e9cc4199d0325f5736e57946a61d8e3cee4c2dde2db8",
+      "full/multi_region/capture/nodes/eu-analytics-1/20261017T100000.454304Z--native-v3-multi-region--eu-analytics-1/postgres-hook-events.json": "274acf274a810c40518e659aec14c4f11d90437b59dc8d0fd5da30e2b0eb5419",
+      "full/multi_region/capture/nodes/eu-coord-1/20261017T100000.454304Z--native-v3-multi-region--eu-coord-1/capture-manifest.json": "db2b9df86c9ffefcc7682141051549d2a664f0aabab29aa59b195e8833c58f39",
+      "full/multi_region/capture/nodes/eu-coord-1/20261017T100000.454304Z--native-v3-multi-region--eu-coord-1/postgres-hook-events.json": "3d905872954111c0be77d5a223857b0bd6973b72d5ac273a4eef19cfdb48ff53",
+      "full/multi_region/capture/nodes/eu-worker-1/20261017T100000.454304Z--native-v3-multi-region--eu-worker-1/capture-manifest.json": "ad6e4fc3a73777c2fc1f34775ba0b940fab5fa557e828759cfbf18b0bb02526a",
+      "full/multi_region/capture/nodes/eu-worker-1/20261017T100000.454304Z--native-v3-multi-region--eu-worker-1/postgres-hook-events.json": "15ffffb69c7167e04065c5e263209dbd22e557463eae129dbad91f8d18c29b6f",
+      "full/multi_region/capture/nodes/eu-worker-2/20261017T100000.454304Z--native-v3-multi-region--eu-worker-2/capture-manifest.json": "abdfd217cb4b7d612876aedd49cc67e8a811d057e8cf3b50d03ddf1bf1735f85",
+      "full/multi_region/capture/nodes/eu-worker-2/20261017T100000.454304Z--native-v3-multi-region--eu-worker-2/postgres-hook-events.json": "88ff74a9e65df01f2608576eb67142faeb544a6e4597888884b2724fae59c58d",
+      "full/multi_region/capture/nodes/us-coord-1/20261017T100000.454304Z--native-v3-multi-region--us-coord-1/capture-manifest.json": "ce3b9568f3913b55c9f4f00fe2a45344f73525bd4a492fb5234d5ea0052371ad",
+      "full/multi_region/capture/nodes/us-coord-1/20261017T100000.454304Z--native-v3-multi-region--us-coord-1/postgres-hook-events.json": "ee93d4559a37d6b3f9e93a9fd5c639cb8fe84b939f28b65f5cf97394b598883f",
+      "full/multi_region/capture/nodes/us-worker-1/20261017T100000.454304Z--native-v3-multi-region--us-worker-1/capture-manifest.json": "e5f70fda2a8c581aef370a9c314ff95d89bac2d294d1d15095c7cf35f35627c2",
+      "full/multi_region/capture/nodes/us-worker-1/20261017T100000.454304Z--native-v3-multi-region--us-worker-1/postgres-hook-events.json": "035504fbbd21e8a53c7d1735630bf1baa49bffdbffda271df90f392eafdf9270",
+      "full/multi_region/capture/nodes/us-worker-2/20261017T100000.454304Z--native-v3-multi-region--us-worker-2/capture-manifest.json": "23d6473e534791a9d8600967958364b87ce84e63953c5ef2974ac940b1381d3f",
+      "full/multi_region/capture/nodes/us-worker-2/20261017T100000.454304Z--native-v3-multi-region--us-worker-2/postgres-hook-events.json": "a2ca28bff32e808cb8104108cfce8fad9aaf80fb102aa040f9001f5d714241f0",
+      "full/multi_region/execution/execution.json": "bab0f81a54e27263f0894b490cbe58cd861108e15a4aebc25a1a87f6cd7741c1",
+      "full/multi_region/execution/session.sql": "76900addc968b36ff44463c4c11d4ed1803bc524714da870392c04740344a656",
+      "full/multi_region/execution/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "full/multi_region/log-starts.json": "1f5726aad4c78eb41763c15a7ffc380f0ff98e02577a2bba47e0e4e2e1ed2bad",
+      "full/multi_region/logs/eu-analytics-1.json": "aad887ca6feb22ef881f209aa0812dab4922aacd1b757eef7d2f80ff2513930b",
+      "full/multi_region/logs/eu-analytics-1.log": "baa0a8211af3f88edc770f7b51859f2b1997d9544da4eaec19f44b3a73dd68c6",
+      "full/multi_region/logs/eu-coord-1.json": "d9672e2d70e430cb1b30b26be2fb0e3540bc8ed74c3081cb207c73d9b4b81dc1",
+      "full/multi_region/logs/eu-coord-1.log": "8cbf5e95045ac027da99fe8f209426d916071f8d6ca9748c42dca8e77b24ceb1",
+      "full/multi_region/logs/eu-worker-1.json": "704d66c7de6b05e57bf0bfe58cc119aa4ec2c5f446abb945d2aeed73950ddc65",
+      "full/multi_region/logs/eu-worker-1.log": "f420f99f4dcb9deb2fa785393b221476aafd5c7b86f52c62f76cc56b7b7627e1",
+      "full/multi_region/logs/eu-worker-2.json": "72d22f1728c71b2f571418093beed8b86d0f5fd88d941f32a08c4805cc276e5a",
+      "full/multi_region/logs/eu-worker-2.log": "b71626783c3b716cd6e227a247457b8cbb7314adfdcc77a7a41593fec911e7b1",
+      "full/multi_region/logs/us-coord-1.json": "4f6a36a4ee55146808464d962fedfbb53458c005ae3bfec409e76467638bab06",
+      "full/multi_region/logs/us-coord-1.log": "caf053a4f01afe4cb9ad985036422a4096102ac3e9f58f454455c5acf4518df0",
+      "full/multi_region/logs/us-worker-1.json": "d031213e706f47338eb98e06cbe6e8eadaaf8ae6b189220f785f9da27666b8d6",
+      "full/multi_region/logs/us-worker-1.log": "b900f7a10338da0ff7f35449ee72109a1a719e877092d00706886c1e51f888a3",
+      "full/multi_region/logs/us-worker-2.json": "f4551c126353100a22c6528ad83fb5c08ac95616595c605d332bb8d7d70098cc",
+      "full/multi_region/logs/us-worker-2.log": "7bf8802e81ab83e24f8b08c74c16ab5b47610dca2ea75d40e836b4c630f1c4e4",
+      "full/multi_region/request.json": "8cb8f59fb9e869842e9b4d5cb331fee56c3d36322fe0bab17e7d78ca700739cf",
+      "full/multi_region/source/collector-bundle.json": "aa73be4a53d55c4045ac00716cb4551b6420c58526eff95cf5042a91ecb4f61f",
+      "full/multi_region/sql.sql": "cf0a593dc72011d0baa50f408df9802738c51d210c34e74073795b12e247afbf",
+      "full/multi_region/state.json": "e6ecf741138a462a753dd4bfc63fbd9a8676202439db7cf18fdb85a26c353bc1",
+      "full/multi_region/submitted.json": "b85d8ce5038ff8c1c81570f96fe3a59488365660ee6127378416403a657b2736",
+      "full/multi_region/trace/trace-document.json": "dd5886765e865ae6997b91dc7997cd31c5ebaae9c549c8b37c3070b15bd8c4cd",
+      "full/multi_region/views/operator-graph.json": "a3f440e6483bd11376b8de3acb010c6e8a23730bbcec85094ec1a60a2fe427b9",
+      "full/multi_region/worker-concurrency.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "full/repartition/artifact-index.json": "c3e5b06cded65aecc5caf889b703c83117f49a1bb9328bdeba0befcb1ae35df4",
+      "full/repartition/capture/node-health.json": "d865297ed9dbdbe789e20c503dc9f0f218c5faf98a821b9d6a99d41f87be52cb",
+      "full/repartition/capture/nodes/apac-coord-1/20261017T100135.674139Z--native-v3-repartition--apac-coord-1/capture-manifest.json": "ea46f49b46a199766d66790ec0bff639be1d5fc45e36b9eda373c1c5924a0ede",
+      "full/repartition/capture/nodes/apac-coord-1/20261017T100135.674139Z--native-v3-repartition--apac-coord-1/postgres-hook-events.json": "99646f2d970f88e394c1df38fa2f2ebe2ba65f5a1330a0229ad3de34a928bafa",
+      "full/repartition/capture/nodes/apac-worker-1/20261017T100135.674139Z--native-v3-repartition--apac-worker-1/capture-manifest.json": "9600e57bb03a4dec1b29a5cba6897ec4ce4fee9fec88805b67d2406a6be8df0e",
+      "full/repartition/capture/nodes/apac-worker-1/20261017T100135.674139Z--native-v3-repartition--apac-worker-1/postgres-hook-events.json": "2129927cdbde992d5cea37e5e03484a62b50f79b414cd312fe54abfb62714001",
+      "full/repartition/capture/nodes/apac-worker-2/20261017T100135.674139Z--native-v3-repartition--apac-worker-2/capture-manifest.json": "09fae459d1cfb11cbcaa0e640c045013d4458dea51bae0ae9b91b7860a1401b4",
+      "full/repartition/capture/nodes/apac-worker-2/20261017T100135.674139Z--native-v3-repartition--apac-worker-2/postgres-hook-events.json": "1c0db87b4d060bba54e0a9d81e7e065f4caac959becc797a508c90ae54d2fd2f",
+      "full/repartition/capture/nodes/distributed-capture.json": "a860c928f8a381666022174f01775b0f4913ab2e5e02245e4cf56516e73e8477",
+      "full/repartition/capture/nodes/eu-analytics-1/20261017T100135.674139Z--native-v3-repartition--eu-analytics-1/capture-manifest.json": "aa6bdb21572b2122fd23b3b87a7f6863f6077cdc728d1576a56d3c3ca307cbfc",
+      "full/repartition/capture/nodes/eu-analytics-1/20261017T100135.674139Z--native-v3-repartition--eu-analytics-1/postgres-hook-events.json": "8df321b2528a0cb8c3b609853630f14a5873e9854c003f4143a91b33daf21d16",
+      "full/repartition/capture/nodes/eu-coord-1/20261017T100135.674139Z--native-v3-repartition--eu-coord-1/capture-manifest.json": "e27098bb7732d7d0a9d0582db50752cdad23e18b00f1e72ba71842b9b315dfea",
+      "full/repartition/capture/nodes/eu-coord-1/20261017T100135.674139Z--native-v3-repartition--eu-coord-1/postgres-hook-events.json": "986b12f538d7711ee5508f74c88a6dc258b7db17ef3b39bc2d5a02ae93da689f",
+      "full/repartition/capture/nodes/eu-worker-1/20261017T100135.674139Z--native-v3-repartition--eu-worker-1/capture-manifest.json": "f69a694b4b3f47372c7daa8b05e3c4656fcd81bc80adc28ed81ce7558319b251",
+      "full/repartition/capture/nodes/eu-worker-1/20261017T100135.674139Z--native-v3-repartition--eu-worker-1/postgres-hook-events.json": "e05df572816b900b6b28b67cff048852d416650ae11ca69f40382a2fed6594b2",
+      "full/repartition/capture/nodes/eu-worker-2/20261017T100135.674139Z--native-v3-repartition--eu-worker-2/capture-manifest.json": "db7b45a731ee1898de9009985c15fa04f49d498ef7b7e161d7a45f8245477643",
+      "full/repartition/capture/nodes/eu-worker-2/20261017T100135.674139Z--native-v3-repartition--eu-worker-2/postgres-hook-events.json": "3a6704ed4bf8329c429f050e5761584aba36e37d1bfc922e59a6debcdf87b12e",
+      "full/repartition/capture/nodes/us-coord-1/20261017T100135.674139Z--native-v3-repartition--us-coord-1/capture-manifest.json": "83b250996121e17bf95feb65df4e769b29e0796df923ad52af9a4d98ae645b70",
+      "full/repartition/capture/nodes/us-coord-1/20261017T100135.674139Z--native-v3-repartition--us-coord-1/postgres-hook-events.json": "b3d80db40267fd42e47d72cdfb1af55060eb5a822b88aae0901e27fbc4e157fd",
+      "full/repartition/capture/nodes/us-worker-1/20261017T100135.674139Z--native-v3-repartition--us-worker-1/capture-manifest.json": "d49d9a6534dc59a6795e00f9e1ff94480e12ff8ca036a7468365726eed50e93f",
+      "full/repartition/capture/nodes/us-worker-1/20261017T100135.674139Z--native-v3-repartition--us-worker-1/postgres-hook-events.json": "28a3463eab90afdf0654564d530bf2ddc51631d9f42f7cdf152bb210947de3e5",
+      "full/repartition/capture/nodes/us-worker-2/20261017T100135.674139Z--native-v3-repartition--us-worker-2/capture-manifest.json": "d647bc53bb102fc0bc019072919f8c5dd1fa38185af362cf22713f1f064eea0c",
+      "full/repartition/capture/nodes/us-worker-2/20261017T100135.674139Z--native-v3-repartition--us-worker-2/postgres-hook-events.json": "6665e6c0bf8f31f9ed2735472242ec9706fa0817b1071e899c4dae87d1064e4a",
+      "full/repartition/execution/execution.json": "4be4a3d4f53e4e6ce471de511da00bd051ff070700f71e95d6ead09bd6d94eaa",
+      "full/repartition/execution/session.sql": "3a7f8295c8aee4ed606a61dc176ed9e3f61b627890da3c7fc557034b6dd173ad",
+      "full/repartition/execution/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "full/repartition/log-starts.json": "af39f53e8b97b433f76ae2d2abb7113ff0c0b2bc8c29846ce628c717050be187",
+      "full/repartition/logs/eu-analytics-1.json": "f0c23d49363eecafeb7f7a512aa7849f52ea5f6d69cbd77b4c4b7cc2bf92f607",
+      "full/repartition/logs/eu-analytics-1.log": "79f5960671ec5039649dbc79b78397c7c4c2260e8a87295c1afa38ebc130e365",
+      "full/repartition/logs/eu-coord-1.json": "203af2c1ba8a791354c101c70025ea69370cbd8f84c9f256d45108e5606ae5ef",
+      "full/repartition/logs/eu-coord-1.log": "076fd31f4a94ac001743c703889503c4a64f42afe273ed23fc68aec24f8407f8",
+      "full/repartition/logs/eu-worker-1.json": "ac5474ac4deeb318b1587d245fabd09c2dd376c082b6a88d8e050316323a3b31",
+      "full/repartition/logs/eu-worker-1.log": "fdb1b03a9e967a31003fe5b19da95fbe97a62a1b337d72fd9a36f5e65d3be161",
+      "full/repartition/logs/eu-worker-2.json": "e5dd774b57749b64f78af11d29f5864d9c19d0f6168e0c62cc04a2b389bbee90",
+      "full/repartition/logs/eu-worker-2.log": "91e907a2672fa6daec3ff6645aca85a5aa27a13a2c35ee307da9d29fae72c633",
+      "full/repartition/logs/us-coord-1.json": "159dd299b08253c0ae84cda957f729b7de36359aa5949e324a14ca2568bca620",
+      "full/repartition/logs/us-coord-1.log": "19a9a3f7a79e134066d4bf67a5638654248e31c944515eab3d0b276e93b8b3f1",
+      "full/repartition/logs/us-worker-1.json": "b795c5d31ce63d0d48cea533ebacf9f9e8327b3bd32222c2839cbe2038b51095",
+      "full/repartition/logs/us-worker-1.log": "ce06c4b72f87682ed3a05d0257d11618664e6c87e5212250f419b7550d5c8ff1",
+      "full/repartition/logs/us-worker-2.json": "4eab135ab4e34b9d1ceed7d8d23b41b17afdfd68a39cdff18f41a09b3ef60a3d",
+      "full/repartition/logs/us-worker-2.log": "98a0f348352701e8c08454fed07ff86f3d25928b29abe22b85abeb6569a1996b",
+      "full/repartition/request.json": "9600f670f0c4dba2ebf234296c9113349f44cbf814fea7c0740fda7831d07432",
+      "full/repartition/source/collector-bundle.json": "f93841575c32f913cef81dfdceb7fc59255afb9cee5d352f3a7d0647071ee801",
+      "full/repartition/sql.sql": "98eadf6448ff9ea8b6177024798cb5ea6c70b604ba93a8e61f13e13cf33a9896",
+      "full/repartition/state.json": "9db8f5bd42a92d472db36bfe3bf90af7207197581bfd9f864ad109c65321a7a2",
+      "full/repartition/submitted.json": "e84a849aadd5e678fcf2316b4d0f277a48966982c0c1b57f379ac14f2efca2ea",
+      "full/repartition/trace/trace-document.json": "d1c5fa833db095b2ffcd418b9a0bf23f2b02f5e563e531dc57f700c2635e1d47",
+      "full/repartition/views/operator-graph.json": "840ab12298d45bfe67920103e098cd42fc2804af5aa43e87866ab65062a8bf63",
+      "full/repartition/worker-concurrency.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "intent.json": "a49bd2b33e90844d61af511b80681f5f7d467e8e71596643bb5b4d2f465549c4",
+      "native/append_branches/log-starts.json": "3ea25ab6d3dd9130a02f61df06c1d2b73e466a1df6f059502843fe901e605371",
+      "native/append_branches/logs/eu-analytics-1.json": "eb5cc823bfc221ce1838462e7731a3b683a810cc1f3df5b055407595a64d3f6f",
+      "native/append_branches/logs/eu-analytics-1.log": "86ba04b439f7267ca03feed02af8a3196a7775cb1b8c26e61ce4fa4c151ed742",
+      "native/append_branches/logs/eu-coord-1.json": "953f7e506f097ecb43d9cafcb6f069a1a1ec542c6bac4acaec2b9a46e80af0cf",
+      "native/append_branches/logs/eu-coord-1.log": "61c788b824d59b7eff6e9b82eb0a08695b4ab975db4d53ec8ed15c0a08907b6e",
+      "native/append_branches/logs/eu-worker-1.json": "854b7aa0611e86fa6fd1db22632113d070cdd11612952ef9acb6087e06fe8bf3",
+      "native/append_branches/logs/eu-worker-1.log": "19954d03979284100f1db0515d973902974852317937848b603a57965877d030",
+      "native/append_branches/logs/eu-worker-2.json": "2903e6362ab37d8bfd87452baccf96b783b90d8c6980fff1eb7ea4bc6b23ba88",
+      "native/append_branches/logs/eu-worker-2.log": "951a6a24d438645b61c1d77d3c3087121f8b093c41d522e3903f8df04332179b",
+      "native/append_branches/logs/us-coord-1.json": "db2ac653edb40ab312868c7a032fae9fa70cc71f4d6f2108cca1a81222e9f4be",
+      "native/append_branches/logs/us-coord-1.log": "2054b37321a77c7d33e88f6714440a6880100f936898e02519c0ceddcf7cc566",
+      "native/append_branches/logs/us-worker-1.json": "f1a392cb2b0ac85d955395c91763b02ebba08d52b6ef7204d070f9d5686461ee",
+      "native/append_branches/logs/us-worker-1.log": "4f5d0d2ff442c683f2b905981e201a353d246652ca5652e62009b75e0a024273",
+      "native/append_branches/logs/us-worker-2.json": "081b59426d8a09328fedaf13e36d7244c23ae92f6ee3abae3b1134dedcc73c5b",
+      "native/append_branches/logs/us-worker-2.log": "d4beb179a7ca06ff6277f81abd3156aeb8b5ecb9e1764f9dfaf77828ab38fff9",
+      "native/append_branches/native-session.json": "430cb2cb2f129dfd42aecb9f4b300a56a0792276e6c8970d42d7680ccafd278c",
+      "native/append_branches/sql.sql": "8fb88365ca23773a65101057db5c55bdefbac1252f685224859354a8c3779128",
+      "native/append_branches/state.json": "7131143ed511d1573657a549b9823e00f09756471085dc4870607ccb751f26db",
+      "native/append_branches/worker-concurrency.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "native/concurrent_identical/log-starts.json": "7fbf2c6defb444e3e98e5b9842d196c59a857f7c6392cb1260e8c52fa26bb19c",
+      "native/concurrent_identical/logs/eu-analytics-1.json": "75099eb094024319eda09813076f0d6c2eb02ece799563a8275ef80fa0b98049",
+      "native/concurrent_identical/logs/eu-analytics-1.log": "aa2001e972c87469c7b99cb99482b60e19b7b22aba8473b46fe092e5aaf7d959",
+      "native/concurrent_identical/logs/eu-coord-1.json": "56e8ea47d4cbead55bc4375c68d19039ec436221bbc88e4b6818d67de933bae4",
+      "native/concurrent_identical/logs/eu-coord-1.log": "90cfa3286afa36c9ba0d6f46696bab4bd0364e35d72297ec92ab7073401d4a2c",
+      "native/concurrent_identical/logs/eu-worker-1.json": "214fb098e39d0c9b56f3bff3289878dee0fc328326ebe3a2033a84bb5643163f",
+      "native/concurrent_identical/logs/eu-worker-1.log": "7bc3ef8fe1f1812ab343b0887c6623d5581a76d3fba1c27a6194c07ef075ddad",
+      "native/concurrent_identical/logs/eu-worker-2.json": "2b5e5bb0d5006d32d3de102fd072ccca3b2ea2c7cfa9c11c77110ec99cec6edc",
+      "native/concurrent_identical/logs/eu-worker-2.log": "52cc692ad8756624616db7b2b628dec045142ca6d3a3064d2b641a64887e6f12",
+      "native/concurrent_identical/logs/us-coord-1.json": "4c99d04fb9a1b108f946ca6c0a36a71d296e4065e167fc0e01b4a401e9a90ca3",
+      "native/concurrent_identical/logs/us-coord-1.log": "c97f3943cb4dbe432c7797f2c6f3536d9d259ea3b9e51584fe8a5993cfc45a94",
+      "native/concurrent_identical/logs/us-worker-1.json": "5ba6a2e1354d1aaf2a660806c60c3d5eb6cb3be856dd9b69d657140dddb7946c",
+      "native/concurrent_identical/logs/us-worker-1.log": "69aeeb09854638c86d699307aa5be44abb0f7ce40cc94f0c5e1caf6eb7887085",
+      "native/concurrent_identical/logs/us-worker-2.json": "23fa99ec8a0140b9896b7360bb7fd7805c85681e01da078da76c50f02e1887f4",
+      "native/concurrent_identical/logs/us-worker-2.log": "cb1cfa1df0df395a8d384b6f002909e5461224bf69e09571d979b16b0a668c06",
+      "native/concurrent_identical/native-session.json": "72691b3be95c00061a17013e98622ed7dec3c5e7938493b05f469ba61b3feb8c",
+      "native/concurrent_identical/noise-session.json": "990a71589fcdb1431e914e2b8710ee7c1652f1b6debd58e1d555f448245e2172",
+      "native/concurrent_identical/sql.sql": "c9a8c38048c1a1625a6164b2d6c1e99ad6fbd17c64105348711a437473fc558e",
+      "native/concurrent_identical/state.json": "7131143ed511d1573657a549b9823e00f09756471085dc4870607ccb751f26db",
+      "native/concurrent_identical/worker-concurrency.json": "ba421fb14656866c1812427df0b3cbb8bcc0261d900483b2dd9a8d13caf233fa",
+      "native/multi_region/log-starts.json": "c20e07a0bfdba68e8e2c3291b9cb35a9f028e1935170fd5f56d3cacb03610525",
+      "native/multi_region/logs/eu-analytics-1.json": "367c05796a78db5d55a7b3d04a1bfed08456a0d4d0cccc872a13b3ee72216343",
+      "native/multi_region/logs/eu-analytics-1.log": "494453a131055c70e1bbf97af027d2abf28b6af2d60df7eafe5738670491b27e",
+      "native/multi_region/logs/eu-coord-1.json": "6862e783b50e5b65099625683c3dd46fcb9f941597eb779f1e062eabd8c5eb4f",
+      "native/multi_region/logs/eu-coord-1.log": "2512cc67bb4b6ba8e5d5d58e286c543e4b395441cfffc0e9a8dfe08bb75556e1",
+      "native/multi_region/logs/eu-worker-1.json": "bf0b86a6b6f7d44a9bb5c7a61eaac422f22b03176444c079f684c0f1fe6fda84",
+      "native/multi_region/logs/eu-worker-1.log": "6e949f48e159f23061807626f8a49af08b4abe10bdddd609ac99b8a8918d84e8",
+      "native/multi_region/logs/eu-worker-2.json": "73f1d582035797243078bf4775c7c84291c0793e1631a02edb9162073a62fbfd",
+      "native/multi_region/logs/eu-worker-2.log": "17905a583fa15de0becf757aee3d8042e479f92c8dd0944582b3a9319a751479",
+      "native/multi_region/logs/us-coord-1.json": "ee3528b7068730b0c0b41c808e69dcadaa714b0c0b9a2847a82b4318a3f11bdd",
+      "native/multi_region/logs/us-coord-1.log": "c6ad03a1480aa3be904aaf335cf0f5fe5b02fcb576f4834687e740a0ce99c3aa",
+      "native/multi_region/logs/us-worker-1.json": "16fe9810ddaa96e2f1ac154a5a0cd5697e5476696286f1f3688ec02236e88ead",
+      "native/multi_region/logs/us-worker-1.log": "f684e5ab225421b8187d7dc3b356f0446c18cd04efdcec3cdd7bf83be2ffd62e",
+      "native/multi_region/logs/us-worker-2.json": "9f2822098112b8bdd3e6936d29d50968c7bce596b3dcac7c2b4198ead96ce558",
+      "native/multi_region/logs/us-worker-2.log": "9e1fcc4a4cbb495f2d6edf907f9540e79f12669202de8b63d68b992c709f897b",
+      "native/multi_region/native-session.json": "0cf8f1f764c910a371c7c9f6ac1294bf8c65880becb269cc6d2bd98696fd0687",
+      "native/multi_region/sql.sql": "cf0a593dc72011d0baa50f408df9802738c51d210c34e74073795b12e247afbf",
+      "native/multi_region/state.json": "7131143ed511d1573657a549b9823e00f09756471085dc4870607ccb751f26db",
+      "native/multi_region/worker-concurrency.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "native/repartition/log-starts.json": "cc074cca7c2185a6b9d8832600946a0265dc06866fd322f57786ea8d99a65c2c",
+      "native/repartition/logs/eu-analytics-1.json": "aa6abae88d75bc473ccef954471adc51112f8cf6230500b09379b02feba8aa6e",
+      "native/repartition/logs/eu-analytics-1.log": "d07f4cce37b987753ce43d2f233fb0ac85ca88fae2ff75808dd22b6f6ef6ead0",
+      "native/repartition/logs/eu-coord-1.json": "79d3460bfa448632aa7ea5c416c61c7f30f22d0e280f1c2ce331aabc2134c8a6",
+      "native/repartition/logs/eu-coord-1.log": "fb133aadca58ba00639df658cd4bb8b178e9620be9761aab12c83ebb1b533ea3",
+      "native/repartition/logs/eu-worker-1.json": "89fa4fc32741bbe4b077800ab1a7b54d10aa7822ab5731c9da42e5e1545ea97d",
+      "native/repartition/logs/eu-worker-1.log": "b62239af5b46cf4b38a36cffd60b2810495f009b3b174fd12d1f651fa2b37620",
+      "native/repartition/logs/eu-worker-2.json": "e1584f28ffed267de3b6b3feaab8e8720edea3aaf6eccff7fef5abc2d863c577",
+      "native/repartition/logs/eu-worker-2.log": "d2ccb8bc5670141edda1af52c53a2c9e9f1f7ee03a000791d7b933f87598279d",
+      "native/repartition/logs/us-coord-1.json": "984bf69be76cde5f3ca6dc9f8d52819f68ab44076efba268126709c8f93c4437",
+      "native/repartition/logs/us-coord-1.log": "c4ce9084615fcd4ac6294e9dfdc001cb2e1047d23fcba3fbeef53f2cb87ff3d9",
+      "native/repartition/logs/us-worker-1.json": "f58aad033ebc49b02989831cfa63806180469e808eb0d04814514af4147266ae",
+      "native/repartition/logs/us-worker-1.log": "a80d00e776cf760dc7c6f9e9711044444776cc5022689f88ac1a79174136efdf",
+      "native/repartition/logs/us-worker-2.json": "b65573718c3c5b1cbded14026cb6407048bbab6d1a77b1504ff30bc13c2aa61f",
+      "native/repartition/logs/us-worker-2.log": "52c4a111da6c4552fd82b6490b61b7877ba25e1ae2b759c7dd84520d939e3e55",
+      "native/repartition/native-session.json": "6049d89736edd76f1f7accae617f8ff6e0609b10bafcbe883afcf5d5558ea86a",
+      "native/repartition/sql.sql": "98eadf6448ff9ea8b6177024798cb5ea6c70b604ba93a8e61f13e13cf33a9896",
+      "native/repartition/state.json": "7131143ed511d1573657a549b9823e00f09756471085dc4870607ccb751f26db",
+      "native/repartition/worker-concurrency.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "restoration.json": "7fa29607aa4305f9c90cbb05e9c3e3b0fbbea12d84e91ac1201029358de4d41e",
+      "role-options-before.json": "a11e1e0ef43ab7470a6c228aa137a76055be78b35fd418d3af3b3bceb6fa0373",
+      "setup/eu-analytics-1.json": "60b1c3dfd6c46e79c07322f7d759e02a6a5675010b585eb1f35c21eb4b0fa8dd",
+      "setup/eu-coord-1.json": "19780f6f066693e66fc0ed7faf157387e7b932d4830b289bb75c723522547f74",
+      "setup/eu-worker-1.json": "09d6379056ddc644d04c51b1562d795cb9a13d749446ee467b64aa789b210738",
+      "setup/eu-worker-2.json": "b3a4cd89f109be35a7a95093b04c72458c7282be32f797712a9a41359301b551",
+      "setup/us-coord-1.json": "19780f6f066693e66fc0ed7faf157387e7b932d4830b289bb75c723522547f74",
+      "setup/us-worker-1.json": "19780f6f066693e66fc0ed7faf157387e7b932d4830b289bb75c723522547f74",
+      "setup/us-worker-2.json": "19780f6f066693e66fc0ed7faf157387e7b932d4830b289bb75c723522547f74",
+      "sql-manifest.json": "5d72d9c28702eb8ca1ae9b3d8dfa8bbba9e7d1180966ac57bba45dc17e79695f",
+      "topology-public.json": "44937c53ede2b6dcc1833be7ee21cce9ced97af483914428a0eb89b831cf96a2",
+      "view-before.json": "57cb42d1644719363912e5e8683704f9427f0367068924dee6109d85303935f3"
+    },
+    "source_status": "complete"
+  },
+  "original_short_case_retained": true,
+  "postflight": {
+    "controller_service": "active",
+    "issues": [],
+    "nodes": {
+      "apac-coord-1": {
+        "active_user_queries": 0,
+        "agent_service": "active",
+        "auto_sha256": "a3d27f3f1a6fc608062a7d9a45d0f9bf89b0771661c00955a2271a8711f729bf",
+        "capture_enabled": "on",
+        "capture_window": {
+          "active": false,
+          "admitted_bytes": 0,
+          "admitted_events": 0,
+          "budget_exhausted": false,
+          "capture_id": null,
+          "changed": false,
+          "expires_at_unix": null,
+          "generation": 7,
+          "include_citus_internal": false,
+          "include_untraced": false,
+          "max_bytes": 0,
+          "max_events": 0,
+          "peak_queue_depth": 0,
+          "started_at_unix": null,
+          "stop_reason": null
+        },
+        "prefix": "%m [%p] ",
+        "test_directory_absent": true,
+        "test_library_mapped_pids": [],
+        "test_schema_absent": true,
+        "trace_id": ""
+      },
+      "apac-worker-1": {
+        "active_user_queries": 0,
+        "agent_service": "active",
+        "auto_sha256": "a3d27f3f1a6fc608062a7d9a45d0f9bf89b0771661c00955a2271a8711f729bf",
+        "capture_enabled": "on",
+        "capture_window": {
+          "active": false,
+          "admitted_bytes": 0,
+          "admitted_events": 0,
+          "budget_exhausted": false,
+          "capture_id": null,
+          "changed": false,
+          "expires_at_unix": null,
+          "generation": 7,
+          "include_citus_internal": false,
+          "include_untraced": false,
+          "max_bytes": 0,
+          "max_events": 0,
+          "peak_queue_depth": 0,
+          "started_at_unix": null,
+          "stop_reason": null
+        },
+        "prefix": "%m [%p] ",
+        "test_directory_absent": true,
+        "test_library_mapped_pids": [],
+        "test_schema_absent": true,
+        "trace_id": ""
+      },
+      "apac-worker-2": {
+        "active_user_queries": 0,
+        "agent_service": "active",
+        "auto_sha256": "a3d27f3f1a6fc608062a7d9a45d0f9bf89b0771661c00955a2271a8711f729bf",
+        "capture_enabled": "on",
+        "capture_window": {
+          "active": false,
+          "admitted_bytes": 0,
+          "admitted_events": 0,
+          "budget_exhausted": false,
+          "capture_id": null,
+          "changed": false,
+          "expires_at_unix": null,
+          "generation": 7,
+          "include_citus_internal": false,
+          "include_untraced": false,
+          "max_bytes": 0,
+          "max_events": 0,
+          "peak_queue_depth": 0,
+          "started_at_unix": null,
+          "stop_reason": null
+        },
+        "prefix": "%m [%p] ",
+        "test_directory_absent": true,
+        "test_library_mapped_pids": [],
+        "test_schema_absent": true,
+        "trace_id": ""
+      },
+      "eu-analytics-1": {
+        "active_user_queries": 0,
+        "agent_service": "active",
+        "auto_restored": true,
+        "auto_sha256": "df77385e109b9068b162eb198043cdfc434646de3fa32fafa021065445458ccf",
+        "capture_enabled": "on",
+        "capture_enabled_restored": true,
+        "capture_window": {
+          "active": false,
+          "admitted_bytes": 0,
+          "admitted_events": 0,
+          "budget_exhausted": false,
+          "capture_id": null,
+          "changed": false,
+          "expires_at_unix": null,
+          "generation": 7,
+          "include_citus_internal": false,
+          "include_untraced": false,
+          "max_bytes": 0,
+          "max_events": 0,
+          "peak_queue_depth": 0,
+          "started_at_unix": null,
+          "stop_reason": null
+        },
+        "prefix": "%m [%p] ",
+        "prefix_restored": true,
+        "role_options_restored": true,
+        "test_directory_absent": true,
+        "test_library_mapped_pids": [],
+        "test_schema_absent": true,
+        "trace_id": ""
+      },
+      "eu-coord-1": {
+        "active_user_queries": 0,
+        "agent_service": "active",
+        "auto_restored": true,
+        "auto_sha256": "a3d27f3f1a6fc608062a7d9a45d0f9bf89b0771661c00955a2271a8711f729bf",
+        "capture_enabled": "on",
+        "capture_enabled_restored": true,
+        "capture_window": {
+          "active": false,
+          "admitted_bytes": 0,
+          "admitted_events": 0,
+          "budget_exhausted": false,
+          "capture_id": null,
+          "changed": false,
+          "expires_at_unix": null,
+          "generation": 7,
+          "include_citus_internal": false,
+          "include_untraced": false,
+          "max_bytes": 0,
+          "max_events": 0,
+          "peak_queue_depth": 0,
+          "started_at_unix": null,
+          "stop_reason": null
+        },
+        "prefix": "%m [%p] ",
+        "prefix_restored": true,
+        "role_options_restored": true,
+        "test_directory_absent": true,
+        "test_library_mapped_pids": [],
+        "test_schema_absent": true,
+        "trace_id": ""
+      },
+      "eu-worker-1": {
+        "active_user_queries": 0,
+        "agent_service": "active",
+        "auto_restored": true,
+        "auto_sha256": "5c7ac3c5fc33e0c62288bd5ee353be19d170bfcd2995d765ecf25028a5162937",
+        "capture_enabled": "on",
+        "capture_enabled_restored": true,
+        "capture_window": {
+          "active": false,
+          "admitted_bytes": 0,
+          "admitted_events": 0,
+          "budget_exhausted": false,
+          "capture_id": null,
+          "changed": false,
+          "expires_at_unix": null,
+          "generation": 7,
+          "include_citus_internal": false,
+          "include_untraced": false,
+          "max_bytes": 0,
+          "max_events": 0,
+          "peak_queue_depth": 0,
+          "started_at_unix": null,
+          "stop_reason": null
+        },
+        "prefix": "%m [%p]",
+        "prefix_restored": true,
+        "role_options_restored": true,
+        "test_directory_absent": true,
+        "test_library_mapped_pids": [],
+        "test_schema_absent": true,
+        "trace_id": ""
+      },
+      "eu-worker-2": {
+        "active_user_queries": 0,
+        "agent_service": "active",
+        "auto_restored": true,
+        "auto_sha256": "37cb9a1ff011ec5afe0b9f3ea68c3e153a104a2bc681b83197fcc9b1aa6da9d7",
+        "capture_enabled": "on",
+        "capture_enabled_restored": true,
+        "capture_window": {
+          "active": false,
+          "admitted_bytes": 0,
+          "admitted_events": 0,
+          "budget_exhausted": false,
+          "capture_id": null,
+          "changed": false,
+          "expires_at_unix": null,
+          "generation": 7,
+          "include_citus_internal": false,
+          "include_untraced": false,
+          "max_bytes": 0,
+          "max_events": 0,
+          "peak_queue_depth": 0,
+          "started_at_unix": null,
+          "stop_reason": null
+        },
+        "prefix": "%m [%p]",
+        "prefix_restored": true,
+        "role_options_restored": true,
+        "test_directory_absent": true,
+        "test_library_mapped_pids": [],
+        "test_schema_absent": true,
+        "trace_id": ""
+      },
+      "us-coord-1": {
+        "active_user_queries": 0,
+        "agent_service": "active",
+        "auto_restored": true,
+        "auto_sha256": "a3d27f3f1a6fc608062a7d9a45d0f9bf89b0771661c00955a2271a8711f729bf",
+        "capture_enabled": "on",
+        "capture_enabled_restored": true,
+        "capture_window": {
+          "active": false,
+          "admitted_bytes": 0,
+          "admitted_events": 0,
+          "budget_exhausted": false,
+          "capture_id": null,
+          "changed": false,
+          "expires_at_unix": null,
+          "generation": 7,
+          "include_citus_internal": false,
+          "include_untraced": false,
+          "max_bytes": 0,
+          "max_events": 0,
+          "peak_queue_depth": 0,
+          "started_at_unix": null,
+          "stop_reason": null
+        },
+        "prefix": "%m [%p] ",
+        "prefix_restored": true,
+        "role_options_restored": true,
+        "test_directory_absent": true,
+        "test_library_mapped_pids": [],
+        "test_schema_absent": true,
+        "trace_id": ""
+      },
+      "us-worker-1": {
+        "active_user_queries": 0,
+        "agent_service": "active",
+        "auto_restored": true,
+        "auto_sha256": "a3d27f3f1a6fc608062a7d9a45d0f9bf89b0771661c00955a2271a8711f729bf",
+        "capture_enabled": "on",
+        "capture_enabled_restored": true,
+        "capture_window": {
+          "active": false,
+          "admitted_bytes": 0,
+          "admitted_events": 0,
+          "budget_exhausted": false,
+          "capture_id": null,
+          "changed": false,
+          "expires_at_unix": null,
+          "generation": 7,
+          "include_citus_internal": false,
+          "include_untraced": false,
+          "max_bytes": 0,
+          "max_events": 0,
+          "peak_queue_depth": 0,
+          "started_at_unix": null,
+          "stop_reason": null
+        },
+        "prefix": "%m [%p] ",
+        "prefix_restored": true,
+        "role_options_restored": true,
+        "test_directory_absent": true,
+        "test_library_mapped_pids": [],
+        "test_schema_absent": true,
+        "trace_id": ""
+      },
+      "us-worker-2": {
+        "active_user_queries": 0,
+        "agent_service": "active",
+        "auto_restored": true,
+        "auto_sha256": "a3d27f3f1a6fc608062a7d9a45d0f9bf89b0771661c00955a2271a8711f729bf",
+        "capture_enabled": "on",
+        "capture_enabled_restored": true,
+        "capture_window": {
+          "active": false,
+          "admitted_bytes": 0,
+          "admitted_events": 0,
+          "budget_exhausted": false,
+          "capture_id": null,
+          "changed": false,
+          "expires_at_unix": null,
+          "generation": 7,
+          "include_citus_internal": false,
+          "include_untraced": false,
+          "max_bytes": 0,
+          "max_events": 0,
+          "peak_queue_depth": 0,
+          "started_at_unix": null,
+          "stop_reason": null
+        },
+        "prefix": "%m [%p] ",
+        "prefix_restored": true,
+        "role_options_restored": true,
+        "test_directory_absent": true,
+        "test_library_mapped_pids": [],
+        "test_schema_absent": true,
+        "trace_id": ""
+      }
+    },
+    "passed": true,
+    "source_completion_sha256": "f80379735d6a38c8614c839ae0d305c394fae56771870bfce8868a55e5e95777"
+  },
+  "primary": [
+    {
+      "arm": "full",
+      "case": "multi_region",
+      "end_to_end": {
+        "citracer": {
+          "exact": 66,
+          "group": 0,
+          "n": 66,
+          "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        },
+        "native_fetch_order": {
+          "exact": 66,
+          "group": 0,
+          "n": 66,
+          "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        },
+        "native_sql_gpid": {
+          "exact": 2,
+          "group": 64,
+          "n": 66,
+          "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        }
+      },
+      "exchange": {
+        "fetch_events": 0,
+        "linked_producer_target_fragments": 0,
+        "local_fragments": 0,
+        "native_bound_fetches": 0,
+        "native_bound_producers": 0,
+        "producer_events": 0,
+        "reference_file_bytes_known": 0,
+        "source_endpoint_mismatches": 0
+      },
+      "fdw": {
+        "citracer": [
+          {
+            "C": 3,
+            "E": 0,
+            "G": 0,
+            "N": 3,
+            "U": 0,
+            "U0": 0,
+            "adjudicated_accuracy": 1.0,
+            "case": "multi_region",
+            "coverage": 1.0,
+            "duplicate_answers": 0,
+            "invalid_group_items": 0,
+            "reference_items": 3,
+            "relation": "fdw_to_coordinator",
+            "unverifiable": 0
+          }
+        ],
+        "native_initializer_order": [
+          {
+            "C": 3,
+            "E": 0,
+            "G": 0,
+            "N": 3,
+            "U": 0,
+            "U0": 0,
+            "adjudicated_accuracy": 1.0,
+            "case": "multi_region",
+            "coverage": 1.0,
+            "duplicate_answers": 0,
+            "invalid_group_items": 0,
+            "reference_items": 3,
+            "relation": "fdw_to_coordinator",
+            "unverifiable": 0
+          }
+        ],
+        "native_sql_session": [
+          {
+            "C": 1,
+            "E": 0,
+            "G": 2,
+            "N": 3,
+            "U": 2,
+            "U0": 0,
+            "adjudicated_accuracy": 1.0,
+            "case": "multi_region",
+            "coverage": 0.3333333333333333,
+            "duplicate_answers": 0,
+            "invalid_group_items": 0,
+            "reference_items": 3,
+            "relation": "fdw_to_coordinator",
+            "unverifiable": 0
+          }
+        ]
+      },
+      "graph_translation": {
+        "graph_workers": 66,
+        "translated": 66,
+        "unverifiable_graph_nodes": []
+      },
+      "initializer_basis": "pg18_cte_or_unique_sql",
+      "label": "Vi\u0161e grana i regiona",
+      "native_controls": null,
+      "native_inline_plans": 66,
+      "native_tasks": 66,
+      "production": {
+        "capture_quality": {
+          "invalid_nodes": [],
+          "loss_nodes": [],
+          "nodes": 10
+        },
+        "exchange_agreement": {
+          "different_producer_node": 0,
+          "file_bytes": {
+            "different": 0,
+            "equal": 0,
+            "nonunique": 0,
+            "unknown_measurement": 0,
+            "unknown_reference": 0
+          },
+          "measured_file_bytes": 0,
+          "missing_from_production": 0,
+          "native_fetches": 0,
+          "production_fetches": 0,
+          "same_producer_node": 0,
+          "same_target_backend_and_fragment_ids": 0,
+          "unexpected_production": 0,
+          "unknown_producer_node": 0
+        },
+        "fdw_bytes": 71867,
+        "fetch_events": 0,
+        "ordinary_task_worker_links": 66,
+        "producer_events": 0,
+        "repartition_stage_worker_links": 0,
+        "target_batches": 0,
+        "task_containment": {
+          "correct_owner_sql_endpoint": 66,
+          "missing_details": [],
+          "missing_from_graph": 0,
+          "reference_tasks": 66,
+          "runtime_tasks_outside_plan_reference": 0,
+          "unmatched_details": [],
+          "unmatched_plan_tasks": 0
+        },
+        "tasks": 66,
+        "worker_links": 66
+      },
+      "required_log_nodes": [
+        "eu-analytics-1",
+        "eu-coord-1",
+        "eu-worker-1",
+        "eu-worker-2",
+        "us-coord-1",
+        "us-worker-1",
+        "us-worker-2"
+      ],
+      "simultaneous_worker_samples": 0,
+      "source": "main-01",
+      "unused_log_issues": [],
+      "worker_reference_exact": 66,
+      "worker_scores": {
+        "citracer": {
+          "exact": 66,
+          "group": 0,
+          "n": 66,
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        },
+        "native_fetch_order": {
+          "exact": 66,
+          "group": 0,
+          "n": 66,
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        },
+        "native_sql_gpid": {
+          "exact": 2,
+          "group": 64,
+          "n": 66,
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        }
+      },
+      "workers_with_native_task_record": 66
+    },
+    {
+      "arm": "full",
+      "case": "append_branches",
+      "end_to_end": {
+        "citracer": {
+          "exact": 64,
+          "group": 0,
+          "n": 64,
+          "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        },
+        "native_fetch_order": {
+          "exact": 64,
+          "group": 0,
+          "n": 64,
+          "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        },
+        "native_sql_gpid": {
+          "exact": 0,
+          "group": 64,
+          "n": 64,
+          "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        }
+      },
+      "exchange": {
+        "fetch_events": 0,
+        "linked_producer_target_fragments": 0,
+        "local_fragments": 0,
+        "native_bound_fetches": 0,
+        "native_bound_producers": 0,
+        "producer_events": 0,
+        "reference_file_bytes_known": 0,
+        "source_endpoint_mismatches": 0
+      },
+      "fdw": {
+        "citracer": [
+          {
+            "C": 2,
+            "E": 0,
+            "G": 0,
+            "N": 2,
+            "U": 0,
+            "U0": 0,
+            "adjudicated_accuracy": 1.0,
+            "case": "append_branches",
+            "coverage": 1.0,
+            "duplicate_answers": 0,
+            "invalid_group_items": 0,
+            "reference_items": 2,
+            "relation": "fdw_to_coordinator",
+            "unverifiable": 0
+          }
+        ],
+        "native_initializer_order": [
+          {
+            "C": 2,
+            "E": 0,
+            "G": 0,
+            "N": 2,
+            "U": 0,
+            "U0": 0,
+            "adjudicated_accuracy": 1.0,
+            "case": "append_branches",
+            "coverage": 1.0,
+            "duplicate_answers": 0,
+            "invalid_group_items": 0,
+            "reference_items": 2,
+            "relation": "fdw_to_coordinator",
+            "unverifiable": 0
+          }
+        ],
+        "native_sql_session": [
+          {
+            "C": 0,
+            "E": 0,
+            "G": 2,
+            "N": 2,
+            "U": 2,
+            "U0": 0,
+            "adjudicated_accuracy": null,
+            "case": "append_branches",
+            "coverage": 0.0,
+            "duplicate_answers": 0,
+            "invalid_group_items": 0,
+            "reference_items": 2,
+            "relation": "fdw_to_coordinator",
+            "unverifiable": 0
+          }
+        ]
+      },
+      "graph_translation": {
+        "graph_workers": 64,
+        "translated": 64,
+        "unverifiable_graph_nodes": []
+      },
+      "initializer_basis": "pg18_simple_serial_append",
+      "label": "Append grane",
+      "native_controls": null,
+      "native_inline_plans": 64,
+      "native_tasks": 64,
+      "production": {
+        "capture_quality": {
+          "invalid_nodes": [],
+          "loss_nodes": [],
+          "nodes": 10
+        },
+        "exchange_agreement": {
+          "different_producer_node": 0,
+          "file_bytes": {
+            "different": 0,
+            "equal": 0,
+            "nonunique": 0,
+            "unknown_measurement": 0,
+            "unknown_reference": 0
+          },
+          "measured_file_bytes": 0,
+          "missing_from_production": 0,
+          "native_fetches": 0,
+          "production_fetches": 0,
+          "same_producer_node": 0,
+          "same_target_backend_and_fragment_ids": 0,
+          "unexpected_production": 0,
+          "unknown_producer_node": 0
+        },
+        "fdw_bytes": 58799,
+        "fetch_events": 0,
+        "ordinary_task_worker_links": 64,
+        "producer_events": 0,
+        "repartition_stage_worker_links": 0,
+        "target_batches": 0,
+        "task_containment": {
+          "correct_owner_sql_endpoint": 64,
+          "missing_details": [],
+          "missing_from_graph": 0,
+          "reference_tasks": 64,
+          "runtime_tasks_outside_plan_reference": 0,
+          "unmatched_details": [],
+          "unmatched_plan_tasks": 0
+        },
+        "tasks": 64,
+        "worker_links": 64
+      },
+      "required_log_nodes": [
+        "eu-analytics-1",
+        "eu-coord-1",
+        "eu-worker-1",
+        "eu-worker-2"
+      ],
+      "simultaneous_worker_samples": 0,
+      "source": "main-01",
+      "unused_log_issues": [],
+      "worker_reference_exact": 64,
+      "worker_scores": {
+        "citracer": {
+          "exact": 64,
+          "group": 0,
+          "n": 64,
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        },
+        "native_fetch_order": {
+          "exact": 64,
+          "group": 0,
+          "n": 64,
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        },
+        "native_sql_gpid": {
+          "exact": 0,
+          "group": 64,
+          "n": 64,
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        }
+      },
+      "workers_with_native_task_record": 64
+    },
+    {
+      "arm": "full",
+      "case": "repartition",
+      "end_to_end": {
+        "citracer": {
+          "exact": 72,
+          "group": 0,
+          "n": 72,
+          "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        },
+        "native_fetch_order": {
+          "exact": 72,
+          "group": 0,
+          "n": 72,
+          "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        },
+        "native_sql_gpid": {
+          "exact": 72,
+          "group": 0,
+          "n": 72,
+          "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        }
+      },
+      "exchange": {
+        "fetch_events": 768,
+        "linked_producer_target_fragments": 768,
+        "local_fragments": 256,
+        "native_bound_fetches": 768,
+        "native_bound_producers": 64,
+        "producer_events": 64,
+        "reference_file_bytes_known": 0,
+        "source_endpoint_mismatches": 0
+      },
+      "fdw": {
+        "citracer": [
+          {
+            "C": 1,
+            "E": 0,
+            "G": 0,
+            "N": 1,
+            "U": 0,
+            "U0": 0,
+            "adjudicated_accuracy": 1.0,
+            "case": "repartition",
+            "coverage": 1.0,
+            "duplicate_answers": 0,
+            "invalid_group_items": 0,
+            "reference_items": 1,
+            "relation": "fdw_to_coordinator",
+            "unverifiable": 0
+          }
+        ],
+        "native_initializer_order": [
+          {
+            "C": 1,
+            "E": 0,
+            "G": 0,
+            "N": 1,
+            "U": 0,
+            "U0": 0,
+            "adjudicated_accuracy": 1.0,
+            "case": "repartition",
+            "coverage": 1.0,
+            "duplicate_answers": 0,
+            "invalid_group_items": 0,
+            "reference_items": 1,
+            "relation": "fdw_to_coordinator",
+            "unverifiable": 0
+          }
+        ],
+        "native_sql_session": [
+          {
+            "C": 1,
+            "E": 0,
+            "G": 0,
+            "N": 1,
+            "U": 0,
+            "U0": 0,
+            "adjudicated_accuracy": 1.0,
+            "case": "repartition",
+            "coverage": 1.0,
+            "duplicate_answers": 0,
+            "invalid_group_items": 0,
+            "reference_items": 1,
+            "relation": "fdw_to_coordinator",
+            "unverifiable": 0
+          }
+        ]
+      },
+      "graph_translation": {
+        "graph_workers": 72,
+        "translated": 72,
+        "unverifiable_graph_nodes": []
+      },
+      "initializer_basis": "pg18_cte_or_unique_sql",
+      "label": "Repartition JOIN",
+      "native_controls": null,
+      "native_inline_plans": 1,
+      "native_tasks": 1,
+      "production": {
+        "capture_quality": {
+          "invalid_nodes": [],
+          "loss_nodes": [],
+          "nodes": 10
+        },
+        "exchange_agreement": {
+          "different_producer_node": 0,
+          "file_bytes": {
+            "different": 0,
+            "equal": 0,
+            "nonunique": 0,
+            "unknown_measurement": 0,
+            "unknown_reference": 768
+          },
+          "measured_file_bytes": 768,
+          "missing_from_production": 0,
+          "native_fetches": 768,
+          "production_fetches": 768,
+          "same_producer_node": 768,
+          "same_target_backend_and_fragment_ids": 768,
+          "unexpected_production": 0,
+          "unknown_producer_node": 0
+        },
+        "fdw_bytes": 824994,
+        "fetch_events": 768,
+        "ordinary_task_worker_links": 0,
+        "producer_events": 64,
+        "repartition_stage_worker_links": 72,
+        "target_batches": 768,
+        "task_containment": {
+          "correct_owner_sql_endpoint": 1,
+          "missing_details": [],
+          "missing_from_graph": 0,
+          "reference_tasks": 1,
+          "runtime_tasks_outside_plan_reference": 0,
+          "unmatched_details": [],
+          "unmatched_plan_tasks": 0
+        },
+        "tasks": 1,
+        "worker_links": 72
+      },
+      "required_log_nodes": [
+        "eu-analytics-1",
+        "eu-coord-1",
+        "eu-worker-1",
+        "eu-worker-2"
+      ],
+      "simultaneous_worker_samples": 0,
+      "source": "main-01",
+      "unused_log_issues": [
+        "us-coord-1"
+      ],
+      "worker_reference_exact": 72,
+      "worker_scores": {
+        "citracer": {
+          "exact": 72,
+          "group": 0,
+          "n": 72,
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        },
+        "native_fetch_order": {
+          "exact": 72,
+          "group": 0,
+          "n": 72,
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        },
+        "native_sql_gpid": {
+          "exact": 72,
+          "group": 0,
+          "n": 72,
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        }
+      },
+      "workers_with_native_task_record": 0
+    },
+    {
+      "arm": "full",
+      "case": "concurrent_identical",
+      "end_to_end": {
+        "citracer": {
+          "exact": 72,
+          "group": 0,
+          "n": 72,
+          "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        },
+        "native_fetch_order": {
+          "exact": 72,
+          "group": 0,
+          "n": 72,
+          "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        },
+        "native_sql_gpid": {
+          "exact": 72,
+          "group": 0,
+          "n": 72,
+          "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        }
+      },
+      "exchange": {
+        "fetch_events": 768,
+        "linked_producer_target_fragments": 768,
+        "local_fragments": 256,
+        "native_bound_fetches": 768,
+        "native_bound_producers": 64,
+        "producer_events": 64,
+        "reference_file_bytes_known": 768,
+        "source_endpoint_mismatches": 0
+      },
+      "fdw": {
+        "citracer": [
+          {
+            "C": 1,
+            "E": 0,
+            "G": 0,
+            "N": 1,
+            "U": 0,
+            "U0": 0,
+            "adjudicated_accuracy": 1.0,
+            "case": "concurrent_identical",
+            "coverage": 1.0,
+            "duplicate_answers": 0,
+            "invalid_group_items": 0,
+            "reference_items": 1,
+            "relation": "fdw_to_coordinator",
+            "unverifiable": 0
+          }
+        ],
+        "native_initializer_order": [
+          {
+            "C": 1,
+            "E": 0,
+            "G": 0,
+            "N": 1,
+            "U": 0,
+            "U0": 0,
+            "adjudicated_accuracy": 1.0,
+            "case": "concurrent_identical",
+            "coverage": 1.0,
+            "duplicate_answers": 0,
+            "invalid_group_items": 0,
+            "reference_items": 1,
+            "relation": "fdw_to_coordinator",
+            "unverifiable": 0
+          }
+        ],
+        "native_sql_session": [
+          {
+            "C": 1,
+            "E": 0,
+            "G": 0,
+            "N": 1,
+            "U": 0,
+            "U0": 0,
+            "adjudicated_accuracy": 1.0,
+            "case": "concurrent_identical",
+            "coverage": 1.0,
+            "duplicate_answers": 0,
+            "invalid_group_items": 0,
+            "reference_items": 1,
+            "relation": "fdw_to_coordinator",
+            "unverifiable": 0
+          }
+        ]
+      },
+      "graph_translation": {
+        "graph_workers": 72,
+        "translated": 72,
+        "unverifiable_graph_nodes": []
+      },
+      "initializer_basis": "pg18_cte_or_unique_sql",
+      "label": "Konkurentni repartition",
+      "native_controls": null,
+      "native_inline_plans": 1,
+      "native_tasks": 1,
+      "production": {
+        "capture_quality": {
+          "invalid_nodes": [],
+          "loss_nodes": [],
+          "nodes": 10
+        },
+        "exchange_agreement": {
+          "different_producer_node": 0,
+          "file_bytes": {
+            "different": 0,
+            "equal": 768,
+            "nonunique": 0,
+            "unknown_measurement": 0,
+            "unknown_reference": 0
+          },
+          "measured_file_bytes": 768,
+          "missing_from_production": 0,
+          "native_fetches": 768,
+          "production_fetches": 768,
+          "same_producer_node": 768,
+          "same_target_backend_and_fragment_ids": 768,
+          "unexpected_production": 0,
+          "unknown_producer_node": 0
+        },
+        "fdw_bytes": 824948,
+        "fetch_events": 768,
+        "ordinary_task_worker_links": 0,
+        "producer_events": 64,
+        "repartition_stage_worker_links": 72,
+        "target_batches": 768,
+        "task_containment": {
+          "correct_owner_sql_endpoint": 1,
+          "missing_details": [],
+          "missing_from_graph": 0,
+          "reference_tasks": 1,
+          "runtime_tasks_outside_plan_reference": 0,
+          "unmatched_details": [],
+          "unmatched_plan_tasks": 0
+        },
+        "tasks": 1,
+        "worker_links": 72
+      },
+      "required_log_nodes": [
+        "eu-analytics-1",
+        "eu-coord-1",
+        "eu-worker-1",
+        "eu-worker-2"
+      ],
+      "simultaneous_worker_samples": 11,
+      "source": "concurrency-confirmation-01",
+      "unused_log_issues": [
+        "us-coord-1"
+      ],
+      "worker_reference_exact": 72,
+      "worker_scores": {
+        "citracer": {
+          "exact": 72,
+          "group": 0,
+          "n": 72,
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        },
+        "native_fetch_order": {
+          "exact": 72,
+          "group": 0,
+          "n": 72,
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        },
+        "native_sql_gpid": {
+          "exact": 72,
+          "group": 0,
+          "n": 72,
+          "unresolved": 0,
+          "unverifiable_exact": 0,
+          "wrong": 0
+        }
+      },
+      "workers_with_native_task_record": 0
+    }
+  ],
+  "supplement": {
+    "analyzer_sha256": "4630dabf6af7d832567ffcf2d962c01d371c7f9dccfa1d422d094cc6e9a279b7",
+    "cases": [
+      {
+        "arm": "native",
+        "case": "concurrent_identical",
+        "end_to_end": {
+          "native_fetch_order": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "exchange": {
+          "fetch_events": 768,
+          "linked_producer_target_fragments": 768,
+          "local_fragments": 256,
+          "native_bound_fetches": 768,
+          "native_bound_producers": 64,
+          "producer_events": 64,
+          "reference_file_bytes_known": 768,
+          "source_endpoint_mismatches": 0
+        },
+        "fdw": {
+          "native_initializer_order": [
+            {
+              "C": 1,
+              "E": 0,
+              "G": 0,
+              "N": 1,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "concurrent_identical",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 1,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ],
+          "native_sql_session": [
+            {
+              "C": 1,
+              "E": 0,
+              "G": 0,
+              "N": 1,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "concurrent_identical",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 1,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ]
+        },
+        "graph_translation": null,
+        "initializer_basis": "pg18_cte_or_unique_sql",
+        "native_controls": {
+          "target_capture_off": true,
+          "target_trace_empty": true,
+          "worker_capture_off": true,
+          "worker_references": 72,
+          "worker_trace_empty": true
+        },
+        "native_inline_plans": 1,
+        "native_tasks": 1,
+        "production": {},
+        "required_log_nodes": [
+          "eu-analytics-1",
+          "eu-coord-1",
+          "eu-worker-1",
+          "eu-worker-2"
+        ],
+        "simultaneous_worker_samples": 14,
+        "unused_log_issues": [],
+        "worker_reference_exact": 72,
+        "worker_scores": {
+          "native_fetch_order": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "workers_with_native_task_record": 0
+      },
+      {
+        "arm": "full",
+        "case": "concurrent_identical",
+        "end_to_end": {
+          "citracer": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_fetch_order": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "scope": "GAC_branch_to_coordinator_statement_to_worker_statement",
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "exchange": {
+          "fetch_events": 768,
+          "linked_producer_target_fragments": 768,
+          "local_fragments": 256,
+          "native_bound_fetches": 768,
+          "native_bound_producers": 64,
+          "producer_events": 64,
+          "reference_file_bytes_known": 768,
+          "source_endpoint_mismatches": 0
+        },
+        "fdw": {
+          "citracer": [
+            {
+              "C": 1,
+              "E": 0,
+              "G": 0,
+              "N": 1,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "concurrent_identical",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 1,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ],
+          "native_initializer_order": [
+            {
+              "C": 1,
+              "E": 0,
+              "G": 0,
+              "N": 1,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "concurrent_identical",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 1,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ],
+          "native_sql_session": [
+            {
+              "C": 1,
+              "E": 0,
+              "G": 0,
+              "N": 1,
+              "U": 0,
+              "U0": 0,
+              "adjudicated_accuracy": 1.0,
+              "case": "concurrent_identical",
+              "coverage": 1.0,
+              "duplicate_answers": 0,
+              "invalid_group_items": 0,
+              "reference_items": 1,
+              "relation": "fdw_to_coordinator",
+              "unverifiable": 0
+            }
+          ]
+        },
+        "graph_translation": {
+          "graph_workers": 72,
+          "translated": 72,
+          "unverifiable_graph_nodes": []
+        },
+        "initializer_basis": "pg18_cte_or_unique_sql",
+        "native_controls": null,
+        "native_inline_plans": 1,
+        "native_tasks": 1,
+        "production": {
+          "capture_quality": {
+            "invalid_nodes": [],
+            "loss_nodes": [],
+            "nodes": 10
+          },
+          "exchange_agreement": {
+            "different_producer_node": 0,
+            "file_bytes": {
+              "different": 0,
+              "equal": 768,
+              "nonunique": 0,
+              "unknown_measurement": 0,
+              "unknown_reference": 0
+            },
+            "measured_file_bytes": 768,
+            "missing_from_production": 0,
+            "native_fetches": 768,
+            "production_fetches": 768,
+            "same_producer_node": 768,
+            "same_target_backend_and_fragment_ids": 768,
+            "unexpected_production": 0,
+            "unknown_producer_node": 0
+          },
+          "fdw_bytes": 824948,
+          "fetch_events": 768,
+          "ordinary_task_worker_links": 0,
+          "producer_events": 64,
+          "repartition_stage_worker_links": 72,
+          "target_batches": 768,
+          "task_containment": {
+            "correct_owner_sql_endpoint": 1,
+            "missing_details": [],
+            "missing_from_graph": 0,
+            "reference_tasks": 1,
+            "runtime_tasks_outside_plan_reference": 0,
+            "unmatched_details": [],
+            "unmatched_plan_tasks": 0
+          },
+          "tasks": 1,
+          "worker_links": 72
+        },
+        "required_log_nodes": [
+          "eu-analytics-1",
+          "eu-coord-1",
+          "eu-worker-1",
+          "eu-worker-2"
+        ],
+        "simultaneous_worker_samples": 11,
+        "unused_log_issues": [
+          "us-coord-1"
+        ],
+        "worker_reference_exact": 72,
+        "worker_scores": {
+          "citracer": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_fetch_order": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          },
+          "native_sql_gpid": {
+            "exact": 72,
+            "group": 0,
+            "n": 72,
+            "unresolved": 0,
+            "unverifiable_exact": 0,
+            "wrong": 0
+          }
+        },
+        "workers_with_native_task_record": 0
+      }
+    ],
+    "failures": [],
+    "restoration_verified": true,
+    "source_sha256": {
+      "code/CONCURRENCY.md": "526da957d14e00544b5774f9856b1fca3e696ae818b7b19459d104ebf23dde74",
+      "code/PROTOCOL.md": "e207b7acafe5e88961a47770f08411fe4dea8340d494f27989f8d6bf1163328e",
+      "code/analyze.py": "a53a5042a81ab22c599075523ccabcea4a6449b8acf49ebd65e7717afc2ec20a",
+      "code/reference_observer.c": "34179c05763b489f9031bfc385e182f7b89daae6f02882557f102189c8b86d43",
+      "code/run.py": "9eea8ef74aa44690f6b14392a76a73fa914343895a03e4ed4c8804c23a801158",
+      "code/test_comparison.py": "e9b947e6920e34533251d976ec128ab6f462e03562ab5cf9a0765d9a930f53e0",
+      "completion.json": "f80379735d6a38c8614c839ae0d305c394fae56771870bfce8868a55e5e95777",
+      "concurrency-plan.json": "208d216883f5d53538991fc93474aa6a74fb4a6444b8f662e5686e029b38fe62",
+      "concurrency-selection.json": "c4f3ea8f1e36e5f0cf81f11491cab6b6d4b3d778adec1c80b3d74cc302e839df",
+      "controller-health.json": "a46eac7929cd20d754f91ec1da59cb0513431e28d17b649c7fa08921333a0e07",
+      "created-view.sql": "42dab9111ce82d2bc96e3aa0ab6396b986382967756d42770f95a5207cbdead4",
+      "environment-after.json": "c78ee78cf074507ce4ae9477151ea2c274dc1c084e47ca45377800bd7add8ebd",
+      "environment-before.json": "c78ee78cf074507ce4ae9477151ea2c274dc1c084e47ca45377800bd7add8ebd",
+      "environment-test.json": "753d2f15e254c030bffca3e94a385bab394818e1483add0fad8cbf3bf26ca73b",
+      "foreign-catalog.json": "9d2a2f76af5d7d9c97aace8ac3b95fecec6050551fcd632d27dca057f692b568",
+      "full/concurrent_identical/artifact-index.json": "fa0fbda9e7e286ab8155afb671dcf49fae88fc50973ebab8ed143a9f82fb33dc",
+      "full/concurrent_identical/capture/node-health.json": "97b2e75212d3ad1f7253a58e066f634c83e78573f403987b2e2eabdc94a6069f",
+      "full/concurrent_identical/capture/nodes/apac-coord-1/20261017T100911.084155Z--native-v3-concurrent-identical--apac-coord-1/capture-manifest.json": "20fa2bdcdc8c00f074fbd573584a2c9c5d5801a1b661557d2a45de5bc045062b",
+      "full/concurrent_identical/capture/nodes/apac-coord-1/20261017T100911.084155Z--native-v3-concurrent-identical--apac-coord-1/postgres-hook-events.json": "9d8c3bcd4131a37e810226114ef5bcbe5dc718191dd8179520f45baba18b470a",
+      "full/concurrent_identical/capture/nodes/apac-worker-1/20261017T100911.084155Z--native-v3-concurrent-identical--apac-worker-1/capture-manifest.json": "b11d1628e56729cf2945b8c65a8c8b3b08a87465af16036f26836f50451a35a6",
+      "full/concurrent_identical/capture/nodes/apac-worker-1/20261017T100911.084155Z--native-v3-concurrent-identical--apac-worker-1/postgres-hook-events.json": "958089d68155be1004091eaba3e614452b7c91784b785b12e78875abbe27fba6",
+      "full/concurrent_identical/capture/nodes/apac-worker-2/20261017T100911.084155Z--native-v3-concurrent-identical--apac-worker-2/capture-manifest.json": "ee6d481ce73c3fe8d57b7670c1868e19d1d69fd9045000448bba7a254882f43b",
+      "full/concurrent_identical/capture/nodes/apac-worker-2/20261017T100911.084155Z--native-v3-concurrent-identical--apac-worker-2/postgres-hook-events.json": "e8a53f2e5cbb2c8227422805909c60b372939ed712ee16857a2a15643e8c3a74",
+      "full/concurrent_identical/capture/nodes/distributed-capture.json": "58945f259e321d31fc6dccaf1d89b48994698e05a9c2ea79550f5f2ce9a604ad",
+      "full/concurrent_identical/capture/nodes/eu-analytics-1/20261017T100911.084155Z--native-v3-concurrent-identical--eu-analytics-1/capture-manifest.json": "8657db6b1318ca6b9242fee6462f1c9141b200049cf191bfa24413c0d8380c66",
+      "full/concurrent_identical/capture/nodes/eu-analytics-1/20261017T100911.084155Z--native-v3-concurrent-identical--eu-analytics-1/postgres-hook-events.json": "d7566f319f2532de5219bc0d2390b9d97db202892dbdb1ab319b724810cb3f1c",
+      "full/concurrent_identical/capture/nodes/eu-coord-1/20261017T100911.084155Z--native-v3-concurrent-identical--eu-coord-1/capture-manifest.json": "c0787b413942a536191af3a4025168cbdf241199f3d5f41999dea14eca570734",
+      "full/concurrent_identical/capture/nodes/eu-coord-1/20261017T100911.084155Z--native-v3-concurrent-identical--eu-coord-1/postgres-hook-events.json": "7e08961cb8913ba4f532aaff5fefad57b9e944e33cd1f9d1fb7093b561fca214",
+      "full/concurrent_identical/capture/nodes/eu-worker-1/20261017T100911.084155Z--native-v3-concurrent-identical--eu-worker-1/capture-manifest.json": "b721e978e5f10d5f1b80a89e45f1613b18c48978359350783ac7796c2d73709b",
+      "full/concurrent_identical/capture/nodes/eu-worker-1/20261017T100911.084155Z--native-v3-concurrent-identical--eu-worker-1/postgres-hook-events.json": "37e52f14b2d20e3e069ee249cda787e5499689001d90d2de67943a5545900c22",
+      "full/concurrent_identical/capture/nodes/eu-worker-2/20261017T100911.084155Z--native-v3-concurrent-identical--eu-worker-2/capture-manifest.json": "4e30a6513370447a62ae4462791d139c55901c891938e99b25d2568e64f7ac08",
+      "full/concurrent_identical/capture/nodes/eu-worker-2/20261017T100911.084155Z--native-v3-concurrent-identical--eu-worker-2/postgres-hook-events.json": "e471401a2bf7b26c42908bfceeb03e633311ff7da529ac9390a0b8f9366134b0",
+      "full/concurrent_identical/capture/nodes/us-coord-1/20261017T100911.084155Z--native-v3-concurrent-identical--us-coord-1/capture-manifest.json": "b2e3cbdf6547d65d10a2c06e3707ac7938848b2abf99e2241cde62ab8a16b273",
+      "full/concurrent_identical/capture/nodes/us-coord-1/20261017T100911.084155Z--native-v3-concurrent-identical--us-coord-1/postgres-hook-events.json": "f0d7a1a61d811ec1b155f31acd0dc401813de59d40ac19a730893810785b426e",
+      "full/concurrent_identical/capture/nodes/us-worker-1/20261017T100911.084155Z--native-v3-concurrent-identical--us-worker-1/capture-manifest.json": "06830b6ae21dd434128c98093e40d0188f5ba17f21918739105653b71a924b2c",
+      "full/concurrent_identical/capture/nodes/us-worker-1/20261017T100911.084155Z--native-v3-concurrent-identical--us-worker-1/postgres-hook-events.json": "6900087688a9a33dd481ae7d7ef476189bc302a2a1961c6e5589948863063c28",
+      "full/concurrent_identical/capture/nodes/us-worker-2/20261017T100911.084155Z--native-v3-concurrent-identical--us-worker-2/capture-manifest.json": "79da1f5845cedc0937d7e9e37aae14292b07382172bfbc1d6d4a4600235aa47c",
+      "full/concurrent_identical/capture/nodes/us-worker-2/20261017T100911.084155Z--native-v3-concurrent-identical--us-worker-2/postgres-hook-events.json": "19bf31c6044dd9d94e80586a62411e8cf4883fbefaa080d5e92c2a7a77aef7ef",
+      "full/concurrent_identical/execution/execution.json": "68bf6a7c20d19b62c383e75b9a01c0699f0c09d01745281498fa7f8a7de6bfc8",
+      "full/concurrent_identical/execution/session.sql": "9dfa5863d69b641d381a01f9382ca38a084a9de80b5f33232c2f6b75ba594505",
+      "full/concurrent_identical/execution/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "full/concurrent_identical/log-starts.json": "bf40476e1e32fdae99c491927f5910f58140193043bd4d0cee7b832cb62fc9f7",
+      "full/concurrent_identical/logs/eu-analytics-1.json": "01178a66e71a3b1b95074ba29a3554d0dd166d96ac0ed9fc1091f0e306c77d88",
+      "full/concurrent_identical/logs/eu-analytics-1.log": "186f9b00fb7b63d6524367b925910b5810fd06210d03f7888d3b9f33482a8a2c",
+      "full/concurrent_identical/logs/eu-coord-1.json": "90a229c7ceadbe49ccf5800185e2847aa30c39dc3b6c0b5913f174373dae7488",
+      "full/concurrent_identical/logs/eu-coord-1.log": "e3777043ab57dedcd3d2d1c51d9e19a03318bed03958a91e3bc62c27f71f9656",
+      "full/concurrent_identical/logs/eu-worker-1.json": "99f708d0c00c55974b4764de6dd8f7c544d24d4d30f4cf25ecff7390ce1a4034",
+      "full/concurrent_identical/logs/eu-worker-1.log": "2df9a1b6ede61c615c0450b495774f458c790c518edfcc619cb3f6672f23269a",
+      "full/concurrent_identical/logs/eu-worker-2.json": "58a9d027bcb13cc1386275360a81bf690ce39c3bacc014bf30a583a8a739a092",
+      "full/concurrent_identical/logs/eu-worker-2.log": "00b9badbf460801bcbbb45ae8c80a75c3cbff7efc048882a25df37f1aab580f6",
+      "full/concurrent_identical/logs/us-coord-1.json": "c67ed58a498d12b4b22ee07aa55558b09b60a58c21e86378d963ff238650ccfa",
+      "full/concurrent_identical/logs/us-coord-1.log": "5419928a1598be92fa92aaa0369fe57f2cfd15fc542528eeaa5ba48b759a725e",
+      "full/concurrent_identical/logs/us-worker-1.json": "f749dba971fc8ec088b4f4cbc4f75cb316707848ffc72656e4421c57d5c1df46",
+      "full/concurrent_identical/logs/us-worker-1.log": "eed12e2dccb6304fc60d65d991a734dca2def7e97eb85d265779656c89a9502f",
+      "full/concurrent_identical/logs/us-worker-2.json": "cd8ce475f376919532988acd1a2e051e5a9a13cd20a08f174fa38d36be830151",
+      "full/concurrent_identical/logs/us-worker-2.log": "487b223332f3bf32715fe2d7cf8a86fdd3d7a0d43aa434cf8cfa5e32e3627911",
+      "full/concurrent_identical/noise-session.json": "3a9b96e66d97184ed76702493b26a1e54ef654b035b0bd315d098c0b44dd998b",
+      "full/concurrent_identical/request.json": "ae47fc7bcae0ec6ead81d7382df9de1210154e82b28cc40a74fa80df474296b5",
+      "full/concurrent_identical/source/collector-bundle.json": "6879ed031f06dbec394344b2907f2f83f7fe9cc8fd7fccd8b7b70b1650247e26",
+      "full/concurrent_identical/sql.sql": "98eadf6448ff9ea8b6177024798cb5ea6c70b604ba93a8e61f13e13cf33a9896",
+      "full/concurrent_identical/state.json": "d72e5f62f1f1d1cc0c899ebd1959c283b369b893a2659db3fdb0b8d080029960",
+      "full/concurrent_identical/submitted.json": "2e2e17b49f1261ca664a02971e48d94f5d9bc0c900468324352dcec8e62a4fd9",
+      "full/concurrent_identical/trace/trace-document.json": "fad1cd5e417ca6e289604e190b5883992a80296d3c4db972f9f71e3cbd87232c",
+      "full/concurrent_identical/views/operator-graph.json": "bc8852ff561e417caefa1d68ce16aaf1260f45e8f03689253d45637a6561d003",
+      "full/concurrent_identical/worker-concurrency.json": "da4b339f3610ea53cb6eab49ca8d976c903cd9823eb9160d6c44992403de7ef6",
+      "intent.json": "e8931ba45281b9a339ea9e28d436844e2de58a004c1aeafab6a10b04f49925a1",
+      "native/concurrent_identical/log-starts.json": "2d257ad9887614b56a6717ffab36a5f185765f6f3cde1b299e6fac3b573d8fa9",
+      "native/concurrent_identical/logs/eu-analytics-1.json": "75d294e8e3b69e3710876dd0a418e4e7ac0237116f7236fd4423a4edfbaafaee",
+      "native/concurrent_identical/logs/eu-analytics-1.log": "cdd796bdddb256be4425476f6f94eafdea42b5c32db214c68afadcf395fdebe5",
+      "native/concurrent_identical/logs/eu-coord-1.json": "b6319e7c8dbedd527f00e0c7e54aefb6d75907d29d58fb51e650772dceab62c5",
+      "native/concurrent_identical/logs/eu-coord-1.log": "c787562a69dfc6f63d7ebd39a1456b7a62dcd2f17fcb11073b31aeef982457d6",
+      "native/concurrent_identical/logs/eu-worker-1.json": "645fd2e0fa8b0dc44eb4eda2ed1e925791b27fb3266e41822300a21ec0ad0516",
+      "native/concurrent_identical/logs/eu-worker-1.log": "6bb1f5fffe16a5b3ac30a8fd66496bc2e639f817d7f115ab20d2696a519695c2",
+      "native/concurrent_identical/logs/eu-worker-2.json": "e0c79105e3c98982100314c559951d4754a88d93f2c17190736c9d3ed8a3977d",
+      "native/concurrent_identical/logs/eu-worker-2.log": "96486e75ba44200c8f45b8ff5d388ac2b9e9b5b086610ab85fb0995b1342deea",
+      "native/concurrent_identical/logs/us-coord-1.json": "4f0d886d83b0393b6558c0f57d16eb66bd62ce75243b3a0763fc07744c27d0eb",
+      "native/concurrent_identical/logs/us-coord-1.log": "a8b6145a78fb455a468aeb847bb13ff3aeb895838e1df87486635398810611ab",
+      "native/concurrent_identical/logs/us-worker-1.json": "e57da404953d642bbbbe04a4bd3665724fcb01d7eb8f1f31144e9ab07e52e558",
+      "native/concurrent_identical/logs/us-worker-1.log": "8ea9efc0191f5fb1d916b83653c6d5e2855ccec55e83fbddd261c9748870534e",
+      "native/concurrent_identical/logs/us-worker-2.json": "36c70c47fa901e36391c71707fbfb09854695659b503b10ad92634d948ec225a",
+      "native/concurrent_identical/logs/us-worker-2.log": "76e264587d6328dec7d385688575a8f11a69a664d0dcd985640291a70ded30bb",
+      "native/concurrent_identical/native-session.json": "0fed7e57d0dca9171212efac3864d5274dc967d5ec25b7c6c37b7ac5f65e03b8",
+      "native/concurrent_identical/noise-session.json": "66879e2dc4ea28b5b9918888107b85eefa3fb2c7418998f6aad0cb85c569b4ac",
+      "native/concurrent_identical/sql.sql": "98eadf6448ff9ea8b6177024798cb5ea6c70b604ba93a8e61f13e13cf33a9896",
+      "native/concurrent_identical/state.json": "7131143ed511d1573657a549b9823e00f09756471085dc4870607ccb751f26db",
+      "native/concurrent_identical/worker-concurrency.json": "37160f4594acb53e9d19787f9c8d3426a17ae3bdcb315492bd505fcf9b9e5a48",
+      "restoration.json": "7fa29607aa4305f9c90cbb05e9c3e3b0fbbea12d84e91ac1201029358de4d41e",
+      "role-options-before.json": "a11e1e0ef43ab7470a6c228aa137a76055be78b35fd418d3af3b3bceb6fa0373",
+      "setup/eu-analytics-1.json": "c13dddb0f33393ed9be1a995887007ff3980d10bc873faa780b30e8ec98575ee",
+      "setup/eu-coord-1.json": "b402e91f6ac4c484c3d567523c4161394539b390bd90340b1c244cfb349ea7aa",
+      "setup/eu-worker-1.json": "7e0b2b1f11aa73bb79ff80592840abec8cac9fb04bae0a36112268c78bdac5a7",
+      "setup/eu-worker-2.json": "03ea8fd1be5a91c6227f02645e346f8d8d3125e6b6edc73d409bccdcb7eca3fd",
+      "setup/us-coord-1.json": "b402e91f6ac4c484c3d567523c4161394539b390bd90340b1c244cfb349ea7aa",
+      "setup/us-worker-1.json": "b402e91f6ac4c484c3d567523c4161394539b390bd90340b1c244cfb349ea7aa",
+      "setup/us-worker-2.json": "b402e91f6ac4c484c3d567523c4161394539b390bd90340b1c244cfb349ea7aa",
+      "sql-manifest.json": "3cac3b3340fc9ab24169f03c3d5edfa82c4c849bb74301dec91b7dc9240876aa",
+      "topology-public.json": "44937c53ede2b6dcc1833be7ee21cce9ced97af483914428a0eb89b831cf96a2",
+      "view-before.json": "57cb42d1644719363912e5e8683704f9427f0367068924dee6109d85303935f3"
+    },
+    "source_status": "complete"
+  },
+  "target_executions": 10
+}

@@ -1,0 +1,87 @@
+kampanja,stanje,region,familija,profil,snimci,razmjena,arhiva,bez_zadataka,sa_zadacima,razlika
+corpus,shard-001:shard-001-cond-990c6ca8aaae6b9b617b,apac,events:corpus:joined_event_summary,n3-large-apac-dominant-wide-global-dim-v1,t001 t002,true,28236,28236,59512.5,31276.5
+corpus,shard-001:shard-001-cond-990c6ca8aaae6b9b617b,eu,events:corpus:joined_event_summary,n3-large-apac-dominant-wide-global-dim-v1,t001 t002,true,7060,7060,15009.5,7949.5
+corpus,shard-001:shard-001-cond-990c6ca8aaae6b9b617b,us,events:corpus:joined_event_summary,n3-large-apac-dominant-wide-global-dim-v1,t001 t002,true,7060,7060,11312,4252
+corpus,shard-001:shard-001-cond-b713e51a9ffbdfa6c953,apac,events:corpus:joined_user_value_topk,n3-large-apac-dominant-wide-global-dim-v1,t003 t004,true,32057,32057,63333.5,31276.5
+corpus,shard-001:shard-001-cond-b713e51a9ffbdfa6c953,eu,events:corpus:joined_user_value_topk,n3-large-apac-dominant-wide-global-dim-v1,t003 t004,true,8016,8016,15779,7763
+corpus,shard-001:shard-001-cond-b713e51a9ffbdfa6c953,us,events:corpus:joined_user_value_topk,n3-large-apac-dominant-wide-global-dim-v1,t003 t004,true,8016,8016,12268,4252
+corpus,shard-001:shard-001-cond-e23ca9141867cdf08f93,apac,events:corpus:user_segment_topk,n3-large-apac-dominant-wide-global-dim-v1,t005 t006,true,28151,28151,59363,31212
+corpus,shard-001:shard-001-cond-e23ca9141867cdf08f93,eu,events:corpus:user_segment_topk,n3-large-apac-dominant-wide-global-dim-v1,t005 t006,true,7040,7040,14989.5,7949.5
+corpus,shard-001:shard-001-cond-e23ca9141867cdf08f93,us,events:corpus:user_segment_topk,n3-large-apac-dominant-wide-global-dim-v1,t005 t006,true,7039,7039,11291,4252
+corpus,shard-001:shard-001-cond-f981bb4351841d8a4f27,apac,events:corpus:joined_event_sample,n3-large-apac-dominant-wide-global-dim-v1,t007 t008,true,34010,34010,65351,31341
+corpus,shard-001:shard-001-cond-f981bb4351841d8a4f27,eu,events:corpus:joined_event_sample,n3-large-apac-dominant-wide-global-dim-v1,t007 t008,true,8504,8504,16453.5,7949.5
+corpus,shard-001:shard-001-cond-f981bb4351841d8a4f27,us,events:corpus:joined_event_sample,n3-large-apac-dominant-wide-global-dim-v1,t007 t008,true,8504,8504,12756,4252
+corpus,shard-002:shard-002-cond-001a70ed37504ff3d1cd,eu,events:corpus:joined_event_summary,n3-large-balanced-wide-global-dim-v1,t009 t010,true,14119,14119,37510,23391
+corpus,shard-002:shard-002-cond-24d8004ee7d04c865a10,apac,events:corpus:user_segment_topk,n3-large-balanced-wide-global-dim-v1,t011 t012,true,14078,14078,37698,23620
+corpus,shard-002:shard-002-cond-24d8004ee7d04c865a10,eu,events:corpus:user_segment_topk,n3-large-balanced-wide-global-dim-v1,t011 t012,true,14076,14076,38821,24745
+corpus,shard-002:shard-002-cond-24d8004ee7d04c865a10,us,events:corpus:user_segment_topk,n3-large-balanced-wide-global-dim-v1,t011 t012,true,14076,14076,37311.5,23235.5
+corpus,shard-002:shard-002-cond-87c2b4848a2e8e662469,eu,events:corpus:user_segment_topk,n3-large-balanced-wide-global-dim-v1,t013 t014,true,14076,14076,37467,23391
+corpus,shard-002:shard-002-cond-b57534f7401a13c6adb0,eu,events:corpus:user_segment_topk,n3-large-balanced-wide-global-dim-v1,t015 t016,true,8678,8678,32973,24295
+corpus,shard-003:shard-003-cond-2dd45b1a4c1015dd5c04,eu,events:corpus:joined_user_value_topk,n3-large-balanced-wide-global-dim-v1,t017 t018,true,8515,8515,32810,24295
+corpus,shard-003:shard-003-cond-3be0f6031f49cbf8eb55,eu,events:corpus:user_segment_topk,n3-large-balanced-wide-global-dim-v1,t019 t020,true,8512,8512,31903,23391
+corpus,shard-003:shard-003-cond-3c5203b794400973f3b5,eu,events:corpus:joined_event_sample,n3-large-balanced-wide-global-dim-v1,t021 t022,true,8770,8770,32161,23391
+corpus,shard-004:shard-004-cond-4e49b4eeae87483ba815,apac,events:corpus:joined_event_sample,n3-large-balanced-wide-global-dim-v1,t023 t024,true,17008,17008,40401,23393
+corpus,shard-004:shard-004-cond-4e49b4eeae87483ba815,eu,events:corpus:joined_event_sample,n3-large-balanced-wide-global-dim-v1,t023 t024,true,17006,17006,39947,22941
+corpus,shard-004:shard-004-cond-4e49b4eeae87483ba815,us,events:corpus:joined_event_sample,n3-large-balanced-wide-global-dim-v1,t023 t024,true,17006,17006,41164,24158
+corpus,shard-004:shard-004-cond-5ba00af5d834c8879f42,eu,events:corpus:joined_event_sample,n3-large-balanced-wide-global-dim-v1,t025 t026,true,17006,17006,41301,24295
+corpus,shard-004:shard-004-cond-86a14db12e6a275ee734,eu,events:corpus:joined_event_summary,n3-large-balanced-wide-global-dim-v1,t027 t028,true,8512,8512,31903,23391
+corpus,shard-004:shard-004-cond-96da7991a35a4c815f1a,eu,events:corpus:joined_user_value_topk,n3-large-balanced-wide-global-dim-v1,t029 t030,true,8739,8739,31680,22941
+corpus,shard-005:shard-005-cond-7edd7ba6cf0f675c688a,eu,events:corpus:joined_user_value_topk,n3-large-balanced-wide-global-dim-v1,t031 t032,true,16030,16030,39421,23391
+corpus,shard-005:shard-005-cond-a304cda4e9e64ebe9b52,apac,events:corpus:joined_event_summary,n3-large-balanced-wide-global-dim-v1,t033 t034,true,14120,14120,37740,23620
+corpus,shard-005:shard-005-cond-a304cda4e9e64ebe9b52,eu,events:corpus:joined_event_summary,n3-large-balanced-wide-global-dim-v1,t033 t034,true,14119,14119,38414,24295
+corpus,shard-005:shard-005-cond-a304cda4e9e64ebe9b52,us,events:corpus:joined_event_summary,n3-large-balanced-wide-global-dim-v1,t033 t034,true,14119,14119,37354.5,23235.5
+corpus,shard-005:shard-005-cond-ccf1d84fca633eff2b05,eu,events:corpus:joined_event_sample,n3-large-balanced-wide-global-dim-v1,t035 t036,true,8516,8516,31457,22941
+corpus,shard-005:shard-005-cond-ceb1af820d333e4a314f,eu,events:corpus:user_segment_topk,n3-large-balanced-wide-global-dim-v1,t037 t038,true,8509,8509,31900,23391
+corpus,shard-005:shard-005-cond-e464d826ec7469f747ed,apac,events:corpus:joined_user_value_topk,n3-large-balanced-wide-global-dim-v1,t039 t040,true,16031,16031,39651,23620
+corpus,shard-005:shard-005-cond-e464d826ec7469f747ed,eu,events:corpus:joined_user_value_topk,n3-large-balanced-wide-global-dim-v1,t039 t040,true,16030,16030,40775,24745
+corpus,shard-005:shard-005-cond-e464d826ec7469f747ed,us,events:corpus:joined_user_value_topk,n3-large-balanced-wide-global-dim-v1,t039 t040,true,16029,16029,39264.5,23235.5
+corpus,shard-005:shard-005-cond-ecf0c0817321663b0d9b,eu,events:corpus:joined_event_summary,n3-large-balanced-wide-global-dim-v1,t041 t042,true,8679,8679,31620,22941
+corpus,shard-007:shard-007-cond-2b5d2b6805377c1f09fc,apac,events:corpus:user_segment_topk,n3-medium-apac-dominant-wide-global-dim-v1,t043 t044,true,5630,5630,18861,13231
+corpus,shard-007:shard-007-cond-2b5d2b6805377c1f09fc,eu,events:corpus:user_segment_topk,n3-medium-apac-dominant-wide-global-dim-v1,t043 t044,true,1409,1409,4078.5,2669.5
+corpus,shard-007:shard-007-cond-2b5d2b6805377c1f09fc,us,events:corpus:user_segment_topk,n3-medium-apac-dominant-wide-global-dim-v1,t043 t044,true,1407,1407,4125.5,2718.5
+corpus,shard-007:shard-007-cond-39afa9552e6556650a6d,apac,events:corpus:joined_user_value_topk,n3-medium-apac-dominant-wide-global-dim-v1,t045 t046,true,6411,6411,19363,12952
+corpus,shard-007:shard-007-cond-39afa9552e6556650a6d,eu,events:corpus:joined_user_value_topk,n3-medium-apac-dominant-wide-global-dim-v1,t045 t046,true,1604,1604,4305,2701
+corpus,shard-007:shard-007-cond-39afa9552e6556650a6d,us,events:corpus:joined_user_value_topk,n3-medium-apac-dominant-wide-global-dim-v1,t045 t046,true,1603,1603,4348,2745
+corpus,shard-007:shard-007-cond-d209a0f675ed9b2bec87,apac,events:corpus:joined_event_sample,n3-medium-apac-dominant-wide-global-dim-v1,t047 t048,true,6802,6802,20033,13231
+corpus,shard-007:shard-007-cond-d209a0f675ed9b2bec87,eu,events:corpus:joined_event_sample,n3-medium-apac-dominant-wide-global-dim-v1,t047 t048,true,1702,1702,4403,2701
+corpus,shard-007:shard-007-cond-d209a0f675ed9b2bec87,us,events:corpus:joined_event_sample,n3-medium-apac-dominant-wide-global-dim-v1,t047 t048,true,1700,1700,4445,2745
+corpus,shard-007:shard-007-cond-f4d48cd500f4d5eff586,apac,events:corpus:joined_event_summary,n3-medium-apac-dominant-wide-global-dim-v1,t049 t050,true,5648,5648,18918,13270
+corpus,shard-007:shard-007-cond-f4d48cd500f4d5eff586,eu,events:corpus:joined_event_summary,n3-medium-apac-dominant-wide-global-dim-v1,t049 t050,true,1413,1413,4082.5,2669.5
+corpus,shard-007:shard-007-cond-f4d48cd500f4d5eff586,us,events:corpus:joined_event_summary,n3-medium-apac-dominant-wide-global-dim-v1,t049 t050,true,1412,1412,4154.5,2742.5
+corpus,shard-008:shard-008-cond-00997ecf454e7a28f06b,eu,events:corpus:joined_user_value_topk,n3-medium-balanced-wide-global-dim-v1,t051 t052,true,1700,1700,7141,5441
+corpus,shard-008:shard-008-cond-06e31dec8ad8762cb25f,eu,events:corpus:joined_event_summary,n3-medium-balanced-wide-global-dim-v1,t053 t054,true,1700,1700,7971,6271
+corpus,shard-008:shard-008-cond-09d28e46c7fa81d2a780,eu,events:corpus:user_segment_topk,n3-medium-balanced-wide-global-dim-v1,t055 t056,true,1771,1771,7760.5,5989.5
+corpus,shard-008:shard-008-cond-14a44d31cca6fe471387,eu,events:corpus:user_segment_topk,n3-medium-balanced-wide-global-dim-v1,t057 t058,true,2814,2814,9218.5,6404.5
+corpus,shard-008:shard-008-cond-4053c34df2ce37d0cf5f,apac,events:corpus:joined_user_value_topk,n3-medium-balanced-wide-global-dim-v1,t059 t060,true,3205,3205,9191,5986
+corpus,shard-008:shard-008-cond-4053c34df2ce37d0cf5f,eu,events:corpus:joined_user_value_topk,n3-medium-balanced-wide-global-dim-v1,t059 t060,true,3205,3205,8646,5441
+corpus,shard-008:shard-008-cond-4053c34df2ce37d0cf5f,us,events:corpus:joined_user_value_topk,n3-medium-balanced-wide-global-dim-v1,t059 t060,true,3205,3205,9570,6365
+corpus,shard-008:shard-008-cond-41a9579f3c6adf7058cb,eu,events:corpus:joined_event_sample,n3-medium-balanced-wide-global-dim-v1,t061 t062,true,3400,3400,9256,5856
+corpus,shard-008:shard-008-cond-549bfe26e13212c691f4,eu,events:corpus:joined_event_sample,n3-medium-balanced-wide-global-dim-v1,t063 t064,true,1706,1706,7695.5,5989.5
+corpus,shard-009:shard-009-cond-25ce0438169ccabaa316,eu,events:corpus:joined_event_summary,n3-medium-balanced-wide-global-dim-v1,t065 t066,true,1771,1771,7760.5,5989.5
+corpus,shard-009:shard-009-cond-3b902ad9c49d9ceb44df,eu,events:corpus:joined_event_summary,n3-medium-balanced-wide-global-dim-v1,t067 t068,true,2824,2824,8680,5856
+corpus,shard-009:shard-009-cond-5a640ae5ce9848001a1f,apac,events:corpus:joined_event_sample,n3-medium-balanced-wide-global-dim-v1,t069 t070,true,3400,3400,9450,6050
+corpus,shard-009:shard-009-cond-5a640ae5ce9848001a1f,eu,events:corpus:joined_event_sample,n3-medium-balanced-wide-global-dim-v1,t069 t070,true,3400,3400,9804.5,6404.5
+corpus,shard-009:shard-009-cond-5a640ae5ce9848001a1f,us,events:corpus:joined_event_sample,n3-medium-balanced-wide-global-dim-v1,t069 t070,true,3400,3400,9443.5,6043.5
+corpus,shard-010:shard-010-cond-3e2535bcbfd6c5d2b0b5,eu,events:corpus:joined_user_value_topk,n3-medium-balanced-wide-global-dim-v1,t071 t072,true,1796,1796,7237,5441
+corpus,shard-010:shard-010-cond-4c2fa0e7e35611b4dbf6,eu,events:corpus:joined_user_value_topk,n3-medium-balanced-wide-global-dim-v1,t073 t074,true,3205,3205,9194.5,5989.5
+corpus,shard-010:shard-010-cond-50250a56f9aefa2feee9,eu,events:corpus:user_segment_topk,n3-medium-balanced-wide-global-dim-v1,t075 t076,true,1700,1700,7689.5,5989.5
+corpus,shard-010:shard-010-cond-6fbb71a4f51b56aec3a7,eu,events:corpus:user_segment_topk,n3-medium-balanced-wide-global-dim-v1,t077 t078,true,1700,1700,7556,5856
+corpus,shard-010:shard-010-cond-76b0c2caea8209ec28dd,eu,events:corpus:joined_event_sample,n3-medium-balanced-wide-global-dim-v1,t079 t080,true,1808,1808,7797.5,5989.5
+corpus,shard-011:shard-011-cond-9eb7c91943e31da105a0,apac,events:corpus:user_segment_topk,n3-medium-balanced-wide-global-dim-v1,t081 t082,true,2814,2814,8880,6066
+corpus,shard-011:shard-011-cond-9eb7c91943e31da105a0,eu,events:corpus:user_segment_topk,n3-medium-balanced-wide-global-dim-v1,t081 t082,true,2814,2814,8803.5,5989.5
+corpus,shard-011:shard-011-cond-9eb7c91943e31da105a0,us,events:corpus:user_segment_topk,n3-medium-balanced-wide-global-dim-v1,t081 t082,true,2814,2814,9072.5,6258.5
+corpus,shard-011:shard-011-cond-c6a733479c179e610416,apac,events:corpus:joined_event_summary,n3-medium-balanced-wide-global-dim-v1,t083 t084,true,2824,2824,8874,6050
+corpus,shard-011:shard-011-cond-c6a733479c179e610416,eu,events:corpus:joined_event_summary,n3-medium-balanced-wide-global-dim-v1,t083 t084,true,2824,2824,9095,6271
+corpus,shard-011:shard-011-cond-c6a733479c179e610416,us,events:corpus:joined_event_summary,n3-medium-balanced-wide-global-dim-v1,t083 t084,true,2824,2824,8867.5,6043.5
+h1_physical,active_users-regional-1000000,eu,events:h1_physical:active_users,h1-events-1000000,t086 t087 t090,false,1513,1514,1534,20
+h1_physical,active_users-regional-1000000,us,events:h1_physical:active_users,h1-events-1000000,t086 t087 t090,false,1487,1487,1507,20
+h1_physical,active_users-regional-250000,eu,events:h1_physical:active_users,h1-events-250000,t091 t093 t095,false,1273,1267,1287,20
+h1_physical,active_users-regional-250000,us,events:h1_physical:active_users,h1-events-250000,t091 t093 t095,false,1250,1250,1270,20
+h1_physical,active_users-regional-4000000,eu,events:h1_physical:active_users,h1-events-4000000,t097 t099 t102,false,1514,1514,1535,21
+h1_physical,active_users-regional-4000000,us,events:h1_physical:active_users,h1-events-4000000,t097 t099 t102,false,1489,1488,1509,21
+h1_physical,user_totals-regional-1000000,eu,events:h1_physical:user_totals,h1-events-1000000,t085 t088 t089,false,1907,1903,1928,25
+h1_physical,user_totals-regional-1000000,us,events:h1_physical:user_totals,h1-events-1000000,t085 t088 t089,false,1888,1886,1911,25
+h1_physical,user_totals-regional-250000,eu,events:h1_physical:user_totals,h1-events-250000,t092 t094 t096,false,1561,1560,1585,25
+h1_physical,user_totals-regional-250000,us,events:h1_physical:user_totals,h1-events-250000,t092 t094 t096,false,1544,1543,1568,25
+h1_physical,user_totals-regional-4000000,eu,events:h1_physical:user_totals,h1-events-4000000,t098 t100 t101,false,1911,1910,1936,26
+h1_physical,user_totals-regional-4000000,us,events:h1_physical:user_totals,h1-events-4000000,t098 t100 t101,false,1888,1888,1914,26

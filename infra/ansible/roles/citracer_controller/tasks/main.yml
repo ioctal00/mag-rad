@@ -1,0 +1,211 @@
+---
+- name: Skip disabled Citracer controller role
+  ansible.builtin.meta: end_role
+  when: not (citracer_controller_enabled | bool)
+
+- name: Validate Citracer controller inputs
+  ansible.builtin.assert:
+    that:
+      - "'analytics_clients' in group_names"
+      - citracer_controller_source_archive | length > 0
+      - citracer_controller_api_token | length >= 24
+      - citracer_controller_agent_token | length >= 24
+      - citracer_controller_database_role == 'postgres'
+      - citracer_controller_database_password | length >= 24
+      - citracer_controller_client_cidr | length > 0
+    fail_msg: >-
+      Deploy the central controller on the GAC analytics host and provide
+      CITRACER_SERVER_TOKEN, CITRACER_AGENT_TOKEN,
+      MASTER_REGIMES_POSTGRES_ADMIN_PASSWORD, and the Citracer source archive.
+
+- name: Create Citracer controller group
+  ansible.builtin.group:
+    name: "{{ citracer_controller_group }}"
+    system: true
+
+- name: Create Citracer controller user
+  ansible.builtin.user:
+    name: "{{ citracer_controller_user }}"
+    group: "{{ citracer_controller_group }}"
+    system: true
+    create_home: false
+    shell: /usr/sbin/nologin
+
+- name: Create Citracer controller directories
+  ansible.builtin.file:
+    path: "{{ item.path }}"
+    state: directory
+    owner: "{{ item.owner }}"
+    group: "{{ item.group }}"
+    mode: "{{ item.mode }}"
+  loop:
+    - path: "{{ citracer_controller_install_dir }}/src"
+      owner: root
+      group: root
+      mode: "0755"
+    - path: "{{ citracer_controller_install_dir }}/examples"
+      owner: root
+      group: root
+      mode: "0755"
+    - path: "{{ citracer_controller_config_dir }}"
+      owner: root
+      group: "{{ citracer_controller_group }}"
+      mode: "0750"
+    - path: "{{ citracer_controller_data_dir }}"
+      owner: "{{ citracer_controller_user }}"
+      group: "{{ citracer_controller_group }}"
+      mode: "0750"
+
+- name: Remove previous Citracer controller source
+  ansible.builtin.file:
+    path: "{{ citracer_controller_install_dir }}/src/citracer"
+    state: absent
+
+- name: Remove previous controller examples and curated traces
+  ansible.builtin.file:
+    path: "{{ item }}"
+    state: absent
+  loop:
+    - "{{ citracer_controller_install_dir }}/examples"
+    - "{{ citracer_controller_install_dir }}/experiments"
+
+- name: Install Citracer controller source
+  ansible.builtin.unarchive:
+    src: "{{ citracer_controller_source_archive }}"
+    dest: "{{ citracer_controller_install_dir }}"
+    owner: root
+    group: root
+  notify: Restart Citracer controller
+
+- name: Install controller node registry
+  ansible.builtin.template:
+    src: nodes.json.j2
+    dest: "{{ citracer_controller_config_dir }}/nodes.json"
+    owner: root
+    group: "{{ citracer_controller_group }}"
+    mode: "0640"
+  notify: Restart Citracer controller
+
+- name: Install central controller configuration
+  ansible.builtin.template:
+    src: controller.json.j2
+    dest: "{{ citracer_controller_config_dir }}/controller.json"
+    owner: root
+    group: "{{ citracer_controller_group }}"
+    mode: "0640"
+  notify: Restart Citracer controller
+
+- name: Install protected controller environment
+  ansible.builtin.template:
+    src: controller.env.j2
+    dest: "{{ citracer_controller_config_dir }}/controller.env"
+    owner: root
+    group: "{{ citracer_controller_group }}"
+    mode: "0640"
+  no_log: true
+  notify: Restart Citracer controller
+
+- name: Install controller systemd service
+  ansible.builtin.template:
+    src: citracer-controller.service.j2
+    dest: /etc/systemd/system/citracer-controller.service
+    owner: root
+    group: root
+    mode: "0644"
+  notify: Restart Citracer controller
+
+- name: Allow the configured execution role to mark its own traced session
+  become_user: postgres
+  ansible.builtin.command:
+    argv:
+      - psql
+      - -X
+      - -v
+      - ON_ERROR_STOP=1
+      - -d
+      - postgres
+      - -c
+      - >-
+        GRANT SET ON PARAMETER citracer.trace_id
+        TO "{{ citracer_controller_database_role }}"
+  changed_when: false
+  when: citracer_controller_database_role != 'postgres'
+
+- name: Verify the GAC execution role and trace switch
+  ansible.builtin.command:
+    argv:
+      - psql
+      - -X
+      - -v
+      - ON_ERROR_STOP=1
+      - -h
+      - 127.0.0.1
+      - -U
+      - "{{ citracer_controller_database_role }}"
+      - -d
+      - "{{ citracer_controller_database }}"
+  args:
+    stdin: |
+      SET citracer.trace_id = 'citracer-controller-preflight';
+      SELECT current_setting('citracer.trace_id');
+  environment:
+    PGPASSWORD: "{{ citracer_controller_database_password }}"
+    PGAPPNAME: citracer_control_deploy
+  register: citracer_controller_database_preflight
+  changed_when: false
+  no_log: true
+
+- name: Verify regional controller targets and trace switch
+  ansible.builtin.command:
+    argv:
+      - psql
+      - -X
+      - -v
+      - ON_ERROR_STOP=1
+      - -h
+      - "{{ hostvars[item].private_ip | default(hostvars[item].ansible_host) }}"
+      - -U
+      - "{{ citracer_controller_database_role }}"
+      - -d
+      - "{{ citracer_controller_regional_database }}"
+  args:
+    stdin: |
+      SET citracer.trace_id = 'citracer-controller-regional-preflight';
+      SELECT current_setting('citracer.trace_id');
+  environment:
+    PGPASSWORD: "{{ citracer_controller_database_password }}"
+    PGAPPNAME: citracer_control_deploy
+  loop: "{{ groups.get('coordinators', []) }}"
+  register: citracer_controller_regional_preflight
+  changed_when: false
+  no_log: true
+
+- name: Check host firewall status for Citracer controller
+  ansible.builtin.command:
+    argv: [ufw, status]
+  register: citracer_controller_ufw_status
+  changed_when: false
+
+- name: Allow the configured frontend host to reach Citracer controller
+  ansible.builtin.command:
+    argv:
+      - ufw
+      - allow
+      - proto
+      - tcp
+      - from
+      - "{{ citracer_controller_client_cidr }}"
+      - to
+      - any
+      - port
+      - "{{ citracer_controller_port | string }}"
+  register: citracer_controller_ufw_allow
+  changed_when: "'Rule added' in citracer_controller_ufw_allow.stdout"
+  when: "'Status: active' in citracer_controller_ufw_status.stdout"
+
+- name: Enable and start Citracer controller
+  ansible.builtin.systemd:
+    name: citracer-controller
+    enabled: true
+    state: started
+    daemon_reload: true

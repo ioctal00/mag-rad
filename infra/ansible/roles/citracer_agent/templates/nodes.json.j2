@@ -1,0 +1,12 @@
+{
+  "nodes": [
+{% set candidates = (groups.get('analytics_clients', []) + groups.get('db_nodes', [])) | unique | list %}
+{% for host in candidates %}
+    {
+      "node_id": {{ host | to_json }},
+      "base_url": {{ ('http://' ~ (hostvars[host].private_ip | default(hostvars[host].ansible_host)) ~ ':' ~ citracer_agent_port) | to_json }},
+      "token_env": "CITRACER_AGENT_TOKEN"
+    }{{ ',' if not loop.last else '' }}
+{% endfor %}
+  ]
+}

@@ -1,0 +1,121 @@
+standardizacija,prikaz,sql_familija,tacno_poredani_parovi
+z-standardizacija,vrijeme,events:corpus:dba_local_memory_topk,0.6707865724032234
+z-standardizacija,vrijeme,events:corpus:distinct_active_users,0.8875448028673835
+z-standardizacija,vrijeme,events:corpus:event_raw_wide_sample,0.856042654028436
+z-standardizacija,vrijeme,events:corpus:joined_event_sample,0.7693877551020408
+z-standardizacija,vrijeme,events:corpus:joined_event_summary,0.8703747911195989
+z-standardizacija,vrijeme,events:corpus:joined_user_value_topk,0.7833944473546359
+z-standardizacija,vrijeme,events:corpus:tenant_point_rollup,0.9773913043478261
+z-standardizacija,vrijeme,events:corpus:top_tenants,0.7972745368243761
+z-standardizacija,vrijeme,events:corpus:user_segment_topk,0.9111170165647976
+z-standardizacija,vrijeme,events:corpus:user_value_topk,0.41817655644471285
+z-standardizacija,vrijeme,events:formula:agg_raw_or_regional,0.9813762626262627
+z-standardizacija,vrijeme,events:h1_physical:active_users,0.5333333333333333
+z-standardizacija,vrijeme,events:h1_physical:category_tenant,0.9111111111111111
+z-standardizacija,vrijeme,events:h1_physical:tenant_day,0.8
+z-standardizacija,vrijeme,events:h1_physical:user_totals,0.5555555555555556
+z-standardizacija,8D sirovi,events:corpus:dba_local_memory_topk,0.4716220892865971
+z-standardizacija,8D sirovi,events:corpus:distinct_active_users,0.6509856630824373
+z-standardizacija,8D sirovi,events:corpus:event_raw_wide_sample,0.3849018280297901
+z-standardizacija,8D sirovi,events:corpus:joined_event_sample,0.5170918367346938
+z-standardizacija,8D sirovi,events:corpus:joined_event_summary,0.5163523513965147
+z-standardizacija,8D sirovi,events:corpus:joined_user_value_topk,0.47957045573598744
+z-standardizacija,8D sirovi,events:corpus:tenant_point_rollup,1.0
+z-standardizacija,8D sirovi,events:corpus:top_tenants,0.25539733578318785
+z-standardizacija,8D sirovi,events:corpus:user_segment_topk,0.63249180618301
+z-standardizacija,8D sirovi,events:corpus:user_value_topk,0.5090845034979113
+z-standardizacija,8D sirovi,events:formula:agg_raw_or_regional,0.5555555555555556
+z-standardizacija,8D sirovi,events:h1_physical:active_users,0.15555555555555556
+z-standardizacija,8D sirovi,events:h1_physical:category_tenant,0.17777777777777778
+z-standardizacija,8D sirovi,events:h1_physical:tenant_day,0.35555555555555557
+z-standardizacija,8D sirovi,events:h1_physical:user_totals,0.35555555555555557
+z-standardizacija,8D log,events:corpus:dba_local_memory_topk,0.9018144064863796
+z-standardizacija,8D log,events:corpus:distinct_active_users,0.9565412186379928
+z-standardizacija,8D log,events:corpus:event_raw_wide_sample,0.843855788761002
+z-standardizacija,8D log,events:corpus:joined_event_sample,0.9780612244897959
+z-standardizacija,8D log,events:corpus:joined_event_summary,0.9959417522081643
+z-standardizacija,8D log,events:corpus:joined_user_value_topk,0.9858564693556836
+z-standardizacija,8D log,events:corpus:tenant_point_rollup,1.0
+z-standardizacija,8D log,events:corpus:top_tenants,0.9967845659163987
+z-standardizacija,8D log,events:corpus:user_segment_topk,0.9916024448578262
+z-standardizacija,8D log,events:corpus:user_value_topk,0.8899416175952489
+z-standardizacija,8D log,events:formula:agg_raw_or_regional,1.0
+z-standardizacija,8D log,events:h1_physical:active_users,0.8888888888888888
+z-standardizacija,8D log,events:h1_physical:category_tenant,1.0
+z-standardizacija,8D log,events:h1_physical:tenant_day,1.0
+z-standardizacija,8D log,events:h1_physical:user_totals,1.0
+z-standardizacija,8D omjeri,events:corpus:dba_local_memory_topk,0.9654175112473427
+z-standardizacija,8D omjeri,events:corpus:distinct_active_users,0.9525089605734767
+z-standardizacija,8D omjeri,events:corpus:event_raw_wide_sample,0.8998815165876777
+z-standardizacija,8D omjeri,events:corpus:joined_event_sample,0.9686224489795918
+z-standardizacija,8D omjeri,events:corpus:joined_event_summary,0.990689902124612
+z-standardizacija,8D omjeri,events:corpus:joined_user_value_topk,0.9622839182818229
+z-standardizacija,8D omjeri,events:corpus:tenant_point_rollup,0.9373913043478261
+z-standardizacija,8D omjeri,events:corpus:top_tenants,0.9706783034757311
+z-standardizacija,8D omjeri,events:corpus:user_segment_topk,0.9795198866152892
+z-standardizacija,8D omjeri,events:corpus:user_value_topk,0.9833031355377724
+z-standardizacija,8D omjeri,events:formula:agg_raw_or_regional,1.0
+z-standardizacija,8D omjeri,events:h1_physical:active_users,0.9777777777777777
+z-standardizacija,8D omjeri,events:h1_physical:category_tenant,1.0
+z-standardizacija,8D omjeri,events:h1_physical:tenant_day,1.0
+z-standardizacija,8D omjeri,events:h1_physical:user_totals,1.0
+izvorna (medijan i IQR),vrijeme,events:corpus:dba_local_memory_topk,0.6612943095861966
+izvorna (medijan i IQR),vrijeme,events:corpus:distinct_active_users,0.8911290322580645
+izvorna (medijan i IQR),vrijeme,events:corpus:event_raw_wide_sample,0.8568889641164523
+izvorna (medijan i IQR),vrijeme,events:corpus:joined_event_sample,0.7801020408163265
+izvorna (medijan i IQR),vrijeme,events:corpus:joined_event_summary,0.8856529004535689
+izvorna (medijan i IQR),vrijeme,events:corpus:joined_user_value_topk,0.7930853850183343
+izvorna (medijan i IQR),vrijeme,events:corpus:tenant_point_rollup,0.971304347826087
+izvorna (medijan i IQR),vrijeme,events:corpus:top_tenants,0.8735262593783494
+izvorna (medijan i IQR),vrijeme,events:corpus:user_segment_topk,0.9146957214988042
+izvorna (medijan i IQR),vrijeme,events:corpus:user_value_topk,0.41227540389551565
+izvorna (medijan i IQR),vrijeme,events:formula:agg_raw_or_regional,0.9889520202020202
+izvorna (medijan i IQR),vrijeme,events:h1_physical:active_users,0.5444444444444444
+izvorna (medijan i IQR),vrijeme,events:h1_physical:category_tenant,0.9111111111111111
+izvorna (medijan i IQR),vrijeme,events:h1_physical:tenant_day,0.8
+izvorna (medijan i IQR),vrijeme,events:h1_physical:user_totals,0.5555555555555556
+izvorna (medijan i IQR),8D sirovi,events:corpus:dba_local_memory_topk,0.46677708014040636
+izvorna (medijan i IQR),8D sirovi,events:corpus:distinct_active_users,0.6384408602150538
+izvorna (medijan i IQR),8D sirovi,events:corpus:event_raw_wide_sample,0.38642518618821936
+izvorna (medijan i IQR),8D sirovi,events:corpus:joined_event_sample,0.23903061224489797
+izvorna (medijan i IQR),8D sirovi,events:corpus:joined_event_summary,0.19288613034137025
+izvorna (medijan i IQR),8D sirovi,events:corpus:joined_user_value_topk,0.22289156626506024
+izvorna (medijan i IQR),8D sirovi,events:corpus:tenant_point_rollup,0.21739130434782608
+izvorna (medijan i IQR),8D sirovi,events:corpus:top_tenants,0.348951156025111
+izvorna (medijan i IQR),8D sirovi,events:corpus:user_segment_topk,0.5852954203206662
+izvorna (medijan i IQR),8D sirovi,events:corpus:user_value_topk,0.45680456993306157
+izvorna (medijan i IQR),8D sirovi,events:formula:agg_raw_or_regional,0.5555555555555556
+izvorna (medijan i IQR),8D sirovi,events:h1_physical:active_users,0.1111111111111111
+izvorna (medijan i IQR),8D sirovi,events:h1_physical:category_tenant,0.17777777777777778
+izvorna (medijan i IQR),8D sirovi,events:h1_physical:tenant_day,0.17777777777777778
+izvorna (medijan i IQR),8D sirovi,events:h1_physical:user_totals,0.17777777777777778
+izvorna (medijan i IQR),8D log,events:corpus:dba_local_memory_topk,0.9389182775498096
+izvorna (medijan i IQR),8D log,events:corpus:distinct_active_users,0.9780465949820788
+izvorna (medijan i IQR),8D log,events:corpus:event_raw_wide_sample,0.9624238320920785
+izvorna (medijan i IQR),8D log,events:corpus:joined_event_sample,0.9875
+izvorna (medijan i IQR),8D log,events:corpus:joined_event_summary,0.9995225590833134
+izvorna (medijan i IQR),8D log,events:corpus:joined_user_value_topk,0.9955474070193818
+izvorna (medijan i IQR),8D log,events:corpus:tenant_point_rollup,1.0
+izvorna (medijan i IQR),8D log,events:corpus:top_tenants,0.9984688409125708
+izvorna (medijan i IQR),8D log,events:corpus:user_segment_topk,0.9979094693949863
+izvorna (medijan i IQR),8D log,events:corpus:user_value_topk,0.9559992953847702
+izvorna (medijan i IQR),8D log,events:formula:agg_raw_or_regional,1.0
+izvorna (medijan i IQR),8D log,events:h1_physical:active_users,0.8
+izvorna (medijan i IQR),8D log,events:h1_physical:category_tenant,1.0
+izvorna (medijan i IQR),8D log,events:h1_physical:tenant_day,1.0
+izvorna (medijan i IQR),8D log,events:h1_physical:user_totals,1.0
+izvorna (medijan i IQR),8D omjeri,events:corpus:dba_local_memory_topk,0.9335541602808127
+izvorna (medijan i IQR),8D omjeri,events:corpus:distinct_active_users,0.8956093189964157
+izvorna (medijan i IQR),8D omjeri,events:corpus:event_raw_wide_sample,0.9180771834800271
+izvorna (medijan i IQR),8D omjeri,events:corpus:joined_event_sample,0.6808673469387755
+izvorna (medijan i IQR),8D omjeri,events:corpus:joined_event_summary,0.7228455478634519
+izvorna (medijan i IQR),8D omjeri,events:corpus:joined_user_value_topk,0.6901519119958093
+izvorna (medijan i IQR),8D omjeri,events:corpus:tenant_point_rollup,0.8330434782608696
+izvorna (medijan i IQR),8D omjeri,events:corpus:top_tenants,0.7478180983004135
+izvorna (medijan i IQR),8D omjeri,events:corpus:user_segment_topk,0.7908229249712109
+izvorna (medijan i IQR),8D omjeri,events:corpus:user_value_topk,0.897038099552066
+izvorna (medijan i IQR),8D omjeri,events:formula:agg_raw_or_regional,1.0
+izvorna (medijan i IQR),8D omjeri,events:h1_physical:active_users,1.0
+izvorna (medijan i IQR),8D omjeri,events:h1_physical:category_tenant,1.0
+izvorna (medijan i IQR),8D omjeri,events:h1_physical:tenant_day,1.0
+izvorna (medijan i IQR),8D omjeri,events:h1_physical:user_totals,1.0

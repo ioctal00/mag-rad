@@ -1,0 +1,84 @@
+{
+  "id": "wan-replikacija-eu-us-wan-2c-v1",
+  "status": "frozen_before_first_measured_run",
+  "created_local": "2026-12-07T05:45+01:00",
+  "question": "Do the instrument-level and WAN findings obtained with tc netem emulation hold on a real transatlantic link? Targeted replication, not a repeat of O1; results are not written into the manuscript.",
+  "cell": {
+    "id": "eu-us-wan-2c",
+    "topology": "GAC + EU (Vultr ams, 1 coordinator + 3 workers) + US (Vultr ewr, 1 coordinator + 3 workers), 9 x vhf-2c-2gb",
+    "postgres": "18.7 (main cluster 18.4)",
+    "citus": "14.0-1",
+    "gac_to_us_path": "public WAN inside per-host WireGuard (wg0), private VPC addresses kept",
+    "configuration_snapshot": "local/h1-konfiguracije-eu-us-wan-2c-20261207"
+  },
+  "datasets": {
+    "logistics": "benchmarks/prenos-logistika-v1/regional.sql with n=125000 (62.500 shipments per region, 16 shards), schema freight_v1; same scale as the netem panel dokazi/12-makro-profil-i-prenos/h3-wan-prenos",
+    "events_1m": "citus-datagen cacbfdd, 100 tenants/region (EU 1-100, US 101-200), 200 users and 5000 events per tenant, global_users on, seed 42, 32 shards; same parameters as dokazi/11-dopunska-validacija/cell-2vcpu-v1"
+  },
+  "session_settings_logistics": {
+    "work_mem": "64MB",
+    "max_parallel_workers_per_gather": "0",
+    "jit": "off",
+    "enable_partitionwise_join": "on",
+    "enable_partitionwise_aggregate": "on"
+  },
+  "seed": 20261207,
+  "blocks": {
+    "A_wan_kf": {
+      "purpose": "Real-WAN dose-response of the FDW residual t_ost on the US branch versus fetch count K_f; EU branch in the same execution is the local control.",
+      "variants": {
+        "q01_partial": {"expected_kf_us": 1, "rows": 91},
+        "q03_partial": {"expected_kf_us": 1, "rows": 29},
+        "q03_detail": {"expected_kf_us": 48, "rows": 29},
+        "q01_detail": {"expected_kf_us": 63, "rows": 91},
+        "q01_detail_fs500": {"expected_kf_us": 125, "rows": 91, "note": "same view as q01_detail, foreign table fetch_size 500"}
+      },
+      "warmups": 1,
+      "repetitions": 3,
+      "order": "per round shuffled with the seed",
+      "predictions": [
+        "t_ost,US = a + b*K_f,US with R^2 >= 0.98 over the 15 measured runs",
+        "b >= 74 ms (one measured RTT per fetch is the lower bound)",
+        "t_ost,EU stays below 0.1 s in every run",
+        "detail and partial of the same question return the same result hash"
+      ]
+    },
+    "B_tcp_info_vs_nftables": {
+      "purpose": "Accuracy of the TCP_INFO byte counter on the FDW branch across the encapsulated WAN link.",
+      "reference": "nftables counters on the GAC input hook, inner interface wg0, ip saddr = US coordinator private address, tcp sport 5432; payload = bytes - packets * (20 IP + 32 TCP header with timestamps); tcp doff != 8 counted separately",
+      "long": "US-only q01_detail aggregated on the GAC (K_f about 63)",
+      "short": "US-only q01_partial aggregated on the GAC (K_f about 1)",
+      "repetitions": 3,
+      "predictions": [
+        "nft_payload - TCP_INFO is a small constant (connection setup and cursor control outside fetch batches) independent of K_f",
+        "difference of long minus short agrees within 0.1% between nftables and TCP_INFO"
+      ]
+    },
+    "C_h4_hidden_work": {
+      "purpose": "H4 with 3 x 2-vCPU workers per region and a real WAN: tiny FDW output above colocated versus repartition regional join.",
+      "sql_source": "local/cell-2vcpu-20261202/run_2vcpu_experiments.py (EXP 3), unchanged",
+      "session_settings": {"citracer.capture_executor_segments": "on"},
+      "warmups": 1,
+      "repetitions": 3,
+      "predictions": [
+        "identical result hash and FDW bytes in both states",
+        "repartition much slower than colocated, with large intra-region data repartitioning compared with FDW bytes"
+      ]
+    },
+    "D_overhead_abba": {
+      "purpose": "Paired overhead of full Citracer capture versus installed-but-idle extension on 2 vCPU and real WAN.",
+      "sql": "block A q01_detail",
+      "idle_arm": "same SQL by psql on the GAC with the same SET statements, time from psql start to end of output",
+      "full_arm": "controller run with the same session settings, execution.duration_ms",
+      "warmups": 1,
+      "blocks": 6,
+      "order": "odd blocks idle first, even blocks full first",
+      "primary_outcome": "median over blocks of 100*(full/idle-1); 95% percentile bootstrap interval from 10000 resamples of whole blocks with the seed"
+    }
+  },
+  "acceptance": "every measured trace valid=true, complete=true, issue_count=0, zero transport loss; expected row counts; no netem qdisc on any node before and after",
+  "limits": {
+    "max_kf_us": 200,
+    "excluded": "TPC-H Q4 and raw fdw_large without raised fetch_size"
+  }
+}

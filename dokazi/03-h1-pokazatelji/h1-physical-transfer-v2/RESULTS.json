@@ -1,0 +1,137 @@
+{
+  "attempts": 144,
+  "verified_traces": 144,
+  "measured": 108,
+  "states": 36,
+  "panel_complete": true,
+  "tasks": {
+    "A_reduction": {
+      "planned": 16,
+      "by_volume": {
+        "250000": {
+          "absolute": {
+            "eligible": 8,
+            "correct": 8,
+            "incorrect": 0,
+            "unresolved": 0,
+            "contrast_margin": {
+              "median": 0.4273037042030342,
+              "mad": 0.3257549230987395,
+              "minimum": 0.03500607093384056,
+              "maximum": 0.8056910624017567,
+              "n": 8
+            }
+          },
+          "normalized": {
+            "eligible": 8,
+            "correct": 8,
+            "incorrect": 0,
+            "unresolved": 0,
+            "contrast_margin": {
+              "median": 0.745813685991098,
+              "mad": 0.014069907507290869,
+              "minimum": 0.18418039851012255,
+              "maximum": 0.8354036921218144,
+              "n": 8
+            }
+          }
+        },
+        "4000000": {
+          "absolute": {
+            "eligible": 8,
+            "correct": 8,
+            "incorrect": 0,
+            "unresolved": 0,
+            "contrast_margin": {
+              "median": 0.6566971980732281,
+              "mad": 0.09482076470700385,
+              "minimum": 0.054590495160383425,
+              "maximum": 0.7928996101251865,
+              "n": 8
+            }
+          },
+          "normalized": {
+            "eligible": 8,
+            "correct": 8,
+            "incorrect": 0,
+            "unresolved": 0,
+            "contrast_margin": {
+              "median": 0.7737636731788093,
+              "mad": 0.03671909818505448,
+              "minimum": 0.39912112901813074,
+              "maximum": 0.91490700487754,
+              "n": 8
+            }
+          }
+        }
+      },
+      "verdict": "no_demonstrated_advantage",
+      "eligible": 16,
+      "restricted_scope": false
+    },
+    "B_gac_spill": {
+      "planned": 16,
+      "by_volume": {
+        "250000": {
+          "absolute": {
+            "eligible": 8,
+            "correct": 4,
+            "incorrect": 4,
+            "unresolved": 0,
+            "contrast_margin": {
+              "median": 0.00042111884740873455,
+              "mad": 0.001969710130650344,
+              "minimum": -0.002033748677468493,
+              "maximum": 0.004371640918573382,
+              "n": 8
+            }
+          },
+          "normalized": {
+            "eligible": 8,
+            "correct": 8,
+            "incorrect": 0,
+            "unresolved": 0,
+            "contrast_margin": {
+              "median": 0.0041971610236989625,
+              "mad": 0.0014206477652172228,
+              "minimum": 0.0003361152749895318,
+              "maximum": 0.008657287720395897,
+              "n": 8
+            }
+          }
+        },
+        "4000000": {
+          "absolute": {
+            "eligible": 8,
+            "correct": 4,
+            "incorrect": 4,
+            "unresolved": 0,
+            "contrast_margin": {
+              "median": 0.0006907889464276703,
+              "mad": 0.0016344198679987632,
+              "minimum": -0.0009627351424857316,
+              "maximum": 0.004470475925125275,
+              "n": 8
+            }
+          },
+          "normalized": {
+            "eligible": 8,
+            "correct": 8,
+            "incorrect": 0,
+            "unresolved": 0,
+            "contrast_margin": {
+              "median": 0.004969886649372583,
+              "mad": 0.0020605806364015003,
+              "minimum": 0.0008923508703237445,
+              "maximum": 0.019249150277971167,
+              "n": 8
+            }
+          }
+        }
+      },
+      "verdict": "directional_support",
+      "eligible": 16,
+      "restricted_scope": false
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "mv_sizes": "mv_q2_preagg|24576\nmv_q1_fanin|24576",
+  "schema_dropped": true,
+  "tc": {
+    "dev": "enp8s0",
+    "filters": [],
+    "netem_any": 0,
+    "node": "eu-analytics-1",
+    "qdisc": [
+      "qdisc mq 0: root ",
+      "qdisc fq 0: parent :1 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 2928b initial_quantum 14640b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop "
+    ]
+  }
+}

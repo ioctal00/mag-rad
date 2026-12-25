@@ -1,0 +1,61 @@
+{
+  "schema": "citracer-accounting-diff-evidence-selection-v1",
+  "selection_id": "accounting-diff-closed-loop-v1",
+  "dataset_id": "628708c881808710965aa38484c03a903e4368ee099601b5ab786ef9a9d806c6",
+  "comparison_cases": [
+    {
+      "case_id": "regional-pushdown",
+      "comparison_id": "shard-003:pair-bb64a7103c2fac0a6e90e481",
+      "dba_problem": "A large intermediate result reaches GAC before join reduction.",
+      "intervention": "Rewrite the query so the join and partial aggregation execute regionally.",
+      "metrics": [
+        "region_to_gac_rows",
+        "region_to_gac_payload_bytes",
+        "worker_to_region_payload_bytes"
+      ],
+      "justified_conclusion": "Reduction moved below the region-to-GAC boundary and the observed flow contracted.",
+      "prohibited_conclusion": "The flow contraction caused a specific percentage of the runtime decrease."
+    },
+    {
+      "case_id": "regional-work-mem",
+      "comparison_id": "shard-002:pair-04282b4ed2a62e0457a63155",
+      "dba_problem": "Regional finalization spills to temporary storage.",
+      "intervention": "Increase regional work_mem from 64 kB to 256 MB.",
+      "metrics": [
+        "max_statement_temp_written_blocks",
+        "spill_operator_count"
+      ],
+      "justified_conclusion": "The retained runs no longer show temporary-block I/O or operator-level spill evidence; in-memory materialization may remain.",
+      "prohibited_conclusion": "Removing spill alone explains the observed runtime delta."
+    },
+    {
+      "case_id": "repartition-to-colocated",
+      "comparison_id": "shard-001:pair-124d9899b3c80a5afbf700a2",
+      "dba_problem": "The join requires a Citus repartition artifact flow.",
+      "intervention": "Use a colocated distribution strategy for the same logical result.",
+      "metrics": [
+        "repartition_transfer_bytes",
+        "worker_to_region_payload_bytes",
+        "spill_operator_count"
+      ],
+      "justified_conclusion": "The repartition mechanism and its measured transfer boundary disappeared; comparison remains valid at mechanism and rollup scope.",
+      "prohibited_conclusion": "Non-isomorphic worker plans were matched operator by operator or the runtime reduction was causally allocated."
+    }
+  ],
+  "repeat_control": {
+    "case_id": "timing-only-repeat-control",
+    "state_id": "shard-008:shard-008-cond-091dd4983ca20cf8b452",
+    "dba_problem": "Two executions have visibly different elapsed time without an intervention.",
+    "minimum_runtime_relative_span": 0.15,
+    "stable_physical_metrics": [
+      "region_to_gac_rows",
+      "region_to_gac_payload_bytes",
+      "worker_to_region_payload_bytes",
+      "max_statement_temp_written_blocks",
+      "spill_operator_count",
+      "worker_input_rows_isf"
+    ],
+    "justified_conclusion": "The selected physical account is invariant while elapsed time varies; the difference remains timing context.",
+    "prohibited_conclusion": "A physical mechanism changed or one observed metric explains why one repeat was slower."
+  }
+}

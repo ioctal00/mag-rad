@@ -1,0 +1,56 @@
+---
+- name: Check topology inputs
+  ansible.builtin.import_playbook: infra-guard.yml
+- name: Baseline host preparation
+  hosts: all
+  become: true
+  vars_files:
+  - "{{ lookup('env', 'INFRA_GROUP_VARS_FILE') | default(playbook_dir ~ '/../group_vars/all.yml', true) }}"
+  roles:
+  - common
+  - ssh_access
+- name: Configure PostgreSQL and Citus nodes
+  hosts: db_nodes
+  become: true
+  vars_files:
+  - "{{ lookup('env', 'INFRA_GROUP_VARS_FILE') | default(playbook_dir ~ '/../group_vars/all.yml', true) }}"
+  roles:
+  - role: postgresql_citus
+    tags:
+    - postgresql_citus
+- name: Configure PgBouncer on coordinators
+  hosts: coordinators
+  become: true
+  vars_files:
+  - "{{ lookup('env', 'INFRA_GROUP_VARS_FILE') | default(playbook_dir ~ '/../group_vars/all.yml', true) }}"
+  roles:
+  - pgbouncer
+- name: Configure global analytics nodes
+  hosts: analytics_clients
+  become: true
+  vars_files:
+  - "{{ lookup('env', 'INFRA_GROUP_VARS_FILE') | default(playbook_dir ~ '/../group_vars/all.yml', true) }}"
+  roles:
+  - role: analytics_node
+    tags:
+    - analytics_node
+    - analytics_client
+- name: Configure read-only demo database user
+  hosts: db_nodes:analytics_clients
+  become: true
+  vars_files:
+  - "{{ lookup('env', 'INFRA_GROUP_VARS_FILE') | default(playbook_dir ~ '/../group_vars/all.yml', true) }}"
+  roles:
+  - role: db_readonly_user
+    tags:
+    - db_readonly_user
+    - cloudb_web
+- name: Configure optional Citracer node agents
+  hosts: db_nodes:analytics_clients
+  become: true
+  vars_files:
+  - "{{ lookup('env', 'INFRA_GROUP_VARS_FILE') | default(playbook_dir ~ '/../group_vars/all.yml', true) }}"
+  roles:
+  - role: citracer_agent
+    tags:
+    - citracer_agent

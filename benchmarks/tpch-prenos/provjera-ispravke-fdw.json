@@ -1,0 +1,379 @@
+{
+  "date_utc": "2026-11-29",
+  "diagnosis": {
+    "affected_callback_by_incident": {
+      "main-r1-q02": "citracer_rescan_foreign_scan",
+      "main-r1-q16": "citracer_rescan_foreign_scan",
+      "main-r1-q20": "citracer_rescan_foreign_scan"
+    },
+    "affected_question_ids": [
+      2,
+      16,
+      20
+    ],
+    "cause": "The executor could visit a shared ForeignScanState more than once. Replacing its callbacks each time made the rescan wrapper call itself.",
+    "incident_manifest_sha256": "1162b27fdfcf9fe27714a34ad36dea0616c06fe69ad4bbcb3304cb1ce2ebee38",
+    "old_binary_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c"
+  },
+  "fix": {
+    "active_binary_sha256": "3b51b87b79b4e732a320e2b03ec09f365a9a0a5b6f6e5a6381a0e7124c0f82b7",
+    "backend_tests": {
+      "passed": 665,
+      "skipped": 5
+    },
+    "distributed_smoke_run_id": "20261129T150324.922621Z--ct-fdw-branch-fix-smoke-20261129",
+    "installed_and_mapped_nodes": 10,
+    "matching_build_cache_nodes": 10,
+    "native_probe_passed": true,
+    "native_probe_sha256": "b34630b72d821e029edd435fa63b9faa140371e99cb56214331213dc35979ac8",
+    "native_source_sha256": "b6c2e72ca204ec39b1de23b661e9fb644bd7573a8164796176d9662a414fe012",
+    "postmasters_reverified_after_cleanup": 10
+  },
+  "method": {
+    "answer": "Reference and distributed SQL have the same QGEN parameters. Compare row count, unordered multiset SHA-256 and canonicalization version. A timeout has no final result.",
+    "ip_directions": 90,
+    "network": "Observed bidirectional PostgreSQL IP traffic, decimal Mbit/s, one sending endpoint per direction; lower and upper bounds from one-second counter windows",
+    "scope": "Functional verification. These runs are separate from the paired transfer panels.",
+    "trace": "Accepted only when the reference answer matches, the source capture is complete and the trace validator reports complete and valid."
+  },
+  "original_scale": {
+    "archived_under": "local/tpch-fdw-provjera/runs",
+    "backend_crashes_or_reinitializations": 0,
+    "checked_database_logs": 10,
+    "hashes": {
+      "health-logs.json": "6df41aa298c97f879b1c336980119a5714c5e6f23c59a216c55abda1d94cb7f7",
+      "kvalitet-uzoraka.csv": "5a37ab833d8ea0ef6a7b5304a0765f528fd0e00e42bc1de58ee6315d5a70b456",
+      "po-pitanju.csv": "81b0d0e4ae87a1100f8e63f5afb5cab3a83454805ca7f3bf5d2688c2de9fadfe",
+      "sekunde.csv.gz": "d87374e291e0dc2e8cc76f71e7f7b092dae6d7cf204849caa708bc2a61451eb8",
+      "slojevi.csv": "8521d1a9355a0bc13fa1b678325285b9670a1206b514de943e96445955cda070",
+      "veze.csv": "1bd7c3e8f92e76bf12d5cc3216d9e4ab80c4aa05d7cc421205ff75ea00f420aa"
+    },
+    "network_outputs": "local/tpch-fdw-provjera/evidence",
+    "network_positive_directions": 24,
+    "network_rules_restored": 10,
+    "per_host_samples_without_missing_ticks": 10,
+    "population_rows": 8661245,
+    "population_sha256": "e7cb71d02167618b209107af219ce888bef257f441f502aab438f9d57164473a",
+    "population_unchanged": true,
+    "qgen_seed": 271828,
+    "raw_network_manifest_sha256": "72b409dae0b75d99e10818873a6f4e3db343757c140631eacd253f1b49e469e4",
+    "result_checks": [
+      {
+        "archive_bytes": 3263069,
+        "archive_sha256": "7d323122fd28cead4d320f43c065278eb028b268fcfff9ad180469281eafea6a",
+        "complete_trace": true,
+        "controller_error": null,
+        "fdw_native": {
+          "branches": 9,
+          "coverage": "complete",
+          "rescans": 9,
+          "tcp_rx": 21342063
+        },
+        "network_mean_mbps": {
+          "coordinator_gac": [
+            47.64953168,
+            73.64381771
+          ],
+          "worker_coordinator": [
+            29.97914667,
+            71.63976589
+          ],
+          "worker_worker": [
+            0.00831247,
+            0.0249374
+          ]
+        },
+        "nodes_over_capture_event_budget": {},
+        "question": 16,
+        "reference_rows": 18315,
+        "reference_sha256": "d6a2d28b229b6dc40f70b91ad89710845a7e38287adcb707aefabec266c2d26c",
+        "result_matches": true,
+        "result_sha256": "d6a2d28b229b6dc40f70b91ad89710845a7e38287adcb707aefabec266c2d26c",
+        "returned_rows": 18315,
+        "rows_observed_before_timeout": null,
+        "run_id": "20261129T150949.068470Z--exp-90534c9ff5424662-1-1",
+        "seconds": 2.355979,
+        "source_capture_quality": "complete",
+        "sql_sha256": "3d887c7dc3c79b812aee6d1f7d80a539c190512a2f02b64ef0f4ccada4aa4f3e",
+        "sql_status": "complete",
+        "timeout_seconds": 600,
+        "trace_sha256": "ac7437e465508aaad972c495d036184895b73be311a64330f8a9147640eaaed8",
+        "trace_validation": {
+          "complete": true,
+          "incomplete_layers": [],
+          "issue_count": 0,
+          "operator_issue_counts": {},
+          "valid": true
+        }
+      },
+      {
+        "archive_bytes": 25386516,
+        "archive_sha256": "67ead417ac2c68a9fc6e04991d90e38f18ba3168b9eb097244ae77fa99f26511",
+        "complete_trace": false,
+        "controller_error": null,
+        "fdw_native": {
+          "branches": 27,
+          "coverage": "complete",
+          "rescans": 5080,
+          "tcp_rx": 29870364
+        },
+        "network_mean_mbps": {
+          "coordinator_gac": [
+            19.42899161,
+            20.64726542
+          ],
+          "worker_coordinator": [
+            16.61339247,
+            24.11469056
+          ],
+          "worker_worker": [
+            0.01783608,
+            0.02216931
+          ]
+        },
+        "nodes_over_capture_event_budget": {},
+        "question": 2,
+        "reference_rows": 100,
+        "reference_sha256": "c5697178ffce22bcaebad9b6bd10be22178f4733c867bd0607fb6ebe558e8e8e",
+        "result_matches": true,
+        "result_sha256": "c5697178ffce22bcaebad9b6bd10be22178f4733c867bd0607fb6ebe558e8e8e",
+        "returned_rows": 100,
+        "rows_observed_before_timeout": null,
+        "run_id": "20261129T151005.737449Z--exp-89d320e0857d4e3a-1-1",
+        "seconds": 12.051977,
+        "source_capture_quality": "complete",
+        "sql_sha256": "0abf97dcbb6e26dc3e4f07311ad959d81cd43c75d0f3c3aee9100050099df68e",
+        "sql_status": "complete",
+        "timeout_seconds": 600,
+        "trace_sha256": "f2d771919ff935b3aea4208e38a1c9523eab9936873dceb0321c7f1886d1cca9",
+        "trace_validation": {
+          "complete": false,
+          "incomplete_layers": [
+            "fdw_dispatch"
+          ],
+          "issue_count": 1273,
+          "operator_issue_counts": {
+            "fdw_dispatch_not_identified_for_regional_execution": 1270,
+            "regional_execution_not_unique": 3
+          },
+          "valid": true
+        }
+      },
+      {
+        "archive_bytes": 16460209,
+        "archive_sha256": "dbdc756e3868ba20d0cfcc905bdbff716ab7ce46a58ac524953422c856b767cc",
+        "complete_trace": false,
+        "controller_error": "SQL execution ended with status timed_out",
+        "fdw_native": null,
+        "network_mean_mbps": {
+          "coordinator_gac": [
+            0.53592272,
+            0.55194788
+          ],
+          "worker_coordinator": [
+            15.59262978,
+            15.75195483
+          ],
+          "worker_worker": [
+            0.02046918,
+            0.02060984
+          ]
+        },
+        "nodes_over_capture_event_budget": {
+          "apac-coord-1": {
+            "dropped_window_budget": 25045,
+            "persisted_events": 4096
+          },
+          "apac-worker-1": {
+            "dropped_window_budget": 229056,
+            "persisted_events": 4096
+          },
+          "apac-worker-2": {
+            "dropped_window_budget": 229056,
+            "persisted_events": 4096
+          },
+          "eu-coord-1": {
+            "dropped_window_budget": 25048,
+            "persisted_events": 4096
+          },
+          "eu-worker-1": {
+            "dropped_window_budget": 229088,
+            "persisted_events": 4096
+          },
+          "eu-worker-2": {
+            "dropped_window_budget": 229088,
+            "persisted_events": 4096
+          },
+          "us-coord-1": {
+            "dropped_window_budget": 25045,
+            "persisted_events": 4096
+          },
+          "us-worker-1": {
+            "dropped_window_budget": 229056,
+            "persisted_events": 4096
+          },
+          "us-worker-2": {
+            "dropped_window_budget": 229056,
+            "persisted_events": 4096
+          }
+        },
+        "question": 20,
+        "reference_rows": 179,
+        "reference_sha256": "1c238618b2d32cb8a78b0fa0bbb9679fe9f5a2cf1656133a1fc29b36fc730d6f",
+        "result_matches": null,
+        "result_sha256": null,
+        "returned_rows": null,
+        "rows_observed_before_timeout": 0,
+        "run_id": "20261129T151111.578328Z--exp-eb8349c792bd49be-1-1",
+        "seconds": 600.007648,
+        "source_capture_quality": null,
+        "sql_sha256": "935ce6b3b86a49bfdd892cd8b919eafac477e4dcc947b25d5251a8295424b311",
+        "sql_status": "timed_out",
+        "timeout_seconds": 600,
+        "trace_sha256": null,
+        "trace_validation": null
+      }
+    ],
+    "scale_factor": 1,
+    "server_log_window_utc": [
+      "2026-11-29 15:09:46",
+      "2026-11-29 15:21:15"
+    ],
+    "temporary_schemas_removed": true
+  },
+  "purpose": "Verify the FDW registration fix in the three queries that previously caused a PostgreSQL backend crash. One attempt per query and scale.",
+  "restored": {
+    "active_queries": 0,
+    "controller_limit_seconds": {
+      "apac": 300.0,
+      "eu": 300.0,
+      "gac": 300.0,
+      "us": 300.0
+    },
+    "controller_targets": {
+      "apac": "ready",
+      "eu": "ready",
+      "gac": "ready",
+      "us": "ready"
+    },
+    "original_namespaces_routes_network_settings": true,
+    "pending_controller_runs": 0,
+    "postgresql_configuration_files": 60,
+    "postgresql_configuration_manifest_sha256": "ac16481cfefd9143fec87a7aea5be0d21f6e7dd65ade6f6e0ee6933a0d30fe68"
+  },
+  "schema_version": 1,
+  "server": {
+    "database_nodes": 10,
+    "extension": "0.10.0",
+    "postgresql": "18.4"
+  },
+  "smaller_scale_q20_control": {
+    "archived_under": "local/tpch-fdw-q20-mali/runs",
+    "backend_crashes_or_reinitializations": 0,
+    "checked_database_logs": 10,
+    "hashes": {
+      "health-logs.json": "896bcaf843067ecb27050e826c9f89c14a23ae58e6201c278dfa4b28364107c4",
+      "kvalitet-uzoraka.csv": "8eba9657a88eab17030d867ab269157f3391b6242adfd710b63785e92bc4e307",
+      "po-pitanju.csv": "34f599bd69f1e3289834a0d1ae81ea875e7f7445eceaf3383f8ffd791af5f6fb",
+      "sekunde.csv.gz": "deb9074958a266aa29835c92ec99cf6011a6521f8dba13fd31629b531047d890",
+      "slojevi.csv": "38add9cb9ad050b97e7ee3c6d9e93d256babaa1c4af1c9050206499f3730d829",
+      "veze.csv": "ba85db9223476c07cef1416ef37ceef105e8bdd45e5a669117e11629180553a2"
+    },
+    "network_outputs": "local/tpch-fdw-q20-mali/evidence",
+    "network_positive_directions": 24,
+    "network_rules_restored": 10,
+    "per_host_samples_without_missing_ticks": 10,
+    "population_rows": 86805,
+    "population_sha256": "5f0fc0157764580ef685ccb63e7d6736a3e8a283d3a52183be32c8ab5e22382d",
+    "population_unchanged": true,
+    "qgen_seed": 271828,
+    "raw_network_manifest_sha256": "5c8f25182b44287657c88fe7f356cd92e891ef0cb7b2e3477140648ba2bbe9c0",
+    "result_checks": [
+      {
+        "archive_bytes": 15604230,
+        "archive_sha256": "f81a90312aa334f0dcf349416edd6599e88940e68b38a24e6821999b7c095670",
+        "complete_trace": false,
+        "controller_error": "no regional plan document has both capture membership and an exact GAC Remote SQL match for 20261129T152337.397013Z--exp-7325c24df7d1495e-1-1",
+        "fdw_native": {
+          "branches": 15,
+          "coverage": "complete",
+          "rescans": 24000,
+          "tcp_rx": 4843208
+        },
+        "network_mean_mbps": {
+          "coordinator_gac": [
+            0.53188693,
+            0.53323653
+          ],
+          "worker_coordinator": [
+            15.45484591,
+            15.47960029
+          ],
+          "worker_worker": [
+            0.02083498,
+            0.02097276
+          ]
+        },
+        "nodes_over_capture_event_budget": {
+          "apac-coord-1": {
+            "dropped_window_budget": 11912,
+            "persisted_events": 4096
+          },
+          "apac-worker-1": {
+            "dropped_window_budget": 123968,
+            "persisted_events": 4096
+          },
+          "apac-worker-2": {
+            "dropped_window_budget": 123968,
+            "persisted_events": 4096
+          },
+          "eu-coord-1": {
+            "dropped_window_budget": 11912,
+            "persisted_events": 4096
+          },
+          "eu-worker-1": {
+            "dropped_window_budget": 123968,
+            "persisted_events": 4096
+          },
+          "eu-worker-2": {
+            "dropped_window_budget": 123968,
+            "persisted_events": 4096
+          },
+          "us-coord-1": {
+            "dropped_window_budget": 11912,
+            "persisted_events": 4096
+          },
+          "us-worker-1": {
+            "dropped_window_budget": 123968,
+            "persisted_events": 4096
+          },
+          "us-worker-2": {
+            "dropped_window_budget": 123968,
+            "persisted_events": 4096
+          }
+        },
+        "question": 20,
+        "reference_rows": 4,
+        "reference_sha256": "8796167d03047b1d0ec8ab568aee36f930ceb7ea3a471a766eef1505a0e95ed9",
+        "result_matches": true,
+        "result_sha256": "8796167d03047b1d0ec8ab568aee36f930ceb7ea3a471a766eef1505a0e95ed9",
+        "returned_rows": 4,
+        "rows_observed_before_timeout": null,
+        "run_id": "20261129T152337.397013Z--exp-7325c24df7d1495e-1-1",
+        "seconds": 331.659199,
+        "source_capture_quality": null,
+        "sql_sha256": "935ce6b3b86a49bfdd892cd8b919eafac477e4dcc947b25d5251a8295424b311",
+        "sql_status": "complete",
+        "timeout_seconds": 600,
+        "trace_sha256": null,
+        "trace_validation": null
+      }
+    ],
+    "scale_factor": 0.01,
+    "server_log_window_utc": [
+      "2026-11-29 15:23:34",
+      "2026-11-29 15:29:13"
+    ],
+    "temporary_schemas_removed": true
+  }
+}

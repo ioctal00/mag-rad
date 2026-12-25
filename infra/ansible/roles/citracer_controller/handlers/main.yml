@@ -1,0 +1,8 @@
+---
+- name: Restart Citracer controller
+  ansible.builtin.systemd:
+    name: citracer-controller
+    state: restarted
+    daemon_reload: true
+  when: citracer_controller_enabled | bool
+

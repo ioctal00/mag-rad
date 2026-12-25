@@ -1,0 +1,4233 @@
+{
+  "D1_dev_summary": {
+    "n_state_paths": 1184,
+    "n_semantic_families": 20,
+    "p1_pairs": 1184,
+    "non_rep_pairs_by_cat": {
+      "P3": 2759,
+      "P2_other": 107,
+      "P2": 3030,
+      "P4": 959
+    }
+  },
+  "H1_median_iqr": {
+    "B0_time_fdw": {
+      "rep": "B0_time_fdw",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1184,
+      "pair_counts": {
+        "P1": 1184,
+        "P2": 3030,
+        "P2_other": 107,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.7648530434581898,
+        "ci_lo": 0.6572932645684078,
+        "ci_hi": 0.8683770996553015
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.6462909009412819,
+        "events:corpus:event_raw_wide_sample": 0.8028561675011379,
+        "events:corpus:top_tenants": 0.8696141479099678,
+        "events:formula:agg_raw_or_regional": 0.9889520202020202,
+        "events:h1_physical:active_users": 0.5444444444444444,
+        "events:h1_physical:category_tenant": 0.9111111111111111,
+        "events:h1_physical:tenant_day": 0.8,
+        "events:h1_physical:user_totals": 0.5555555555555556
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.8586939679859389,
+        "ci_lo": 0.7911551164231547,
+        "ci_hi": 0.9280031838799176
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.9409404239433912,
+        "ci_lo": 0.9043367194837706,
+        "ci_hi": 0.9733397676546413
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.8161469964024488,
+        "ci_lo": 0.7343683226495726,
+        "ci_hi": 0.8944614413364413
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.6867781051392562,
+        "P2_vs_P4": 0.8248901323917585,
+        "P12_vs_P34": 0.7984239118918394
+      },
+      "medians": {
+        "P1": 0.0799630980057136,
+        "P2": 1.24938667596092,
+        "P3": 2.3970793212642336,
+        "P4": 2.8254332020498496,
+        "Sep_P3_over_P2": 1.9186048381863907
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 1.2706755449219918
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 1.2888493832726966
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.10796218369400071
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.3468750036077829
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 1.2602726332670597
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.7632151290502117
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.8291863698228554
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.5583202480329494
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.07953655795701181
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.061538584515671096
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.09086487955505729
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 10,
+          "med": 0.09527584440053062
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 2.117172407589266
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 2.2151742040256615
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 0.13782639842328215
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 0.4643187020740963
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 3.098904345024519
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 2.4229826203079767
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 2.4423029182292164
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 2.8254332020498496
+        }
+      }
+    },
+    "B1_match_8D": {
+      "rep": "B1_match_8D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1184,
+      "pair_counts": {
+        "P1": 1184,
+        "P2": 3030,
+        "P2_other": 107,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.2925010830340126,
+        "ci_lo": 0.1922038942763698,
+        "ci_hi": 0.403280936381176
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.4760757507844016,
+        "events:corpus:event_raw_wide_sample": 0.32840236686390534,
+        "events:corpus:top_tenants": 0.3355305466237942,
+        "events:formula:agg_raw_or_regional": 0.5555555555555556,
+        "events:h1_physical:active_users": 0.1111111111111111,
+        "events:h1_physical:category_tenant": 0.17777777777777778,
+        "events:h1_physical:tenant_day": 0.17777777777777778,
+        "events:h1_physical:user_totals": 0.17777777777777778
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.5465098977231326,
+        "ci_lo": 0.4945163543721236,
+        "ci_hi": 0.6028272402616808
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.8236846862484994,
+        "ci_lo": 0.7314201446436421,
+        "ci_hi": 0.9119517267727196
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.3117966798802825,
+        "ci_lo": 0.16506187678062678,
+        "ci_hi": 0.4718839580511632
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.4914101703755008,
+        "P2_vs_P4": 0.4147905718621914,
+        "P12_vs_P34": 0.6196682183137588
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 7.947565004151339,
+        "P3": 4.926586967631106,
+        "P4": 2.262354977646247,
+        "Sep_P3_over_P2": 0.6198863381498293
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 8.486673143078937
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 7.254727587939584
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.040909090909090895
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.05051020408163254
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.0457957221350076
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 10,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 8.064323645543052
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 4.017780501200767
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 1.2839900083475029
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 0.8556197015794101
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 0.6719913794834376
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 5.254239975306691
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 3.9528485573839545
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 2.262354977646247
+        }
+      }
+    },
+    "B2_match_8D": {
+      "rep": "B2_match_8D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1184,
+      "pair_counts": {
+        "P1": 1184,
+        "P2": 3030,
+        "P2_other": 107,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9662101579519992,
+        "ci_lo": 0.9160795309423528,
+        "ci_hi": 0.9966004779244424
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9579224562976244,
+        "events:corpus:event_raw_wide_sample": 0.9728038233955394,
+        "events:corpus:top_tenants": 0.9989549839228296,
+        "events:formula:agg_raw_or_regional": 1.0,
+        "events:h1_physical:active_users": 0.8,
+        "events:h1_physical:category_tenant": 1.0,
+        "events:h1_physical:tenant_day": 1.0,
+        "events:h1_physical:user_totals": 1.0
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9888850956977695,
+        "ci_lo": 0.9735997315377528,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.9940527215455026,
+        "ci_lo": 0.9847350486281137,
+        "ci_hi": 0.9999424286405421
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.9700293760269527,
+        "ci_lo": 0.9283627093602861,
+        "ci_hi": 0.9978632478632479
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.9674837944106118,
+        "P2_vs_P4": 0.9450988894509889,
+        "P12_vs_P34": 0.9724434778102041
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 1.241015775148229,
+        "P3": 5.241844345674487,
+        "P4": 4.936363388895816,
+        "Sep_P3_over_P2": 4.223833774432394
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 1.3415251343891723
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 1.1996250091260476
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.04478735396895464
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.003329346126403232
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.002649898128052497
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 10,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 3.0087071740538898
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 4.426116765645546
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 5.338279306906537
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 3.8523942615805695
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 4.164232193568639
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 5.263908166637331
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 6.375688348251931
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 4.936363388895816
+        }
+      }
+    },
+    "B3_match_8D": {
+      "rep": "B3_match_8D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1180,
+      "pair_counts": {
+        "P1": 1180,
+        "P2": 3030,
+        "P2_other": 105,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9508873142839064,
+        "ci_lo": 0.8846895650877649,
+        "ci_hi": 0.9926485694008665
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9411885552069326,
+        "events:corpus:event_raw_wide_sample": 0.9307009558488848,
+        "events:corpus:top_tenants": 0.735209003215434,
+        "events:formula:agg_raw_or_regional": 1.0,
+        "events:h1_physical:active_users": 1.0,
+        "events:h1_physical:category_tenant": 1.0,
+        "events:h1_physical:tenant_day": 1.0,
+        "events:h1_physical:user_totals": 1.0
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9510659272848679,
+        "ci_lo": 0.8623506495070902,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.989719184553058,
+        "ci_lo": 0.974303997067235,
+        "ci_hi": 1.0
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.9438420445967901,
+        "ci_lo": 0.8893311554815114,
+        "ci_hi": 0.9859316101238557
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.8432821716386935,
+        "P2_vs_P4": 0.8564948361363769,
+        "P12_vs_P34": 0.8896560866504225
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 0.5777513248468469,
+        "P3": 7.446496274303589,
+        "P4": 9.897079136545115,
+        "Sep_P3_over_P2": 12.888756726395293
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 0.614176599842225
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 0.5323322653073939
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.6201400899857159
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.052040818658929996
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.04579396577283741
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 12.743164399932603
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 7.949499478840283
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 6.974609990384633
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 4.23579269479554
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 13.709717828096519
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 7.613385046603218
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 6.71163070764957
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 9.897079136545115
+        }
+      }
+    },
+    "B4_match_8D": {
+      "rep": "B4_match_8D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1180,
+      "pair_counts": {
+        "P1": 1180,
+        "P2": 3030,
+        "P2_other": 105,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9587167675990684,
+        "ci_lo": 0.9025873463772034,
+        "ci_hi": 0.9950811482145525
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9606491857164201,
+        "events:corpus:event_raw_wide_sample": 0.9336026399635867,
+        "events:corpus:top_tenants": 0.7754823151125402,
+        "events:formula:agg_raw_or_regional": 1.0,
+        "events:h1_physical:active_users": 1.0,
+        "events:h1_physical:category_tenant": 1.0,
+        "events:h1_physical:tenant_day": 1.0,
+        "events:h1_physical:user_totals": 1.0
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9584914523769981,
+        "ci_lo": 0.8816685357103315,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.9912383328862998,
+        "ci_lo": 0.9778637338650848,
+        "ci_hi": 1.0
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.9471604756085774,
+        "ci_lo": 0.8938301282051282,
+        "ci_hi": 0.988960689283791
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.8592936169296523,
+        "P2_vs_P4": 0.8644865216448652,
+        "P12_vs_P34": 0.8996889370450488
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 2.151873389200369,
+        "P3": 9.557519632408106,
+        "P4": 10.916776268910692,
+        "Sep_P3_over_P2": 4.441487905549897
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 2.315370685163839
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 2.2156624861190886
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.7597136639943661
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.05215174634965915
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.04587119078195187
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 13.093461400084433
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 8.744777066640575
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 8.970619132788395
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 5.722846507004364
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 14.338924571435092
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 9.652701124308374
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 9.248429079627012
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 10.916776268910692
+        }
+      }
+    },
+    "B1_match_9D": {
+      "rep": "B1_match_9D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1184,
+      "pair_counts": {
+        "P1": 1184,
+        "P2": 3030,
+        "P2_other": 107,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.3050756323143553,
+        "ci_lo": 0.21416354055019649,
+        "ci_hi": 0.4032308781737201
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.46556103391603165,
+        "events:corpus:event_raw_wide_sample": 0.32840236686390534,
+        "events:corpus:top_tenants": 0.3355305466237942,
+        "events:formula:agg_raw_or_regional": 0.5555555555555556,
+        "events:h1_physical:active_users": 0.13333333333333333,
+        "events:h1_physical:category_tenant": 0.17777777777777778,
+        "events:h1_physical:tenant_day": 0.26666666666666666,
+        "events:h1_physical:user_totals": 0.17777777777777778
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.5481772891940349,
+        "ci_lo": 0.49451635437212366,
+        "ci_hi": 0.6056742566681652
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.8258639590401099,
+        "ci_lo": 0.733642706745728,
+        "ci_hi": 0.9134856617489889
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.3321588231220703,
+        "ci_lo": 0.19969729344729345,
+        "ci_hi": 0.47820520175503006
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.4871435458152557,
+        "P2_vs_P4": 0.41803102103745304,
+        "P12_vs_P34": 0.6180366400785516
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 8.869840956350112,
+        "P3": 4.931948594120636,
+        "P4": 2.841833849161074,
+        "Sep_P3_over_P2": 0.5560357416092953
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 9.29671218635778
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 9.321871630275822
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.04090993396104285
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.07747003519782995
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.047131545520993134
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 10,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 8.47877608818081
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 4.120950219210606
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 1.2839900083475029
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 0.8677946752998098
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 0.6756799062934786
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 5.284680661082117
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 3.9528485573839545
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 2.841833849161074
+        }
+      }
+    },
+    "B2_match_9D": {
+      "rep": "B2_match_9D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1184,
+      "pair_counts": {
+        "P1": 1184,
+        "P2": 3030,
+        "P2_other": 107,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.977797296129888,
+        "ci_lo": 0.9498615302945215,
+        "ci_hi": 0.9965862539827037
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9618444643657552,
+        "events:corpus:event_raw_wide_sample": 0.9726900318616295,
+        "events:corpus:top_tenants": 0.9989549839228296,
+        "events:formula:agg_raw_or_regional": 1.0,
+        "events:h1_physical:active_users": 0.8888888888888888,
+        "events:h1_physical:category_tenant": 1.0,
+        "events:h1_physical:tenant_day": 1.0,
+        "events:h1_physical:user_totals": 1.0
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9908706432978756,
+        "ci_lo": 0.9781674854491822,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.9957029143903214,
+        "ci_lo": 0.9894687550940806,
+        "ci_hi": 0.9999424286405421
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.9696971266034271,
+        "ci_lo": 0.9280304599367604,
+        "ci_hi": 0.9973290598290598
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.9676266213065671,
+        "P2_vs_P4": 0.9503711580751402,
+        "P12_vs_P34": 0.9735021559069604
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 1.289189088648236,
+        "P3": 5.368457966523988,
+        "P4": 5.267086064311218,
+        "Sep_P3_over_P2": 4.164213003193365
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 1.3874242005750101
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 1.253747032239053
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.044787521204672054
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.008608942262612562
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.002783766507121612
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 10,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 3.3419942121094195
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 4.585838396758801
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 5.338279306906537
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 3.856444438959657
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 4.688319114785452
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 5.389004451042596
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 6.375688348251931
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 5.267086064311218
+        }
+      }
+    },
+    "B3_match_9D": {
+      "rep": "B3_match_9D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1180,
+      "pair_counts": {
+        "P1": 1180,
+        "P2": 3030,
+        "P2_other": 105,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9534866576563421,
+        "ci_lo": 0.893478619071133,
+        "ci_hi": 0.9923450806813088
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9387606454504707,
+        "events:corpus:event_raw_wide_sample": 0.9291647701411015,
+        "events:corpus:top_tenants": 0.759967845659164,
+        "events:formula:agg_raw_or_regional": 1.0,
+        "events:h1_physical:active_users": 1.0,
+        "events:h1_physical:category_tenant": 1.0,
+        "events:h1_physical:tenant_day": 1.0,
+        "events:h1_physical:user_totals": 1.0
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9541885415897777,
+        "ci_lo": 0.8718968749231111,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.9902757177800493,
+        "ci_lo": 0.9761164707543284,
+        "ci_hi": 1.0
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.9436602063570965,
+        "ci_lo": 0.8892907327005923,
+        "ci_hi": 0.9854604200323102
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.8432980811673049,
+        "P2_vs_P4": 0.860110745172536,
+        "P12_vs_P34": 0.8903360297659585
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 0.5777582700680842,
+        "P3": 7.704777607007959,
+        "P4": 10.33186798232385,
+        "Sep_P3_over_P2": 13.33564226800252
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 0.6149230230052292
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 0.5421793474522807
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.6201400899857159
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.0562551718853217
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.04585697897937793
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 13.328993835757707
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 8.352718811794144
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 6.974609990384633
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 4.315289325435234
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 13.918392806008326
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 7.832063471505622
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 6.723175553499996
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 10.33186798232385
+        }
+      }
+    },
+    "B4_match_9D": {
+      "rep": "B4_match_9D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1180,
+      "pair_counts": {
+        "P1": 1180,
+        "P2": 3030,
+        "P2_other": 105,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9595525687951734,
+        "ci_lo": 0.9058749160620545,
+        "ci_hi": 0.9947052891080232
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9576423128641864,
+        "events:corpus:event_raw_wide_sample": 0.9334888484296768,
+        "events:corpus:top_tenants": 0.7852893890675241,
+        "events:formula:agg_raw_or_regional": 1.0,
+        "events:h1_physical:active_users": 1.0,
+        "events:h1_physical:category_tenant": 1.0,
+        "events:h1_physical:tenant_day": 1.0,
+        "events:h1_physical:user_totals": 1.0
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9598229404168273,
+        "ci_lo": 0.886038218194605,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.9914488173632249,
+        "ci_lo": 0.9785530039332494,
+        "ci_hi": 1.0
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.9476246539428081,
+        "ci_lo": 0.8952493078856165,
+        "ci_hi": 0.9885568120624664
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.8584610581391593,
+        "P2_vs_P4": 0.8661824576618246,
+        "P12_vs_P34": 0.8995593115088821
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 2.1968414379903876,
+        "P3": 9.692996843209084,
+        "P4": 11.389494215510332,
+        "Sep_P3_over_P2": 4.412242356497054
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 2.3585850415842486
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 2.215935924822329
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.7597137929610693
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.056947815669726995
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.04594244863931784
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 13.756944551768278
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 9.2185834123388
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 8.970619132788395
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 5.763975270400226
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 14.690595424530194
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 9.774512201724226
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 9.259579146457728
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 11.389494215510332
+        }
+      }
+    },
+    "P_core_7D": {
+      "rep": "P_core_7D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1180,
+      "pair_counts": {
+        "P1": 1180,
+        "P2": 3030,
+        "P2_other": 105,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9508873142839064,
+        "ci_lo": 0.8846895650877649,
+        "ci_hi": 0.9926485694008665
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9411885552069326,
+        "events:corpus:event_raw_wide_sample": 0.9307009558488848,
+        "events:corpus:top_tenants": 0.735209003215434,
+        "events:formula:agg_raw_or_regional": 1.0,
+        "events:h1_physical:active_users": 1.0,
+        "events:h1_physical:category_tenant": 1.0,
+        "events:h1_physical:tenant_day": 1.0,
+        "events:h1_physical:user_totals": 1.0
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9510659272848679,
+        "ci_lo": 0.8623506495070902,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.989719184553058,
+        "ci_lo": 0.974303997067235,
+        "ci_hi": 1.0
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.9438420445967901,
+        "ci_lo": 0.8893311554815114,
+        "ci_hi": 0.9859316101238557
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.835354082708017,
+        "P2_vs_P4": 0.8564948361363769,
+        "P12_vs_P34": 0.8854192034897316
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 0.5777513248468469,
+        "P3": 7.344860193492582,
+        "P4": 9.897079136545115,
+        "Sep_P3_over_P2": 12.71284007083773
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 0.614176599842225
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 0.5323322653073939
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.6201400899857159
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.052040818658929996
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.04579396577283741
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 12.743164399932603
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 7.949499478840283
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 6.974609990384633
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 4.23579269479554
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 13.709717828096519
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 7.431105428291156
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 4.886324516019684
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 9.897079136545115
+        }
+      }
+    },
+    "P_core_8D_TcRg": {
+      "rep": "P_core_8D_TcRg",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1180,
+      "pair_counts": {
+        "P1": 1180,
+        "P2": 3030,
+        "P2_other": 105,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9619322817793529,
+        "ci_lo": 0.9018438573420539,
+        "ci_hi": 0.9961879836140191
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9663080830718661,
+        "events:corpus:event_raw_wide_sample": 0.9695038689121529,
+        "events:corpus:top_tenants": 0.7596463022508039,
+        "events:formula:agg_raw_or_regional": 1.0,
+        "events:h1_physical:active_users": 1.0,
+        "events:h1_physical:category_tenant": 1.0,
+        "events:h1_physical:tenant_day": 1.0,
+        "events:h1_physical:user_totals": 1.0
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.954061796465566,
+        "ci_lo": 0.868124296465566,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.991658038139052,
+        "ci_lo": 0.9773106444956212,
+        "ci_hi": 1.0
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.9650121939853361,
+        "ci_lo": 0.9198733050964473,
+        "ci_hi": 0.9957264957264957
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.846876170038171,
+        "P2_vs_P4": 0.8467060366099175,
+        "P12_vs_P34": 0.8897615631216946
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 0.5778068606958998,
+        "P3": 9.887625112714778,
+        "P4": 10.287448590332076,
+        "Sep_P3_over_P2": 17.112335947008845
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 0.6138129026040002
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 0.5104867464215237
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.6201400899857159
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.052040818658929996
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.04579396577283741
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 18.195186467447336
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 9.679459140355645
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 11.546893179406691
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 4.123976938375644
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 14.465555490015564
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 10.15010514326229
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 6.831796940067551
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 10.287448590332076
+        }
+      }
+    },
+    "P_ext_A_single_stage": {
+      "rep": "P_ext_A_single_stage",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1106,
+      "pair_counts": {
+        "P1": 1106,
+        "P2": 3030,
+        "P2_other": 105,
+        "P3": 1951,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9735266013409541,
+        "ci_lo": 0.9377147042348448,
+        "ci_hi": 0.9972359181234125
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9778873449873001,
+        "events:corpus:event_raw_wide_sample": 0.9535730541647701,
+        "events:corpus:top_tenants": 0.8567524115755627,
+        "events:formula:agg_raw_or_regional": 1.0,
+        "events:h1_physical:active_users": 1.0,
+        "events:h1_physical:category_tenant": 1.0,
+        "events:h1_physical:tenant_day": 1.0,
+        "events:h1_physical:user_totals": 1.0
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9716973938641204,
+        "ci_lo": 0.9179647549752314,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.9942465035855683,
+        "ci_lo": 0.9855001202951092,
+        "ci_hi": 1.0
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.9708811067731706,
+        "ci_lo": 0.9404204086078203,
+        "ci_hi": 0.9937399030694669
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.8779896236676461,
+        "P2_vs_P4": 0.889729056325862,
+        "P12_vs_P34": 0.9134481744401683
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 0.669971079986984,
+        "P3": 10.603486395643468,
+        "P4": 13.726856837743664,
+        "Sep_P3_over_P2": 15.826782248346406
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 0.7362800232904487
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 0.6170587657623406
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.5582488594227186
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.041798284688497854
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.031164520564967275
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 15.299459458306465
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 12.671419484654148
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 11.838782026519702
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 6.51419059521263
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 20.694236602007734
+        },
+        "P3:same_env_diff_regime": {
+          "n": 1893,
+          "med": 10.423508039643608
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 13.726856837743664
+        }
+      }
+    },
+    "P_ext_B_drained": {
+      "rep": "P_ext_B_drained",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 667,
+      "pair_counts": {
+        "P1": 667,
+        "P2": 1842,
+        "P2_other": 83,
+        "P3": 1433,
+        "P4": 360
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 5,
+        "mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0
+      },
+      "per_family_P2_vs_P3": {
+        "events:formula:agg_raw_or_regional": 1.0,
+        "events:h1_physical:active_users": 1.0,
+        "events:h1_physical:category_tenant": 1.0,
+        "events:h1_physical:tenant_day": 1.0,
+        "events:h1_physical:user_totals": 1.0
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 5,
+        "mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 12,
+        "mean": 0.9997735507246377,
+        "ci_lo": 0.9993206521739131,
+        "ci_hi": 1.0
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 5,
+        "mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.9332372576608604,
+        "P2_vs_P4": 0.942212570877066,
+        "P12_vs_P34": 0.9523028864075941
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 0.1538559493044763,
+        "P3": 11.65351963476695,
+        "P4": 12.416505647955772,
+        "Sep_P3_over_P2": 75.74305502938326
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 1584,
+          "med": 0.16840432896795504
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 0.22263354907049604
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.26914725541335344
+        },
+        "P2:increase_fetch_size": {
+          "n": 10,
+          "med": 0.08005531817427221
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 12,
+          "med": 0.017872311803499803
+        },
+        "P2:remove_added_delay": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 33,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 7.0985323696248495
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 11.85203151246854
+        },
+        "P3:same_env_diff_regime": {
+          "n": 1337,
+          "med": 11.798778611062597
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 5.357028091160663
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 360,
+          "med": 12.416505647955772
+        }
+      }
+    },
+    "H1b_G_sum_8D": {
+      "rep": "H1b_G_sum_8D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1180,
+      "pair_counts": {
+        "P1": 0,
+        "P2": 3030,
+        "P2_other": 105,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9609325374848825,
+        "ci_lo": 0.9156753027581945,
+        "ci_hi": 0.9926929254444943
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.941543403555954,
+        "events:corpus:event_raw_wide_sample": 0.9269458352298588,
+        "events:corpus:top_tenants": 0.8189710610932476,
+        "events:formula:agg_raw_or_regional": 1.0,
+        "events:h1_physical:active_users": 1.0,
+        "events:h1_physical:category_tenant": 1.0,
+        "events:h1_physical:tenant_day": 1.0,
+        "events:h1_physical:user_totals": 1.0
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9695464419867299,
+        "ci_lo": 0.9174631086533966,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9669001234379846,
+        "ci_lo": 0.9194825410204022,
+        "ci_hi": 0.9961705478144685
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.9568899900584069,
+        "ci_lo": 0.9137799801168137,
+        "ci_hi": 0.9895833333333333
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.8290619239524533,
+        "P2_vs_P4": 0.8533679541051081,
+        "P12_vs_P34": 0.8353312846077507
+      },
+      "medians": {
+        "P1": null,
+        "P2": 0.8023450183456753,
+        "P3": 7.693635245950565,
+        "P4": 9.900993483574847,
+        "Sep_P3_over_P2": 9.588936268107926
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 1.0409843640962184
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 0.510754721988987
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.6485840746231579
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.04905762290804541
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.04221382003326895
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 14.31935683606242
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 12.754349706501431
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 8.024224181535315
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 7.304799105186653
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 4.115311820060013
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 14.174326819607156
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 7.773753025477998
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 6.483235727674898
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 9.900993483574847
+        }
+      }
+    },
+    "H1b_G_mean_8D": {
+      "rep": "H1b_G_mean_8D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1180,
+      "pair_counts": {
+        "P1": 0,
+        "P2": 3030,
+        "P2_other": 105,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9586172834191606,
+        "ci_lo": 0.9086172834191607,
+        "ci_hi": 0.9924361272971762
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9394890183774093,
+        "events:corpus:event_raw_wide_sample": 0.9294492489758762,
+        "events:corpus:top_tenants": 0.8,
+        "events:formula:agg_raw_or_regional": 1.0,
+        "events:h1_physical:active_users": 1.0,
+        "events:h1_physical:category_tenant": 1.0,
+        "events:h1_physical:tenant_day": 1.0,
+        "events:h1_physical:user_totals": 1.0
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9662644303583781,
+        "ci_lo": 0.908278319247267,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9641751003690254,
+        "ci_lo": 0.911647627841553,
+        "ci_hi": 0.9963017751479291
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.9560822356157574,
+        "ci_lo": 0.9121644712315149,
+        "ci_hi": 0.9895833333333333
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.8399170072860856,
+        "P2_vs_P4": 0.8536098865360988,
+        "P12_vs_P34": 0.8434488715143704
+      },
+      "medians": {
+        "P1": null,
+        "P2": 0.39205638469399723,
+        "P3": 7.294547638741252,
+        "P4": 9.373552230360401,
+        "Sep_P3_over_P2": 18.605863655133934
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 0.41271844628923726
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 0.4919178551932542
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.6480010179381406
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.04576640907121054
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.03969488254921513
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 14.319356835858223
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 12.733203036269167
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 7.934984854344805
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 6.967716706539868
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 4.293858086806511
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 14.158296376723428
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 7.3732846033045
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 6.6986184701638
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 9.373552230360401
+        }
+      }
+    }
+  },
+  "H1_zscore_sensitivity": {
+    "B0_time_fdw": {
+      "rep": "B0_time_fdw",
+      "scaler": "zscore",
+      "n_state_paths_covered": 1184,
+      "pair_counts": {
+        "P1": 1184,
+        "P2": 3030,
+        "P2_other": 107,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.7529023196519327,
+        "ci_lo": 0.6497429878865024,
+        "ci_hi": 0.8554917415466404
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.6528649335126251,
+        "events:corpus:event_raw_wide_sample": 0.8035958124715521,
+        "events:corpus:top_tenants": 0.7860128617363344,
+        "events:formula:agg_raw_or_regional": 0.9807449494949495,
+        "events:h1_physical:active_users": 0.5333333333333333,
+        "events:h1_physical:category_tenant": 0.9111111111111111,
+        "events:h1_physical:tenant_day": 0.8,
+        "events:h1_physical:user_totals": 0.5555555555555556
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.8472267376610024,
+        "ci_lo": 0.7807743506780551,
+        "ci_hi": 0.9153453223823088
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.9370751918251129,
+        "ci_lo": 0.8990625911093573,
+        "ci_hi": 0.9698946469835484
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.8029397353155431,
+        "ci_lo": 0.7262455141424498,
+        "ci_hi": 0.8769281363391067
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.6811272319693006,
+        "P2_vs_P4": 0.8371856685147139,
+        "P12_vs_P34": 0.797977131480837
+      },
+      "medians": {
+        "P1": 0.09076168553322687,
+        "P2": 1.4789123347575615,
+        "P3": 2.800857501434998,
+        "P4": 3.3673910238981555,
+        "Sep_P3_over_P2": 1.8938631016923282
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 1.5079073309586843
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 1.479661053160898
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.13191908727448842
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.4131290555921441
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 1.645718627607919
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 1.0005992277437805
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 1.0726323493859131
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.7323767072208521
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.09396072429775634
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0705402774972784
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.11315407049924266
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 10,
+          "med": 0.13288572242981073
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 2.402962194466052
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 2.496067328019752
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 0.16213850900667728
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 0.5892593353065989
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 3.4103260821277406
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 2.8598943916678277
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 2.732271530815332
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 3.3673910238981555
+        }
+      }
+    },
+    "B1_match_8D": {
+      "rep": "B1_match_8D",
+      "scaler": "zscore",
+      "n_state_paths_covered": 1184,
+      "pair_counts": {
+        "P1": 1184,
+        "P2": 3030,
+        "P2_other": 107,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.33332371946196737,
+        "ci_lo": 0.24956352793006897,
+        "ci_hi": 0.42417911754848464
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.4717428656805618,
+        "events:corpus:event_raw_wide_sample": 0.33841602184797454,
+        "events:corpus:top_tenants": 0.25643086816720256,
+        "events:formula:agg_raw_or_regional": 0.5555555555555556,
+        "events:h1_physical:active_users": 0.15555555555555556,
+        "events:h1_physical:category_tenant": 0.17777777777777778,
+        "events:h1_physical:tenant_day": 0.35555555555555557,
+        "events:h1_physical:user_totals": 0.35555555555555557
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.5735956217733477,
+        "ci_lo": 0.5339023800544626,
+        "ci_hi": 0.6184461614531545
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.8314775800129376,
+        "ci_lo": 0.7434328390649095,
+        "ci_hi": 0.913374622110971
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.35546507740823174,
+        "ci_lo": 0.24890992254273506,
+        "ci_hi": 0.4632604272872724
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.559144091284808,
+        "P2_vs_P4": 0.5333921817624933,
+        "P12_vs_P34": 0.6775338129797623
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 1.9904938759839061,
+        "P3": 1.977416823328015,
+        "P4": 1.1510465752242547,
+        "Sep_P3_over_P2": 0.9934302472297599
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 1.995317718833545
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 3.7088664210481364
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.023255945830757185
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.02665371239013936
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.02423064762739946
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 10,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 4.592976837136542
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 2.4411359976266715
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 0.5528664689573906
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 0.5372632919277042
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 0.3807885427247589
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 1.9567286223754867
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 3.6644638386432993
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 1.1510465752242547
+        }
+      }
+    },
+    "B2_match_8D": {
+      "rep": "B2_match_8D",
+      "scaler": "zscore",
+      "n_state_paths_covered": 1184,
+      "pair_counts": {
+        "P1": 1184,
+        "P2": 3030,
+        "P2_other": 107,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9608478214895524,
+        "ci_lo": 0.9222382474807125,
+        "ci_hi": 0.9909957231435829
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9279657851486628,
+        "events:corpus:event_raw_wide_sample": 0.8720983158852982,
+        "events:corpus:top_tenants": 0.9978295819935691,
+        "events:formula:agg_raw_or_regional": 1.0,
+        "events:h1_physical:active_users": 0.8888888888888888,
+        "events:h1_physical:category_tenant": 1.0,
+        "events:h1_physical:tenant_day": 1.0,
+        "events:h1_physical:user_totals": 1.0
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9722706680103368,
+        "ci_lo": 0.9403356325361238,
+        "ci_hi": 0.9944444444444445
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.9880558269834856,
+        "ci_lo": 0.9705451380162019,
+        "ci_hi": 0.9998848572810837
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.9486294927025944,
+        "ci_lo": 0.897258985405189,
+        "ci_hi": 0.988960689283791
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.9368275682225707,
+        "P2_vs_P4": 0.9299906737284782,
+        "P12_vs_P34": 0.9532829169297352
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 1.4854978962144076,
+        "P3": 5.124825099421105,
+        "P4": 4.604979262862962,
+        "Sep_P3_over_P2": 3.4499039766269846
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 1.5381423494671913
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 1.3775255987233381
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.06883285676536094
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.005291119833100266
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.004083386550163937
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 10,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 3.4804433458574477
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 4.518644497863614
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 4.531007590663902
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 3.8827536052234928
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 4.4194185102858645
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 5.141348128065875
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 6.390406171402303
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 4.604979262862962
+        }
+      }
+    },
+    "B3_match_8D": {
+      "rep": "B3_match_8D",
+      "scaler": "zscore",
+      "n_state_paths_covered": 1180,
+      "pair_counts": {
+        "P1": 1180,
+        "P2": 3030,
+        "P2_other": 105,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9765718623566104,
+        "ci_lo": 0.9501864504312576,
+        "ci_hi": 0.9961515273311897
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9711265501269983,
+        "events:corpus:event_raw_wide_sample": 0.8944583522985889,
+        "events:corpus:top_tenants": 0.9692122186495177,
+        "events:formula:agg_raw_or_regional": 1.0,
+        "events:h1_physical:active_users": 0.9777777777777777,
+        "events:h1_physical:category_tenant": 1.0,
+        "events:h1_physical:tenant_day": 1.0,
+        "events:h1_physical:user_totals": 1.0
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9921805159149997,
+        "ci_lo": 0.9843610318299995,
+        "ci_hi": 0.9986111111111111
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.9953032665180911,
+        "ci_lo": 0.9894633714728192,
+        "ci_hi": 0.9994038791954942
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.969180198279552,
+        "ci_lo": 0.9307186598180136,
+        "ci_hi": 0.9953554119547657
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.9613997753526712,
+        "P2_vs_P4": 0.962826032342546,
+        "P12_vs_P34": 0.9724700021338063
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 0.17807568089898834,
+        "P3": 4.885263707407528,
+        "P4": 4.592109619647034,
+        "Sep_P3_over_P2": 27.43363766879906
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 0.1894274880307721
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 0.19218975917884384
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.24867200689486868
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.025767467925242538
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.020429657041771687
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 2.411852547378727
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 3.809062070065461
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 4.997764852764018
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 3.8669883773061104
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 4.735068272564195
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 4.864313682979239
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 6.667904612792035
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 4.592109619647034
+        }
+      }
+    },
+    "B4_match_8D": {
+      "rep": "B4_match_8D",
+      "scaler": "zscore",
+      "n_state_paths_covered": 1180,
+      "pair_counts": {
+        "P1": 1180,
+        "P2": 3030,
+        "P2_other": 105,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9682121266234333,
+        "ci_lo": 0.935649845604413,
+        "ci_hi": 0.9952165508740475
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.96173240699238,
+        "events:corpus:event_raw_wide_sample": 0.9060081929904416,
+        "events:corpus:top_tenants": 0.9890675241157556,
+        "events:formula:agg_raw_or_regional": 1.0,
+        "events:h1_physical:active_users": 0.8888888888888888,
+        "events:h1_physical:category_tenant": 1.0,
+        "events:h1_physical:tenant_day": 1.0,
+        "events:h1_physical:user_totals": 1.0
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9952522705036266,
+        "ci_lo": 0.9878524722603867,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.99475187388609,
+        "ci_lo": 0.9882030498418436,
+        "ci_hi": 0.9994366231253025
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.9535411747649227,
+        "ci_lo": 0.9006410256410257,
+        "ci_hi": 0.9936052773290254
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.9569293174333744,
+        "P2_vs_P4": 0.9612257680408292,
+        "P12_vs_P34": 0.9697842811308918
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 1.6529567832693888,
+        "P3": 7.117055165619519,
+        "P4": 6.656047092673902,
+        "Sep_P3_over_P2": 4.305651083957967
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 1.8434148651463655
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 1.4164946298790646
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.33642500026735367
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.026307699515645662
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.020835785571223973
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 4.259201952087744
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 6.082035299482689
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 6.819518836321031
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 5.502288810285767
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 6.454770773645919
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 7.1201600934237135
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 9.2302765517471
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 6.656047092673902
+        }
+      }
+    },
+    "P_core_7D": {
+      "rep": "P_core_7D",
+      "scaler": "zscore",
+      "n_state_paths_covered": 1180,
+      "pair_counts": {
+        "P1": 1180,
+        "P2": 3030,
+        "P2_other": 105,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9765718623566104,
+        "ci_lo": 0.9501864504312576,
+        "ci_hi": 0.9961515273311897
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9711265501269983,
+        "events:corpus:event_raw_wide_sample": 0.8944583522985889,
+        "events:corpus:top_tenants": 0.9692122186495177,
+        "events:formula:agg_raw_or_regional": 1.0,
+        "events:h1_physical:active_users": 0.9777777777777777,
+        "events:h1_physical:category_tenant": 1.0,
+        "events:h1_physical:tenant_day": 1.0,
+        "events:h1_physical:user_totals": 1.0
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9921805159149997,
+        "ci_lo": 0.9843610318299995,
+        "ci_hi": 0.9986111111111111
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.9953032665180911,
+        "ci_lo": 0.9894633714728192,
+        "ci_hi": 0.9994038791954942
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.969180198279552,
+        "ci_lo": 0.9307186598180136,
+        "ci_hi": 0.9953554119547657
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.9522848116634788,
+        "P2_vs_P4": 0.962826032342546,
+        "P12_vs_P34": 0.9675972574839741
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 0.17807568089898834,
+        "P3": 4.674111507844982,
+        "P4": 4.592109619647034,
+        "Sep_P3_over_P2": 26.24789350375319
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 0.1894274880307721
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 0.19218975917884384
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.24867200689486868
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.025767467925242538
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.020429657041771687
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 2.411852547378727
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 3.809062070065461
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 4.997764852764018
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 3.8669883773061104
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 4.735068272564195
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 4.685729127826016
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 4.82608873160074
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 4.592109619647034
+        }
+      }
+    },
+    "B3_match_9D": {
+      "rep": "B3_match_9D",
+      "scaler": "zscore",
+      "n_state_paths_covered": 1180,
+      "pair_counts": {
+        "P1": 1180,
+        "P2": 3030,
+        "P2_other": 105,
+        "P3": 2759,
+        "P4": 959
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 8,
+        "mean": 0.9776190626813721,
+        "ci_lo": 0.9502237508925693,
+        "ci_hi": 0.9961515273311897
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9613215299566712,
+        "events:corpus:event_raw_wide_sample": 0.8904187528447883,
+        "events:corpus:top_tenants": 0.9692122186495177,
+        "events:formula:agg_raw_or_regional": 1.0,
+        "events:h1_physical:active_users": 1.0,
+        "events:h1_physical:category_tenant": 1.0,
+        "events:h1_physical:tenant_day": 1.0,
+        "events:h1_physical:user_totals": 1.0
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 8,
+        "mean": 0.996779333744411,
+        "ci_lo": 0.9903790926204782,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 15,
+        "mean": 0.9958879942331337,
+        "ci_lo": 0.9897345469719567,
+        "ci_hi": 1.0
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 8,
+        "mean": 0.9716819932894246,
+        "ci_lo": 0.9332204548278862,
+        "ci_hi": 1.0
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.9596350138819608,
+        "P2_vs_P4": 0.9711732174260179,
+        "P12_vs_P34": 0.9730779452595641
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 0.18434662281639935,
+        "P3": 5.1459863620093405,
+        "P4": 5.176897309188008,
+        "Sep_P3_over_P2": 27.914730866181927
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2754,
+          "med": 0.20948642527797134
+        },
+        "P2:data_scale": {
+          "n": 144,
+          "med": 0.2114046623936156
+        },
+        "P2:fetch_size": {
+          "n": 36,
+          "med": 0.24867200689486868
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.03383627479268938
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.020572247520405852
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2:wan_delay_ms": {
+          "n": 36,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:gac_work_mem": {
+          "n": 24,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 3.4160282899325463
+        },
+        "P3:aggregation_location": {
+          "n": 24,
+          "med": 4.253666072410683
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 4.997764852764018
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 3.9253738202341246
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 5.026072956651095
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2638,
+          "med": 5.148729154930997
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 6.67248725025737
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 959,
+          "med": 5.176897309188008
+        }
+      }
+    }
+  },
+  "H1_corpus_only_14fam": {
+    "B0_time_fdw": {
+      "rep": "B0_time_fdw",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1040,
+      "pair_counts": {
+        "P1": 1040,
+        "P2": 2514,
+        "P2_other": 83,
+        "P3": 2687,
+        "P4": 599
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 3,
+        "mean": 0.7906169525589846,
+        "ci_lo": 0.6506798147318094,
+        "ci_hi": 0.9143890675241156
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.6506798147318094,
+        "events:corpus:event_raw_wide_sample": 0.8067819754210287,
+        "events:corpus:top_tenants": 0.9143890675241158
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 3,
+        "mean": 0.9167092782758339,
+        "ci_lo": 0.7849199124080407,
+        "ci_hi": 0.9979166666666667
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 10,
+        "mean": 0.9741272531761981,
+        "ci_lo": 0.9486133686353708,
+        "ci_hi": 0.9947200351326554
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 3,
+        "mean": 0.8580080069713887,
+        "ci_lo": 0.7937533656435111,
+        "ci_hi": 0.9768518518518517
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.6812929100572337,
+        "P2_vs_P4": 0.7478653762635419,
+        "P12_vs_P34": 0.7806590501268833
+      },
+      "medians": {
+        "P1": 0.07845668788896804,
+        "P2": 1.2626938261161724,
+        "P3": 2.442463212567443,
+        "P4": 2.2587354626346734,
+        "Sep_P3_over_P2": 1.9343273579471254
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2454,
+          "med": 1.2827041576135618
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.3426826375244305
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 1.232857986484665
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.7414774713225996
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.809706600562434
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.08037764600769355
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.09106759866996508
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 10,
+          "med": 0.09392964772719409
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 2.3653092746462434
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 0.13908037319896477
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 0.42448839640397246
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 3.1231539360612777
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2590,
+          "med": 2.452143690437926
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 2.5119663026653387
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 599,
+          "med": 2.2587354626346734
+        }
+      }
+    },
+    "B1_match_8D": {
+      "rep": "B1_match_8D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1040,
+      "pair_counts": {
+        "P1": 1040,
+        "P2": 2514,
+        "P2_other": 83,
+        "P3": 2687,
+        "P4": 599
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 3,
+        "mean": 0.38133489077670296,
+        "ci_lo": 0.3311333636777424,
+        "ci_hi": 0.4747684147616913
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.4747684147616913,
+        "events:corpus:event_raw_wide_sample": 0.3311333636777424,
+        "events:corpus:top_tenants": 0.3381028938906752
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 3,
+        "mean": 0.5488736913911901,
+        "ci_lo": 0.41770833333333335,
+        "ci_hi": 0.6811308349769888
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 10,
+        "mean": 0.9154701067247906,
+        "ci_lo": 0.8125918767202471,
+        "ci_hi": 0.9998398964436571
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 3,
+        "mean": 0.4709697425771739,
+        "ci_lo": 0.27350427350427353,
+        "ci_hi": 0.5977382875605816
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.48840020263154543,
+        "P2_vs_P4": 0.4014573480329852,
+        "P12_vs_P34": 0.6263369503677031
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 4.564110151732808,
+        "P3": 4.154366807233358,
+        "P4": 0.9289589116338802,
+        "Sep_P3_over_P2": 0.9102249220817147
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2454,
+          "med": 5.49036330657854
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.05019011406844065
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.04562737642585546
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 10,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 8.30696359895714
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 1.281399280150134
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 0.8533531527773464
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 0.6726939490655997
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2590,
+          "med": 4.2550287387836665
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 3.984921826775075
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 599,
+          "med": 0.9289589116338802
+        }
+      }
+    },
+    "B2_match_8D": {
+      "rep": "B2_match_8D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1040,
+      "pair_counts": {
+        "P1": 1040,
+        "P2": 2514,
+        "P2_other": 83,
+        "P3": 2687,
+        "P4": 599
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 3,
+        "mean": 0.9761501893839061,
+        "ci_lo": 0.9558680711190797,
+        "ci_hi": 0.9994372990353698
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9558680711190797,
+        "events:corpus:event_raw_wide_sample": 0.973145197997269,
+        "events:corpus:top_tenants": 0.9994372990353698
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 3,
+        "mean": 0.9881119339943738,
+        "ci_lo": 0.9643358019831213,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 10,
+        "mean": 0.9975042162412079,
+        "ci_lo": 0.9940128361490226,
+        "ci_hi": 1.0
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 3,
+        "mean": 0.9752748896529188,
+        "ci_lo": 0.9429186860527733,
+        "ci_hi": 1.0
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.9617276855859512,
+        "P2_vs_P4": 0.8952762692527854,
+        "P12_vs_P34": 0.9643238431421172
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 1.3150030281247385,
+        "P3": 5.316274289868388,
+        "P4": 3.700855788593559,
+        "Sep_P3_over_P2": 4.042784827233186
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2454,
+          "med": 1.3392401351516625
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.0030831147217960098
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.0026085772527231765
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 10,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 3.165168087235669
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 5.435230561812061
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 3.9881603279429187
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 4.18203489499887
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2590,
+          "med": 5.30289357732854
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 6.3122833890711805
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 599,
+          "med": 3.700855788593559
+        }
+      }
+    },
+    "B3_match_8D": {
+      "rep": "B3_match_8D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1036,
+      "pair_counts": {
+        "P1": 1036,
+        "P2": 2514,
+        "P2_other": 81,
+        "P3": 2687,
+        "P4": 599
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 3,
+        "mean": 0.8667725131828824,
+        "ci_lo": 0.7307073954983924,
+        "ci_hi": 0.938966083968325
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9389660839683251,
+        "events:corpus:event_raw_wide_sample": 0.9306440600819299,
+        "events:corpus:top_tenants": 0.7307073954983923
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 3,
+        "mean": 0.8679430754783523,
+        "ci_lo": 0.64375,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 10,
+        "mean": 0.9843369508158254,
+        "ci_lo": 0.9610535439293809,
+        "ci_hi": 1.0
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 3,
+        "mean": 0.8426740008929023,
+        "ci_lo": 0.7847222222222222,
+        "ci_hi": 0.8971459343026386
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.8243213516033324,
+        "P2_vs_P4": 0.8284883450672893,
+        "P12_vs_P34": 0.8761247460416791
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 0.8593138500952154,
+        "P3": 8.490073751047001,
+        "P4": 9.729957611611763,
+        "Sep_P3_over_P2": 9.88006157483237
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2454,
+          "med": 0.9606473393451755
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.04496349064414744
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.031214338058514764
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 12.746718058011613
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 7.1952072923594645
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 4.729870017205238
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 17.983494409207342
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2590,
+          "med": 8.666659571026615
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 6.627689155706964
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 599,
+          "med": 9.729957611611763
+        }
+      }
+    },
+    "B4_match_8D": {
+      "rep": "B4_match_8D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1036,
+      "pair_counts": {
+        "P1": 1036,
+        "P2": 2514,
+        "P2_other": 81,
+        "P3": 2687,
+        "P4": 599
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 3,
+        "mean": 0.8796262508981685,
+        "ci_lo": 0.75008038585209,
+        "ci_hi": 0.9551957268788286
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9551957268788286,
+        "events:corpus:event_raw_wide_sample": 0.9336026399635867,
+        "events:corpus:top_tenants": 0.75008038585209
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 3,
+        "mean": 0.8828259541527355,
+        "ci_lo": 0.6767361111111111,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 10,
+        "mean": 0.9858530589285864,
+        "ci_lo": 0.9639860070018317,
+        "ci_hi": 1.0
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 3,
+        "mean": 0.8547971734731293,
+        "ci_lo": 0.8043981481481483,
+        "ci_hi": 0.9138395261173936
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.840774654121512,
+        "P2_vs_P4": 0.8319872819058016,
+        "P12_vs_P34": 0.8861014290245429
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 2.347897947433606,
+        "P3": 9.983350775907184,
+        "P4": 10.276237233429013,
+        "Sep_P3_over_P2": 4.25203777992974
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2454,
+          "med": 2.3958724771709257
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.04504960120346198
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.031360570930131317
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 13.156108119834485
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 9.207374845008857
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 6.131643276392169
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 18.473708057332964
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2590,
+          "med": 10.188233656772065
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 9.160971934495318
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 599,
+          "med": 10.276237233429013
+        }
+      }
+    },
+    "P_core_7D": {
+      "rep": "P_core_7D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1036,
+      "pair_counts": {
+        "P1": 1036,
+        "P2": 2514,
+        "P2_other": 81,
+        "P3": 2687,
+        "P4": 599
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 3,
+        "mean": 0.8667725131828824,
+        "ci_lo": 0.7307073954983924,
+        "ci_hi": 0.938966083968325
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9389660839683251,
+        "events:corpus:event_raw_wide_sample": 0.9306440600819299,
+        "events:corpus:top_tenants": 0.7307073954983923
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 3,
+        "mean": 0.8679430754783523,
+        "ci_lo": 0.64375,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 10,
+        "mean": 0.9843369508158254,
+        "ci_lo": 0.9610535439293809,
+        "ci_hi": 1.0
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 3,
+        "mean": 0.8426740008929023,
+        "ci_lo": 0.7847222222222222,
+        "ci_hi": 0.8971459343026386
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.8171814319157711,
+        "P2_vs_P4": 0.8284883450672893,
+        "P12_vs_P34": 0.8719879471595244
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 0.8593138500952154,
+        "P3": 8.300896027160052,
+        "P4": 9.729957611611763,
+        "Sep_P3_over_P2": 9.659911831096728
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2454,
+          "med": 0.9606473393451755
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.04496349064414744
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.031214338058514764
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 12.746718058011613
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 7.1952072923594645
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 4.729870017205238
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 17.983494409207342
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2590,
+          "med": 8.53606760661733
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 5.0282208255847545
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 599,
+          "med": 9.729957611611763
+        }
+      }
+    },
+    "B3_match_9D": {
+      "rep": "B3_match_9D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1036,
+      "pair_counts": {
+        "P1": 1036,
+        "P2": 2514,
+        "P2_other": 81,
+        "P3": 2687,
+        "P4": 599
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 3,
+        "mean": 0.8656309843770164,
+        "ci_lo": 0.7337620578778136,
+        "ci_hi": 0.9360712684894666
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9360712684894666,
+        "events:corpus:event_raw_wide_sample": 0.9270596267637687,
+        "events:corpus:top_tenants": 0.7337620578778135
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 3,
+        "mean": 0.8729800972514971,
+        "ci_lo": 0.6597222222222222,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 10,
+        "mean": 0.9844071585106751,
+        "ci_lo": 0.9615875397981302,
+        "ci_hi": 1.0
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 3,
+        "mean": 0.8417577979371194,
+        "ci_lo": 0.7916666666666666,
+        "ci_hi": 0.8874528809908454
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.8226285610406806,
+        "P2_vs_P4": 0.8286185010020679,
+        "P12_vs_P34": 0.8751615474955637
+      },
+      "medians": {
+        "P1": 0.0,
+        "P2": 0.8594573725641629,
+        "P3": 8.794422441326478,
+        "P4": 10.265136630301843,
+        "Sep_P3_over_P2": 10.232528944499723
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2454,
+          "med": 0.9676867330905266
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.04816899893369586
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.03132225472634938
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 0.0
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 13.556909258429474
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 7.1952072923594645
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 4.882831884877085
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 18.251321342226817
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2590,
+          "med": 9.035157153606411
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 6.652218741318998
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 599,
+          "med": 10.265136630301843
+        }
+      }
+    },
+    "H1b_G_sum_8D": {
+      "rep": "H1b_G_sum_8D",
+      "scaler": "median_iqr",
+      "n_state_paths_covered": 1036,
+      "pair_counts": {
+        "P1": 0,
+        "P2": 2514,
+        "P2_other": 81,
+        "P3": 2687,
+        "P4": 599
+      },
+      "primary_P2_vs_P3_family_auroc": {
+        "n_families": 3,
+        "mean": 0.8528628880957312,
+        "ci_lo": 0.6864951768488746,
+        "ci_hi": 0.9512923950395936
+      },
+      "per_family_P2_vs_P3": {
+        "events:corpus:dba_local_memory_topk": 0.9512923950395936,
+        "events:corpus:event_raw_wide_sample": 0.9208010923987255,
+        "events:corpus:top_tenants": 0.6864951768488746
+      },
+      "P2_vs_P4_family_auroc": {
+        "n_families": 3,
+        "mean": 0.8963854419830849,
+        "ci_lo": 0.7194444444444444,
+        "ci_hi": 1.0
+      },
+      "P12_vs_P34_family_auroc": {
+        "n_families": 3,
+        "mean": 0.8753692414783775,
+        "ci_lo": 0.6969230769230771,
+        "ci_hi": 0.966787554876885
+      },
+      "triplets_P2_lt_P3_family": {
+        "n_families": 3,
+        "mean": 0.8045836420903734,
+        "ci_lo": 0.6203703703703703,
+        "ci_hi": 0.9472267097469036
+      },
+      "pooled_auroc": {
+        "P2_vs_P3": 0.8141449194521843,
+        "P2_vs_P4": 0.8267850288800082,
+        "P12_vs_P34": 0.8164490659973049
+      },
+      "medians": {
+        "P1": null,
+        "P2": 1.593535993839438,
+        "P3": 11.12908252003011,
+        "P4": 10.525378493086972,
+        "Sep_P3_over_P2": 6.983891523664861
+      },
+      "factor_medians": {
+        "P2:cross_env_same_regime": {
+          "n": 2454,
+          "med": 1.6656364961174517
+        },
+        "P2:increase_fetch_size": {
+          "n": 14,
+          "med": 0.04905762290804541
+        },
+        "P2:mitigate_remote_path_bundle": {
+          "n": 16,
+          "med": 0.03919187834745348
+        },
+        "P2:remove_added_delay": {
+          "n": 12,
+          "med": 0.0
+        },
+        "P2:remove_bandwidth_limit": {
+          "n": 18,
+          "med": 0.0
+        },
+        "P2_other:disperse_hot_shards": {
+          "n": 39,
+          "med": 41.03837792007507
+        },
+        "P2_other:increase_gac_work_mem": {
+          "n": 28,
+          "med": 0.0
+        },
+        "P2_other:increase_regional_work_mem": {
+          "n": 8,
+          "med": 0.0
+        },
+        "P2_other:regional_topk_candidates": {
+          "n": 6,
+          "med": 12.799601362850556
+        },
+        "P3:increase_regional_work_mem": {
+          "n": 11,
+          "med": 7.376908553819803
+        },
+        "P3:regional_partial_aggregation": {
+          "n": 12,
+          "med": 4.576332272371812
+        },
+        "P3:regional_prededuplication": {
+          "n": 8,
+          "med": 18.20281592288888
+        },
+        "P3:same_env_diff_regime": {
+          "n": 2590,
+          "med": 11.462568604755516
+        },
+        "P3:use_colocated_distribution": {
+          "n": 63,
+          "med": 6.515109893572404
+        },
+        "P4:cross_env_diff_regime": {
+          "n": 599,
+          "med": 10.525378493086972
+        }
+      }
+    }
+  },
+  "paired_H1_tests": [
+    {
+      "comparison": "B3_match_8D - B1_match_8D",
+      "delta_P2_vs_P3": {
+        "n_families": 8,
+        "mean": 0.6583862312498937,
+        "ci_lo": 0.5246311150012107,
+        "ci_hi": 0.786070918185066
+      },
+      "wins_a": 8,
+      "ties": 0,
+      "wins_b": 0
+    },
+    {
+      "comparison": "B3_match_8D - B2_match_8D",
+      "delta_P2_vs_P3": {
+        "n_families": 8,
+        "mean": -0.01532284366809275,
+        "ci_lo": -0.10416760120860515,
+        "ci_hi": 0.06764540392033168
+      },
+      "wins_a": 1,
+      "ties": 4,
+      "wins_b": 3
+    },
+    {
+      "comparison": "B3_match_8D - B4_match_8D",
+      "delta_P2_vs_P3": {
+        "n_families": 8,
+        "mean": -0.007829453315161952,
+        "ci_lo": -0.01789778128943849,
+        "ci_hi": -0.00036271051433774126
+      },
+      "wins_a": 0,
+      "ties": 5,
+      "wins_b": 3
+    },
+    {
+      "comparison": "B3_match_8D - B0_time_fdw",
+      "delta_P2_vs_P3": {
+        "n_families": 8,
+        "mean": 0.18603427082571655,
+        "ci_lo": 0.05431916335776496,
+        "ci_hi": 0.3153613854331234
+      },
+      "wins_a": 7,
+      "ties": 0,
+      "wins_b": 1
+    },
+    {
+      "comparison": "B3_match_8D - P_core_7D",
+      "delta_P2_vs_P3": {
+        "n_families": 8,
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "wins_a": 0,
+      "ties": 8,
+      "wins_b": 0
+    },
+    {
+      "comparison": "B3_match_9D - B3_match_8D",
+      "delta_P2_vs_P3": {
+        "n_families": 8,
+        "mean": 0.0025993433724356,
+        "ci_lo": -0.0011024893721461176,
+        "ci_hi": 0.009092542702925824
+      },
+      "wins_a": 1,
+      "ties": 5,
+      "wins_b": 2
+    },
+    {
+      "comparison": "B3_match_8D - P_core_8D_TcRg",
+      "delta_P2_vs_P3": {
+        "n_families": 8,
+        "mean": -0.011044967495446437,
+        "ci_lo": -0.022089934990892873,
+        "ci_hi": -0.00305466237942123
+      },
+      "wins_a": 0,
+      "ties": 5,
+      "wins_b": 3
+    },
+    {
+      "comparison": "B3_match_8D - H1b_G_sum_8D",
+      "delta_P2_vs_P3": {
+        "n_families": 8,
+        "mean": -0.01004522320097613,
+        "ci_lo": -0.03141077170418008,
+        "ci_hi": 0.0013638141885070482
+      },
+      "wins_a": 1,
+      "ties": 5,
+      "wins_b": 2
+    },
+    {
+      "comparison": "B3_match_8D - H1b_G_mean_8D",
+      "delta_P2_vs_P3": {
+        "n_families": 8,
+        "mean": -0.007729969135254269,
+        "ci_lo": -0.024140160435086183,
+        "ci_hi": 0.0007937896701973035
+      },
+      "wins_a": 2,
+      "ties": 5,
+      "wins_b": 1
+    }
+  ],
+  "nested_inner_selection_counts": {
+    "P_core_8D": 20
+  },
+  "permutation_and_diff_loc_audit": {
+    "synthetic_worker_renaming_max_diff": {
+      "ISF_W": 2.220446049250313e-16,
+      "Tw_max_over_W": 1.1368683772161603e-13
+    },
+    "diff_loc_physical_audit": [
+      {
+        "question": "aggregate",
+        "state_id": "aggregate-S0",
+        "T_w_bytes": 0.0,
+        "Tw_over_W": 0.0,
+        "ISF_W": 0.004424,
+        "max_spill_host": "",
+        "core_bits": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "question": "aggregate",
+        "state_id": "aggregate-S1",
+        "T_w_bytes": 565248.0,
+        "Tw_over_W": 2.73006,
+        "ISF_W": 0.004424,
+        "max_spill_host": "eu-worker-1",
+        "core_bits": [
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "question": "aggregate",
+        "state_id": "aggregate-S12",
+        "T_w_bytes": 663552.0,
+        "Tw_over_W": 3.204853,
+        "ISF_W": 0.004424,
+        "max_spill_host": "eu-worker-1",
+        "core_bits": [
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "question": "aggregate",
+        "state_id": "aggregate-S2",
+        "T_w_bytes": 98304.0,
+        "Tw_over_W": 0.474793,
+        "ISF_W": 0.004424,
+        "max_spill_host": "eu-worker-2",
+        "core_bits": [
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "question": "ordered_per_entity",
+        "state_id": "ordered_per_entity-S0",
+        "T_w_bytes": 0.0,
+        "Tw_over_W": 0.0,
+        "ISF_W": 0.004424,
+        "max_spill_host": "",
+        "core_bits": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "question": "ordered_per_entity",
+        "state_id": "ordered_per_entity-S1",
+        "T_w_bytes": 221184.0,
+        "Tw_over_W": 1.068284,
+        "ISF_W": 0.004424,
+        "max_spill_host": "eu-worker-1",
+        "core_bits": [
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "question": "ordered_per_entity",
+        "state_id": "ordered_per_entity-S12",
+        "T_w_bytes": 335872.0,
+        "Tw_over_W": 1.62221,
+        "ISF_W": 0.004424,
+        "max_spill_host": "eu-worker-1",
+        "core_bits": [
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "question": "ordered_per_entity",
+        "state_id": "ordered_per_entity-S2",
+        "T_w_bytes": 114688.0,
+        "Tw_over_W": 0.553925,
+        "ISF_W": 0.004424,
+        "max_spill_host": "eu-worker-2",
+        "core_bits": [
+          1,
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  }
+}

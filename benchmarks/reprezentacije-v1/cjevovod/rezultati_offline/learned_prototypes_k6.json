@@ -1,0 +1,2239 @@
+{
+  "note": "Zero-retraining deterministic inspection of frozen K=6 prototypes over D1_dev (n=1180 state-paths, 20 semantic SQL families).",
+  "feature_order": [
+    {
+      "index": 0,
+      "transformed": "log1p_DRF",
+      "physical": "DRF",
+      "log1p": true
+    },
+    {
+      "index": 1,
+      "transformed": "log1p_Tw_over_W",
+      "physical": "T_w/W",
+      "log1p": true
+    },
+    {
+      "index": 2,
+      "transformed": "log1p_Tw_max_over_W",
+      "physical": "T_{w,max}/W",
+      "log1p": true
+    },
+    {
+      "index": 3,
+      "transformed": "log1p_Tc_over_W",
+      "physical": "T_c/W",
+      "log1p": true
+    },
+    {
+      "index": 4,
+      "transformed": "ISF_W",
+      "physical": "ISF_W",
+      "log1p": false
+    },
+    {
+      "index": 5,
+      "transformed": "log1p_fdw_visit_cap",
+      "physical": "C/(K*S)",
+      "log1p": true
+    },
+    {
+      "index": 6,
+      "transformed": "fdw_local_rej",
+      "physical": "R_f/C",
+      "log1p": false
+    },
+    {
+      "index": 7,
+      "transformed": "log1p_D_rep_over_W",
+      "physical": "D_rep/W",
+      "log1p": true
+    }
+  ],
+  "core_targets": [
+    "regional_agg_present",
+    "repartition_present",
+    "worker_spill_present",
+    "regional_spill_present"
+  ],
+  "aux_targets": [
+    "worker_join_present",
+    "gac_agg_present"
+  ],
+  "v1_1_zscore": {
+    "freeze_file": "model_freeze_v1_1_zscore.json",
+    "freeze_version": "v1.1-zscore-model-freeze",
+    "scaler_mode": "zscore",
+    "representation": "P_core_8D",
+    "n_train_state_paths": 1180,
+    "n_train_families": 20,
+    "methods": {
+      "km": {
+        "seed": 106,
+        "objective": 1592.9029,
+        "m": 2.0,
+        "clusters": [
+          {
+            "cluster_index": 0,
+            "n_dominant": 76,
+            "share_dominant_pct": 6.44,
+            "n_soft_u": 79.91,
+            "n_soft_u2": 47.6,
+            "n_families_dominant": 6,
+            "top_families_dominant": [
+              [
+                "events:corpus:tenant_point_rollup",
+                66
+              ],
+              [
+                "events:corpus:tenant_tier_daily_join",
+                4
+              ],
+              [
+                "events:corpus:user_segment_topk",
+                2
+              ],
+              [
+                "events:corpus:event_filter_summary",
+                2
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 0, 0, 0)",
+                69
+              ],
+              [
+                "(0, 0, 0, 1)",
+                7
+              ]
+            ],
+            "center_z": [
+              -0.5196,
+              -0.4009,
+              -0.3999,
+              -1.6461,
+              3.4558,
+              -1.0181,
+              1.9304,
+              -0.2587
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 0.7038,
+              "log1p_Tw_over_W": -0.0,
+              "log1p_Tw_max_over_W": 0.0,
+              "log1p_Tc_over_W": 0.342,
+              "ISF_W": 0.9941,
+              "log1p_fdw_visit_cap": 0.3248,
+              "fdw_local_rej": 0.5767,
+              "log1p_D_rep_over_W": -0.0
+            },
+            "center_physical_backtransformed": {
+              "DRF": 1.0215,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 0.4078,
+              "ISF_W": 0.9941,
+              "C/(K*S)": 0.3837,
+              "R_f/C": 0.5767,
+              "D_rep/W": 0.0
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1.0,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 0.0,
+              "ISF_W": 1.0,
+              "C/(K*S)": 0.5,
+              "R_f/C": 0.75,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.0,
+              "repartition_present": 0.0,
+              "worker_spill_present": 0.0,
+              "regional_spill_present": 0.0921
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.0263,
+              "gac_agg_present": 1.0
+            },
+            "empirical_high_skew_rate_dominant": 1.0
+          },
+          {
+            "cluster_index": 1,
+            "n_dominant": 72,
+            "share_dominant_pct": 6.1,
+            "n_soft_u": 100.14,
+            "n_soft_u2": 56.57,
+            "n_families_dominant": 9,
+            "top_families_dominant": [
+              [
+                "events:corpus:global_user_topk",
+                36
+              ],
+              [
+                "events:corpus:top_tenants",
+                9
+              ],
+              [
+                "events:corpus:event_full_scan_summary",
+                6
+              ],
+              [
+                "events:corpus:user_segment_topk",
+                4
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 0, 0, 1)",
+                69
+              ],
+              [
+                "(0, 0, 0, 0)",
+                3
+              ]
+            ],
+            "center_z": [
+              -0.4875,
+              -0.4009,
+              -0.3999,
+              0.3292,
+              -0.2475,
+              0.4637,
+              2.4229,
+              -0.2587
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 0.7833,
+              "log1p_Tw_over_W": -0.0,
+              "log1p_Tw_max_over_W": 0.0,
+              "log1p_Tc_over_W": 3.6848,
+              "ISF_W": 0.0441,
+              "log1p_fdw_visit_cap": 0.6693,
+              "fdw_local_rej": 0.6989,
+              "log1p_D_rep_over_W": -0.0
+            },
+            "center_physical_backtransformed": {
+              "DRF": 1.1886,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 38.8391,
+              "ISF_W": 0.0441,
+              "C/(K*S)": 0.9529,
+              "R_f/C": 0.6989,
+              "D_rep/W": 0.0
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1.0,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 46.0063,
+              "ISF_W": 0.028,
+              "C/(K*S)": 0.9901,
+              "R_f/C": 0.7721,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.0,
+              "repartition_present": 0.0,
+              "worker_spill_present": 0.0,
+              "regional_spill_present": 0.9583
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.2222,
+              "gac_agg_present": 0.9444
+            },
+            "empirical_high_skew_rate_dominant": 0.0139
+          },
+          {
+            "cluster_index": 2,
+            "n_dominant": 723,
+            "share_dominant_pct": 61.27,
+            "n_soft_u": 687.21,
+            "n_soft_u2": 623.91,
+            "n_families_dominant": 18,
+            "top_families_dominant": [
+              [
+                "events:corpus:dba_local_memory_topk",
+                274
+              ],
+              [
+                "events:corpus:user_value_topk",
+                67
+              ],
+              [
+                "events:corpus:event_filter_summary",
+                67
+              ],
+              [
+                "events:corpus:event_raw_wide_sample",
+                58
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 0, 0, 1)",
+                688
+              ],
+              [
+                "(1, 0, 0, 0)",
+                20
+              ],
+              [
+                "(0, 0, 1, 1)",
+                6
+              ]
+            ],
+            "center_z": [
+              -0.4036,
+              -0.3931,
+              -0.3921,
+              0.4571,
+              -0.2903,
+              0.4659,
+              -0.3654,
+              -0.2357
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 0.9905,
+              "log1p_Tw_over_W": 0.0115,
+              "log1p_Tw_max_over_W": 0.0099,
+              "log1p_Tc_over_W": 3.9012,
+              "ISF_W": 0.0331,
+              "log1p_fdw_visit_cap": 0.6698,
+              "fdw_local_rej": 0.0072,
+              "log1p_D_rep_over_W": 0.0223
+            },
+            "center_physical_backtransformed": {
+              "DRF": 1.6925,
+              "T_w/W": 0.0116,
+              "T_{w,max}/W": 0.0099,
+              "T_c/W": 48.4621,
+              "ISF_W": 0.0331,
+              "C/(K*S)": 0.9539,
+              "R_f/C": 0.0072,
+              "D_rep/W": 0.0226
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1.0,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 48.681,
+              "ISF_W": 0.0264,
+              "C/(K*S)": 0.9921,
+              "R_f/C": 0.0,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.0346,
+              "repartition_present": 0.0055,
+              "worker_spill_present": 0.0097,
+              "regional_spill_present": 0.9723
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.0996,
+              "gac_agg_present": 0.7483
+            },
+            "empirical_high_skew_rate_dominant": 0.0014
+          },
+          {
+            "cluster_index": 3,
+            "n_dominant": 76,
+            "share_dominant_pct": 6.44,
+            "n_soft_u": 91.9,
+            "n_soft_u2": 50.38,
+            "n_families_dominant": 8,
+            "top_families_dominant": [
+              [
+                "events:corpus:user_value_topk",
+                31
+              ],
+              [
+                "events:h1_physical:active_users",
+                18
+              ],
+              [
+                "events:h1_physical:tenant_day",
+                6
+              ],
+              [
+                "events:h1_physical:user_totals",
+                6
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(1, 0, 1, 1)",
+                52
+              ],
+              [
+                "(0, 0, 1, 1)",
+                24
+              ]
+            ],
+            "center_z": [
+              0.1457,
+              2.2196,
+              2.1774,
+              0.1918,
+              -0.2191,
+              0.3779,
+              -0.3737,
+              -0.2587
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 2.347,
+              "log1p_Tw_over_W": 3.8801,
+              "log1p_Tw_max_over_W": 3.2709,
+              "log1p_Tc_over_W": 3.4523,
+              "ISF_W": 0.0514,
+              "log1p_fdw_visit_cap": 0.6494,
+              "fdw_local_rej": 0.0051,
+              "log1p_D_rep_over_W": -0.0
+            },
+            "center_physical_backtransformed": {
+              "DRF": 9.454,
+              "T_w/W": 47.4276,
+              "T_{w,max}/W": 25.3353,
+              "T_c/W": 30.5734,
+              "ISF_W": 0.0514,
+              "C/(K*S)": 0.9144,
+              "R_f/C": 0.0051,
+              "D_rep/W": 0.0
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 4.1947,
+              "T_w/W": 50.2433,
+              "T_{w,max}/W": 27.3856,
+              "T_c/W": 28.6168,
+              "ISF_W": 0.0398,
+              "C/(K*S)": 0.9953,
+              "R_f/C": 0.0,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.6842,
+              "repartition_present": 0.0,
+              "worker_spill_present": 1.0,
+              "regional_spill_present": 1.0
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.3947,
+              "gac_agg_present": 0.5
+            },
+            "empirical_high_skew_rate_dominant": 0.0
+          },
+          {
+            "cluster_index": 4,
+            "n_dominant": 70,
+            "share_dominant_pct": 5.93,
+            "n_soft_u": 72.63,
+            "n_soft_u2": 46.95,
+            "n_families_dominant": 4,
+            "top_families_dominant": [
+              [
+                "events:corpus:user_segment_topk",
+                19
+              ],
+              [
+                "events:corpus:joined_event_summary",
+                17
+              ],
+              [
+                "events:corpus:joined_user_value_topk",
+                17
+              ],
+              [
+                "events:corpus:joined_event_sample",
+                17
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 1, 1, 1)",
+                70
+              ]
+            ],
+            "center_z": [
+              0.1586,
+              2.8164,
+              2.8532,
+              0.4252,
+              -0.3752,
+              0.4248,
+              0.5093,
+              3.8642
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 2.3789,
+              "log1p_Tw_over_W": 4.7636,
+              "log1p_Tw_max_over_W": 4.1285,
+              "log1p_Tc_over_W": 3.8474,
+              "ISF_W": 0.0114,
+              "log1p_fdw_visit_cap": 0.6603,
+              "fdw_local_rej": 0.2242,
+              "log1p_D_rep_over_W": 4.0064
+            },
+            "center_physical_backtransformed": {
+              "DRF": 9.7926,
+              "T_w/W": 116.1696,
+              "T_{w,max}/W": 61.0846,
+              "T_c/W": 45.869,
+              "ISF_W": 0.0114,
+              "C/(K*S)": 0.9353,
+              "R_f/C": 0.2242,
+              "D_rep/W": 53.9505
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 3.0,
+              "T_w/W": 121.2587,
+              "T_{w,max}/W": 66.0548,
+              "T_c/W": 43.7589,
+              "ISF_W": 0.0107,
+              "C/(K*S)": 0.995,
+              "R_f/C": 0.0325,
+              "D_rep/W": 52.4988
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.0,
+              "repartition_present": 1.0,
+              "worker_spill_present": 1.0,
+              "regional_spill_present": 1.0
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 1.0,
+              "gac_agg_present": 0.7571
+            },
+            "empirical_high_skew_rate_dominant": 0.0
+          },
+          {
+            "cluster_index": 5,
+            "n_dominant": 163,
+            "share_dominant_pct": 13.81,
+            "n_soft_u": 148.19,
+            "n_soft_u2": 102.93,
+            "n_families_dominant": 7,
+            "top_families_dominant": [
+              [
+                "events:corpus:dba_local_memory_topk",
+                51
+              ],
+              [
+                "events:corpus:top_tenants",
+                48
+              ],
+              [
+                "events:formula:agg_raw_or_regional",
+                24
+              ],
+              [
+                "events:corpus:distinct_active_users",
+                14
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(1, 0, 0, 0)",
+                105
+              ],
+              [
+                "(1, 0, 0, 1)",
+                20
+              ],
+              [
+                "(1, 0, 1, 0)",
+                18
+              ]
+            ],
+            "center_z": [
+              2.1115,
+              -0.1367,
+              -0.1381,
+              -1.6773,
+              0.0488,
+              -2.1552,
+              -0.3942,
+              -0.2587
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 7.2021,
+              "log1p_Tw_over_W": 0.3912,
+              "log1p_Tw_max_over_W": 0.3323,
+              "log1p_Tc_over_W": 0.2891,
+              "ISF_W": 0.1201,
+              "log1p_fdw_visit_cap": 0.0604,
+              "fdw_local_rej": 0.0,
+              "log1p_D_rep_over_W": -0.0
+            },
+            "center_physical_backtransformed": {
+              "DRF": 1341.2924,
+              "T_w/W": 0.4787,
+              "T_{w,max}/W": 0.3942,
+              "T_c/W": 0.3352,
+              "ISF_W": 0.1201,
+              "C/(K*S)": 0.0622,
+              "R_f/C": 0.0,
+              "D_rep/W": 0.0
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1926.6,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 0.0,
+              "ISF_W": 0.0358,
+              "C/(K*S)": 0.02,
+              "R_f/C": 0.0,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.8896,
+              "repartition_present": 0.0,
+              "worker_spill_present": 0.1227,
+              "regional_spill_present": 0.2331
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.0859,
+              "gac_agg_present": 0.6503
+            },
+            "empirical_high_skew_rate_dominant": 0.0736
+          }
+        ]
+      },
+      "fcm": {
+        "seed": 104,
+        "objective": 767.7571,
+        "m": 2.0,
+        "clusters": [
+          {
+            "cluster_index": 0,
+            "n_dominant": 722,
+            "share_dominant_pct": 61.19,
+            "n_soft_u": 682.2,
+            "n_soft_u2": 622.83,
+            "n_families_dominant": 18,
+            "top_families_dominant": [
+              [
+                "events:corpus:dba_local_memory_topk",
+                274
+              ],
+              [
+                "events:corpus:event_filter_summary",
+                68
+              ],
+              [
+                "events:corpus:user_value_topk",
+                66
+              ],
+              [
+                "events:corpus:event_raw_wide_sample",
+                56
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 0, 0, 1)",
+                688
+              ],
+              [
+                "(1, 0, 0, 0)",
+                20
+              ],
+              [
+                "(0, 0, 1, 1)",
+                6
+              ]
+            ],
+            "center_z": [
+              -0.4846,
+              -0.3944,
+              -0.3933,
+              0.4344,
+              -0.2886,
+              0.4979,
+              -0.3616,
+              -0.2559
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 0.7904,
+              "log1p_Tw_over_W": 0.0097,
+              "log1p_Tw_max_over_W": 0.0084,
+              "log1p_Tc_over_W": 3.8629,
+              "ISF_W": 0.0336,
+              "log1p_fdw_visit_cap": 0.6773,
+              "fdw_local_rej": 0.0081,
+              "log1p_D_rep_over_W": 0.0027
+            },
+            "center_physical_backtransformed": {
+              "DRF": 1.2043,
+              "T_w/W": 0.0097,
+              "T_{w,max}/W": 0.0085,
+              "T_c/W": 46.6052,
+              "ISF_W": 0.0336,
+              "C/(K*S)": 0.9685,
+              "R_f/C": 0.0081,
+              "D_rep/W": 0.0027
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1.0,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 48.681,
+              "ISF_W": 0.0264,
+              "C/(K*S)": 0.9921,
+              "R_f/C": 0.0,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.0332,
+              "repartition_present": 0.0055,
+              "worker_spill_present": 0.0083,
+              "regional_spill_present": 0.9723
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.0997,
+              "gac_agg_present": 0.7521
+            },
+            "empirical_high_skew_rate_dominant": 0.0042
+          },
+          {
+            "cluster_index": 1,
+            "n_dominant": 73,
+            "share_dominant_pct": 6.19,
+            "n_soft_u": 79.03,
+            "n_soft_u2": 52.04,
+            "n_families_dominant": 4,
+            "top_families_dominant": [
+              [
+                "events:corpus:tenant_point_rollup",
+                66
+              ],
+              [
+                "events:corpus:tenant_tier_daily_join",
+                4
+              ],
+              [
+                "events:corpus:user_segment_topk",
+                2
+              ],
+              [
+                "events:corpus:event_filter_summary",
+                1
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 0, 0, 0)",
+                69
+              ],
+              [
+                "(0, 0, 0, 1)",
+                4
+              ]
+            ],
+            "center_z": [
+              -0.45,
+              -0.3813,
+              -0.3803,
+              -1.795,
+              3.4017,
+              -1.1329,
+              2.4624,
+              -0.2456
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 0.8758,
+              "log1p_Tw_over_W": 0.029,
+              "log1p_Tw_max_over_W": 0.025,
+              "log1p_Tc_over_W": 0.0899,
+              "ISF_W": 0.9802,
+              "log1p_fdw_visit_cap": 0.2981,
+              "fdw_local_rej": 0.7087,
+              "log1p_D_rep_over_W": 0.0127
+            },
+            "center_physical_backtransformed": {
+              "DRF": 1.4007,
+              "T_w/W": 0.0294,
+              "T_{w,max}/W": 0.0253,
+              "T_c/W": 0.0941,
+              "ISF_W": 0.9802,
+              "C/(K*S)": 0.3473,
+              "R_f/C": 0.7087,
+              "D_rep/W": 0.0128
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1.0,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 0.0,
+              "ISF_W": 1.0,
+              "C/(K*S)": 0.5,
+              "R_f/C": 0.754,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.0,
+              "repartition_present": 0.0,
+              "worker_spill_present": 0.0,
+              "regional_spill_present": 0.0548
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.0274,
+              "gac_agg_present": 1.0
+            },
+            "empirical_high_skew_rate_dominant": 1.0
+          },
+          {
+            "cluster_index": 2,
+            "n_dominant": 73,
+            "share_dominant_pct": 6.19,
+            "n_soft_u": 102.26,
+            "n_soft_u2": 58.58,
+            "n_families_dominant": 9,
+            "top_families_dominant": [
+              [
+                "events:corpus:global_user_topk",
+                36
+              ],
+              [
+                "events:corpus:top_tenants",
+                10
+              ],
+              [
+                "events:corpus:event_full_scan_summary",
+                6
+              ],
+              [
+                "events:corpus:user_segment_topk",
+                4
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 0, 0, 1)",
+                70
+              ],
+              [
+                "(0, 0, 0, 0)",
+                3
+              ]
+            ],
+            "center_z": [
+              -0.409,
+              -0.3668,
+              -0.3657,
+              0.366,
+              -0.2653,
+              0.4579,
+              2.0935,
+              -0.2293
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 0.977,
+              "log1p_Tw_over_W": 0.0505,
+              "log1p_Tw_max_over_W": 0.0434,
+              "log1p_Tc_over_W": 3.7471,
+              "ISF_W": 0.0395,
+              "log1p_fdw_visit_cap": 0.668,
+              "fdw_local_rej": 0.6172,
+              "log1p_D_rep_over_W": 0.0285
+            },
+            "center_physical_backtransformed": {
+              "DRF": 1.6564,
+              "T_w/W": 0.0518,
+              "T_{w,max}/W": 0.0444,
+              "T_c/W": 41.3961,
+              "ISF_W": 0.0395,
+              "C/(K*S)": 0.9503,
+              "R_f/C": 0.6172,
+              "D_rep/W": 0.0289
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1.0,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 46.0063,
+              "ISF_W": 0.028,
+              "C/(K*S)": 0.9901,
+              "R_f/C": 0.7721,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.0,
+              "repartition_present": 0.0,
+              "worker_spill_present": 0.0,
+              "regional_spill_present": 0.9589
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.2192,
+              "gac_agg_present": 0.9452
+            },
+            "empirical_high_skew_rate_dominant": 0.0274
+          },
+          {
+            "cluster_index": 3,
+            "n_dominant": 70,
+            "share_dominant_pct": 5.93,
+            "n_soft_u": 75.48,
+            "n_soft_u2": 54.4,
+            "n_families_dominant": 4,
+            "top_families_dominant": [
+              [
+                "events:corpus:user_segment_topk",
+                19
+              ],
+              [
+                "events:corpus:joined_event_summary",
+                17
+              ],
+              [
+                "events:corpus:joined_user_value_topk",
+                17
+              ],
+              [
+                "events:corpus:joined_event_sample",
+                17
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 1, 1, 1)",
+                70
+              ]
+            ],
+            "center_z": [
+              -0.1737,
+              2.7676,
+              2.7968,
+              0.4658,
+              -0.3618,
+              0.5072,
+              -0.0831,
+              3.7962
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 1.558,
+              "log1p_Tw_over_W": 4.6914,
+              "log1p_Tw_max_over_W": 4.0569,
+              "log1p_Tc_over_W": 3.916,
+              "ISF_W": 0.0148,
+              "log1p_fdw_visit_cap": 0.6794,
+              "fdw_local_rej": 0.0772,
+              "log1p_D_rep_over_W": 3.9404
+            },
+            "center_physical_backtransformed": {
+              "DRF": 3.7494,
+              "T_w/W": 108.0022,
+              "T_{w,max}/W": 56.7963,
+              "T_c/W": 49.1993,
+              "ISF_W": 0.0148,
+              "C/(K*S)": 0.9728,
+              "R_f/C": 0.0772,
+              "D_rep/W": 50.4388
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 3.0,
+              "T_w/W": 121.2587,
+              "T_{w,max}/W": 66.0548,
+              "T_c/W": 43.7589,
+              "ISF_W": 0.0107,
+              "C/(K*S)": 0.995,
+              "R_f/C": 0.0325,
+              "D_rep/W": 52.4988
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.0,
+              "repartition_present": 1.0,
+              "worker_spill_present": 1.0,
+              "regional_spill_present": 1.0
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 1.0,
+              "gac_agg_present": 0.7571
+            },
+            "empirical_high_skew_rate_dominant": 0.0
+          },
+          {
+            "cluster_index": 4,
+            "n_dominant": 77,
+            "share_dominant_pct": 6.53,
+            "n_soft_u": 91.22,
+            "n_soft_u2": 51.57,
+            "n_families_dominant": 8,
+            "top_families_dominant": [
+              [
+                "events:corpus:user_value_topk",
+                32
+              ],
+              [
+                "events:h1_physical:active_users",
+                18
+              ],
+              [
+                "events:h1_physical:tenant_day",
+                6
+              ],
+              [
+                "events:h1_physical:user_totals",
+                6
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(1, 0, 1, 1)",
+                53
+              ],
+              [
+                "(0, 0, 1, 1)",
+                24
+              ]
+            ],
+            "center_z": [
+              0.0512,
+              2.0629,
+              2.0138,
+              0.2128,
+              -0.2035,
+              0.3871,
+              -0.3299,
+              -0.2103
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 2.1137,
+              "log1p_Tw_over_W": 3.648,
+              "log1p_Tw_max_over_W": 3.0632,
+              "log1p_Tc_over_W": 3.4878,
+              "ISF_W": 0.0554,
+              "log1p_fdw_visit_cap": 0.6515,
+              "fdw_local_rej": 0.0159,
+              "log1p_D_rep_over_W": 0.047
+            },
+            "center_physical_backtransformed": {
+              "DRF": 7.2785,
+              "T_w/W": 37.399,
+              "T_{w,max}/W": 20.3968,
+              "T_c/W": 31.7146,
+              "ISF_W": 0.0554,
+              "C/(K*S)": 0.9185,
+              "R_f/C": 0.0159,
+              "D_rep/W": 0.0481
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 3.8701,
+              "T_w/W": 50.2205,
+              "T_{w,max}/W": 27.0495,
+              "T_c/W": 30.933,
+              "ISF_W": 0.039,
+              "C/(K*S)": 0.9949,
+              "R_f/C": 0.0,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.6883,
+              "repartition_present": 0.0,
+              "worker_spill_present": 1.0,
+              "regional_spill_present": 1.0
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.3896,
+              "gac_agg_present": 0.4935
+            },
+            "empirical_high_skew_rate_dominant": 0.0
+          },
+          {
+            "cluster_index": 5,
+            "n_dominant": 165,
+            "share_dominant_pct": 13.98,
+            "n_soft_u": 149.81,
+            "n_soft_u2": 108.79,
+            "n_families_dominant": 7,
+            "top_families_dominant": [
+              [
+                "events:corpus:dba_local_memory_topk",
+                51
+              ],
+              [
+                "events:corpus:top_tenants",
+                48
+              ],
+              [
+                "events:formula:agg_raw_or_regional",
+                24
+              ],
+              [
+                "events:corpus:distinct_active_users",
+                14
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(1, 0, 0, 0)",
+                105
+              ],
+              [
+                "(1, 0, 0, 1)",
+                20
+              ],
+              [
+                "(0, 0, 0, 1)",
+                18
+              ]
+            ],
+            "center_z": [
+              2.0294,
+              -0.3329,
+              -0.3307,
+              -1.6364,
+              -0.1609,
+              -2.1734,
+              -0.3853,
+              -0.2503
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 6.9994,
+              "log1p_Tw_over_W": 0.1007,
+              "log1p_Tw_max_over_W": 0.0879,
+              "log1p_Tc_over_W": 0.3583,
+              "ISF_W": 0.0663,
+              "log1p_fdw_visit_cap": 0.0561,
+              "fdw_local_rej": 0.0022,
+              "log1p_D_rep_over_W": 0.0081
+            },
+            "center_physical_backtransformed": {
+              "DRF": 1094.9478,
+              "T_w/W": 0.106,
+              "T_{w,max}/W": 0.0919,
+              "T_c/W": 0.4309,
+              "ISF_W": 0.0663,
+              "C/(K*S)": 0.0578,
+              "R_f/C": 0.0022,
+              "D_rep/W": 0.0081
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1913.6,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 0.0,
+              "ISF_W": 0.0358,
+              "C/(K*S)": 0.02,
+              "R_f/C": 0.0,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.8788,
+              "repartition_present": 0.0,
+              "worker_spill_present": 0.1212,
+              "regional_spill_present": 0.2424
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.0848,
+              "gac_agg_present": 0.6424
+            },
+            "empirical_high_skew_rate_dominant": 0.0727
+          }
+        ]
+      }
+    }
+  },
+  "v1_0_frozen": {
+    "freeze_file": "model_freeze.json",
+    "freeze_version": "v1.0-model-freeze",
+    "scaler_mode": "median_iqr",
+    "representation": "P_core_8D",
+    "n_train_state_paths": 1180,
+    "n_train_families": 20,
+    "methods": {
+      "km": {
+        "seed": 110,
+        "objective": 12161.0271,
+        "m": 2.0,
+        "clusters": [
+          {
+            "cluster_index": 0,
+            "n_dominant": 57,
+            "share_dominant_pct": 4.83,
+            "n_soft_u": 60.52,
+            "n_soft_u2": 49.29,
+            "n_families_dominant": 3,
+            "top_families_dominant": [
+              [
+                "events:corpus:tenant_point_rollup",
+                54
+              ],
+              [
+                "events:corpus:top_tenants",
+                2
+              ],
+              [
+                "events:corpus:event_filter_summary",
+                1
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 0, 0, 0)",
+                54
+              ],
+              [
+                "(0, 0, 0, 1)",
+                3
+              ]
+            ],
+            "center_z": [
+              0.0,
+              0.0,
+              0.0,
+              -3.9723,
+              25.0611,
+              -3.6929,
+              23.9969,
+              0.0
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 0.6931,
+              "log1p_Tw_over_W": 0.0,
+              "log1p_Tw_max_over_W": 0.0,
+              "log1p_Tc_over_W": 0.2462,
+              "ISF_W": 0.9941,
+              "log1p_fdw_visit_cap": 0.314,
+              "fdw_local_rej": 0.7744,
+              "log1p_D_rep_over_W": 0.0
+            },
+            "center_physical_backtransformed": {
+              "DRF": 1.0,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 0.2791,
+              "ISF_W": 0.9941,
+              "C/(K*S)": 0.369,
+              "R_f/C": 0.7744,
+              "D_rep/W": 0.0
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1.0,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 0.0,
+              "ISF_W": 1.0,
+              "C/(K*S)": 0.5,
+              "R_f/C": 0.77,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.0,
+              "repartition_present": 0.0,
+              "worker_spill_present": 0.0,
+              "regional_spill_present": 0.0526
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.0,
+              "gac_agg_present": 1.0
+            },
+            "empirical_high_skew_rate_dominant": 1.0
+          },
+          {
+            "cluster_index": 1,
+            "n_dominant": 675,
+            "share_dominant_pct": 57.2,
+            "n_soft_u": 689.58,
+            "n_soft_u2": 598.03,
+            "n_families_dominant": 18,
+            "top_families_dominant": [
+              [
+                "events:corpus:dba_local_memory_topk",
+                271
+              ],
+              [
+                "events:corpus:user_value_topk",
+                67
+              ],
+              [
+                "events:corpus:event_filter_summary",
+                67
+              ],
+              [
+                "events:corpus:global_user_topk",
+                40
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 0, 0, 1)",
+                640
+              ],
+              [
+                "(1, 0, 0, 0)",
+                20
+              ],
+              [
+                "(0, 0, 1, 1)",
+                6
+              ]
+            ],
+            "center_z": [
+              0.0741,
+              0.0083,
+              0.0083,
+              0.1081,
+              0.1263,
+              -0.0884,
+              0.2361,
+              0.0246
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 0.7445,
+              "log1p_Tw_over_W": 0.0123,
+              "log1p_Tw_max_over_W": 0.0106,
+              "log1p_Tc_over_W": 3.7632,
+              "ISF_W": 0.0329,
+              "log1p_fdw_visit_cap": 0.6792,
+              "fdw_local_rej": 0.0076,
+              "log1p_D_rep_over_W": 0.0239
+            },
+            "center_physical_backtransformed": {
+              "DRF": 1.1054,
+              "T_w/W": 0.0124,
+              "T_{w,max}/W": 0.0106,
+              "T_c/W": 42.084,
+              "ISF_W": 0.0329,
+              "C/(K*S)": 0.9724,
+              "R_f/C": 0.0076,
+              "D_rep/W": 0.0242
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1.0,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 48.681,
+              "ISF_W": 0.0264,
+              "C/(K*S)": 0.995,
+              "R_f/C": 0.0,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.037,
+              "repartition_present": 0.0059,
+              "worker_spill_present": 0.0104,
+              "regional_spill_present": 0.9704
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.1067,
+              "gac_agg_present": 0.8
+            },
+            "empirical_high_skew_rate_dominant": 0.0
+          },
+          {
+            "cluster_index": 2,
+            "n_dominant": 87,
+            "share_dominant_pct": 7.37,
+            "n_soft_u": 76.22,
+            "n_soft_u2": 53.67,
+            "n_families_dominant": 9,
+            "top_families_dominant": [
+              [
+                "events:corpus:global_user_topk",
+                36
+              ],
+              [
+                "events:corpus:user_segment_topk",
+                8
+              ],
+              [
+                "events:corpus:top_tenants",
+                8
+              ],
+              [
+                "events:corpus:joined_user_value_topk",
+                8
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 0, 0, 1)",
+                68
+              ],
+              [
+                "(0, 1, 1, 1)",
+                16
+              ],
+              [
+                "(0, 0, 0, 0)",
+                3
+              ]
+            ],
+            "center_z": [
+              1.3745,
+              0.6033,
+              0.6155,
+              -0.0538,
+              -0.0018,
+              -0.3047,
+              22.6108,
+              0.7585
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 1.6459,
+              "log1p_Tw_over_W": 0.8933,
+              "log1p_Tw_max_over_W": 0.7811,
+              "log1p_Tc_over_W": 3.6236,
+              "ISF_W": 0.0279,
+              "log1p_fdw_visit_cap": 0.6573,
+              "fdw_local_rej": 0.7296,
+              "log1p_D_rep_over_W": 0.7371
+            },
+            "center_physical_backtransformed": {
+              "DRF": 4.1855,
+              "T_w/W": 1.4431,
+              "T_{w,max}/W": 1.1838,
+              "T_c/W": 36.4719,
+              "ISF_W": 0.0279,
+              "C/(K*S)": 0.9296,
+              "R_f/C": 0.7296,
+              "D_rep/W": 1.0899
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1.0,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 39.7722,
+              "ISF_W": 0.0193,
+              "C/(K*S)": 0.9901,
+              "R_f/C": 0.7738,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.0,
+              "repartition_present": 0.1839,
+              "worker_spill_present": 0.1839,
+              "regional_spill_present": 0.9655
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.3678,
+              "gac_agg_present": 0.908
+            },
+            "empirical_high_skew_rate_dominant": 0.0
+          },
+          {
+            "cluster_index": 3,
+            "n_dominant": 167,
+            "share_dominant_pct": 14.15,
+            "n_soft_u": 159.46,
+            "n_soft_u2": 66.75,
+            "n_families_dominant": 10,
+            "top_families_dominant": [
+              [
+                "events:corpus:event_raw_wide_sample",
+                40
+              ],
+              [
+                "events:corpus:user_value_topk",
+                31
+              ],
+              [
+                "events:corpus:joined_user_value_topk",
+                17
+              ],
+              [
+                "events:corpus:user_segment_topk",
+                17
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 1, 1, 1)",
+                52
+              ],
+              [
+                "(1, 0, 1, 1)",
+                48
+              ],
+              [
+                "(0, 0, 0, 1)",
+                43
+              ]
+            ],
+            "center_z": [
+              2.4957,
+              2.1147,
+              2.1023,
+              0.7318,
+              0.0504,
+              -0.4653,
+              0.384,
+              1.2836
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 2.4231,
+              "log1p_Tw_over_W": 3.1312,
+              "log1p_Tw_max_over_W": 2.668,
+              "log1p_Tc_over_W": 4.3007,
+              "ISF_W": 0.0299,
+              "log1p_fdw_visit_cap": 0.641,
+              "fdw_local_rej": 0.0124,
+              "log1p_D_rep_over_W": 1.2473
+            },
+            "center_physical_backtransformed": {
+              "DRF": 10.2803,
+              "T_w/W": 21.9016,
+              "T_{w,max}/W": 13.4112,
+              "T_c/W": 72.7501,
+              "ISF_W": 0.0299,
+              "C/(K*S)": 0.8985,
+              "R_f/C": 0.0124,
+              "D_rep/W": 2.4811
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 3.0,
+              "T_w/W": 53.0837,
+              "T_{w,max}/W": 27.8701,
+              "T_c/W": 64.0796,
+              "ISF_W": 0.0144,
+              "C/(K*S)": 0.9944,
+              "R_f/C": 0.0,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.2874,
+              "repartition_present": 0.3114,
+              "worker_spill_present": 0.7425,
+              "regional_spill_present": 1.0
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.479,
+              "gac_agg_present": 0.4371
+            },
+            "empirical_high_skew_rate_dominant": 0.0
+          },
+          {
+            "cluster_index": 4,
+            "n_dominant": 33,
+            "share_dominant_pct": 2.8,
+            "n_soft_u": 36.67,
+            "n_soft_u2": 22.61,
+            "n_families_dominant": 6,
+            "top_families_dominant": [
+              [
+                "events:corpus:top_tenants",
+                13
+              ],
+              [
+                "events:corpus:tenant_point_rollup",
+                12
+              ],
+              [
+                "events:corpus:tenant_tier_daily_join",
+                4
+              ],
+              [
+                "events:corpus:user_segment_topk",
+                2
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 0, 0, 0)",
+                15
+              ],
+              [
+                "(1, 0, 0, 0)",
+                12
+              ],
+              [
+                "(0, 0, 0, 1)",
+                6
+              ]
+            ],
+            "center_z": [
+              3.819,
+              0.0,
+              0.0,
+              -3.465,
+              24.9207,
+              -4.2212,
+              0.466,
+              0.0
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 3.3402,
+              "log1p_Tw_over_W": 0.0,
+              "log1p_Tw_max_over_W": 0.0,
+              "log1p_Tc_over_W": 0.6834,
+              "ISF_W": 0.9887,
+              "log1p_fdw_visit_cap": 0.2605,
+              "fdw_local_rej": 0.015,
+              "log1p_D_rep_over_W": 0.0
+            },
+            "center_physical_backtransformed": {
+              "DRF": 27.226,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 0.9807,
+              "ISF_W": 0.9887,
+              "C/(K*S)": 0.2976,
+              "R_f/C": 0.015,
+              "D_rep/W": 0.0
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1.0,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 0.0,
+              "ISF_W": 1.0,
+              "C/(K*S)": 0.25,
+              "R_f/C": 0.0108,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.3636,
+              "repartition_present": 0.0,
+              "worker_spill_present": 0.0,
+              "regional_spill_present": 0.1818
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.0606,
+              "gac_agg_present": 1.0
+            },
+            "empirical_high_skew_rate_dominant": 1.0
+          },
+          {
+            "cluster_index": 5,
+            "n_dominant": 161,
+            "share_dominant_pct": 13.64,
+            "n_soft_u": 157.55,
+            "n_soft_u2": 111.16,
+            "n_families_dominant": 9,
+            "top_families_dominant": [
+              [
+                "events:corpus:dba_local_memory_topk",
+                51
+              ],
+              [
+                "events:corpus:top_tenants",
+                36
+              ],
+              [
+                "events:formula:agg_raw_or_regional",
+                24
+              ],
+              [
+                "events:corpus:user_segment_topk",
+                16
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(1, 0, 0, 0)",
+                93
+              ],
+              [
+                "(0, 0, 0, 1)",
+                20
+              ],
+              [
+                "(1, 0, 0, 1)",
+                20
+              ]
+            ],
+            "center_z": [
+              9.2577,
+              0.3837,
+              0.3829,
+              -3.6777,
+              0.5724,
+              -5.9738,
+              0.0148,
+              0.0512
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 7.1101,
+              "log1p_Tw_over_W": 0.5682,
+              "log1p_Tw_max_over_W": 0.486,
+              "log1p_Tc_over_W": 0.5001,
+              "ISF_W": 0.0501,
+              "log1p_fdw_visit_cap": 0.083,
+              "fdw_local_rej": 0.0005,
+              "log1p_D_rep_over_W": 0.0498
+            },
+            "center_physical_backtransformed": {
+              "DRF": 1223.2241,
+              "T_w/W": 0.765,
+              "T_{w,max}/W": 0.6257,
+              "T_c/W": 0.6488,
+              "ISF_W": 0.0501,
+              "C/(K*S)": 0.0865,
+              "R_f/C": 0.0005,
+              "D_rep/W": 0.051
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1287.86,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 0.0,
+              "ISF_W": 0.0299,
+              "C/(K*S)": 0.025,
+              "R_f/C": 0.0,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.8509,
+              "repartition_present": 0.0124,
+              "worker_spill_present": 0.1615,
+              "regional_spill_present": 0.2981
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.1118,
+              "gac_agg_present": 0.6211
+            },
+            "empirical_high_skew_rate_dominant": 0.0
+          }
+        ]
+      },
+      "fcm": {
+        "seed": 101,
+        "objective": 7935.1075,
+        "m": 2.0,
+        "clusters": [
+          {
+            "cluster_index": 0,
+            "n_dominant": 57,
+            "share_dominant_pct": 4.83,
+            "n_soft_u": 60.23,
+            "n_soft_u2": 49.18,
+            "n_families_dominant": 3,
+            "top_families_dominant": [
+              [
+                "events:corpus:tenant_point_rollup",
+                54
+              ],
+              [
+                "events:corpus:top_tenants",
+                2
+              ],
+              [
+                "events:corpus:event_filter_summary",
+                1
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 0, 0, 0)",
+                54
+              ],
+              [
+                "(0, 0, 0, 1)",
+                3
+              ]
+            ],
+            "center_z": [
+              0.0329,
+              0.0074,
+              0.0076,
+              -4.093,
+              25.0082,
+              -3.7782,
+              24.2667,
+              0.0087
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 0.7159,
+              "log1p_Tw_over_W": 0.011,
+              "log1p_Tw_max_over_W": 0.0096,
+              "log1p_Tc_over_W": 0.1422,
+              "ISF_W": 0.9921,
+              "log1p_fdw_visit_cap": 0.3054,
+              "fdw_local_rej": 0.7831,
+              "log1p_D_rep_over_W": 0.0085
+            },
+            "center_physical_backtransformed": {
+              "DRF": 1.0461,
+              "T_w/W": 0.0111,
+              "T_{w,max}/W": 0.0096,
+              "T_c/W": 0.1528,
+              "ISF_W": 0.9921,
+              "C/(K*S)": 0.3572,
+              "R_f/C": 0.7831,
+              "D_rep/W": 0.0085
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1.0,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 0.0,
+              "ISF_W": 1.0,
+              "C/(K*S)": 0.5,
+              "R_f/C": 0.77,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.0,
+              "repartition_present": 0.0,
+              "worker_spill_present": 0.0,
+              "regional_spill_present": 0.0526
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.0,
+              "gac_agg_present": 1.0
+            },
+            "empirical_high_skew_rate_dominant": 1.0
+          },
+          {
+            "cluster_index": 1,
+            "n_dominant": 697,
+            "share_dominant_pct": 59.07,
+            "n_soft_u": 689.35,
+            "n_soft_u2": 599.97,
+            "n_families_dominant": 18,
+            "top_families_dominant": [
+              [
+                "events:corpus:dba_local_memory_topk",
+                274
+              ],
+              [
+                "events:corpus:user_value_topk",
+                68
+              ],
+              [
+                "events:corpus:event_filter_summary",
+                67
+              ],
+              [
+                "events:corpus:global_user_topk",
+                40
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 0, 0, 1)",
+                661
+              ],
+              [
+                "(1, 0, 0, 0)",
+                20
+              ],
+              [
+                "(0, 0, 1, 1)",
+                6
+              ]
+            ],
+            "center_z": [
+              0.1355,
+              0.0425,
+              0.0419,
+              0.2022,
+              0.077,
+              -0.1092,
+              0.2426,
+              0.0166
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 0.7871,
+              "log1p_Tw_over_W": 0.0629,
+              "log1p_Tw_max_over_W": 0.0532,
+              "log1p_Tc_over_W": 3.8443,
+              "ISF_W": 0.031,
+              "log1p_fdw_visit_cap": 0.6771,
+              "fdw_local_rej": 0.0078,
+              "log1p_D_rep_over_W": 0.0161
+            },
+            "center_physical_backtransformed": {
+              "DRF": 1.197,
+              "T_w/W": 0.0649,
+              "T_{w,max}/W": 0.0546,
+              "T_c/W": 45.7239,
+              "ISF_W": 0.031,
+              "C/(K*S)": 0.9682,
+              "R_f/C": 0.0078,
+              "D_rep/W": 0.0162
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1.0,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 48.681,
+              "ISF_W": 0.0264,
+              "C/(K*S)": 0.9949,
+              "R_f/C": 0.0,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.0373,
+              "repartition_present": 0.0057,
+              "worker_spill_present": 0.0115,
+              "regional_spill_present": 0.9713
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.1033,
+              "gac_agg_present": 0.7747
+            },
+            "empirical_high_skew_rate_dominant": 0.0
+          },
+          {
+            "cluster_index": 2,
+            "n_dominant": 87,
+            "share_dominant_pct": 7.37,
+            "n_soft_u": 75.85,
+            "n_soft_u2": 53.75,
+            "n_families_dominant": 9,
+            "top_families_dominant": [
+              [
+                "events:corpus:global_user_topk",
+                36
+              ],
+              [
+                "events:corpus:user_segment_topk",
+                8
+              ],
+              [
+                "events:corpus:top_tenants",
+                8
+              ],
+              [
+                "events:corpus:joined_user_value_topk",
+                8
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 0, 0, 1)",
+                68
+              ],
+              [
+                "(0, 1, 1, 1)",
+                16
+              ],
+              [
+                "(0, 0, 0, 0)",
+                3
+              ]
+            ],
+            "center_z": [
+              1.0061,
+              0.449,
+              0.4579,
+              -0.0425,
+              0.0421,
+              -0.2308,
+              22.8065,
+              0.5622
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 1.3905,
+              "log1p_Tw_over_W": 0.6648,
+              "log1p_Tw_max_over_W": 0.5811,
+              "log1p_Tc_over_W": 3.6333,
+              "ISF_W": 0.0296,
+              "log1p_fdw_visit_cap": 0.6648,
+              "fdw_local_rej": 0.7359,
+              "log1p_D_rep_over_W": 0.5463
+            },
+            "center_physical_backtransformed": {
+              "DRF": 3.0168,
+              "T_w/W": 0.944,
+              "T_{w,max}/W": 0.7881,
+              "T_c/W": 36.8375,
+              "ISF_W": 0.0296,
+              "C/(K*S)": 0.9441,
+              "R_f/C": 0.7359,
+              "D_rep/W": 0.7269
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1.0,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 39.7722,
+              "ISF_W": 0.0193,
+              "C/(K*S)": 0.9901,
+              "R_f/C": 0.7738,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.0,
+              "repartition_present": 0.1839,
+              "worker_spill_present": 0.1839,
+              "regional_spill_present": 0.9655
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.3678,
+              "gac_agg_present": 0.908
+            },
+            "empirical_high_skew_rate_dominant": 0.0
+          },
+          {
+            "cluster_index": 3,
+            "n_dominant": 145,
+            "share_dominant_pct": 12.29,
+            "n_soft_u": 159.66,
+            "n_soft_u2": 71.46,
+            "n_families_dominant": 10,
+            "top_families_dominant": [
+              [
+                "events:corpus:user_value_topk",
+                30
+              ],
+              [
+                "events:corpus:event_raw_wide_sample",
+                22
+              ],
+              [
+                "events:corpus:joined_user_value_topk",
+                17
+              ],
+              [
+                "events:corpus:user_segment_topk",
+                17
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 1, 1, 1)",
+                52
+              ],
+              [
+                "(1, 0, 1, 1)",
+                47
+              ],
+              [
+                "(0, 0, 1, 1)",
+                24
+              ]
+            ],
+            "center_z": [
+              1.6945,
+              2.3605,
+              2.3535,
+              0.2226,
+              0.0477,
+              -0.2949,
+              0.646,
+              1.8403
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 1.8677,
+              "log1p_Tw_over_W": 3.4951,
+              "log1p_Tw_max_over_W": 2.9868,
+              "log1p_Tc_over_W": 3.8618,
+              "ISF_W": 0.0298,
+              "log1p_fdw_visit_cap": 0.6583,
+              "fdw_local_rej": 0.0208,
+              "log1p_D_rep_over_W": 1.7884
+            },
+            "center_physical_backtransformed": {
+              "DRF": 5.4732,
+              "T_w/W": 31.9521,
+              "T_{w,max}/W": 18.8212,
+              "T_c/W": 46.5501,
+              "ISF_W": 0.0298,
+              "C/(K*S)": 0.9315,
+              "R_f/C": 0.0208,
+              "D_rep/W": 4.9797
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 3.0,
+              "T_w/W": 61.5596,
+              "T_{w,max}/W": 33.2537,
+              "T_c/W": 51.3843,
+              "ISF_W": 0.0144,
+              "C/(K*S)": 0.995,
+              "R_f/C": 0.0,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.3241,
+              "repartition_present": 0.3586,
+              "worker_spill_present": 0.8483,
+              "regional_spill_present": 1.0
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.5517,
+              "gac_agg_present": 0.5034
+            },
+            "empirical_high_skew_rate_dominant": 0.0
+          },
+          {
+            "cluster_index": 4,
+            "n_dominant": 33,
+            "share_dominant_pct": 2.8,
+            "n_soft_u": 36.99,
+            "n_soft_u2": 23.21,
+            "n_families_dominant": 6,
+            "top_families_dominant": [
+              [
+                "events:corpus:top_tenants",
+                13
+              ],
+              [
+                "events:corpus:tenant_point_rollup",
+                12
+              ],
+              [
+                "events:corpus:tenant_tier_daily_join",
+                4
+              ],
+              [
+                "events:corpus:user_segment_topk",
+                2
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(0, 0, 0, 0)",
+                15
+              ],
+              [
+                "(1, 0, 0, 0)",
+                12
+              ],
+              [
+                "(0, 0, 0, 1)",
+                6
+              ]
+            ],
+            "center_z": [
+              2.7601,
+              0.009,
+              0.0091,
+              -3.5388,
+              24.8001,
+              -4.0151,
+              0.7289,
+              0.0064
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 2.6063,
+              "log1p_Tw_over_W": 0.0133,
+              "log1p_Tw_max_over_W": 0.0115,
+              "log1p_Tc_over_W": 0.6198,
+              "ISF_W": 0.984,
+              "log1p_fdw_visit_cap": 0.2814,
+              "fdw_local_rej": 0.0235,
+              "log1p_D_rep_over_W": 0.0062
+            },
+            "center_physical_backtransformed": {
+              "DRF": 12.5486,
+              "T_w/W": 0.0134,
+              "T_{w,max}/W": 0.0116,
+              "T_c/W": 0.8586,
+              "ISF_W": 0.984,
+              "C/(K*S)": 0.325,
+              "R_f/C": 0.0235,
+              "D_rep/W": 0.0062
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1.0,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 0.0,
+              "ISF_W": 1.0,
+              "C/(K*S)": 0.25,
+              "R_f/C": 0.0108,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.3636,
+              "repartition_present": 0.0,
+              "worker_spill_present": 0.0,
+              "regional_spill_present": 0.1818
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.0606,
+              "gac_agg_present": 1.0
+            },
+            "empirical_high_skew_rate_dominant": 1.0
+          },
+          {
+            "cluster_index": 5,
+            "n_dominant": 161,
+            "share_dominant_pct": 13.64,
+            "n_soft_u": 157.92,
+            "n_soft_u2": 113.15,
+            "n_families_dominant": 9,
+            "top_families_dominant": [
+              [
+                "events:corpus:dba_local_memory_topk",
+                51
+              ],
+              [
+                "events:corpus:top_tenants",
+                36
+              ],
+              [
+                "events:formula:agg_raw_or_regional",
+                24
+              ],
+              [
+                "events:corpus:user_segment_topk",
+                16
+              ]
+            ],
+            "top_core_combos_dominant": [
+              [
+                "(1, 0, 0, 0)",
+                93
+              ],
+              [
+                "(0, 0, 0, 1)",
+                20
+              ],
+              [
+                "(1, 0, 0, 1)",
+                20
+              ]
+            ],
+            "center_z": [
+              9.4784,
+              0.2769,
+              0.2757,
+              -3.6891,
+              0.4526,
+              -6.1271,
+              0.0549,
+              0.022
+            ],
+            "center_p_core_transformed": {
+              "log1p_DRF": 7.263,
+              "log1p_Tw_over_W": 0.4099,
+              "log1p_Tw_max_over_W": 0.3499,
+              "log1p_Tc_over_W": 0.4902,
+              "ISF_W": 0.0454,
+              "log1p_fdw_visit_cap": 0.0674,
+              "fdw_local_rej": 0.0018,
+              "log1p_D_rep_over_W": 0.0214
+            },
+            "center_physical_backtransformed": {
+              "DRF": 1425.5871,
+              "T_w/W": 0.5067,
+              "T_{w,max}/W": 0.419,
+              "T_c/W": 0.6327,
+              "ISF_W": 0.0454,
+              "C/(K*S)": 0.0698,
+              "R_f/C": 0.0018,
+              "D_rep/W": 0.0216
+            },
+            "empirical_median_physical_dominant": {
+              "DRF": 1287.86,
+              "T_w/W": 0.0,
+              "T_{w,max}/W": 0.0,
+              "T_c/W": 0.0,
+              "ISF_W": 0.0299,
+              "C/(K*S)": 0.025,
+              "R_f/C": 0.0,
+              "D_rep/W": 0.0
+            },
+            "semantic_profile_core": {
+              "regional_agg_present": 0.8509,
+              "repartition_present": 0.0124,
+              "worker_spill_present": 0.1615,
+              "regional_spill_present": 0.2981
+            },
+            "semantic_profile_aux": {
+              "worker_join_present": 0.1118,
+              "gac_agg_present": 0.6211
+            },
+            "empirical_high_skew_rate_dominant": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

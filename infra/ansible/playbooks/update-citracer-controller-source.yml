@@ -1,0 +1,41 @@
+---
+- name: Check topology inputs
+  ansible.builtin.import_playbook: infra-guard.yml
+- name: Update Citracer controller source and catalog only
+  hosts: analytics_clients
+  become: true
+  vars_files:
+    - "{{ lookup('env', 'INFRA_GROUP_VARS_FILE') | default(playbook_dir ~ '/../group_vars/all.yml', true) }}"
+  tasks:
+    - name: Require the packaged Citracer controller archive
+      ansible.builtin.assert:
+        that:
+          - lookup('env', 'CITRACER_CONTROLLER_SOURCE_ARCHIVE') | length > 0
+
+    - name: Remove previous controller source and examples
+      ansible.builtin.file:
+        path: "{{ item }}"
+        state: absent
+      loop:
+        - /opt/citracer-controller/src/citracer
+        - /opt/citracer-controller/examples
+        - /opt/citracer-controller/experiments
+
+    - name: Install current controller source and catalog assets
+      ansible.builtin.unarchive:
+        src: "{{ lookup('env', 'CITRACER_CONTROLLER_SOURCE_ARCHIVE') }}"
+        dest: /opt/citracer-controller
+        owner: root
+        group: root
+
+    - name: Restart Citracer controller
+      ansible.builtin.systemd:
+        name: citracer-controller
+        state: restarted
+
+    - name: Verify Citracer controller
+      ansible.builtin.systemd:
+        name: citracer-controller
+      register: citracer_controller_service
+      failed_when: citracer_controller_service.status.ActiveState != 'active'
+      changed_when: false

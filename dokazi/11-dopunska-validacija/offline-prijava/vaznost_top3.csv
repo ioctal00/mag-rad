@@ -1,0 +1,7 @@
+fcm_prototip,km_ekvivalent,arhetip,n_dom,top3_I,top3_abs_v,top1_isti,top3_skup_isti,omjer_I_prema_v_top1,dominantna_grupa
+C0,C2,prolazni tok,722,C/(K_f S_f) (0.45); DRF=W/R_g (0.42); T_c/W (0.41),C/(K_f S_f) (0.50); DRF=W/R_g (0.48); T_c/W (0.43),True,True,0.8974888060928639,FDW dohvat
+C1,C0,neravnomjerni workeri,73,ISF_W (2.67); R_f/C (1.80); T_c/W (1.45),ISF_W (3.40); R_f/C (2.46); T_c/W (1.80),True,True,0.7835759560104066,neravnomjernost
+C2,C1,GAC odbacuje redove,73,R_f/C (1.38); T_c/W (0.20); C/(K_f S_f) (0.19),R_f/C (2.09); C/(K_f S_f) (0.46); DRF=W/R_g (0.41),True,False,0.6574862324520607,GAC filter
+C3,C4,repartition i dvostruki upis,70,"D_rep/W (3.00); T_w,max/W (2.33); T_w/W (2.31)","D_rep/W (3.80); T_w,max/W (2.80); T_w/W (2.77)",True,True,0.7889557426561705,repartition
+C4,C3,dvostruki privremeni upis,77,"T_w/W (1.52); T_w,max/W (1.49); DRF=W/R_g (0.30)","T_w/W (2.06); T_w,max/W (2.01); C/(K_f S_f) (0.39)",True,False,0.7372956510623407,privremeni upis (spill)
+C5,C5,snažna redukcija u regionu,165,C/(K_f S_f) (1.85); DRF=W/R_g (1.78); T_c/W (1.40),C/(K_f S_f) (2.17); DRF=W/R_g (2.03); T_c/W (1.64),True,True,0.8527465116992927,FDW dohvat

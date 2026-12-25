@@ -1,0 +1,9 @@
+{
+  "factor": 4696,
+  "protocol_sha256": "68c3c9b4beb745cd0d23ead56888c343ab66dc709b50963a110710268e017c2a",
+  "queries": {
+    "fdw_compute.sql": "a9f5c781e33d6dad92f2d6889ecd032231aaf407627d9f0fb701d181b3118e8e",
+    "fdw_large.sql": "0a61e60012250007647399d8e3e8c85ba5ccef2aedb2594a60a413f74dec32de",
+    "fdw_small.sql": "e3696ea4d7281097e71391d61bb1b68edb801a22bba46e983e21822ed5f2800e"
+  }
+}

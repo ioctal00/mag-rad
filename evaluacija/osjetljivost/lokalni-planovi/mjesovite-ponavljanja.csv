@@ -1,0 +1,202 @@
+putanja,familija,ponavljanja,ista_oznaka,svi_u_istom_izvrsenju,oznake
+corpus:shard-001:shard-001-cond-990c6ca8aaae6b9b617b:apac:b0,events:corpus:joined_event_summary,2,2,2,0111 0111
+corpus:shard-001:shard-001-cond-990c6ca8aaae6b9b617b:eu:b0,events:corpus:joined_event_summary,2,2,2,0111 0111
+corpus:shard-001:shard-001-cond-990c6ca8aaae6b9b617b:us:b0,events:corpus:joined_event_summary,2,2,2,0101 0101
+corpus:shard-001:shard-001-cond-b713e51a9ffbdfa6c953:apac:b0,events:corpus:joined_user_value_topk,2,2,2,0111 0111
+corpus:shard-001:shard-001-cond-b713e51a9ffbdfa6c953:eu:b0,events:corpus:joined_user_value_topk,2,2,2,0111 0111
+corpus:shard-001:shard-001-cond-b713e51a9ffbdfa6c953:us:b0,events:corpus:joined_user_value_topk,2,2,2,0101 0101
+corpus:shard-001:shard-001-cond-e23ca9141867cdf08f93:apac:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-001:shard-001-cond-e23ca9141867cdf08f93:eu:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-001:shard-001-cond-e23ca9141867cdf08f93:us:b0,events:corpus:user_segment_topk,2,2,2,0101 0101
+corpus:shard-001:shard-001-cond-f981bb4351841d8a4f27:apac:b0,events:corpus:joined_event_sample,2,2,2,0111 0111
+corpus:shard-001:shard-001-cond-f981bb4351841d8a4f27:eu:b0,events:corpus:joined_event_sample,2,2,2,0111 0111
+corpus:shard-001:shard-001-cond-f981bb4351841d8a4f27:us:b0,events:corpus:joined_event_sample,2,2,2,0101 0101
+corpus:shard-002:shard-002-cond-001a70ed37504ff3d1cd:eu:b0,events:corpus:joined_event_summary,2,2,2,0111 0111
+corpus:shard-002:shard-002-cond-0896f7ca496295bd52c0:eu:b0,events:corpus:user_value_topk,2,2,2,1001 1001
+corpus:shard-002:shard-002-cond-0ccff9e4bf5adca56b7d:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-002:shard-002-cond-1042d924d67aa652bd4c:eu:b0,events:corpus:user_segment_topk,2,2,2,0011 0011
+corpus:shard-002:shard-002-cond-11eb8c0f949b2e1626e3:apac:b0,events:corpus:user_segment_topk,2,2,2,0011 0011
+corpus:shard-002:shard-002-cond-11eb8c0f949b2e1626e3:eu:b0,events:corpus:user_segment_topk,2,2,2,0011 0011
+corpus:shard-002:shard-002-cond-11eb8c0f949b2e1626e3:us:b0,events:corpus:user_segment_topk,2,2,2,0011 0011
+corpus:shard-002:shard-002-cond-17f1fc8926bd7567207a:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-002:shard-002-cond-2129df86933d572a80b0:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-002:shard-002-cond-24d8004ee7d04c865a10:apac:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-002:shard-002-cond-24d8004ee7d04c865a10:eu:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-002:shard-002-cond-24d8004ee7d04c865a10:us:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-002:shard-002-cond-4cc7dbd206f14afb26a0:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-002:shard-002-cond-53e3a57a446afeb57eae:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-002:shard-002-cond-5b58b5bb6823d1c5e474:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-002:shard-002-cond-5b58b5bb6823d1c5e474:us:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-002:shard-002-cond-627be6b3a2b48526972f:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-002:shard-002-cond-627be6b3a2b48526972f:us:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-002:shard-002-cond-7f65c419164d42479bde:eu:b0,events:corpus:distinct_active_users,2,2,2,1001 1001
+corpus:shard-002:shard-002-cond-7f65c419164d42479bde:us:b0,events:corpus:distinct_active_users,2,2,2,1001 1001
+corpus:shard-002:shard-002-cond-87c2b4848a2e8e662469:eu:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-002:shard-002-cond-b57534f7401a13c6adb0:eu:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-003:shard-003-cond-2dcdaff4160f74af0ff8:eu:b0,events:corpus:user_value_topk,2,2,2,1001 1001
+corpus:shard-003:shard-003-cond-2dd45b1a4c1015dd5c04:eu:b0,events:corpus:joined_user_value_topk,2,2,2,0111 0111
+corpus:shard-003:shard-003-cond-2fe130428aeaea80ec34:eu:b0,events:corpus:joined_user_value_topk,2,2,2,0011 0011
+corpus:shard-003:shard-003-cond-34f31619e3a8148d9323:eu:b0,events:corpus:user_segment_topk,2,2,2,1010 1010
+corpus:shard-003:shard-003-cond-34f31619e3a8148d9323:us:b0,events:corpus:user_segment_topk,2,2,2,1010 1010
+corpus:shard-003:shard-003-cond-3be0f6031f49cbf8eb55:eu:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-003:shard-003-cond-3c5203b794400973f3b5:eu:b0,events:corpus:joined_event_sample,2,2,2,0111 0111
+corpus:shard-003:shard-003-cond-957b7f8cd2e656d2a97a:eu:b0,events:corpus:distinct_active_users,2,2,2,1001 1001
+corpus:shard-003:shard-003-cond-957b7f8cd2e656d2a97a:us:b0,events:corpus:distinct_active_users,2,2,2,1001 1001
+corpus:shard-003:shard-003-cond-d1ef80721a603707b2de:eu:b0,events:corpus:user_segment_topk,2,2,2,1010 1010
+corpus:shard-003:shard-003-cond-d1ef80721a603707b2de:us:b0,events:corpus:user_segment_topk,2,2,2,1010 1010
+corpus:shard-004:shard-004-cond-3f01d0c538ef60cb0187:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-004:shard-004-cond-3f01d0c538ef60cb0187:us:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-004:shard-004-cond-450f6964821d626dc337:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-004:shard-004-cond-45ea3dea0eb77aeea85d:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-004:shard-004-cond-4a2018fbcc2316f5b953:eu:b0,events:corpus:joined_event_sample,2,2,2,0011 0011
+corpus:shard-004:shard-004-cond-4e49b4eeae87483ba815:apac:b0,events:corpus:joined_event_sample,2,2,2,0111 0111
+corpus:shard-004:shard-004-cond-4e49b4eeae87483ba815:eu:b0,events:corpus:joined_event_sample,2,2,2,0111 0111
+corpus:shard-004:shard-004-cond-4e49b4eeae87483ba815:us:b0,events:corpus:joined_event_sample,2,2,2,0111 0111
+corpus:shard-004:shard-004-cond-5ba00af5d834c8879f42:eu:b0,events:corpus:joined_event_sample,2,2,2,0111 0111
+corpus:shard-004:shard-004-cond-638272764a879cd0e8ce:apac:b0,events:corpus:dba_local_memory_topk,2,2,2,1001 1001
+corpus:shard-004:shard-004-cond-638272764a879cd0e8ce:eu:b0,events:corpus:dba_local_memory_topk,2,2,2,1001 1001
+corpus:shard-004:shard-004-cond-638272764a879cd0e8ce:us:b0,events:corpus:dba_local_memory_topk,2,2,2,1001 1001
+corpus:shard-004:shard-004-cond-67fb0c8b19476817aa64:eu:b0,events:corpus:user_segment_topk,2,2,2,1010 1010
+corpus:shard-004:shard-004-cond-67fb0c8b19476817aa64:us:b0,events:corpus:user_segment_topk,2,2,2,1010 1010
+corpus:shard-004:shard-004-cond-68d15453ff886f8886e1:eu:b0,events:corpus:user_segment_topk,2,2,2,1010 1010
+corpus:shard-004:shard-004-cond-68d15453ff886f8886e1:us:b0,events:corpus:user_segment_topk,2,2,2,1010 1010
+corpus:shard-004:shard-004-cond-71085f43bd3d3fe456d6:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-004:shard-004-cond-7b7d436cd9b5adae9228:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-004:shard-004-cond-823676d33af153009880:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-004:shard-004-cond-823676d33af153009880:us:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-004:shard-004-cond-86a14db12e6a275ee734:eu:b0,events:corpus:joined_event_summary,2,2,2,0111 0111
+corpus:shard-004:shard-004-cond-96da7991a35a4c815f1a:eu:b0,events:corpus:joined_user_value_topk,2,2,2,0111 0111
+corpus:shard-004:shard-004-cond-c8c9d6842eb1a398fcda:apac:b0,events:corpus:joined_event_sample,2,2,2,0011 0011
+corpus:shard-004:shard-004-cond-c8c9d6842eb1a398fcda:eu:b0,events:corpus:joined_event_sample,2,2,2,0011 0011
+corpus:shard-004:shard-004-cond-c8c9d6842eb1a398fcda:us:b0,events:corpus:joined_event_sample,2,2,2,0011 0011
+corpus:shard-005:shard-005-cond-763ef0a4f058a909af3f:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-005:shard-005-cond-7edd7ba6cf0f675c688a:eu:b0,events:corpus:joined_user_value_topk,2,2,2,0111 0111
+corpus:shard-005:shard-005-cond-a304cda4e9e64ebe9b52:apac:b0,events:corpus:joined_event_summary,2,2,2,0111 0111
+corpus:shard-005:shard-005-cond-a304cda4e9e64ebe9b52:eu:b0,events:corpus:joined_event_summary,2,2,2,0111 0111
+corpus:shard-005:shard-005-cond-a304cda4e9e64ebe9b52:us:b0,events:corpus:joined_event_summary,2,2,2,0111 0111
+corpus:shard-005:shard-005-cond-b2f11bc81b027cc8994c:apac:b0,events:corpus:joined_user_value_topk,2,2,2,0011 0011
+corpus:shard-005:shard-005-cond-b2f11bc81b027cc8994c:eu:b0,events:corpus:joined_user_value_topk,2,2,2,0011 0011
+corpus:shard-005:shard-005-cond-b2f11bc81b027cc8994c:us:b0,events:corpus:joined_user_value_topk,2,2,2,0011 0011
+corpus:shard-005:shard-005-cond-ccf1d84fca633eff2b05:eu:b0,events:corpus:joined_event_sample,2,2,2,0111 0111
+corpus:shard-005:shard-005-cond-ceb1af820d333e4a314f:eu:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-005:shard-005-cond-e464d826ec7469f747ed:apac:b0,events:corpus:joined_user_value_topk,2,2,2,0111 0111
+corpus:shard-005:shard-005-cond-e464d826ec7469f747ed:eu:b0,events:corpus:joined_user_value_topk,2,2,2,0111 0111
+corpus:shard-005:shard-005-cond-e464d826ec7469f747ed:us:b0,events:corpus:joined_user_value_topk,2,2,2,0111 0111
+corpus:shard-005:shard-005-cond-ecf0c0817321663b0d9b:eu:b0,events:corpus:joined_event_summary,2,2,2,0111 0111
+corpus:shard-007:shard-007-cond-2a355770d99ab6808a60:eu:b0,events:corpus:user_segment_topk,2,2,2,0011 0011
+corpus:shard-007:shard-007-cond-2a355770d99ab6808a60:us:b0,events:corpus:user_segment_topk,2,2,2,0011 0011
+corpus:shard-007:shard-007-cond-2b5d2b6805377c1f09fc:apac:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-007:shard-007-cond-2b5d2b6805377c1f09fc:eu:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-007:shard-007-cond-2b5d2b6805377c1f09fc:us:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-007:shard-007-cond-39afa9552e6556650a6d:apac:b0,events:corpus:joined_user_value_topk,2,2,2,0111 0111
+corpus:shard-007:shard-007-cond-39afa9552e6556650a6d:eu:b0,events:corpus:joined_user_value_topk,2,2,2,0111 0111
+corpus:shard-007:shard-007-cond-39afa9552e6556650a6d:us:b0,events:corpus:joined_user_value_topk,2,2,2,0111 0111
+corpus:shard-007:shard-007-cond-a21e8d00d00d6401a477:eu:b0,events:corpus:joined_user_value_topk,2,2,2,0011 0011
+corpus:shard-007:shard-007-cond-a21e8d00d00d6401a477:us:b0,events:corpus:joined_user_value_topk,2,2,2,0011 0011
+corpus:shard-007:shard-007-cond-beb72207adcb490903f0:eu:b0,events:corpus:joined_event_sample,2,2,2,0011 0011
+corpus:shard-007:shard-007-cond-beb72207adcb490903f0:us:b0,events:corpus:joined_event_sample,2,2,2,0011 0011
+corpus:shard-007:shard-007-cond-d209a0f675ed9b2bec87:apac:b0,events:corpus:joined_event_sample,2,2,2,0111 0111
+corpus:shard-007:shard-007-cond-d209a0f675ed9b2bec87:eu:b0,events:corpus:joined_event_sample,2,2,2,0111 0111
+corpus:shard-007:shard-007-cond-d209a0f675ed9b2bec87:us:b0,events:corpus:joined_event_sample,2,2,2,0111 0111
+corpus:shard-007:shard-007-cond-f4d48cd500f4d5eff586:apac:b0,events:corpus:joined_event_summary,2,2,2,0111 0111
+corpus:shard-007:shard-007-cond-f4d48cd500f4d5eff586:eu:b0,events:corpus:joined_event_summary,2,2,2,0111 0111
+corpus:shard-007:shard-007-cond-f4d48cd500f4d5eff586:us:b0,events:corpus:joined_event_summary,2,2,2,0111 0111
+corpus:shard-008:shard-008-cond-00997ecf454e7a28f06b:eu:b0,events:corpus:joined_user_value_topk,2,2,2,0111 0111
+corpus:shard-008:shard-008-cond-01cc6e829dae5d27e9b3:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-008:shard-008-cond-01cc6e829dae5d27e9b3:us:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-008:shard-008-cond-06e31dec8ad8762cb25f:eu:b0,events:corpus:joined_event_summary,2,2,2,0111 0111
+corpus:shard-008:shard-008-cond-075746d226d5ade63ded:eu:b0,events:corpus:user_value_topk,2,2,2,1001 1001
+corpus:shard-008:shard-008-cond-09d28e46c7fa81d2a780:eu:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-008:shard-008-cond-0b9be4b6b8c1f7b00841:eu:b0,events:corpus:user_segment_topk,2,2,2,1010 1010
+corpus:shard-008:shard-008-cond-104b94615e127878507f:eu:b0,events:corpus:distinct_active_users,2,2,2,1001 1001
+corpus:shard-008:shard-008-cond-104b94615e127878507f:us:b0,events:corpus:distinct_active_users,2,2,2,1001 1001
+corpus:shard-008:shard-008-cond-122aa9088a7716bdd199:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-008:shard-008-cond-14a44d31cca6fe471387:eu:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-008:shard-008-cond-4053c34df2ce37d0cf5f:apac:b0,events:corpus:joined_user_value_topk,2,2,2,0111 0111
+corpus:shard-008:shard-008-cond-4053c34df2ce37d0cf5f:eu:b0,events:corpus:joined_user_value_topk,2,2,2,0111 0111
+corpus:shard-008:shard-008-cond-4053c34df2ce37d0cf5f:us:b0,events:corpus:joined_user_value_topk,2,2,2,0111 0111
+corpus:shard-008:shard-008-cond-41a9579f3c6adf7058cb:eu:b0,events:corpus:joined_event_sample,2,2,2,0111 0111
+corpus:shard-008:shard-008-cond-549bfe26e13212c691f4:eu:b0,events:corpus:joined_event_sample,2,2,2,0111 0111
+corpus:shard-009:shard-009-cond-1dd7d71cff0e2b54e56c:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-009:shard-009-cond-2111dbdb43ad3ab1ee73:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-009:shard-009-cond-2295b1fe2aa6a27c03a0:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-009:shard-009-cond-2295b1fe2aa6a27c03a0:us:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-009:shard-009-cond-229fa425fb22ceec758c:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-009:shard-009-cond-25ce0438169ccabaa316:eu:b0,events:corpus:joined_event_summary,2,2,2,0111 0111
+corpus:shard-009:shard-009-cond-260f3ce4752a42e6be7f:eu:b0,events:corpus:user_segment_topk,2,2,2,1010 1010
+corpus:shard-009:shard-009-cond-260f3ce4752a42e6be7f:us:b0,events:corpus:user_segment_topk,2,2,2,1010 1010
+corpus:shard-009:shard-009-cond-2f5d1d559981b92e2edb:eu:b0,events:corpus:user_segment_topk,2,2,2,1010 1010
+corpus:shard-009:shard-009-cond-2f5d1d559981b92e2edb:us:b0,events:corpus:user_segment_topk,2,2,2,1010 1010
+corpus:shard-009:shard-009-cond-35ea7cf0b6394891ef6d:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-009:shard-009-cond-35ea7cf0b6394891ef6d:us:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-009:shard-009-cond-3b902ad9c49d9ceb44df:eu:b0,events:corpus:joined_event_summary,2,2,2,0111 0111
+corpus:shard-009:shard-009-cond-5a640ae5ce9848001a1f:apac:b0,events:corpus:joined_event_sample,2,2,2,0111 0111
+corpus:shard-009:shard-009-cond-5a640ae5ce9848001a1f:eu:b0,events:corpus:joined_event_sample,2,2,2,0111 0111
+corpus:shard-009:shard-009-cond-5a640ae5ce9848001a1f:us:b0,events:corpus:joined_event_sample,2,2,2,0111 0111
+corpus:shard-009:shard-009-cond-6cbed6e74371b3f80548:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-009:shard-009-cond-76a5eb42d7ef056efba8:eu:b0,events:corpus:user_value_topk,2,2,2,1001 1001
+corpus:shard-010:shard-010-cond-3e2535bcbfd6c5d2b0b5:eu:b0,events:corpus:joined_user_value_topk,2,2,2,0111 0111
+corpus:shard-010:shard-010-cond-3ef45ebbb4c228277f44:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-010:shard-010-cond-3f87b959eca334e81096:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-010:shard-010-cond-4c2fa0e7e35611b4dbf6:eu:b0,events:corpus:joined_user_value_topk,2,2,2,0111 0111
+corpus:shard-010:shard-010-cond-50250a56f9aefa2feee9:eu:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-010:shard-010-cond-5c68854b4f2af62abe75:eu:b0,events:corpus:user_value_topk,2,2,2,1011 1011
+corpus:shard-010:shard-010-cond-6fbb71a4f51b56aec3a7:eu:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-010:shard-010-cond-76b0c2caea8209ec28dd:eu:b0,events:corpus:joined_event_sample,2,2,2,0111 0111
+corpus:shard-011:shard-011-cond-9eb7c91943e31da105a0:apac:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-011:shard-011-cond-9eb7c91943e31da105a0:eu:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-011:shard-011-cond-9eb7c91943e31da105a0:us:b0,events:corpus:user_segment_topk,2,2,2,0111 0111
+corpus:shard-011:shard-011-cond-c6a733479c179e610416:apac:b0,events:corpus:joined_event_summary,2,2,2,0111 0111
+corpus:shard-011:shard-011-cond-c6a733479c179e610416:eu:b0,events:corpus:joined_event_summary,2,2,2,0111 0111
+corpus:shard-011:shard-011-cond-c6a733479c179e610416:us:b0,events:corpus:joined_event_summary,2,2,2,0111 0111
+corpus:shard-011:shard-011-cond-e8b1c0fe4ce7f90cc0a3:apac:b0,events:corpus:dba_local_memory_topk,2,2,2,1011 1011
+corpus:shard-011:shard-011-cond-e8b1c0fe4ce7f90cc0a3:eu:b0,events:corpus:dba_local_memory_topk,2,2,2,1011 1011
+corpus:shard-011:shard-011-cond-e8b1c0fe4ce7f90cc0a3:us:b0,events:corpus:dba_local_memory_topk,2,2,2,1011 1011
+corpus:shard-012:shard-012-batch-120-skew-pilo-0dc7dd729f7f:eu:b0,events:corpus:top_tenants,2,1,1,1010 1000
+corpus:shard-013:shard-013-cond-1671ed2fbc5b758ad44e:apac:b0,events:corpus:dba_local_memory_topk,2,2,2,1001 1001
+corpus:shard-013:shard-013-cond-1671ed2fbc5b758ad44e:eu:b0,events:corpus:dba_local_memory_topk,2,2,2,1001 1001
+corpus:shard-013:shard-013-cond-1671ed2fbc5b758ad44e:us:b0,events:corpus:dba_local_memory_topk,2,2,2,1001 1001
+corpus:shard-013:shard-013-cond-5946457e5fe45602d4c9:apac:b0,events:corpus:dba_local_memory_topk,2,2,2,1010 1010
+corpus:shard-013:shard-013-cond-5946457e5fe45602d4c9:eu:b0,events:corpus:dba_local_memory_topk,2,2,2,1011 1011
+corpus:shard-013:shard-013-cond-5946457e5fe45602d4c9:us:b0,events:corpus:dba_local_memory_topk,2,2,2,1010 1010
+corpus:shard-013:shard-013-cond-711872a79328bba478df:eu:b0,events:corpus:dba_local_memory_topk,2,2,2,1001 1001
+corpus:shard-013:shard-013-cond-84c446660059908a1502:eu:b0,events:corpus:dba_local_memory_topk,2,2,2,1001 1001
+corpus:shard-013:shard-013-cond-853d379dfe002304522e:apac:b0,events:corpus:dba_local_memory_topk,2,2,2,1001 1001
+corpus:shard-013:shard-013-cond-853d379dfe002304522e:eu:b0,events:corpus:dba_local_memory_topk,2,2,2,1001 1001
+corpus:shard-013:shard-013-cond-853d379dfe002304522e:us:b0,events:corpus:dba_local_memory_topk,2,2,2,1001 1001
+corpus:shard-014:shard-014-cond-ef17f7aa2b5811d0873a:apac:b0,events:corpus:dba_local_memory_topk,2,2,2,1001 1001
+corpus:shard-014:shard-014-cond-ef17f7aa2b5811d0873a:eu:b0,events:corpus:dba_local_memory_topk,2,2,2,1001 1001
+corpus:shard-014:shard-014-cond-ef17f7aa2b5811d0873a:us:b0,events:corpus:dba_local_memory_topk,2,2,2,1001 1001
+corpus:shard-014:shard-014-cond-f23cd7aab59e8ec5098d:apac:b0,events:corpus:dba_local_memory_topk,2,2,2,1010 1010
+corpus:shard-014:shard-014-cond-f23cd7aab59e8ec5098d:eu:b0,events:corpus:dba_local_memory_topk,2,2,2,1011 1011
+corpus:shard-014:shard-014-cond-f23cd7aab59e8ec5098d:us:b0,events:corpus:dba_local_memory_topk,2,2,2,1010 1010
+h1_physical:active_users-gac_high-1000000:eu:b0,events:h1_physical:active_users,3,3,3,0011 0011 0011
+h1_physical:active_users-gac_high-1000000:us:b0,events:h1_physical:active_users,3,3,3,0011 0011 0011
+h1_physical:active_users-gac_high-250000:eu:b0,events:h1_physical:active_users,3,3,3,0011 0011 0011
+h1_physical:active_users-gac_high-250000:us:b0,events:h1_physical:active_users,3,3,3,0011 0011 0011
+h1_physical:active_users-gac_high-4000000:eu:b0,events:h1_physical:active_users,3,3,3,0011 0011 0011
+h1_physical:active_users-gac_high-4000000:us:b0,events:h1_physical:active_users,3,3,3,0011 0011 0011
+h1_physical:active_users-gac_low-1000000:eu:b0,events:h1_physical:active_users,3,3,3,0011 0011 0011
+h1_physical:active_users-gac_low-1000000:us:b0,events:h1_physical:active_users,3,3,3,0011 0011 0011
+h1_physical:active_users-gac_low-250000:eu:b0,events:h1_physical:active_users,3,3,3,0011 0011 0011
+h1_physical:active_users-gac_low-250000:us:b0,events:h1_physical:active_users,3,3,3,0011 0011 0011
+h1_physical:active_users-gac_low-4000000:eu:b0,events:h1_physical:active_users,3,3,3,0011 0011 0011
+h1_physical:active_users-gac_low-4000000:us:b0,events:h1_physical:active_users,3,3,3,0011 0011 0011
+h1_physical:active_users-regional-1000000:eu:b0,events:h1_physical:active_users,3,3,3,1011 1011 1011
+h1_physical:active_users-regional-1000000:us:b0,events:h1_physical:active_users,3,3,3,1011 1011 1011
+h1_physical:active_users-regional-250000:eu:b0,events:h1_physical:active_users,3,3,3,1011 1011 1011
+h1_physical:active_users-regional-250000:us:b0,events:h1_physical:active_users,3,3,3,1011 1011 1011
+h1_physical:active_users-regional-4000000:eu:b0,events:h1_physical:active_users,3,3,3,1011 1011 1011
+h1_physical:active_users-regional-4000000:us:b0,events:h1_physical:active_users,3,3,3,1011 1011 1011
+h1_physical:tenant_day-regional-1000000:eu:b0,events:h1_physical:tenant_day,3,3,3,1011 1011 1011
+h1_physical:tenant_day-regional-1000000:us:b0,events:h1_physical:tenant_day,3,3,3,1011 1011 1011
+h1_physical:tenant_day-regional-250000:eu:b0,events:h1_physical:tenant_day,3,3,3,1011 1011 1011
+h1_physical:tenant_day-regional-250000:us:b0,events:h1_physical:tenant_day,3,3,3,1011 1011 1011
+h1_physical:tenant_day-regional-4000000:eu:b0,events:h1_physical:tenant_day,3,3,3,1011 1011 1011
+h1_physical:tenant_day-regional-4000000:us:b0,events:h1_physical:tenant_day,3,3,3,1011 1011 1011
+h1_physical:user_totals-regional-1000000:eu:b0,events:h1_physical:user_totals,3,3,3,1011 1011 1011
+h1_physical:user_totals-regional-1000000:us:b0,events:h1_physical:user_totals,3,3,3,1011 1011 1011
+h1_physical:user_totals-regional-250000:eu:b0,events:h1_physical:user_totals,3,3,3,1011 1011 1011
+h1_physical:user_totals-regional-250000:us:b0,events:h1_physical:user_totals,3,3,3,1011 1011 1011
+h1_physical:user_totals-regional-4000000:eu:b0,events:h1_physical:user_totals,3,3,3,1011 1011 1011
+h1_physical:user_totals-regional-4000000:us:b0,events:h1_physical:user_totals,3,3,3,1011 1011 1011

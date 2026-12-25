@@ -1,0 +1,168 @@
+# Lokalni podaci, tajne i radne kopije
+/private/
+/local/
+/backups/
+/tmp/
+.private/
+secrets/
+credentials/
+*.local
+*.local.*
+!*.local.example
+!*.local.*.example
+
+# Okruženje i pristupni podaci. Primjeri postavki ostaju verzionisani.
+.env
+.env.*
+*.env
+*.env.*
+.envrc
+!.env.example
+!.env.*.example
+!*.env.example
+!*.env.*.example
+!.env.sample
+!.env.*.sample
+!*.env.sample
+!.env.template
+!*.env.template
+credentials.json
+*.credentials.json
+service-account*.json
+service_account*.json
+*-service-account.json
+.netrc
+.pypirc
+.npmrc
+.git-credentials
+.pgpass
+.pg_service.conf
+
+# Ključevi i lokalni pristup serverima
+.ssh/
+.aws/
+.azure/
+.kube/
+.config/gcloud/
+.docker/config.json
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Terraform i Ansible: stanje, tajne varijable i lozinke za vault
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+.ansible/
+.vault_pass
+.vault_pass.*
+.vault-password
+.vault-password.*
+vault-password*
+ansible-vault-password*
+
+# Sirovi logovi, kopije baza i lokalne baze
+logs/
+*.log
+*.log.*
+*.dump
+*.backup
+*.bak
+*.sql.gz
+*.sql.bz2
+*.sql.xz
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Python, testovi i lokalna okruženja
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+coverage/
+
+# Instalirane zavisnosti i generisani programski izlazi
+node_modules/
+.next/
+dist/
+target/
+*.o
+*.so
+*.a
+*.dll
+*.dylib
+
+# Privatne postavke editora i lokalna historija asistenta
+.idea/
+.history/
+*.code-workspace
+.vscode/sftp.json
+.vscode/ftp-sync.json
+
+# Privremeni fajlovi operativnog sistema i editora
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Manifest izvoza s lokalnim apsolutnim putanjama
+/teorija/provenance/export-manifest.json
+
+# Dodatna LaTeX pravila su u teorija/.gitignore.
+# Slike PDF/PNG, bibliografija, SQL ispisi i odabrani CSV/JSON podaci
+# potrebni za grafikone ostaju dio izvora. Ne ignorisati te tipove globalno.
+
+# Aktivne komponente monorepa: javni konfiguracijski predlošci
+!/citracer/examples/controller.local.example.json
+!/infra/ansible/roles/citracer_controller/templates/controller.env.j2
+!/infra/ansible/roles/citracer_agent/templates/agent.env.j2
+*.bc
+*.tsbuildinfo
+/infra/.uv-cache/
+/citracer-ui/test-results/
+/citracer-ui/playwright-report/
+
+# Citracer snimci i izvedeni paketi: stvarni dokazi ostaju izvan Gita.
+/traces/
+/captures/
+/runs/
+/citracer/artifacts/
+/citracer/captures/
+/citracer/runs/
+/citracer/examples/traces/*
+# Jedini ugrađeni trace je sintetički fixture, potreban lokalnom katalogu.
+!/citracer/examples/traces/synthetic-contract.json
+trace-document.json
+trace-document.json.gz
+collector-bundle.json
+collector-bundle.json.gz
+postgres-hook-events.json
+postgres-hook-events.json.gz
+postgres-hook-events.jsonl
+postgres-hook-events.jsonl.gz
+distributed-capture.json
+capture-manifest.json
+trace-diff.json
+trace-diff.json.gz

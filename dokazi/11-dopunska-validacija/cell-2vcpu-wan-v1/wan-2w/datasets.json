@@ -1,0 +1,107 @@
+{
+  "started_utc": "2026-12-07T05:16:46.709959+00:00",
+  "events_1m": {
+    "eu": {
+      "coordinator": "eu-coord-1",
+      "counts": {
+        "tenants": 100,
+        "users": 20000,
+        "global_users": 20000,
+        "events": 500000,
+        "tenant_range": "1-100",
+        "shards_per_worker": {
+          "events": {
+            "10.61.0.4": 16,
+            "10.61.0.6": 16
+          },
+          "tenants": {
+            "10.61.0.7": 1,
+            "10.61.0.4": 1,
+            "10.61.0.6": 1
+          },
+          "global_users": {
+            "10.61.0.4": 16,
+            "10.61.0.6": 16
+          },
+          "users": {
+            "10.61.0.4": 16,
+            "10.61.0.6": 16
+          }
+        },
+        "colocation": {
+          "events": 11,
+          "global_users": 11,
+          "tenants": 10,
+          "users": 11
+        }
+      },
+      "csv_sha256": {
+        "events.csv": "4cfe0b22cdba945a3840ec1f35095f1e2e1d36b93921c0b84cf6890af030e798",
+        "global_users.csv": "20d9e040cd1c87ce77f3fb8ce0c6175c1f7379614e5cde2547f31ceed4b6d06e",
+        "tenants.csv": "81955d63b87f9a70388a3d2669f9832ec76f7b19edcbad90b80f26a1dbee0690",
+        "users.csv": "6f7cf384caa2e62eb0285ac90a6f94954e4a7984cd21ceb85c49885d714645c3"
+      },
+      "identical_to_cell_2vcpu_v1_csv": {
+        "events.csv": true,
+        "global_users.csv": true,
+        "tenants.csv": true,
+        "users.csv": true
+      }
+    },
+    "us": {
+      "coordinator": "us-coord-1",
+      "counts": {
+        "tenants": 100,
+        "users": 20000,
+        "global_users": 20000,
+        "events": 500000,
+        "tenant_range": "101-200",
+        "shards_per_worker": {
+          "events": {
+            "10.62.0.3": 16,
+            "10.62.0.4": 16
+          },
+          "tenants": {
+            "10.62.0.4": 1,
+            "10.62.0.6": 1,
+            "10.62.0.3": 1
+          },
+          "global_users": {
+            "10.62.0.3": 16,
+            "10.62.0.4": 16
+          },
+          "users": {
+            "10.62.0.4": 16,
+            "10.62.0.3": 16
+          }
+        },
+        "colocation": {
+          "events": 11,
+          "global_users": 11,
+          "tenants": 10,
+          "users": 11
+        }
+      },
+      "csv_sha256": {
+        "events.csv": "9135cfacb424fa69ce84970169be989e725bc3fe31f8cd46eabb03b02548836a",
+        "global_users.csv": "311e2651c4e3e3107bf9f28fdbb16a7495eedb760993a4b6a273dc40db70643e",
+        "tenants.csv": "445fd975d5e0836c81b56b9ceb105ff19dc524b510e6886ee9e46ae6c6c294f6",
+        "users.csv": "b52012328c25cf7c6e98bfc0a5cbffa391defad5f0e9487fc9675970a0fcd4b2"
+      },
+      "identical_to_cell_2vcpu_v1_csv": {
+        "events.csv": true,
+        "global_users.csv": true,
+        "tenants.csv": true,
+        "users.csv": true
+      }
+    }
+  },
+  "gac": {
+    "fdw_counts": [
+      "eu|500000",
+      "us|500000",
+      "us_users|20000"
+    ]
+  },
+  "finished_utc": "2026-12-07T05:17:40.507203+00:00"
+}

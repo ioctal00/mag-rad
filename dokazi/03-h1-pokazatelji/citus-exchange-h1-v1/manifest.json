@@ -1,0 +1,2446 @@
+{
+  "outputs": [
+    {
+      "path": "README.md",
+      "sha256": "29f3cccd6f98efec4806fa8ed2f84c96c3492f5b5c65ee19cc2b27e653e44080"
+    },
+    {
+      "path": "data/results.json",
+      "sha256": "c6ac31babc396b22af0fd0b2cb621b257e6c9a0c92288fb4968ef1058bd4c4be"
+    },
+    {
+      "path": "tables/captures.csv",
+      "sha256": "01cd7506800b15f11718382cf940aac4a12fb385d47bf29b09e672a44599b57b"
+    },
+    {
+      "path": "tables/events.csv",
+      "sha256": "1ba68275038a89ecbf25bc173cbc2df030fbd68e4ce5a8e5f2a734b2426c00ae"
+    },
+    {
+      "path": "tables/fanout.csv",
+      "sha256": "3599735021ffd8bb53157dd09737c35e3569b7a9117c9455f343d8b9167751c9"
+    },
+    {
+      "path": "tables/fragments.csv",
+      "sha256": "413ce73a9a0695aeb93cc5dbfcfacabcfc3f873cd91f9ecc0dae6e0b2f4199a6"
+    },
+    {
+      "path": "tables/pairs.csv",
+      "sha256": "2aa711ab6ad792056c6e9a208375f1318ae2a28cb2ca9cba0910b63af41bd447"
+    },
+    {
+      "path": "tables/placement.csv",
+      "sha256": "ee61c444d004bc9044602f9e97177ccc5cf1c56bbe113b67cd2114ffd809a05d"
+    },
+    {
+      "path": "tables/scopes.csv",
+      "sha256": "9a049b45e173df1782008cfb238fa601210b4f5f6f7ae845015dd62841e511df"
+    },
+    {
+      "path": "tables/states.csv",
+      "sha256": "f9c677233ddcc8d923429add16142e01a4cc54a5ac9583bb63bbcd41fca44a1f"
+    }
+  ],
+  "sources": [
+    {
+      "content_sha256": "09c6ac85de3fff511033b702231096316c38fef5db9f6d1bbb8eba6e36388315",
+      "path": "citracer/experiments/h1-macro-v1/exchange_campaign_measurements.py",
+      "sha256": "09c6ac85de3fff511033b702231096316c38fef5db9f6d1bbb8eba6e36388315",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "90595f67c2b3470ce3f2810f30ff530a8cff040a48d5a8049ee03bbe764dd630",
+      "path": "citracer/experiments/h1-macro-v1/exchange_domain.py",
+      "sha256": "90595f67c2b3470ce3f2810f30ff530a8cff040a48d5a8049ee03bbe764dd630",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "e029cec39f5d80762b2aa91f6fdbaf86a384728919018a54dfdfab34e0f4e7a8",
+      "path": "citracer/experiments/h1-macro-v1/exchange_reaudit.py",
+      "sha256": "e029cec39f5d80762b2aa91f6fdbaf86a384728919018a54dfdfab34e0f4e7a8",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "8167a9e142845c8d8a0568d1468430d87761d0d556922fb34f8d2add4c56a4ff",
+      "path": "citracer/experiments/h1-macro-v1/exchange_physical_witness.py",
+      "sha256": "8167a9e142845c8d8a0568d1468430d87761d0d556922fb34f8d2add4c56a4ff",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "b7819ecf93ae76f0add6a3128cba595ad29e87b9fef6745b8262edcd0a6ada33",
+      "path": "citracer/experiments/h1-macro-v1/exchange_capture_probe.py",
+      "sha256": "b7819ecf93ae76f0add6a3128cba595ad29e87b9fef6745b8262edcd0a6ada33",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "990abf7cd4a3e1dbe43f12f122e71a06ead6625fdfeb8d0dcbd528b67aaeaf61",
+      "path": "citracer/experiments/h1-macro-v1/exchange_capture_contract.py",
+      "sha256": "990abf7cd4a3e1dbe43f12f122e71a06ead6625fdfeb8d0dcbd528b67aaeaf61",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "9a6785820c38930fa8e0b0917c393f357b1a3cc0bb8a986bbbe1eb800570e753",
+      "path": "citracer/experiments/h1-macro-v1/local_capture_probe.py",
+      "sha256": "9a6785820c38930fa8e0b0917c393f357b1a3cc0bb8a986bbbe1eb800570e753",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "f95c4284890ae88ca566c2d68a965662de091a949118baf5b4439ca1f004f39b",
+      "path": "citracer/experiments/h1-macro-v1/local_capture_contract.py",
+      "sha256": "f95c4284890ae88ca566c2d68a965662de091a949118baf5b4439ca1f004f39b",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "ba8e1ab0c569e4af6f7265aaa1efd25df3716f01a007b297e66c06ba6413cb47",
+      "path": "citracer/experiments/h1-macro-v1/technical_exchange.py",
+      "sha256": "ba8e1ab0c569e4af6f7265aaa1efd25df3716f01a007b297e66c06ba6413cb47",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "8a3459999b2e4d5b8cd63d4619b09f2ae496353a3f408ee6f3e20d2c46cfa263",
+      "path": "citracer/experiments/h1-macro-v1/technical_probe.py",
+      "sha256": "8a3459999b2e4d5b8cd63d4619b09f2ae496353a3f408ee6f3e20d2c46cfa263",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "a38e6bbc23b2e54cc346fecde71a5538ac549edbf0e75870c320f2124360c413",
+      "path": "citracer/experiments/h1-macro-v1/technical_fixture.py",
+      "sha256": "a38e6bbc23b2e54cc346fecde71a5538ac549edbf0e75870c320f2124360c413",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "4c79a88f94268beefeb9224e328fa762dad9459742a03bcfc78bfe512b539880",
+      "path": "citracer/experiments/h1-macro-v1/fdw_capture_probe.py",
+      "sha256": "4c79a88f94268beefeb9224e328fa762dad9459742a03bcfc78bfe512b539880",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "ed4542cd584328e0937018dfe0cb2498280624053cc6c92e7411349a3bce99cc",
+      "path": "citracer/experiments/h1-macro-v1/fdw_capture_contract.py",
+      "sha256": "ed4542cd584328e0937018dfe0cb2498280624053cc6c92e7411349a3bce99cc",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "d60e77ed45ca65143e0e4560b047a586183a63f869402c85c1ae8a3cef95fa9a",
+      "path": "citracer/experiments/h1-macro-v1/confirmation_evaluation.py",
+      "sha256": "d60e77ed45ca65143e0e4560b047a586183a63f869402c85c1ae8a3cef95fa9a",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "1da473397e6007bab65625db1be1fece48e5cd2e0e32665e856ee4cb4227c4ed",
+      "path": "citracer/experiments/h1-macro-v1/result_oracle.py",
+      "sha256": "1da473397e6007bab65625db1be1fece48e5cd2e0e32665e856ee4cb4227c4ed",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "14a5eecd3bfcebed8cd0ed7762f8e664251acca1d51130e7dd734b485c79a775",
+      "path": "citracer/experiments/h1-macro-v1/citus_exchange_h1_readout.py",
+      "sha256": "14a5eecd3bfcebed8cd0ed7762f8e664251acca1d51130e7dd734b485c79a775",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "3d52f39ad7590f76d90f8ca060e3954599b1ba66a0fa9a5a64f4940b06a308f8",
+      "path": "citracer/experiments/h1-macro-v1/test_citus_exchange_h1_readout.py",
+      "sha256": "3d52f39ad7590f76d90f8ca060e3954599b1ba66a0fa9a5a64f4940b06a308f8",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "8ff3c201c5279d55201b08cf9ae94987144122be02db1731e6bd3794d820a545",
+      "path": "citracer/src/citracer/reconstruction/intermediate_results.py",
+      "sha256": "8ff3c201c5279d55201b08cf9ae94987144122be02db1731e6bd3794d820a545",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "706b4cbc16cb141a89e45cc0b7c91adb6af333c95633b14468453fa477339802",
+      "path": "master-regimes-thesis/docs/pokazatelji/05-pojednostavljenje/h1/makro/DOMENA-EXCHANGE.md",
+      "sha256": "706b4cbc16cb141a89e45cc0b7c91adb6af333c95633b14468453fa477339802",
+      "verification": "recorded_current_source"
+    },
+    {
+      "content_sha256": "2bfa6a63251b5060c9860a3a9bd8657961aac89d6c33aa46db2a95f7a9c9ea6e",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/checksums.json",
+      "sha256": "2bfa6a63251b5060c9860a3a9bd8657961aac89d6c33aa46db2a95f7a9c9ea6e",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/001.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/002.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/003.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/004.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/005.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/006.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/007.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/008.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/009.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/010.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "97b27eebd3c012585fc7291bbeda2af9f30bf434b42037c19ae7c44d98cafc22",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/011.sql",
+      "sha256": "97b27eebd3c012585fc7291bbeda2af9f30bf434b42037c19ae7c44d98cafc22",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "86c8029d98f23392985423df216b869145a423d684a36360678903283fbf63b7",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/012.sql",
+      "sha256": "86c8029d98f23392985423df216b869145a423d684a36360678903283fbf63b7",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "62005f96fa0a1c12d2ce341236e37f6cdd3f8f57174392c0c4901327f57b0452",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/013.sql",
+      "sha256": "62005f96fa0a1c12d2ce341236e37f6cdd3f8f57174392c0c4901327f57b0452",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f688077170e46a96a4c143fdf4c1d2f16ff861c446d5fae66a725563628ca705",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/014.sql",
+      "sha256": "f688077170e46a96a4c143fdf4c1d2f16ff861c446d5fae66a725563628ca705",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "62005f96fa0a1c12d2ce341236e37f6cdd3f8f57174392c0c4901327f57b0452",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/015.sql",
+      "sha256": "62005f96fa0a1c12d2ce341236e37f6cdd3f8f57174392c0c4901327f57b0452",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f688077170e46a96a4c143fdf4c1d2f16ff861c446d5fae66a725563628ca705",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/016.sql",
+      "sha256": "f688077170e46a96a4c143fdf4c1d2f16ff861c446d5fae66a725563628ca705",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "62005f96fa0a1c12d2ce341236e37f6cdd3f8f57174392c0c4901327f57b0452",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/017.sql",
+      "sha256": "62005f96fa0a1c12d2ce341236e37f6cdd3f8f57174392c0c4901327f57b0452",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f688077170e46a96a4c143fdf4c1d2f16ff861c446d5fae66a725563628ca705",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/018.sql",
+      "sha256": "f688077170e46a96a4c143fdf4c1d2f16ff861c446d5fae66a725563628ca705",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "62005f96fa0a1c12d2ce341236e37f6cdd3f8f57174392c0c4901327f57b0452",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/019.sql",
+      "sha256": "62005f96fa0a1c12d2ce341236e37f6cdd3f8f57174392c0c4901327f57b0452",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "3cac052272aae1f80e6218c4a7fe4a8511955eb45037291bcdd2b261144860e0",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/020.sql",
+      "sha256": "3cac052272aae1f80e6218c4a7fe4a8511955eb45037291bcdd2b261144860e0",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7eb7fa91033d2b0cd0e270a95131de472f5a333486292def29c74ae8c0932280",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/021.sql",
+      "sha256": "7eb7fa91033d2b0cd0e270a95131de472f5a333486292def29c74ae8c0932280",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "eebbb33d66edf61a3e549826f43f45f3bf3edb559048463fd3477be8d46fb513",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/022.sql",
+      "sha256": "eebbb33d66edf61a3e549826f43f45f3bf3edb559048463fd3477be8d46fb513",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "718c3af4b80be74a49c1fdb34abde92f9917c02d93d59529e96705e0a06aef93",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/023.sql",
+      "sha256": "718c3af4b80be74a49c1fdb34abde92f9917c02d93d59529e96705e0a06aef93",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "160172beadda42d75a296a4a7ed648beae3df1c1557885fc2607bf797c6428c9",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/024.sql",
+      "sha256": "160172beadda42d75a296a4a7ed648beae3df1c1557885fc2607bf797c6428c9",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "c6346438390da929f193ac82fd99d320824f43bf0d23e076e4a18a2a95212daa",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/025.sql",
+      "sha256": "c6346438390da929f193ac82fd99d320824f43bf0d23e076e4a18a2a95212daa",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "90560b1b6fde8d371005636302245938e2bcc5aa7d730c0fa060e878322a4713",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/026.sql",
+      "sha256": "90560b1b6fde8d371005636302245938e2bcc5aa7d730c0fa060e878322a4713",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "75dba2916f2e3c468ec0c5cabb7d8f000be241262faf29b7e62b30bac70bb479",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/027.sql",
+      "sha256": "75dba2916f2e3c468ec0c5cabb7d8f000be241262faf29b7e62b30bac70bb479",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "1ebfc76137b0f2fedba6dcb2fa34bedb3f0a91609de59e34308c8b81c5d9b62e",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/028.sql",
+      "sha256": "1ebfc76137b0f2fedba6dcb2fa34bedb3f0a91609de59e34308c8b81c5d9b62e",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7eb7fa91033d2b0cd0e270a95131de472f5a333486292def29c74ae8c0932280",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/029.sql",
+      "sha256": "7eb7fa91033d2b0cd0e270a95131de472f5a333486292def29c74ae8c0932280",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "eebbb33d66edf61a3e549826f43f45f3bf3edb559048463fd3477be8d46fb513",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/030.sql",
+      "sha256": "eebbb33d66edf61a3e549826f43f45f3bf3edb559048463fd3477be8d46fb513",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "718c3af4b80be74a49c1fdb34abde92f9917c02d93d59529e96705e0a06aef93",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/031.sql",
+      "sha256": "718c3af4b80be74a49c1fdb34abde92f9917c02d93d59529e96705e0a06aef93",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "160172beadda42d75a296a4a7ed648beae3df1c1557885fc2607bf797c6428c9",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/032.sql",
+      "sha256": "160172beadda42d75a296a4a7ed648beae3df1c1557885fc2607bf797c6428c9",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "c6346438390da929f193ac82fd99d320824f43bf0d23e076e4a18a2a95212daa",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/033.sql",
+      "sha256": "c6346438390da929f193ac82fd99d320824f43bf0d23e076e4a18a2a95212daa",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "90560b1b6fde8d371005636302245938e2bcc5aa7d730c0fa060e878322a4713",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/034.sql",
+      "sha256": "90560b1b6fde8d371005636302245938e2bcc5aa7d730c0fa060e878322a4713",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "75dba2916f2e3c468ec0c5cabb7d8f000be241262faf29b7e62b30bac70bb479",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/035.sql",
+      "sha256": "75dba2916f2e3c468ec0c5cabb7d8f000be241262faf29b7e62b30bac70bb479",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "1ebfc76137b0f2fedba6dcb2fa34bedb3f0a91609de59e34308c8b81c5d9b62e",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/036.sql",
+      "sha256": "1ebfc76137b0f2fedba6dcb2fa34bedb3f0a91609de59e34308c8b81c5d9b62e",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7eb7fa91033d2b0cd0e270a95131de472f5a333486292def29c74ae8c0932280",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/037.sql",
+      "sha256": "7eb7fa91033d2b0cd0e270a95131de472f5a333486292def29c74ae8c0932280",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "eebbb33d66edf61a3e549826f43f45f3bf3edb559048463fd3477be8d46fb513",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/038.sql",
+      "sha256": "eebbb33d66edf61a3e549826f43f45f3bf3edb559048463fd3477be8d46fb513",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "718c3af4b80be74a49c1fdb34abde92f9917c02d93d59529e96705e0a06aef93",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/039.sql",
+      "sha256": "718c3af4b80be74a49c1fdb34abde92f9917c02d93d59529e96705e0a06aef93",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "160172beadda42d75a296a4a7ed648beae3df1c1557885fc2607bf797c6428c9",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/040.sql",
+      "sha256": "160172beadda42d75a296a4a7ed648beae3df1c1557885fc2607bf797c6428c9",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "c6346438390da929f193ac82fd99d320824f43bf0d23e076e4a18a2a95212daa",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/041.sql",
+      "sha256": "c6346438390da929f193ac82fd99d320824f43bf0d23e076e4a18a2a95212daa",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "90560b1b6fde8d371005636302245938e2bcc5aa7d730c0fa060e878322a4713",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/042.sql",
+      "sha256": "90560b1b6fde8d371005636302245938e2bcc5aa7d730c0fa060e878322a4713",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "c5c00b15febef62940f4aee62bc7ccfa4e32695aeea572968ece86d107b1ae49",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/043.sql",
+      "sha256": "c5c00b15febef62940f4aee62bc7ccfa4e32695aeea572968ece86d107b1ae49",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "1ebfc76137b0f2fedba6dcb2fa34bedb3f0a91609de59e34308c8b81c5d9b62e",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/044.sql",
+      "sha256": "1ebfc76137b0f2fedba6dcb2fa34bedb3f0a91609de59e34308c8b81c5d9b62e",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/045.sql",
+      "sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "779f7768b5cfd33fc98ab976d4c964e9a6e5470d8cb17771300a2656aa6126d1",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/046.sql",
+      "sha256": "779f7768b5cfd33fc98ab976d4c964e9a6e5470d8cb17771300a2656aa6126d1",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/047.sql",
+      "sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/048.sql",
+      "sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "746266bbf94c8f33f8092284269dfd3efa801d5146cf17197b3bfcf9e884ab6a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/049.sql",
+      "sha256": "746266bbf94c8f33f8092284269dfd3efa801d5146cf17197b3bfcf9e884ab6a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/050.sql",
+      "sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/051.sql",
+      "sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "8ac685cacb03389856299437f8f79a7bc47238adbd5166777d2d1cdbc97be8a5",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/052.sql",
+      "sha256": "8ac685cacb03389856299437f8f79a7bc47238adbd5166777d2d1cdbc97be8a5",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/053.sql",
+      "sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/054.sql",
+      "sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "0a8ac65c3814ca164d53e5a2855291313f154a309099deb8b83e78b8763fe983",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/055.sql",
+      "sha256": "0a8ac65c3814ca164d53e5a2855291313f154a309099deb8b83e78b8763fe983",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/056.sql",
+      "sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/057.sql",
+      "sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "2e9529d603f212ca169b64f09e92652dc197796a220035566c1d292af16bfc1d",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/058.sql",
+      "sha256": "2e9529d603f212ca169b64f09e92652dc197796a220035566c1d292af16bfc1d",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/059.sql",
+      "sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/060.sql",
+      "sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f38ed974b082f77693391f10021546eed2128276aced32242ed2c1af72214830",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/061.sql",
+      "sha256": "f38ed974b082f77693391f10021546eed2128276aced32242ed2c1af72214830",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/062.sql",
+      "sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/063.sql",
+      "sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "bf374e2749277e359550f624f37e3abf53f60ba2f20bceac056a5d4edbda692c",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/064.sql",
+      "sha256": "bf374e2749277e359550f624f37e3abf53f60ba2f20bceac056a5d4edbda692c",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/065.sql",
+      "sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/066.sql",
+      "sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "dccdb778f7260efcca3656057aef8b0cc0d71173017767a023c750e43a6b052b",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/067.sql",
+      "sha256": "dccdb778f7260efcca3656057aef8b0cc0d71173017767a023c750e43a6b052b",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/068.sql",
+      "sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/069.sql",
+      "sha256": "5a18b6ba7e42463d6f936ad3940992c38de87cf169ad8aeeba91667ad70e2e53",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "b1590688dfb7b11da509c263033dad6b3625cddaa579cb5ca332516b02d267bf",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/070.sql",
+      "sha256": "b1590688dfb7b11da509c263033dad6b3625cddaa579cb5ca332516b02d267bf",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/071.sql",
+      "sha256": "c891b9393f3e071edbb2cef548a345b9e24aa0af6536b477479006de80c60b34",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "32ba0cf6ae915c399acc591b7cc9de280c258c40c8b29b70401945ecd3cca62a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/072.sql",
+      "sha256": "32ba0cf6ae915c399acc591b7cc9de280c258c40c8b29b70401945ecd3cca62a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "6a02b3eaf584fc7de5b63e33ca25d27c94442251743b7a1f2cc6100ed3b88dff",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/073.sql",
+      "sha256": "6a02b3eaf584fc7de5b63e33ca25d27c94442251743b7a1f2cc6100ed3b88dff",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "91ea28eda4f50f08858a6ffa6e0925051a60f88c6c07164274e0331a2d709174",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/074.sql",
+      "sha256": "91ea28eda4f50f08858a6ffa6e0925051a60f88c6c07164274e0331a2d709174",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "e91a79b935997ed75bf7dc835e2e2cbc7fab67e5db60963637686a6e41278de8",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/075.sql",
+      "sha256": "e91a79b935997ed75bf7dc835e2e2cbc7fab67e5db60963637686a6e41278de8",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "4b219536f8f6ab8ecc3fdca7d4275e536a821a912907ad7c18894c1ebbd95030",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/076.sql",
+      "sha256": "4b219536f8f6ab8ecc3fdca7d4275e536a821a912907ad7c18894c1ebbd95030",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "0843f3d4154918857cb42707d104c53573719cc5abae9b11d5952471f09e4e5c",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/077.sql",
+      "sha256": "0843f3d4154918857cb42707d104c53573719cc5abae9b11d5952471f09e4e5c",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "c03ac24ee8f50fadb0a24fe53addd9a4be44adc5f6194b836eb22f99294f16e9",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/078.sql",
+      "sha256": "c03ac24ee8f50fadb0a24fe53addd9a4be44adc5f6194b836eb22f99294f16e9",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "9ca6e4d669546f531e187299341011c8926319bffbcaf9992c975f3e24578e57",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/079.sql",
+      "sha256": "9ca6e4d669546f531e187299341011c8926319bffbcaf9992c975f3e24578e57",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "6c80a24b88ad5067faa7b1f3818f694827d558a9721001dbf6ffd8b6ec854105",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/080.sql",
+      "sha256": "6c80a24b88ad5067faa7b1f3818f694827d558a9721001dbf6ffd8b6ec854105",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "4dcafb24624b2d03f3660118018b9b51672e51191f419296711b0d248c5c2ea4",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/081.sql",
+      "sha256": "4dcafb24624b2d03f3660118018b9b51672e51191f419296711b0d248c5c2ea4",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7919c19a00006729b2880dc9158ff84a85ed726307b88135b84f84d4829649cf",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/082.sql",
+      "sha256": "7919c19a00006729b2880dc9158ff84a85ed726307b88135b84f84d4829649cf",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "abf90f826961612325e863388db63e23e4cdccddbf6eba62426c7f37a28a0b12",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/083.sql",
+      "sha256": "abf90f826961612325e863388db63e23e4cdccddbf6eba62426c7f37a28a0b12",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "154158c259b54a72972077381ec13a2096f40f0d08addd501a4fb4c0eeefa301",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/084.sql",
+      "sha256": "154158c259b54a72972077381ec13a2096f40f0d08addd501a4fb4c0eeefa301",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "db01f7b7fd371c7cf5a7208e89c4d9cf18d11ce8b5841966f03ff748752ea998",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/085.sql",
+      "sha256": "db01f7b7fd371c7cf5a7208e89c4d9cf18d11ce8b5841966f03ff748752ea998",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "0843f3d4154918857cb42707d104c53573719cc5abae9b11d5952471f09e4e5c",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/086.sql",
+      "sha256": "0843f3d4154918857cb42707d104c53573719cc5abae9b11d5952471f09e4e5c",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "db69ba1975ffe09c590406f6a82d0cfd9734d1b0726c87b7a81deb5b6a698a5f",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/087.sql",
+      "sha256": "db69ba1975ffe09c590406f6a82d0cfd9734d1b0726c87b7a81deb5b6a698a5f",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "5c9034376851ef1ce4d044a612058545d5c7779f5a9ba955e01b20d503474774",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/088.sql",
+      "sha256": "5c9034376851ef1ce4d044a612058545d5c7779f5a9ba955e01b20d503474774",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "8cd6e601f09b8ad4bdd5dc329d55f541f910e0e7c083e5b10787ec8c9ba3a702",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/089.sql",
+      "sha256": "8cd6e601f09b8ad4bdd5dc329d55f541f910e0e7c083e5b10787ec8c9ba3a702",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "63bb9e389e1778532df7c3c8aa557030578c77bd917ff8b6868101abd11c7134",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/090.sql",
+      "sha256": "63bb9e389e1778532df7c3c8aa557030578c77bd917ff8b6868101abd11c7134",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "e0578c901ad3c903e426920475fbfad73016b3276b9bb860a53e1456bbb96390",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/091.sql",
+      "sha256": "e0578c901ad3c903e426920475fbfad73016b3276b9bb860a53e1456bbb96390",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "154158c259b54a72972077381ec13a2096f40f0d08addd501a4fb4c0eeefa301",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/092.sql",
+      "sha256": "154158c259b54a72972077381ec13a2096f40f0d08addd501a4fb4c0eeefa301",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "db01f7b7fd371c7cf5a7208e89c4d9cf18d11ce8b5841966f03ff748752ea998",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/093.sql",
+      "sha256": "db01f7b7fd371c7cf5a7208e89c4d9cf18d11ce8b5841966f03ff748752ea998",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "0843f3d4154918857cb42707d104c53573719cc5abae9b11d5952471f09e4e5c",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/094.sql",
+      "sha256": "0843f3d4154918857cb42707d104c53573719cc5abae9b11d5952471f09e4e5c",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "db69ba1975ffe09c590406f6a82d0cfd9734d1b0726c87b7a81deb5b6a698a5f",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/095.sql",
+      "sha256": "db69ba1975ffe09c590406f6a82d0cfd9734d1b0726c87b7a81deb5b6a698a5f",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "5c9034376851ef1ce4d044a612058545d5c7779f5a9ba955e01b20d503474774",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/096.sql",
+      "sha256": "5c9034376851ef1ce4d044a612058545d5c7779f5a9ba955e01b20d503474774",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "8cd6e601f09b8ad4bdd5dc329d55f541f910e0e7c083e5b10787ec8c9ba3a702",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/097.sql",
+      "sha256": "8cd6e601f09b8ad4bdd5dc329d55f541f910e0e7c083e5b10787ec8c9ba3a702",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "63bb9e389e1778532df7c3c8aa557030578c77bd917ff8b6868101abd11c7134",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/098.sql",
+      "sha256": "63bb9e389e1778532df7c3c8aa557030578c77bd917ff8b6868101abd11c7134",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "e0578c901ad3c903e426920475fbfad73016b3276b9bb860a53e1456bbb96390",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/099.sql",
+      "sha256": "e0578c901ad3c903e426920475fbfad73016b3276b9bb860a53e1456bbb96390",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "154158c259b54a72972077381ec13a2096f40f0d08addd501a4fb4c0eeefa301",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/100.sql",
+      "sha256": "154158c259b54a72972077381ec13a2096f40f0d08addd501a4fb4c0eeefa301",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "db01f7b7fd371c7cf5a7208e89c4d9cf18d11ce8b5841966f03ff748752ea998",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/101.sql",
+      "sha256": "db01f7b7fd371c7cf5a7208e89c4d9cf18d11ce8b5841966f03ff748752ea998",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "0843f3d4154918857cb42707d104c53573719cc5abae9b11d5952471f09e4e5c",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/102.sql",
+      "sha256": "0843f3d4154918857cb42707d104c53573719cc5abae9b11d5952471f09e4e5c",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "db69ba1975ffe09c590406f6a82d0cfd9734d1b0726c87b7a81deb5b6a698a5f",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/103.sql",
+      "sha256": "db69ba1975ffe09c590406f6a82d0cfd9734d1b0726c87b7a81deb5b6a698a5f",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "5c9034376851ef1ce4d044a612058545d5c7779f5a9ba955e01b20d503474774",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/104.sql",
+      "sha256": "5c9034376851ef1ce4d044a612058545d5c7779f5a9ba955e01b20d503474774",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "8cd6e601f09b8ad4bdd5dc329d55f541f910e0e7c083e5b10787ec8c9ba3a702",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/105.sql",
+      "sha256": "8cd6e601f09b8ad4bdd5dc329d55f541f910e0e7c083e5b10787ec8c9ba3a702",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "63bb9e389e1778532df7c3c8aa557030578c77bd917ff8b6868101abd11c7134",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/106.sql",
+      "sha256": "63bb9e389e1778532df7c3c8aa557030578c77bd917ff8b6868101abd11c7134",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "e0578c901ad3c903e426920475fbfad73016b3276b9bb860a53e1456bbb96390",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/107.sql",
+      "sha256": "e0578c901ad3c903e426920475fbfad73016b3276b9bb860a53e1456bbb96390",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "154158c259b54a72972077381ec13a2096f40f0d08addd501a4fb4c0eeefa301",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/108.sql",
+      "sha256": "154158c259b54a72972077381ec13a2096f40f0d08addd501a4fb4c0eeefa301",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "db01f7b7fd371c7cf5a7208e89c4d9cf18d11ce8b5841966f03ff748752ea998",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/109.sql",
+      "sha256": "db01f7b7fd371c7cf5a7208e89c4d9cf18d11ce8b5841966f03ff748752ea998",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "04b6011a1098ebc0c27956553370d6cab0128408d8a55ed1ea6f402926fd168d",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/110.sql",
+      "sha256": "04b6011a1098ebc0c27956553370d6cab0128408d8a55ed1ea6f402926fd168d",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "51027b69f7d625d9283c6ca871f6c653afa0a85967bd7bdde189d83095968a83",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/111.sql",
+      "sha256": "51027b69f7d625d9283c6ca871f6c653afa0a85967bd7bdde189d83095968a83",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "bc127f1e6b51f7b0e02b40fbcc1cdd823e888c84e7ddee27a1293cea6a54804b",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/112.sql",
+      "sha256": "bc127f1e6b51f7b0e02b40fbcc1cdd823e888c84e7ddee27a1293cea6a54804b",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/113.sql",
+      "sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/114.sql",
+      "sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/115.sql",
+      "sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/116.sql",
+      "sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/117.sql",
+      "sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/118.sql",
+      "sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/119.sql",
+      "sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/120.sql",
+      "sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/administration/121.sql",
+      "sha256": "97ab05cf5b97af4000336869cc7aa9931630f34439a41adbed1472f4152f9271",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "84c2b7d34fee8469eb35d90e2c3b31a80352c5d3a4b71a288ee9228a1f3007ab",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/apac-line_b80-catalog.json",
+      "sha256": "84c2b7d34fee8469eb35d90e2c3b31a80352c5d3a4b71a288ee9228a1f3007ab",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "8c3f53beeade63cd43f922ff338648f81e26d162e5dd94f0f2b7d1a620527557",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/apac-line_b80-key-map.json",
+      "sha256": "8c3f53beeade63cd43f922ff338648f81e26d162e5dd94f0f2b7d1a620527557",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "1cbabbfe3c8517338098d38ae6d33295aa78b755deef6878843a6c205c5fb4fb",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/apac-mapping.json",
+      "sha256": "1cbabbfe3c8517338098d38ae6d33295aa78b755deef6878843a6c205c5fb4fb",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "dfb8be1147569077af71ca845d2c77644df518f08d7667aa46c0a8dae3f45b64",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/apac-node-roster.json",
+      "sha256": "dfb8be1147569077af71ca845d2c77644df518f08d7667aa46c0a8dae3f45b64",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "e913ee3b6e44561f41c7da1140df49cf0652967b7e5933d5f97e56d1de4b8744",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/apac-stock_one-catalog.json",
+      "sha256": "e913ee3b6e44561f41c7da1140df49cf0652967b7e5933d5f97e56d1de4b8744",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "01b5bb92decc0ef479c27ce26b9b33b2cf6d27c5fb384236a19a35e342163106",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/apac-stock_split-catalog.json",
+      "sha256": "01b5bb92decc0ef479c27ce26b9b33b2cf6d27c5fb384236a19a35e342163106",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "bb94da9fd48fed60b760570531d4a21a0437ae66509ea32892a36910aa1020d3",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/apac-stock_split-key-map.json",
+      "sha256": "bb94da9fd48fed60b760570531d4a21a0437ae66509ea32892a36910aa1020d3",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "3b5e6e768cf5c8a049c75d8ef7e8428c6d2488f3f091fa9ce79a6051c0495d35",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/attempts.json",
+      "sha256": "3b5e6e768cf5c8a049c75d8ef7e8428c6d2488f3f091fa9ce79a6051c0495d35",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "416734aab95593b159c8c3e5ce99222de38e35a4ce3c980dc6d625d311ace6ee",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/artifact-index.json",
+      "sha256": "416734aab95593b159c8c3e5ce99222de38e35a4ce3c980dc6d625d311ace6ee",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "25780e1fe431eba0a065923c35dd7a09400d05599b63876c62949a5d39741d4b",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/capture/node-health.json.gz",
+      "sha256": "b46909f05779f861d727b8c921d2358af8fc4c5ef2fca7edb3c8bd43f3f3178f",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "74c431da63acc6a9a4706dbb7260725edffc9136414fa8598b053904901791cf",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/capture/nodes/apac-coord-1/20261010T122037.504225Z--h1-macro-technical-t09--apac-coord-1/postgres-hook-events.json.gz",
+      "sha256": "25504e726b59b52b309e7131d96cebe77a131767bacb62c2427670928b86e488",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "1d0b60c48bd1883898fc3f9aca1d3ec4b8cb12ba97e26253cbdbf16dd3733b83",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/capture/nodes/apac-worker-1/20261010T122037.504225Z--h1-macro-technical-t09--apac-worker-1/postgres-hook-events.json.gz",
+      "sha256": "a5dd774a8ee12cbb647d2f849b49cf10c3f2549e03c44aa8f29182b6506f24c4",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "65e746aad2837aed9f3a41fd3bbae9ab2fc4f885ba1d10c11082cfd737bddf12",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/capture/nodes/apac-worker-2/20261010T122037.504225Z--h1-macro-technical-t09--apac-worker-2/postgres-hook-events.json.gz",
+      "sha256": "9cbe07710334230f281c867a4eb3143b1b13bbcc2e8941c78ecff128892c13d5",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "fb7c7590a29fd4f91b1ef9ff273206936b1fa077e4b50f56a00bc4dc62b8b364",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/capture/nodes/eu-analytics-1/20261010T122037.504225Z--h1-macro-technical-t09--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "6337494f5c9f33ec3490ebaa61a65511d84d35e46ec50f7bd08ab010ff7a8c86",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "389180b179ec71684a490afef45ea8de1b2bf06fe03451adfa8e59b207d3297e",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/capture/nodes/eu-coord-1/20261010T122037.504225Z--h1-macro-technical-t09--eu-coord-1/postgres-hook-events.json.gz",
+      "sha256": "9643405d5dbd3bfe501919b01ac61b20649b42aea0b0ade38fb3d96c395c1994",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "36d6d07d0e393c3191a9e089a3b6e2cd6f17d254557cf29bea422811fafd675a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/capture/nodes/eu-worker-1/20261010T122037.504225Z--h1-macro-technical-t09--eu-worker-1/postgres-hook-events.json.gz",
+      "sha256": "e56401a6487bfd42894bcbb596478935ac38d8de566c513f0ee3b27201b692f6",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "dcb385636a9dc372e55f6d89a7ba8f2250777aa1ad3f754f301a40b90ce9859c",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/capture/nodes/eu-worker-2/20261010T122037.504225Z--h1-macro-technical-t09--eu-worker-2/postgres-hook-events.json.gz",
+      "sha256": "b0263b567d918fa06f048e916dbc5757b7d21dff37b93d25aef27152f2f1ff7f",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "8a555a2f26b1d83a7260a920935e4135eb26d311496fa4cf84198f980b7b6062",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/capture/nodes/us-coord-1/20261010T122037.504225Z--h1-macro-technical-t09--us-coord-1/postgres-hook-events.json.gz",
+      "sha256": "0543fd1d34b1051e28872c3a285162ef688356380b33758d2aa05728c5e11dd3",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "930a5154d2073743d03708942aa335c67990e50f881db8e4e811f6bc0dc9c2a8",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/capture/nodes/us-worker-1/20261010T122037.504225Z--h1-macro-technical-t09--us-worker-1/postgres-hook-events.json.gz",
+      "sha256": "3bd673f2c5ad70a6bc21cbe9ef84a5718e33a69ff1821d99f082f37d33388651",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "e94b808908baf661f65968b77e9beadccf7be82141771d939ca22bcea8678c3e",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/capture/nodes/us-worker-2/20261010T122037.504225Z--h1-macro-technical-t09--us-worker-2/postgres-hook-events.json.gz",
+      "sha256": "6dc2f918e810fa686876d29c7382e13f58f4804de885e4aa5ae9b8ca3f463889",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "d8a40b59d96ea45d3ed7d8a273855f9393b11948ee193626d392f75e1625d988",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/execution/execution.json.gz",
+      "sha256": "b1e1ea053b0db4c36df4859be5392b1d456258c1d6b371d83950a580e156999a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/execution/stderr.log.gz",
+      "sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7fab9ecd9cc92123f005ea94393b417a1ad6b615727c2185aa0ed13bf21f0a33",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/oracle.json",
+      "sha256": "7fab9ecd9cc92123f005ea94393b417a1ad6b615727c2185aa0ed13bf21f0a33",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "2582b57b5d0f3f84d458381b308ace5ada4e9371b2520454159d75690dcdddcb",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/physical-witness.json",
+      "sha256": "2582b57b5d0f3f84d458381b308ace5ada4e9371b2520454159d75690dcdddcb",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f22597062cc3bb2f1663e418a2a78fa6ca6bef77e5d695f1ab67a9b771b48554",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/plan-inventory.json",
+      "sha256": "f22597062cc3bb2f1663e418a2a78fa6ca6bef77e5d695f1ab67a9b771b48554",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f365623e28932badc2accd0a4a6c014239f90ebb31ed9c81cf9277737e9a7e35",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/request.json",
+      "sha256": "f365623e28932badc2accd0a4a6c014239f90ebb31ed9c81cf9277737e9a7e35",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "15c875abac398bd883626616fd01f10ec2647e6001e0768cb26297e41488bfe2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/resources-after.json",
+      "sha256": "15c875abac398bd883626616fd01f10ec2647e6001e0768cb26297e41488bfe2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "d9d44079a9ae03fdc29323f00e330ad29306051226bf0a7fc5e14b5f6ecbf0ca",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/resources-before.json",
+      "sha256": "d9d44079a9ae03fdc29323f00e330ad29306051226bf0a7fc5e14b5f6ecbf0ca",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "2eaf50f88ea65cf197d960b677576b6f8068f5f984fbe4fbc8220fbac0c7740c",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/run.json",
+      "sha256": "2eaf50f88ea65cf197d960b677576b6f8068f5f984fbe4fbc8220fbac0c7740c",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "fa0a23dbf92cc7188fa69d012739d750c6d99e0b5ec10b2680ffeef40613c3f6",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/source/collector-bundle.json.gz",
+      "sha256": "dd1672cc3c5b635da45efb79f6e8c204e18f01c5c5aba9d547f266aa195e144e",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "5036c741b4c0709cd974c064997c9189fad184d6b11333476b2b795ff0afc9ca",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/captures/T09/trace/trace-document.json.gz",
+      "sha256": "1ee4ac87fb6ad7db3cc3ac0dc571c59681193416d7214f9d123c238d815e5f15",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "a8c4ed36e1da385f621fd30dcb8278fcc2d0a3b7debb4e4c3d2bce0b5e6ddf92",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/cleanup.json",
+      "sha256": "a8c4ed36e1da385f621fd30dcb8278fcc2d0a3b7debb4e4c3d2bce0b5e6ddf92",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f3fb6f0fdb29d98a0c8fac0797077b06ae853392c7899a2b28dee4884414c883",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/controller-system.json",
+      "sha256": "f3fb6f0fdb29d98a0c8fac0797077b06ae853392c7899a2b28dee4884414c883",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "12653a7ab2ea106596d2e71404ff5431bf79c26e76cdc1d95aab9ecb9af77592",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/database-preflight.json",
+      "sha256": "12653a7ab2ea106596d2e71404ff5431bf79c26e76cdc1d95aab9ecb9af77592",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "0ed81a0baf032c3423fe7e06c34d05e9cc8082d69dcd2aad35a0528361e285d7",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/eu-line_b80-catalog.json",
+      "sha256": "0ed81a0baf032c3423fe7e06c34d05e9cc8082d69dcd2aad35a0528361e285d7",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "1e100e6fc3a85a1794f3ee737bd2df9efb6975baf432b5fa7214977d9773b3a6",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/eu-line_b80-key-map.json",
+      "sha256": "1e100e6fc3a85a1794f3ee737bd2df9efb6975baf432b5fa7214977d9773b3a6",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "b5b4be28b68c97919fdda4643ec04a578a97af5dff217b5da01c613d55227edb",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/eu-mapping.json",
+      "sha256": "b5b4be28b68c97919fdda4643ec04a578a97af5dff217b5da01c613d55227edb",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "2008af1046a73183b646fc424fcb2f6f94252fde782a7eed3e487eafd3979064",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/eu-node-roster.json",
+      "sha256": "2008af1046a73183b646fc424fcb2f6f94252fde782a7eed3e487eafd3979064",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "8a48bb5878fd703b33f5bee2b86502af0433091959ce826ee191f10870c231cb",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/eu-stock_one-catalog.json",
+      "sha256": "8a48bb5878fd703b33f5bee2b86502af0433091959ce826ee191f10870c231cb",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "56efe3bd9044604219c3c57d6577b933e0016fef86c2b3b8333190a26f4b1c91",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/eu-stock_split-catalog.json",
+      "sha256": "56efe3bd9044604219c3c57d6577b933e0016fef86c2b3b8333190a26f4b1c91",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "6d732681f2200fc674c5c043f2517ff3d177d61619cb6e13882571b7ce557c3e",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/eu-stock_split-key-map.json",
+      "sha256": "6d732681f2200fc674c5c043f2517ff3d177d61619cb6e13882571b7ce557c3e",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "5221620eab3c164905192f19a9a0f67537cf3f5118653a3236c583dff2d41b90",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/eu-topology.json",
+      "sha256": "5221620eab3c164905192f19a9a0f67537cf3f5118653a3236c583dff2d41b90",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "990abf7cd4a3e1dbe43f12f122e71a06ead6625fdfeb8d0dcbd528b67aaeaf61",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/exchange_capture_contract.py",
+      "sha256": "990abf7cd4a3e1dbe43f12f122e71a06ead6625fdfeb8d0dcbd528b67aaeaf61",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "ab57d94d1f0f1eed675d7710267ee384443dd514ea18faf8d0522ec1a0134852",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/exchange_capture_probe.py",
+      "sha256": "ab57d94d1f0f1eed675d7710267ee384443dd514ea18faf8d0522ec1a0134852",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "8d94aa63fbfdf07d517f5ac169554e14574bef431145b6a9187d04008167b2b8",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/exchange_physical_witness.py",
+      "sha256": "8d94aa63fbfdf07d517f5ac169554e14574bef431145b6a9187d04008167b2b8",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "93910015c5f4a0c2639da1cdd125d9990590fb9f7959c9c345b1eb876eccdb6c",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/fdw_capture_contract.py",
+      "sha256": "93910015c5f4a0c2639da1cdd125d9990590fb9f7959c9c345b1eb876eccdb6c",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "4c79a88f94268beefeb9224e328fa762dad9459742a03bcfc78bfe512b539880",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/fdw_capture_probe.py",
+      "sha256": "4c79a88f94268beefeb9224e328fa762dad9459742a03bcfc78bfe512b539880",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "2ccbf9115cbf5e415f26dd145c61b01e8408f19f777c12582a8658942c2c4c15",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/mapping-provenance.json",
+      "sha256": "2ccbf9115cbf5e415f26dd145c61b01e8408f19f777c12582a8658942c2c4c15",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "4929775e66025abc7a2836ed1cff07c49ece715df020e7c7d5b9de2e1faaa264",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/owned-remote-objects.json",
+      "sha256": "4929775e66025abc7a2836ed1cff07c49ece715df020e7c7d5b9de2e1faaa264",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "1d9299aa975c983399c410cc7944f31bd770a99ba09cba7ce4f2e82374c82db9",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/owned-schemas.json",
+      "sha256": "1d9299aa975c983399c410cc7944f31bd770a99ba09cba7ce4f2e82374c82db9",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "a563a125a638928a7c0e0714abff1ad8b1573942b433c6760067032ddc56d746",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/remote-cleanup.json",
+      "sha256": "a563a125a638928a7c0e0714abff1ad8b1573942b433c6760067032ddc56d746",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "78e0de442503a678017f41a4a0bbb35e49461b04b759d4d860e816ebb977f17f",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/reservation.json",
+      "sha256": "78e0de442503a678017f41a4a0bbb35e49461b04b759d4d860e816ebb977f17f",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f8f8020cde9293adc10663a4085496b69b2e7a9825b1a28e22202034978abfa4",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/resources-before.json",
+      "sha256": "f8f8020cde9293adc10663a4085496b69b2e7a9825b1a28e22202034978abfa4",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "08ea9804b16399f1c9d53f78c481ee1414b59248f920affbd04abd60d76ccdf4",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/schedule.json",
+      "sha256": "08ea9804b16399f1c9d53f78c481ee1414b59248f920affbd04abd60d76ccdf4",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "e37161f246003ac1b1d3a68a826fb72fee1fccd72b079aa3a5cc2498b2163ab2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/streaming-check.json",
+      "sha256": "e37161f246003ac1b1d3a68a826fb72fee1fccd72b079aa3a5cc2498b2163ab2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "ba8e1ab0c569e4af6f7265aaa1efd25df3716f01a007b297e66c06ba6413cb47",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/technical_exchange.py",
+      "sha256": "ba8e1ab0c569e4af6f7265aaa1efd25df3716f01a007b297e66c06ba6413cb47",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "2d4d338e184f865b1eb93bc908eb8f30f9975389d25a486b05fe8b0b99e43015",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/technical_probe.py",
+      "sha256": "2d4d338e184f865b1eb93bc908eb8f30f9975389d25a486b05fe8b0b99e43015",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "023a4aa1e7cd1cff4a61a212ec6ff16841daf46018abdf2a7c64c860b2b91ce9",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/us-line_b80-catalog.json",
+      "sha256": "023a4aa1e7cd1cff4a61a212ec6ff16841daf46018abdf2a7c64c860b2b91ce9",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "d4d2b7cd76b429bcd58fdb5123dc6ed784e245e2c3705097a16402934174261e",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/us-line_b80-key-map.json",
+      "sha256": "d4d2b7cd76b429bcd58fdb5123dc6ed784e245e2c3705097a16402934174261e",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "27afb1038b1f078b8573bcf86dc12bf1b170ac2a09c11368001bfe1725b1cb33",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/us-mapping.json",
+      "sha256": "27afb1038b1f078b8573bcf86dc12bf1b170ac2a09c11368001bfe1725b1cb33",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "d6e2c6e9d6d9905c593d687f2a8e480602f2cccea05d56b91402e45fcd2e1a24",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/us-node-roster.json",
+      "sha256": "d6e2c6e9d6d9905c593d687f2a8e480602f2cccea05d56b91402e45fcd2e1a24",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "d84ba1243d4b161a32de7f0ca0792e624d696f6d1f0ced70725e053580c6cb89",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/us-stock_one-catalog.json",
+      "sha256": "d84ba1243d4b161a32de7f0ca0792e624d696f6d1f0ced70725e053580c6cb89",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "b502d638ef23c1fa7e4a25087b5ec33468afadd972eb7025abd96455b953e412",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/us-stock_split-catalog.json",
+      "sha256": "b502d638ef23c1fa7e4a25087b5ec33468afadd972eb7025abd96455b953e412",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f7279f56aeebdcfda1bfe7a36e5e4efc2e570b9d111006a62feae4a62f25e5aa",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-06-exchange-loopback/us-stock_split-key-map.json",
+      "sha256": "f7279f56aeebdcfda1bfe7a36e5e4efc2e570b9d111006a62feae4a62f25e5aa",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f89c9d3e71708f0dd2f2932f75543102dd2f895cb9575da0b51c2301d92fec06",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/checksums.json",
+      "sha256": "f89c9d3e71708f0dd2f2932f75543102dd2f895cb9575da0b51c2301d92fec06",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/001.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/002.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/003.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/004.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/005.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/006.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/007.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/008.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/009.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/010.sql",
+      "sha256": "669d4f74eae098f3786272a823db9ba021513a7fc7a5c608b93697dd0197002a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "97b27eebd3c012585fc7291bbeda2af9f30bf434b42037c19ae7c44d98cafc22",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/011.sql",
+      "sha256": "97b27eebd3c012585fc7291bbeda2af9f30bf434b42037c19ae7c44d98cafc22",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "86c8029d98f23392985423df216b869145a423d684a36360678903283fbf63b7",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/012.sql",
+      "sha256": "86c8029d98f23392985423df216b869145a423d684a36360678903283fbf63b7",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "d31ab8add8ba8cbc63686d7e79622268458c77324875aaf73c7a4152fee0eca2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/013.sql",
+      "sha256": "d31ab8add8ba8cbc63686d7e79622268458c77324875aaf73c7a4152fee0eca2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7da39d10ae2ef9774fcc108468d7e6da685b3b5658789edceab82b5d1882dbeb",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/014.sql",
+      "sha256": "7da39d10ae2ef9774fcc108468d7e6da685b3b5658789edceab82b5d1882dbeb",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "d31ab8add8ba8cbc63686d7e79622268458c77324875aaf73c7a4152fee0eca2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/015.sql",
+      "sha256": "d31ab8add8ba8cbc63686d7e79622268458c77324875aaf73c7a4152fee0eca2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7da39d10ae2ef9774fcc108468d7e6da685b3b5658789edceab82b5d1882dbeb",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/016.sql",
+      "sha256": "7da39d10ae2ef9774fcc108468d7e6da685b3b5658789edceab82b5d1882dbeb",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "d31ab8add8ba8cbc63686d7e79622268458c77324875aaf73c7a4152fee0eca2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/017.sql",
+      "sha256": "d31ab8add8ba8cbc63686d7e79622268458c77324875aaf73c7a4152fee0eca2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7da39d10ae2ef9774fcc108468d7e6da685b3b5658789edceab82b5d1882dbeb",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/018.sql",
+      "sha256": "7da39d10ae2ef9774fcc108468d7e6da685b3b5658789edceab82b5d1882dbeb",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "d31ab8add8ba8cbc63686d7e79622268458c77324875aaf73c7a4152fee0eca2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/019.sql",
+      "sha256": "d31ab8add8ba8cbc63686d7e79622268458c77324875aaf73c7a4152fee0eca2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "2d0580004c077200fa328bf513f812b601d5e2d3e6de3a55509385cb3201fce9",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/020.sql",
+      "sha256": "2d0580004c077200fa328bf513f812b601d5e2d3e6de3a55509385cb3201fce9",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7eb7fa91033d2b0cd0e270a95131de472f5a333486292def29c74ae8c0932280",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/021.sql",
+      "sha256": "7eb7fa91033d2b0cd0e270a95131de472f5a333486292def29c74ae8c0932280",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "fc2740aa6161f4f75a6d83e6bbeba7e13ed60c7318c68ca62fda36ac557b7d22",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/022.sql",
+      "sha256": "fc2740aa6161f4f75a6d83e6bbeba7e13ed60c7318c68ca62fda36ac557b7d22",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "b69232d6b12356cd6f4712c5747291321f5a4d846bb52edbc1f81b83a4525506",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/023.sql",
+      "sha256": "b69232d6b12356cd6f4712c5747291321f5a4d846bb52edbc1f81b83a4525506",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "0d46e9c1aa3f16ef58de2bfda8e35d2502f6674e9fc6372ea076b30d4a0cf577",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/024.sql",
+      "sha256": "0d46e9c1aa3f16ef58de2bfda8e35d2502f6674e9fc6372ea076b30d4a0cf577",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "bae5a0cb52b059f3d81db1e81f3ba3c09e2cb24b30b4f08e5767e8a36bb4cb0f",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/025.sql",
+      "sha256": "bae5a0cb52b059f3d81db1e81f3ba3c09e2cb24b30b4f08e5767e8a36bb4cb0f",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "88a83149d42d8b4480167a0da5d07d65d00f8a24c95d4608808cbedb8a2ed5bf",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/026.sql",
+      "sha256": "88a83149d42d8b4480167a0da5d07d65d00f8a24c95d4608808cbedb8a2ed5bf",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f13e6a86a1c515e7f081b9f532402c7cc7445f81662dfe0d93670689e6c308ad",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/027.sql",
+      "sha256": "f13e6a86a1c515e7f081b9f532402c7cc7445f81662dfe0d93670689e6c308ad",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "a6da3601599ee065e90de70f49dee2009e0813e164a8928488ee44ac4c37f73e",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/028.sql",
+      "sha256": "a6da3601599ee065e90de70f49dee2009e0813e164a8928488ee44ac4c37f73e",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7eb7fa91033d2b0cd0e270a95131de472f5a333486292def29c74ae8c0932280",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/029.sql",
+      "sha256": "7eb7fa91033d2b0cd0e270a95131de472f5a333486292def29c74ae8c0932280",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "fc2740aa6161f4f75a6d83e6bbeba7e13ed60c7318c68ca62fda36ac557b7d22",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/030.sql",
+      "sha256": "fc2740aa6161f4f75a6d83e6bbeba7e13ed60c7318c68ca62fda36ac557b7d22",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "b69232d6b12356cd6f4712c5747291321f5a4d846bb52edbc1f81b83a4525506",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/031.sql",
+      "sha256": "b69232d6b12356cd6f4712c5747291321f5a4d846bb52edbc1f81b83a4525506",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "0d46e9c1aa3f16ef58de2bfda8e35d2502f6674e9fc6372ea076b30d4a0cf577",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/032.sql",
+      "sha256": "0d46e9c1aa3f16ef58de2bfda8e35d2502f6674e9fc6372ea076b30d4a0cf577",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "bae5a0cb52b059f3d81db1e81f3ba3c09e2cb24b30b4f08e5767e8a36bb4cb0f",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/033.sql",
+      "sha256": "bae5a0cb52b059f3d81db1e81f3ba3c09e2cb24b30b4f08e5767e8a36bb4cb0f",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "88a83149d42d8b4480167a0da5d07d65d00f8a24c95d4608808cbedb8a2ed5bf",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/034.sql",
+      "sha256": "88a83149d42d8b4480167a0da5d07d65d00f8a24c95d4608808cbedb8a2ed5bf",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f13e6a86a1c515e7f081b9f532402c7cc7445f81662dfe0d93670689e6c308ad",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/035.sql",
+      "sha256": "f13e6a86a1c515e7f081b9f532402c7cc7445f81662dfe0d93670689e6c308ad",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "a6da3601599ee065e90de70f49dee2009e0813e164a8928488ee44ac4c37f73e",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/036.sql",
+      "sha256": "a6da3601599ee065e90de70f49dee2009e0813e164a8928488ee44ac4c37f73e",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7eb7fa91033d2b0cd0e270a95131de472f5a333486292def29c74ae8c0932280",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/037.sql",
+      "sha256": "7eb7fa91033d2b0cd0e270a95131de472f5a333486292def29c74ae8c0932280",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "fc2740aa6161f4f75a6d83e6bbeba7e13ed60c7318c68ca62fda36ac557b7d22",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/038.sql",
+      "sha256": "fc2740aa6161f4f75a6d83e6bbeba7e13ed60c7318c68ca62fda36ac557b7d22",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "b69232d6b12356cd6f4712c5747291321f5a4d846bb52edbc1f81b83a4525506",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/039.sql",
+      "sha256": "b69232d6b12356cd6f4712c5747291321f5a4d846bb52edbc1f81b83a4525506",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "0d46e9c1aa3f16ef58de2bfda8e35d2502f6674e9fc6372ea076b30d4a0cf577",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/040.sql",
+      "sha256": "0d46e9c1aa3f16ef58de2bfda8e35d2502f6674e9fc6372ea076b30d4a0cf577",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "bae5a0cb52b059f3d81db1e81f3ba3c09e2cb24b30b4f08e5767e8a36bb4cb0f",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/041.sql",
+      "sha256": "bae5a0cb52b059f3d81db1e81f3ba3c09e2cb24b30b4f08e5767e8a36bb4cb0f",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "88a83149d42d8b4480167a0da5d07d65d00f8a24c95d4608808cbedb8a2ed5bf",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/042.sql",
+      "sha256": "88a83149d42d8b4480167a0da5d07d65d00f8a24c95d4608808cbedb8a2ed5bf",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "dd768acb1336a10eee21c8b529334955d681901e4747354021fede46065828f4",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/043.sql",
+      "sha256": "dd768acb1336a10eee21c8b529334955d681901e4747354021fede46065828f4",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "a6da3601599ee065e90de70f49dee2009e0813e164a8928488ee44ac4c37f73e",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/044.sql",
+      "sha256": "a6da3601599ee065e90de70f49dee2009e0813e164a8928488ee44ac4c37f73e",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/045.sql",
+      "sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "93d88e44165d2763ad7c32bcc370c4759f637477e63d65e4a5c1d7a3a8ac8504",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/046.sql",
+      "sha256": "93d88e44165d2763ad7c32bcc370c4759f637477e63d65e4a5c1d7a3a8ac8504",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/047.sql",
+      "sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/048.sql",
+      "sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "c02beef57a3401e633f3787f76293890bc92a8e3789f49a9e96d65b6d5208ac4",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/049.sql",
+      "sha256": "c02beef57a3401e633f3787f76293890bc92a8e3789f49a9e96d65b6d5208ac4",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/050.sql",
+      "sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/051.sql",
+      "sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "3a3451ea90b3915ece6f43b9f40da627949acefbe0a691a54f7df2819b280420",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/052.sql",
+      "sha256": "3a3451ea90b3915ece6f43b9f40da627949acefbe0a691a54f7df2819b280420",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/053.sql",
+      "sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/054.sql",
+      "sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "acbe58dafc522094d29b98ea640e5067e9c6ebb52b5275e22b0df267af0aa9b5",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/055.sql",
+      "sha256": "acbe58dafc522094d29b98ea640e5067e9c6ebb52b5275e22b0df267af0aa9b5",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/056.sql",
+      "sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/057.sql",
+      "sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "1990724a01c728e16f3b84420b2b76069b34e7b1fe8f7913b4bbcf60cff568a9",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/058.sql",
+      "sha256": "1990724a01c728e16f3b84420b2b76069b34e7b1fe8f7913b4bbcf60cff568a9",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/059.sql",
+      "sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/060.sql",
+      "sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "872688fd2cbfbcb1bb6503b0a3473931cca263ac03d0631f88bbbb7d72ad8a09",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/061.sql",
+      "sha256": "872688fd2cbfbcb1bb6503b0a3473931cca263ac03d0631f88bbbb7d72ad8a09",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/062.sql",
+      "sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/063.sql",
+      "sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "288d5f927c277684541e6550c64822005a46b97c11d64e98e6d74678ccff4de1",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/064.sql",
+      "sha256": "288d5f927c277684541e6550c64822005a46b97c11d64e98e6d74678ccff4de1",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/065.sql",
+      "sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/066.sql",
+      "sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "a17e6c19b3548d2010bdd0e8f1454800b586d98697ce6a4e49a4e77f853cfdb2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/067.sql",
+      "sha256": "a17e6c19b3548d2010bdd0e8f1454800b586d98697ce6a4e49a4e77f853cfdb2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/068.sql",
+      "sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/069.sql",
+      "sha256": "7f4f32c26e35cba0dbfcfd98f94a8a4746cdb5b60db4b49978a894e119a81bb2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "60fc5384fe104cfb92652a3bd07b56c964352590d7f0f40855a700e01ef37c8f",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/070.sql",
+      "sha256": "60fc5384fe104cfb92652a3bd07b56c964352590d7f0f40855a700e01ef37c8f",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/071.sql",
+      "sha256": "395c392d69caa8ae03160b21b0498ed95933b579db7a6fe4f08467cd8723c841",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "cfc714c3318cccaad467971d7c2c4a86f4823ceb8f14f422ec55886aa841e62e",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/072.sql",
+      "sha256": "cfc714c3318cccaad467971d7c2c4a86f4823ceb8f14f422ec55886aa841e62e",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "5afe9052173d9d8405097b461d26d3fefbac560dac60e0657fc11bbeb15d4885",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/073.sql",
+      "sha256": "5afe9052173d9d8405097b461d26d3fefbac560dac60e0657fc11bbeb15d4885",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "487ccd477732a8bcfcdec85385b1037291d92702cc2f4ec993385deaf01f8b2f",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/074.sql",
+      "sha256": "487ccd477732a8bcfcdec85385b1037291d92702cc2f4ec993385deaf01f8b2f",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "077ffc892dc5000e4fe8d2ee2e1ee560ded57e428fe3372d58028c535de5fbb5",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/075.sql",
+      "sha256": "077ffc892dc5000e4fe8d2ee2e1ee560ded57e428fe3372d58028c535de5fbb5",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "3b3160b6e08c935813b1a75c4c05f0355258dafa8bcec9abc33cd4a425938cb9",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/076.sql",
+      "sha256": "3b3160b6e08c935813b1a75c4c05f0355258dafa8bcec9abc33cd4a425938cb9",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "1444b72931a81f22a94d0eaf59b8e7eaff2610858a7fd7147d657db2d5fa8a23",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/077.sql",
+      "sha256": "1444b72931a81f22a94d0eaf59b8e7eaff2610858a7fd7147d657db2d5fa8a23",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "ff7fee54361a1c5c09bd21b0c86121a9d13becf04873e6c75a79c118c6aa79db",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/078.sql",
+      "sha256": "ff7fee54361a1c5c09bd21b0c86121a9d13becf04873e6c75a79c118c6aa79db",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "3f1297d1b6b044beb0c80f366ea19f004f5b5864702219f71af5bc7ad0f2baeb",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/079.sql",
+      "sha256": "3f1297d1b6b044beb0c80f366ea19f004f5b5864702219f71af5bc7ad0f2baeb",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "54624b107d89336a41cdfeeed24e24a5d3f8de3a7da311d8144d17384ba762ce",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/080.sql",
+      "sha256": "54624b107d89336a41cdfeeed24e24a5d3f8de3a7da311d8144d17384ba762ce",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "96210e30f6b6e7cd4480dce324fc1f68d26ba0d648db28140c61da93502490b0",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/081.sql",
+      "sha256": "96210e30f6b6e7cd4480dce324fc1f68d26ba0d648db28140c61da93502490b0",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "da00059e7ca45ff1965107fc41abb52c4f2aef20b0362a5d5d33fd9e51623502",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/082.sql",
+      "sha256": "da00059e7ca45ff1965107fc41abb52c4f2aef20b0362a5d5d33fd9e51623502",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "00f979fec8a074c4fff3201e3ada403b4a619869feb3e08323e8cd5d44488a25",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/083.sql",
+      "sha256": "00f979fec8a074c4fff3201e3ada403b4a619869feb3e08323e8cd5d44488a25",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "ea3dc0487b0de7c6c7103e44223f3bef4ef849ef736660e4a16f30ec4da5829b",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/084.sql",
+      "sha256": "ea3dc0487b0de7c6c7103e44223f3bef4ef849ef736660e4a16f30ec4da5829b",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "3080d9f8ab474fed15083dc6b34901af81f12ae2b88228df23395351fbad5711",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/085.sql",
+      "sha256": "3080d9f8ab474fed15083dc6b34901af81f12ae2b88228df23395351fbad5711",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "1444b72931a81f22a94d0eaf59b8e7eaff2610858a7fd7147d657db2d5fa8a23",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/086.sql",
+      "sha256": "1444b72931a81f22a94d0eaf59b8e7eaff2610858a7fd7147d657db2d5fa8a23",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "4f905f42d688afa033e95dfb52b75fc9f87e7500a058c7d1e70c7c3149f3851a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/087.sql",
+      "sha256": "4f905f42d688afa033e95dfb52b75fc9f87e7500a058c7d1e70c7c3149f3851a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "01e586d3e8fbd5b1e094c7acc64508754f5652c954dfa48ca2e675e236806997",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/088.sql",
+      "sha256": "01e586d3e8fbd5b1e094c7acc64508754f5652c954dfa48ca2e675e236806997",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "8cf217a2c7a88a2b9d1f9643f92fc59913fd5b81c38c4831d928f924d5366649",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/089.sql",
+      "sha256": "8cf217a2c7a88a2b9d1f9643f92fc59913fd5b81c38c4831d928f924d5366649",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f4a5bca8472e9cf8c73afa8684d054176df3515ded2619a4bf96cacf863a5cd2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/090.sql",
+      "sha256": "f4a5bca8472e9cf8c73afa8684d054176df3515ded2619a4bf96cacf863a5cd2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "710cbe7aa627662059d9b7bf573e4be6cdea31a72138971133e4a49752904869",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/091.sql",
+      "sha256": "710cbe7aa627662059d9b7bf573e4be6cdea31a72138971133e4a49752904869",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "ea3dc0487b0de7c6c7103e44223f3bef4ef849ef736660e4a16f30ec4da5829b",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/092.sql",
+      "sha256": "ea3dc0487b0de7c6c7103e44223f3bef4ef849ef736660e4a16f30ec4da5829b",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "3080d9f8ab474fed15083dc6b34901af81f12ae2b88228df23395351fbad5711",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/093.sql",
+      "sha256": "3080d9f8ab474fed15083dc6b34901af81f12ae2b88228df23395351fbad5711",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "1444b72931a81f22a94d0eaf59b8e7eaff2610858a7fd7147d657db2d5fa8a23",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/094.sql",
+      "sha256": "1444b72931a81f22a94d0eaf59b8e7eaff2610858a7fd7147d657db2d5fa8a23",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "4f905f42d688afa033e95dfb52b75fc9f87e7500a058c7d1e70c7c3149f3851a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/095.sql",
+      "sha256": "4f905f42d688afa033e95dfb52b75fc9f87e7500a058c7d1e70c7c3149f3851a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "01e586d3e8fbd5b1e094c7acc64508754f5652c954dfa48ca2e675e236806997",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/096.sql",
+      "sha256": "01e586d3e8fbd5b1e094c7acc64508754f5652c954dfa48ca2e675e236806997",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "8cf217a2c7a88a2b9d1f9643f92fc59913fd5b81c38c4831d928f924d5366649",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/097.sql",
+      "sha256": "8cf217a2c7a88a2b9d1f9643f92fc59913fd5b81c38c4831d928f924d5366649",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f4a5bca8472e9cf8c73afa8684d054176df3515ded2619a4bf96cacf863a5cd2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/098.sql",
+      "sha256": "f4a5bca8472e9cf8c73afa8684d054176df3515ded2619a4bf96cacf863a5cd2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "710cbe7aa627662059d9b7bf573e4be6cdea31a72138971133e4a49752904869",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/099.sql",
+      "sha256": "710cbe7aa627662059d9b7bf573e4be6cdea31a72138971133e4a49752904869",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "ea3dc0487b0de7c6c7103e44223f3bef4ef849ef736660e4a16f30ec4da5829b",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/100.sql",
+      "sha256": "ea3dc0487b0de7c6c7103e44223f3bef4ef849ef736660e4a16f30ec4da5829b",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "3080d9f8ab474fed15083dc6b34901af81f12ae2b88228df23395351fbad5711",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/101.sql",
+      "sha256": "3080d9f8ab474fed15083dc6b34901af81f12ae2b88228df23395351fbad5711",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "1444b72931a81f22a94d0eaf59b8e7eaff2610858a7fd7147d657db2d5fa8a23",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/102.sql",
+      "sha256": "1444b72931a81f22a94d0eaf59b8e7eaff2610858a7fd7147d657db2d5fa8a23",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "4f905f42d688afa033e95dfb52b75fc9f87e7500a058c7d1e70c7c3149f3851a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/103.sql",
+      "sha256": "4f905f42d688afa033e95dfb52b75fc9f87e7500a058c7d1e70c7c3149f3851a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "01e586d3e8fbd5b1e094c7acc64508754f5652c954dfa48ca2e675e236806997",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/104.sql",
+      "sha256": "01e586d3e8fbd5b1e094c7acc64508754f5652c954dfa48ca2e675e236806997",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "8cf217a2c7a88a2b9d1f9643f92fc59913fd5b81c38c4831d928f924d5366649",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/105.sql",
+      "sha256": "8cf217a2c7a88a2b9d1f9643f92fc59913fd5b81c38c4831d928f924d5366649",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f4a5bca8472e9cf8c73afa8684d054176df3515ded2619a4bf96cacf863a5cd2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/106.sql",
+      "sha256": "f4a5bca8472e9cf8c73afa8684d054176df3515ded2619a4bf96cacf863a5cd2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "710cbe7aa627662059d9b7bf573e4be6cdea31a72138971133e4a49752904869",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/107.sql",
+      "sha256": "710cbe7aa627662059d9b7bf573e4be6cdea31a72138971133e4a49752904869",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "ea3dc0487b0de7c6c7103e44223f3bef4ef849ef736660e4a16f30ec4da5829b",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/108.sql",
+      "sha256": "ea3dc0487b0de7c6c7103e44223f3bef4ef849ef736660e4a16f30ec4da5829b",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "3080d9f8ab474fed15083dc6b34901af81f12ae2b88228df23395351fbad5711",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/109.sql",
+      "sha256": "3080d9f8ab474fed15083dc6b34901af81f12ae2b88228df23395351fbad5711",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "95cc12dc3989226cb8f9df9fffa726f03936f7278e559fe524d953fe330d022a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/110.sql",
+      "sha256": "95cc12dc3989226cb8f9df9fffa726f03936f7278e559fe524d953fe330d022a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "1223a0e8463589565e12d6419e5e86da164899345363c829e095ba5d2603587d",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/111.sql",
+      "sha256": "1223a0e8463589565e12d6419e5e86da164899345363c829e095ba5d2603587d",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "a18a3efa964cfbe5a83051c819d40963f62d2b9bc391f33ca20677c1ff309239",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/112.sql",
+      "sha256": "a18a3efa964cfbe5a83051c819d40963f62d2b9bc391f33ca20677c1ff309239",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/113.sql",
+      "sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/114.sql",
+      "sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/115.sql",
+      "sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/116.sql",
+      "sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/117.sql",
+      "sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/118.sql",
+      "sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/119.sql",
+      "sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/120.sql",
+      "sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/administration/121.sql",
+      "sha256": "848a8262e36f2aa83c2f0af2112e3ec2b18f9e769aa2769d2510b21234466412",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "75f2e312c6c5e6b8c26145112462f2f8a709f1e0ad002ef713164d1b169364c3",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/apac-line_b80-catalog.json",
+      "sha256": "75f2e312c6c5e6b8c26145112462f2f8a709f1e0ad002ef713164d1b169364c3",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "bd361bdb725ecb4eb5fc4e5b152c6c7749510b024947db35b978b361cf6eb697",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/apac-line_b80-key-map.json",
+      "sha256": "bd361bdb725ecb4eb5fc4e5b152c6c7749510b024947db35b978b361cf6eb697",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "d90c848fa38a9ce542e8bb150de8b355fd5a3cb5641bf2b7b9bd6a80067b58e3",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/apac-mapping.json",
+      "sha256": "d90c848fa38a9ce542e8bb150de8b355fd5a3cb5641bf2b7b9bd6a80067b58e3",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "dfb8be1147569077af71ca845d2c77644df518f08d7667aa46c0a8dae3f45b64",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/apac-node-roster.json",
+      "sha256": "dfb8be1147569077af71ca845d2c77644df518f08d7667aa46c0a8dae3f45b64",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "c91eb919e765a192d3563d6f65c03024731468aa1f0457c52fbc43cef61f8da3",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/apac-stock_one-catalog.json",
+      "sha256": "c91eb919e765a192d3563d6f65c03024731468aa1f0457c52fbc43cef61f8da3",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7af0e25e34de9c0e48e34539d1a3576bffa25e9097db0e7be18c55cc76cfb879",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/apac-stock_split-catalog.json",
+      "sha256": "7af0e25e34de9c0e48e34539d1a3576bffa25e9097db0e7be18c55cc76cfb879",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "1338fe7b38308b300b2975e2a3f9fe2ce7599737bfe20b23e58cea1ae0ae17e3",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/apac-stock_split-key-map.json",
+      "sha256": "1338fe7b38308b300b2975e2a3f9fe2ce7599737bfe20b23e58cea1ae0ae17e3",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "d34385ab2cb4be3c3d2d6741317f41d4cb136e21a92d49222093fd200aabaf56",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/attempts.json",
+      "sha256": "d34385ab2cb4be3c3d2d6741317f41d4cb136e21a92d49222093fd200aabaf56",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "8ae656a79c4a0dd673c20974e166b36149bd9bfcce9af22ddba8cefeceb772fd",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/artifact-index.json",
+      "sha256": "8ae656a79c4a0dd673c20974e166b36149bd9bfcce9af22ddba8cefeceb772fd",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "1b5d39b90503e71ea21c820f0d70cd10e5e91d31593590614857563b3adf53ed",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/capture/node-health.json.gz",
+      "sha256": "ab727fd543e784dacde399b14dcab0a86765afda0d3586ad1f5ace827a21ca49",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "36ced7fa9986a591cde08ff36d1595e2e8723c8ddb523813fdb761791cda5832",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/capture/nodes/apac-coord-1/20261010T122910.131402Z--h1-macro-technical-t10--apac-coord-1/postgres-hook-events.json.gz",
+      "sha256": "26d7ac690b49fa0290e29b0b6816da51a4798756982874d796d82bb591013774",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7f6d1804f41a3436e8e140252a79cab1c175a9da633dce3132f514b26e840d58",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/capture/nodes/apac-worker-1/20261010T122910.131402Z--h1-macro-technical-t10--apac-worker-1/postgres-hook-events.json.gz",
+      "sha256": "cd341240c7b2818b9b150af8c48b6cb981d429aa169705bb914a45283d7d5c68",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "04c5fa1e1f10beefc419748efc3a54acd14c159850668eae74825fae1c18e6e8",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/capture/nodes/apac-worker-2/20261010T122910.131402Z--h1-macro-technical-t10--apac-worker-2/postgres-hook-events.json.gz",
+      "sha256": "014f601752df82472fd96a342846dfd61acd2b3cfd1e70af316f16a3e0954ec0",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f1d6fd0d0752e3e2fd9ec95dc40cbbd65ff3ad3eb468aa9ea48cebb5d6145298",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/capture/nodes/eu-analytics-1/20261010T122910.131402Z--h1-macro-technical-t10--eu-analytics-1/postgres-hook-events.json.gz",
+      "sha256": "2f96108e63587c8fd2c899655e7208f1ca63c9ff32c02f29e5b39485d1d2b6b1",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "a7b3e1f9fbb9decf68975fa643c2a352a609deac3d4098c16b5946ab8f5404bb",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/capture/nodes/eu-coord-1/20261010T122910.131402Z--h1-macro-technical-t10--eu-coord-1/postgres-hook-events.json.gz",
+      "sha256": "f8a1348e242f2a37bb89754ee4970b59bc7ee91c5caad8f52d069ea29784bc0a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "6834bd1a8bde708770717b859703288dcb1db13516cc57a0f258d46e3754bebf",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/capture/nodes/eu-worker-1/20261010T122910.131402Z--h1-macro-technical-t10--eu-worker-1/postgres-hook-events.json.gz",
+      "sha256": "a01e183272a4bbfd9da6bacf9094a143f8b679eae4730778ff27518fc01cee40",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "3cc25745c8e5f43987ec080478def81d7dfadf0ac1c387504aaba87c2967ade7",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/capture/nodes/eu-worker-2/20261010T122910.131402Z--h1-macro-technical-t10--eu-worker-2/postgres-hook-events.json.gz",
+      "sha256": "c7783e9eb691639dabced2e80e6adebe5c22a2f5a2105a95bd9b68a782646af0",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "93dac7057be31f259a586205b876ed44d0f355af1a93b7d5da151518abe8b6aa",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/capture/nodes/us-coord-1/20261010T122910.131402Z--h1-macro-technical-t10--us-coord-1/postgres-hook-events.json.gz",
+      "sha256": "27db8d5025b37056751f544abdbbab8b60540263985ce1d51e46742a80989774",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7b98f8458bebc0c01d6cb4f48fe208d11b01a8c9d15f3f26c6759c367289c34e",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/capture/nodes/us-worker-1/20261010T122910.131402Z--h1-macro-technical-t10--us-worker-1/postgres-hook-events.json.gz",
+      "sha256": "03addc1a0ea6e339308a6e37675d53cf4bdd06e3775c5b9a95a27e56705184f1",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "eb67533a64f3c51aff5e60afb67967e7ea05049d4d72234da806ffcc97cc3585",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/capture/nodes/us-worker-2/20261010T122910.131402Z--h1-macro-technical-t10--us-worker-2/postgres-hook-events.json.gz",
+      "sha256": "8b3a0efbc435813d63099770084fe95a61307a79f98af9829ec5af2b3608622a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7b696f795dec4b068df8e5de86381b0bf976c788aa80227067af9e0cc9e12bc9",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/execution/execution.json.gz",
+      "sha256": "49dc7ebf1d6b142ff207c574c5f7df2d3dd931be97ede1dad587e4609fa069ef",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/execution/stderr.log.gz",
+      "sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "7fab9ecd9cc92123f005ea94393b417a1ad6b615727c2185aa0ed13bf21f0a33",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/oracle.json",
+      "sha256": "7fab9ecd9cc92123f005ea94393b417a1ad6b615727c2185aa0ed13bf21f0a33",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "76397183f620c68a2e3dc523137a7adfa33c442ad4fa1bd70eb572a030d4b966",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/physical-witness.json",
+      "sha256": "76397183f620c68a2e3dc523137a7adfa33c442ad4fa1bd70eb572a030d4b966",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "bef99be2bcdc2396aba8e0b68150e4c01d004fd8cd278ef0b8a0dc440f154ed0",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/plan-inventory.json",
+      "sha256": "bef99be2bcdc2396aba8e0b68150e4c01d004fd8cd278ef0b8a0dc440f154ed0",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "55e9eccb614b15c7cd949e048c9105e3fca0bef8bab956f63d1bf5e3e36fd627",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/request.json",
+      "sha256": "55e9eccb614b15c7cd949e048c9105e3fca0bef8bab956f63d1bf5e3e36fd627",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "199aac6ec13ac9cefb67762be3e8f6dcff35d5647de64975d01d897ddd5f21d1",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/resources-after.json",
+      "sha256": "199aac6ec13ac9cefb67762be3e8f6dcff35d5647de64975d01d897ddd5f21d1",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "66f99ba73d10c47499d521c27230c2fb6ba3baadea286708d94f469abbef035c",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/resources-before.json",
+      "sha256": "66f99ba73d10c47499d521c27230c2fb6ba3baadea286708d94f469abbef035c",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "8c90991c82a512187bf6f49ea7c7252a4749e27176213e74dcc955d2ff35c68d",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/run.json",
+      "sha256": "8c90991c82a512187bf6f49ea7c7252a4749e27176213e74dcc955d2ff35c68d",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "657ff647dd44c6b7f0d8c4edd7b7f0d842ba11cc51a3583e175f790b8ea48844",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/source/collector-bundle.json.gz",
+      "sha256": "e864a2d7cfc645fdbeeb451ce32ff56ff162498ccf90801737f7505a864c704c",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "2d21daf1e15955e82f737e9748e1466fbc4f36d8be50c7ba503abfd977dc5c26",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/captures/T10/trace/trace-document.json.gz",
+      "sha256": "672d355dc63fd90f8eebbc00886aad07dd7bf6995e018542dbcc867bbc20f93f",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "a8c4ed36e1da385f621fd30dcb8278fcc2d0a3b7debb4e4c3d2bce0b5e6ddf92",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/cleanup.json",
+      "sha256": "a8c4ed36e1da385f621fd30dcb8278fcc2d0a3b7debb4e4c3d2bce0b5e6ddf92",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "a6e2f0a9ea11d8afb6f6846a36e96f360c138bb5760574a7f0138e763b12dece",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/controller-system.json",
+      "sha256": "a6e2f0a9ea11d8afb6f6846a36e96f360c138bb5760574a7f0138e763b12dece",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "12653a7ab2ea106596d2e71404ff5431bf79c26e76cdc1d95aab9ecb9af77592",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/database-preflight.json",
+      "sha256": "12653a7ab2ea106596d2e71404ff5431bf79c26e76cdc1d95aab9ecb9af77592",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "97353340e7ffada2dddc11771ce797ec9d9715e1cfd505b921ff104d124a833d",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/eu-line_b80-catalog.json",
+      "sha256": "97353340e7ffada2dddc11771ce797ec9d9715e1cfd505b921ff104d124a833d",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "c646e44f561f16df60c14367a0f1256eb93ff6afa8e9cefb84ab5160beaaa276",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/eu-line_b80-key-map.json",
+      "sha256": "c646e44f561f16df60c14367a0f1256eb93ff6afa8e9cefb84ab5160beaaa276",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "3937f3fa75b13acd095bbde80e852ea7046aeb0bf482c9dc34fb03c79b9af348",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/eu-mapping.json",
+      "sha256": "3937f3fa75b13acd095bbde80e852ea7046aeb0bf482c9dc34fb03c79b9af348",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "2008af1046a73183b646fc424fcb2f6f94252fde782a7eed3e487eafd3979064",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/eu-node-roster.json",
+      "sha256": "2008af1046a73183b646fc424fcb2f6f94252fde782a7eed3e487eafd3979064",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "fc9980e80496e958d58b3dd50cd36a0e2fb98156d70a5247e325a9ca2a9b4e99",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/eu-stock_one-catalog.json",
+      "sha256": "fc9980e80496e958d58b3dd50cd36a0e2fb98156d70a5247e325a9ca2a9b4e99",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "0351cc212f766d27fafa1b7fe0dff87f3dad8857fc47ce109cdbfe2a26ed4131",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/eu-stock_split-catalog.json",
+      "sha256": "0351cc212f766d27fafa1b7fe0dff87f3dad8857fc47ce109cdbfe2a26ed4131",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "4b73d5bd25a014c402569740af3b4284c5a11402030e876cb98251667f9b0212",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/eu-stock_split-key-map.json",
+      "sha256": "4b73d5bd25a014c402569740af3b4284c5a11402030e876cb98251667f9b0212",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "5221620eab3c164905192f19a9a0f67537cf3f5118653a3236c583dff2d41b90",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/eu-topology.json",
+      "sha256": "5221620eab3c164905192f19a9a0f67537cf3f5118653a3236c583dff2d41b90",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "990abf7cd4a3e1dbe43f12f122e71a06ead6625fdfeb8d0dcbd528b67aaeaf61",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/exchange_capture_contract.py",
+      "sha256": "990abf7cd4a3e1dbe43f12f122e71a06ead6625fdfeb8d0dcbd528b67aaeaf61",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "b7819ecf93ae76f0add6a3128cba595ad29e87b9fef6745b8262edcd0a6ada33",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/exchange_capture_probe.py",
+      "sha256": "b7819ecf93ae76f0add6a3128cba595ad29e87b9fef6745b8262edcd0a6ada33",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "8167a9e142845c8d8a0568d1468430d87761d0d556922fb34f8d2add4c56a4ff",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/exchange_physical_witness.py",
+      "sha256": "8167a9e142845c8d8a0568d1468430d87761d0d556922fb34f8d2add4c56a4ff",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "e029cec39f5d80762b2aa91f6fdbaf86a384728919018a54dfdfab34e0f4e7a8",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/exchange_reaudit.py",
+      "sha256": "e029cec39f5d80762b2aa91f6fdbaf86a384728919018a54dfdfab34e0f4e7a8",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "93910015c5f4a0c2639da1cdd125d9990590fb9f7959c9c345b1eb876eccdb6c",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/fdw_capture_contract.py",
+      "sha256": "93910015c5f4a0c2639da1cdd125d9990590fb9f7959c9c345b1eb876eccdb6c",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "4c79a88f94268beefeb9224e328fa762dad9459742a03bcfc78bfe512b539880",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/fdw_capture_probe.py",
+      "sha256": "4c79a88f94268beefeb9224e328fa762dad9459742a03bcfc78bfe512b539880",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "556ce1220c0c9549d18677c7e67e534ef3af80ca9ae1e513e0e9b505313b0feb",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/mapping-provenance.json",
+      "sha256": "556ce1220c0c9549d18677c7e67e534ef3af80ca9ae1e513e0e9b505313b0feb",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "4929775e66025abc7a2836ed1cff07c49ece715df020e7c7d5b9de2e1faaa264",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/owned-remote-objects.json",
+      "sha256": "4929775e66025abc7a2836ed1cff07c49ece715df020e7c7d5b9de2e1faaa264",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "b1c6ea461b8ed6cef37edcf41217e7efb232f33e3536bd6e0ac91b0dfdcae4ab",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/owned-schemas.json",
+      "sha256": "b1c6ea461b8ed6cef37edcf41217e7efb232f33e3536bd6e0ac91b0dfdcae4ab",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "26969d79ffbcb7340583e38805926695f961e01a04a62066d76a355b5522336b",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/prior-T09-reaudit.json",
+      "sha256": "26969d79ffbcb7340583e38805926695f961e01a04a62066d76a355b5522336b",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "a563a125a638928a7c0e0714abff1ad8b1573942b433c6760067032ddc56d746",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/remote-cleanup.json",
+      "sha256": "a563a125a638928a7c0e0714abff1ad8b1573942b433c6760067032ddc56d746",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "cc27a990d8ad3910a0076e22eb49599a0d80f5d5250bcd3a30e8a6e47df2e6d4",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/reservation.json",
+      "sha256": "cc27a990d8ad3910a0076e22eb49599a0d80f5d5250bcd3a30e8a6e47df2e6d4",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "597e33abee7aa6b5d554f2e2fa96ed371d3a65c02a973f2562ed71375a895642",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/resources-before.json",
+      "sha256": "597e33abee7aa6b5d554f2e2fa96ed371d3a65c02a973f2562ed71375a895642",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "0eb9fb1f9ef37c4e11908cc7c2359bbf59cb28bb03ea57e81767bbb4f2edcd56",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/schedule.json",
+      "sha256": "0eb9fb1f9ef37c4e11908cc7c2359bbf59cb28bb03ea57e81767bbb4f2edcd56",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "e37161f246003ac1b1d3a68a826fb72fee1fccd72b079aa3a5cc2498b2163ab2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/streaming-check.json",
+      "sha256": "e37161f246003ac1b1d3a68a826fb72fee1fccd72b079aa3a5cc2498b2163ab2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "ba8e1ab0c569e4af6f7265aaa1efd25df3716f01a007b297e66c06ba6413cb47",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/technical_exchange.py",
+      "sha256": "ba8e1ab0c569e4af6f7265aaa1efd25df3716f01a007b297e66c06ba6413cb47",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "2d4d338e184f865b1eb93bc908eb8f30f9975389d25a486b05fe8b0b99e43015",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/technical_probe.py",
+      "sha256": "2d4d338e184f865b1eb93bc908eb8f30f9975389d25a486b05fe8b0b99e43015",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "116188da785aaaa4092f5805bbce120af93985a79644e73112ea1176bc8d7149",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/us-line_b80-catalog.json",
+      "sha256": "116188da785aaaa4092f5805bbce120af93985a79644e73112ea1176bc8d7149",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "4113e4aeb6ac8332f20344266be255630675ceaad931bef8b3dcf4721a223f05",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/us-line_b80-key-map.json",
+      "sha256": "4113e4aeb6ac8332f20344266be255630675ceaad931bef8b3dcf4721a223f05",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "1a494a5df438a7c791ce19b440860032404b22cea97eb2ce176b4903607c1a6a",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/us-mapping.json",
+      "sha256": "1a494a5df438a7c791ce19b440860032404b22cea97eb2ce176b4903607c1a6a",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "d6e2c6e9d6d9905c593d687f2a8e480602f2cccea05d56b91402e45fcd2e1a24",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/us-node-roster.json",
+      "sha256": "d6e2c6e9d6d9905c593d687f2a8e480602f2cccea05d56b91402e45fcd2e1a24",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f0fbcc80419bc20f5692e66ff5ff64f3fd71a95a7b9ce9b18612794ed5033ce2",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/us-stock_one-catalog.json",
+      "sha256": "f0fbcc80419bc20f5692e66ff5ff64f3fd71a95a7b9ce9b18612794ed5033ce2",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "8fec2fe27a700559b72a89438e613adea7a41824d2c7dabf121da82ac015d3f1",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/us-stock_split-catalog.json",
+      "sha256": "8fec2fe27a700559b72a89438e613adea7a41824d2c7dabf121da82ac015d3f1",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "3aa7e08cf4d15def64b6f0686a8a5f9c12fc02626116091366234a8084bc44b9",
+      "path": "master-regimes-infra/generated/final-evidence/h1-macro-v1/technical/attempt-07-exchange-t10/us-stock_split-key-map.json",
+      "sha256": "3aa7e08cf4d15def64b6f0686a8a5f9c12fc02626116091366234a8084bc44b9",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "3f9ee97124d5a2159e547229e3d173205dcf4244746bc4f94fc60372c94afd49",
+      "path": "master-regimes-infra/generated/final-evidence/topology-scaling-v1/SHA256SUMS",
+      "sha256": "3f9ee97124d5a2159e547229e3d173205dcf4244746bc4f94fc60372c94afd49",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "ccd214717eb524471ed14b568f96316f9608f730212de44b110b77b72dc74098",
+      "path": "master-regimes-infra/generated/final-evidence/topology-scaling-v1/topology-captures.csv",
+      "sha256": "ccd214717eb524471ed14b568f96316f9608f730212de44b110b77b72dc74098",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "f1d57c939671b0b80a6d61494c48c19a8ce85b367106a3d6c461496e163bb1bd",
+      "path": "citracer/experiments/mechanism-diff-panel-v1/panel.json",
+      "sha256": "f1d57c939671b0b80a6d61494c48c19a8ce85b367106a3d6c461496e163bb1bd",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "04d21ea13017bae7494b4a7bbec3c224a3dc0a32e6d2b8770ff13dd5daf6a932",
+      "path": "master-regimes-infra/generated/runs/topology-scaling/r3w2s32/campaign-valid/captures/repetition-01/runs/15-reshuffle-low-memory/trace/trace-document.json",
+      "sha256": "04d21ea13017bae7494b4a7bbec3c224a3dc0a32e6d2b8770ff13dd5daf6a932",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "74d4fcad1d7111202a564c5bc53bb26fe878299c33f8599303f3924305702968",
+      "path": "master-regimes-infra/generated/runs/topology-scaling/r3w2s32/campaign-valid/captures/repetition-02/runs/15-reshuffle-low-memory/trace/trace-document.json",
+      "sha256": "74d4fcad1d7111202a564c5bc53bb26fe878299c33f8599303f3924305702968",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "8a0ba640fe689f86d0b64698ead77731bc7a931816425a1e46321c4ef9fe834c",
+      "path": "master-regimes-infra/generated/runs/topology-scaling/r3w2s32/campaign-valid/captures/repetition-01/runs/16-reshuffle-high-memory/trace/trace-document.json",
+      "sha256": "8a0ba640fe689f86d0b64698ead77731bc7a931816425a1e46321c4ef9fe834c",
+      "verification": "saved_checksum"
+    },
+    {
+      "content_sha256": "55554b38eefd3b51bb123bf169c5884394e9d795248b0dca8da22c7dfbd73d3b",
+      "path": "master-regimes-infra/generated/runs/topology-scaling/r3w2s32/campaign-valid/captures/repetition-02/runs/16-reshuffle-high-memory/trace/trace-document.json",
+      "sha256": "55554b38eefd3b51bb123bf169c5884394e9d795248b0dca8da22c7dfbd73d3b",
+      "verification": "saved_checksum"
+    }
+  ]
+}

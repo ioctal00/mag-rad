@@ -1,0 +1,53 @@
+{
+  "gac-1": {
+    "capture_id": "capture-example-gac",
+    "trace_tokens": ["mrtrace-example"],
+    "ttl_seconds": 900,
+    "collectors": [
+      {"name": "clock"},
+      {"name": "postgres_metadata", "options": {"database": "analytics"}},
+      {
+        "name": "postgres_activity",
+        "options": {"mode": "gac", "database": "analytics", "interval_seconds": 0.05}
+      },
+      {
+        "name": "postgres_auto_explain",
+        "options": {"mode": "gac", "source": "postgres"}
+      }
+    ]
+  },
+  "eu-coord-1": {
+    "capture_id": "capture-example-eu-coord",
+    "trace_tokens": ["mrtrace-example"],
+    "ttl_seconds": 900,
+    "collectors": [
+      {"name": "clock"},
+      {"name": "postgres_metadata", "options": {"database": "app"}},
+      {
+        "name": "postgres_activity",
+        "options": {"mode": "regional", "database": "app", "interval_seconds": 0.05}
+      },
+      {
+        "name": "postgres_auto_explain",
+        "options": {"mode": "regional", "source": "postgres"}
+      }
+    ]
+  },
+  "eu-worker-1": {
+    "capture_id": "capture-example-eu-worker-1",
+    "trace_tokens": ["mrtrace-example"],
+    "ttl_seconds": 900,
+    "collectors": [
+      {"name": "clock"},
+      {"name": "postgres_metadata", "options": {"database": "app"}},
+      {
+        "name": "postgres_activity",
+        "options": {"mode": "worker", "database": "app", "interval_seconds": 0.05}
+      },
+      {
+        "name": "postgres_auto_explain",
+        "options": {"mode": "worker", "source": "postgres"}
+      }
+    ]
+  }
+}
