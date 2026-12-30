@@ -1,0 +1,27 @@
+{
+  "query_identity": {
+    "normalized_sql_hash": "replace-with-citracer-sql-hash",
+    "logical_question_id": "declared-by-the-user",
+    "query_variant_id": "baseline"
+  },
+  "dataset": {
+    "snapshot_id": "synthetic-n2-fixed",
+    "generator_version": "replace-with-commit",
+    "seed": 73,
+    "base_time_unix": 1782864000
+  },
+  "configuration": {
+    "gac_session": {
+      "work_mem": "4MB"
+    },
+    "network_profile": "baseline"
+  },
+  "versions": {
+    "postgresql": "18",
+    "citus": "replace-with-observed-version"
+  },
+  "topology": {
+    "logical_regions": ["eu", "us"],
+    "physical_layout": "same-provider-vpc"
+  }
+}

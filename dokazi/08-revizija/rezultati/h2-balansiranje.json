@@ -1,0 +1,1780 @@
+{
+  "sazetak": {
+    "puni": {
+      "MSE": {
+        "KM tvrdo": 0.1988336116164647,
+        "KM meko": 0.2088697367264542,
+        "FCM tvrdo": 0.20654040779508007,
+        "FCM meko": 0.21294200473746444
+      },
+      "FCM_meko_minus_KM_tvrdo": {
+        "n_families": 11,
+        "mean": 0.014108393120999764,
+        "ci_lo": -0.011065387666778968,
+        "ci_hi": 0.035559819543809025
+      }
+    },
+    "prirodni_iste_velicine": {
+      "MSE": {
+        "KM tvrdo": 0.18940967443140255,
+        "KM meko": 0.20063210996861125,
+        "FCM tvrdo": 0.2116646765944113,
+        "FCM meko": 0.22040381745937643
+      },
+      "FCM_meko_minus_KM_tvrdo": {
+        "n_families": 11,
+        "mean": 0.030994143027973934,
+        "ci_lo": 0.008872279745701232,
+        "ci_hi": 0.05279381971289955
+      }
+    },
+    "pola_s_upisom": {
+      "MSE": {
+        "KM tvrdo": 0.20586910958211221,
+        "KM meko": 0.21852945179719804,
+        "FCM tvrdo": 0.25127325555360613,
+        "FCM meko": 0.26764295077165146
+      },
+      "FCM_meko_minus_KM_tvrdo": {
+        "n_families": 11,
+        "mean": 0.061773841189539304,
+        "ci_lo": 0.026215408417154227,
+        "ci_hi": 0.09930611775966167
+      }
+    },
+    "promjena_razlike_usljed_balansiranja": {
+      "n_families": 11,
+      "mean": 0.03077969816156537,
+      "ci_lo": 0.01007312228812952,
+      "ci_hi": 0.055391499370986606
+    },
+    "razlike_po_izvlacenju": [
+      {
+        "prirodni_iste_velicine": 0.04213511064439903,
+        "pola_s_upisom": 0.0669719351244282
+      },
+      {
+        "prirodni_iste_velicine": 0.024828433091966636,
+        "pola_s_upisom": 0.08270854540854428
+      },
+      {
+        "prirodni_iste_velicine": 0.021700329671500953,
+        "pola_s_upisom": 0.03408108461734998
+      },
+      {
+        "prirodni_iste_velicine": 0.030682906734170633,
+        "pola_s_upisom": 0.05935759862697229
+      },
+      {
+        "prirodni_iste_velicine": 0.03562393499783245,
+        "pola_s_upisom": 0.06575004217040177
+      }
+    ],
+    "broj_razvojnih_familija": 20,
+    "broj_razvojnih_putanja": 1180,
+    "broj_mjesovitih_putanja": 201,
+    "sjemena_za_izvlacenje": [
+      107,
+      211,
+      317,
+      419,
+      521
+    ]
+  },
+  "po_familiji_i_izvlacenju": [
+    {
+      "familija": "events:corpus:dba_local_memory_topk",
+      "uzorak": "puni",
+      "sjeme": 0,
+      "broj_za_ucenje": 852,
+      "broj_mjesovitih_u_testu": 23,
+      "udio_upisa_u_ucenju": 0.7723004694835681,
+      "MSE": {
+        "KM tvrdo": 0.21552774914486847,
+        "KM meko": 0.1975254869261315,
+        "FCM tvrdo": 0.2165705395569376,
+        "FCM meko": 0.20467943848566153
+      }
+    },
+    {
+      "familija": "events:corpus:dba_local_memory_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 107,
+      "broj_za_ucenje": 388,
+      "broj_mjesovitih_u_testu": 23,
+      "udio_upisa_u_ucenju": 0.7577319587628866,
+      "MSE": {
+        "KM tvrdo": 0.2216926585698807,
+        "KM meko": 0.2023968565567282,
+        "FCM tvrdo": 0.22005376218105802,
+        "FCM meko": 0.2064696420619009
+      }
+    },
+    {
+      "familija": "events:corpus:dba_local_memory_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 107,
+      "broj_za_ucenje": 388,
+      "broj_mjesovitih_u_testu": 23,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.22633840281758755,
+        "KM meko": 0.19887684234624092,
+        "FCM tvrdo": 0.2501752936847827,
+        "FCM meko": 0.22970161542344517
+      }
+    },
+    {
+      "familija": "events:corpus:dba_local_memory_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 211,
+      "broj_za_ucenje": 388,
+      "broj_mjesovitih_u_testu": 23,
+      "udio_upisa_u_ucenju": 0.7809278350515464,
+      "MSE": {
+        "KM tvrdo": 0.21591338764278403,
+        "KM meko": 0.19665693318357236,
+        "FCM tvrdo": 0.21081318074624586,
+        "FCM meko": 0.20142019544600046
+      }
+    },
+    {
+      "familija": "events:corpus:dba_local_memory_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 211,
+      "broj_za_ucenje": 388,
+      "broj_mjesovitih_u_testu": 23,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.23071637086106814,
+        "KM meko": 0.20971670787987373,
+        "FCM tvrdo": 0.22223857800422916,
+        "FCM meko": 0.2118082020331297
+      }
+    },
+    {
+      "familija": "events:corpus:dba_local_memory_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 317,
+      "broj_za_ucenje": 388,
+      "broj_mjesovitih_u_testu": 23,
+      "udio_upisa_u_ucenju": 0.7654639175257731,
+      "MSE": {
+        "KM tvrdo": 0.21639998468855715,
+        "KM meko": 0.19492575642708745,
+        "FCM tvrdo": 0.21810143005023766,
+        "FCM meko": 0.20391912516320218
+      }
+    },
+    {
+      "familija": "events:corpus:dba_local_memory_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 317,
+      "broj_za_ucenje": 388,
+      "broj_mjesovitih_u_testu": 23,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.20887569456030755,
+        "KM meko": 0.18752655771288163,
+        "FCM tvrdo": 0.2582213233258362,
+        "FCM meko": 0.22540881276995406
+      }
+    },
+    {
+      "familija": "events:corpus:dba_local_memory_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 419,
+      "broj_za_ucenje": 388,
+      "broj_mjesovitih_u_testu": 23,
+      "udio_upisa_u_ucenju": 0.7654639175257731,
+      "MSE": {
+        "KM tvrdo": 0.21446940197247835,
+        "KM meko": 0.19575201621872776,
+        "FCM tvrdo": 0.2162766854533369,
+        "FCM meko": 0.20511508307843465
+      }
+    },
+    {
+      "familija": "events:corpus:dba_local_memory_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 419,
+      "broj_za_ucenje": 388,
+      "broj_mjesovitih_u_testu": 23,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.24316048455255226,
+        "KM meko": 0.20956199546552753,
+        "FCM tvrdo": 0.2560458636310641,
+        "FCM meko": 0.22540014089333296
+      }
+    },
+    {
+      "familija": "events:corpus:dba_local_memory_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 521,
+      "broj_za_ucenje": 388,
+      "broj_mjesovitih_u_testu": 23,
+      "udio_upisa_u_ucenju": 0.7809278350515464,
+      "MSE": {
+        "KM tvrdo": 0.22717954379753433,
+        "KM meko": 0.20423958114344795,
+        "FCM tvrdo": 0.22185073692364257,
+        "FCM meko": 0.2072476955038081
+      }
+    },
+    {
+      "familija": "events:corpus:dba_local_memory_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 521,
+      "broj_za_ucenje": 388,
+      "broj_mjesovitih_u_testu": 23,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.2058452398615399,
+        "KM meko": 0.18620455912262524,
+        "FCM tvrdo": 0.23732371387217266,
+        "FCM meko": 0.22195734061481218
+      }
+    },
+    {
+      "familija": "events:corpus:distinct_active_users",
+      "uzorak": "puni",
+      "sjeme": 0,
+      "broj_za_ucenje": 1152,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.8185763888888888,
+      "MSE": {
+        "KM tvrdo": 0.17158407202362844,
+        "KM meko": 0.16257809663196113,
+        "FCM tvrdo": 0.17047629057784439,
+        "FCM meko": 0.15759282458216395
+      }
+    },
+    {
+      "familija": "events:corpus:distinct_active_users",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 107,
+      "broj_za_ucenje": 418,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.8229665071770335,
+      "MSE": {
+        "KM tvrdo": 0.18231172176567015,
+        "KM meko": 0.17147050461082766,
+        "FCM tvrdo": 0.1842763351812173,
+        "FCM meko": 0.1679331767895675
+      }
+    },
+    {
+      "familija": "events:corpus:distinct_active_users",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 107,
+      "broj_za_ucenje": 418,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.20078352268197072,
+        "KM meko": 0.18775416212535515,
+        "FCM tvrdo": 0.22570257888521797,
+        "FCM meko": 0.20661020664248145
+      }
+    },
+    {
+      "familija": "events:corpus:distinct_active_users",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 211,
+      "broj_za_ucenje": 418,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.784688995215311,
+      "MSE": {
+        "KM tvrdo": 0.1950781489133762,
+        "KM meko": 0.17171666185167686,
+        "FCM tvrdo": 0.18992482761559618,
+        "FCM meko": 0.16954800442928197
+      }
+    },
+    {
+      "familija": "events:corpus:distinct_active_users",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 211,
+      "broj_za_ucenje": 418,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.2327734334918606,
+        "KM meko": 0.20770031490062738,
+        "FCM tvrdo": 0.23202048225779306,
+        "FCM meko": 0.21194290396166926
+      }
+    },
+    {
+      "familija": "events:corpus:distinct_active_users",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 317,
+      "broj_za_ucenje": 418,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.8133971291866029,
+      "MSE": {
+        "KM tvrdo": 0.1695196979418134,
+        "KM meko": 0.16302664562102012,
+        "FCM tvrdo": 0.17150985003226257,
+        "FCM meko": 0.1588498331573542
+      }
+    },
+    {
+      "familija": "events:corpus:distinct_active_users",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 317,
+      "broj_za_ucenje": 418,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.23872551951003837,
+        "KM meko": 0.21014558283964743,
+        "FCM tvrdo": 0.23708565437206294,
+        "FCM meko": 0.21514907476362485
+      }
+    },
+    {
+      "familija": "events:corpus:distinct_active_users",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 419,
+      "broj_za_ucenje": 418,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.8229665071770335,
+      "MSE": {
+        "KM tvrdo": 0.17242257543443953,
+        "KM meko": 0.1636622505807831,
+        "FCM tvrdo": 0.174914994835125,
+        "FCM meko": 0.16003674978270918
+      }
+    },
+    {
+      "familija": "events:corpus:distinct_active_users",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 419,
+      "broj_za_ucenje": 418,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.25151981987449534,
+        "KM meko": 0.2201484439050102,
+        "FCM tvrdo": 0.2513363928224351,
+        "FCM meko": 0.22686201915934498
+      }
+    },
+    {
+      "familija": "events:corpus:distinct_active_users",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 521,
+      "broj_za_ucenje": 418,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.8349282296650717,
+      "MSE": {
+        "KM tvrdo": 0.19126758182791362,
+        "KM meko": 0.18010730445662734,
+        "FCM tvrdo": 0.1925776144593705,
+        "FCM meko": 0.17325696136961802
+      }
+    },
+    {
+      "familija": "events:corpus:distinct_active_users",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 521,
+      "broj_za_ucenje": 418,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.20416080001518924,
+        "KM meko": 0.19118201913703378,
+        "FCM tvrdo": 0.23199072961026454,
+        "FCM meko": 0.21165138625530763
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_sample",
+      "uzorak": "puni",
+      "sjeme": 0,
+      "broj_za_ucenje": 1144,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.8103146853146853,
+      "MSE": {
+        "KM tvrdo": 0.1769945250684436,
+        "KM meko": 0.21499653530565413,
+        "FCM tvrdo": 0.19289225817790515,
+        "FCM meko": 0.19554525322615157
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_sample",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 107,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.8225806451612904,
+      "MSE": {
+        "KM tvrdo": 0.1384529786168611,
+        "KM meko": 0.15692601061546166,
+        "FCM tvrdo": 0.20200465842889503,
+        "FCM meko": 0.22360570070756133
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_sample",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 107,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.2089233176678156,
+        "KM meko": 0.2692731856391381,
+        "FCM tvrdo": 0.2205630942797511,
+        "FCM meko": 0.2808040977735466
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_sample",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 211,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.8225806451612904,
+      "MSE": {
+        "KM tvrdo": 0.1964874674821644,
+        "KM meko": 0.23721401634297898,
+        "FCM tvrdo": 0.2128209849650928,
+        "FCM meko": 0.24722049414047995
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_sample",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 211,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.22026713458325928,
+        "KM meko": 0.2807635111186709,
+        "FCM tvrdo": 0.26197318793069446,
+        "FCM meko": 0.38585995501771636
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_sample",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 317,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.804147465437788,
+      "MSE": {
+        "KM tvrdo": 0.17400470677833332,
+        "KM meko": 0.20772479394217788,
+        "FCM tvrdo": 0.19417138725236152,
+        "FCM meko": 0.18640160550059334
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_sample",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 317,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.20949439548687557,
+        "KM meko": 0.26587959533690037,
+        "FCM tvrdo": 0.22381959518201835,
+        "FCM meko": 0.2803390965996388
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_sample",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 419,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.7903225806451613,
+      "MSE": {
+        "KM tvrdo": 0.17362653680463955,
+        "KM meko": 0.2094335436103648,
+        "FCM tvrdo": 0.18982745281893956,
+        "FCM meko": 0.18610884945950698
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_sample",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 419,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.20759570104992534,
+        "KM meko": 0.26622543936731,
+        "FCM tvrdo": 0.22747634221224386,
+        "FCM meko": 0.28523020911730385
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_sample",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 521,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.7811059907834101,
+      "MSE": {
+        "KM tvrdo": 0.18571369115115458,
+        "KM meko": 0.22681031252469233,
+        "FCM tvrdo": 0.20167974260867558,
+        "FCM meko": 0.2381802916310389
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_sample",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 521,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.16460186758874007,
+        "KM meko": 0.1947297283695326,
+        "FCM tvrdo": 0.18580350866144543,
+        "FCM meko": 0.20715381554024573
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_summary",
+      "uzorak": "puni",
+      "sjeme": 0,
+      "broj_za_ucenje": 1144,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.8111888111888111,
+      "MSE": {
+        "KM tvrdo": 0.18024483751659362,
+        "KM meko": 0.2352427664919132,
+        "FCM tvrdo": 0.21686370490318183,
+        "FCM meko": 0.24090689009295074
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_summary",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 107,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.8125,
+      "MSE": {
+        "KM tvrdo": 0.16915166126125994,
+        "KM meko": 0.2195306741534112,
+        "FCM tvrdo": 0.17817723629796064,
+        "FCM meko": 0.19898216191847892
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_summary",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 107,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.21478125571877263,
+        "KM meko": 0.2902803884748589,
+        "FCM tvrdo": 0.22897299330051715,
+        "FCM meko": 0.3058087693161337
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_summary",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 211,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.7939814814814815,
+      "MSE": {
+        "KM tvrdo": 0.18560856619894386,
+        "KM meko": 0.24519939282081651,
+        "FCM tvrdo": 0.20689946599989906,
+        "FCM meko": 0.257248043806982
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_summary",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 211,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.22052467865945646,
+        "KM meko": 0.29982631340575444,
+        "FCM tvrdo": 0.29369604248754927,
+        "FCM meko": 0.4568879306052967
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_summary",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 317,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.8148148148148148,
+      "MSE": {
+        "KM tvrdo": 0.191643477752539,
+        "KM meko": 0.2530366842369191,
+        "FCM tvrdo": 0.2270470316248742,
+        "FCM meko": 0.2543846987872352
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_summary",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 317,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.21938435530569964,
+        "KM meko": 0.2934649202987826,
+        "FCM tvrdo": 0.23923716606561865,
+        "FCM meko": 0.3096259418233314
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_summary",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 419,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.8148148148148148,
+      "MSE": {
+        "KM tvrdo": 0.19499348193775237,
+        "KM meko": 0.2539561956417176,
+        "FCM tvrdo": 0.22905203565333596,
+        "FCM meko": 0.2572835589284705
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_summary",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 419,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.240813560447664,
+        "KM meko": 0.31664084502739,
+        "FCM tvrdo": 0.3120281900673976,
+        "FCM meko": 0.4665426833846129
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_summary",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 521,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.7638888888888888,
+      "MSE": {
+        "KM tvrdo": 0.2053621186544785,
+        "KM meko": 0.2721056485151097,
+        "FCM tvrdo": 0.2329218261438846,
+        "FCM meko": 0.2887204886671623
+      }
+    },
+    {
+      "familija": "events:corpus:joined_event_summary",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 521,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.22345262120688333,
+        "KM meko": 0.29750539669060266,
+        "FCM tvrdo": 0.2882605732308311,
+        "FCM meko": 0.44275307993898566
+      }
+    },
+    {
+      "familija": "events:corpus:joined_user_value_topk",
+      "uzorak": "puni",
+      "sjeme": 0,
+      "broj_za_ucenje": 1144,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.8111888111888111,
+      "MSE": {
+        "KM tvrdo": 0.1770222422527378,
+        "KM meko": 0.2151295197497496,
+        "FCM tvrdo": 0.1966403522158345,
+        "FCM meko": 0.19609198554676555
+      }
+    },
+    {
+      "familija": "events:corpus:joined_user_value_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 107,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.8101851851851852,
+      "MSE": {
+        "KM tvrdo": 0.1163909574019442,
+        "KM meko": 0.13462918093917564,
+        "FCM tvrdo": 0.1970199497972003,
+        "FCM meko": 0.20610090080803303
+      }
+    },
+    {
+      "familija": "events:corpus:joined_user_value_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 107,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.2500487689558597,
+        "KM meko": 0.3010008538977744,
+        "FCM tvrdo": 0.31426230891337786,
+        "FCM meko": 0.415976483351286
+      }
+    },
+    {
+      "familija": "events:corpus:joined_user_value_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 211,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.8032407407407407,
+      "MSE": {
+        "KM tvrdo": 0.19031588585907802,
+        "KM meko": 0.22906100956622963,
+        "FCM tvrdo": 0.20811235835501804,
+        "FCM meko": 0.24059970162905742
+      }
+    },
+    {
+      "familija": "events:corpus:joined_user_value_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 211,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.20191934780221876,
+        "KM meko": 0.26192994819429855,
+        "FCM tvrdo": 0.21937984984389228,
+        "FCM meko": 0.27377036070711047
+      }
+    },
+    {
+      "familija": "events:corpus:joined_user_value_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 317,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.7986111111111112,
+      "MSE": {
+        "KM tvrdo": 0.16582189073698742,
+        "KM meko": 0.20855544191482037,
+        "FCM tvrdo": 0.1867872816349904,
+        "FCM meko": 0.19854099806816072
+      }
+    },
+    {
+      "familija": "events:corpus:joined_user_value_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 317,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.20914727687108284,
+        "KM meko": 0.26649645585441767,
+        "FCM tvrdo": 0.22248919920211543,
+        "FCM meko": 0.2785562683106802
+      }
+    },
+    {
+      "familija": "events:corpus:joined_user_value_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 419,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.7916666666666666,
+      "MSE": {
+        "KM tvrdo": 0.08945792918921275,
+        "KM meko": 0.10746493443859922,
+        "FCM tvrdo": 0.1828235509151055,
+        "FCM meko": 0.18886575832154998
+      }
+    },
+    {
+      "familija": "events:corpus:joined_user_value_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 419,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.20302770600453546,
+        "KM meko": 0.2616956539435109,
+        "FCM tvrdo": 0.17888043115814165,
+        "FCM meko": 0.21283789417040744
+      }
+    },
+    {
+      "familija": "events:corpus:joined_user_value_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 521,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.7847222222222222,
+      "MSE": {
+        "KM tvrdo": 0.13363958549144594,
+        "KM meko": 0.1547962618643283,
+        "FCM tvrdo": 0.20638998955009172,
+        "FCM meko": 0.24324442603337823
+      }
+    },
+    {
+      "familija": "events:corpus:joined_user_value_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 521,
+      "broj_za_ucenje": 432,
+      "broj_mjesovitih_u_testu": 24,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.1621596889974309,
+        "KM meko": 0.19399961215562375,
+        "FCM tvrdo": 0.1804194877748916,
+        "FCM meko": 0.20686391291972503
+      }
+    },
+    {
+      "familija": "events:corpus:top_tenants",
+      "uzorak": "puni",
+      "sjeme": 0,
+      "broj_za_ucenje": 1114,
+      "broj_mjesovitih_u_testu": 1,
+      "udio_upisa_u_ucenju": 0.848294434470377,
+      "MSE": {
+        "KM tvrdo": 0.34680486582622744,
+        "KM meko": 0.28513935078927205,
+        "FCM tvrdo": 0.21842312520269225,
+        "FCM meko": 0.2541649076545092
+      }
+    },
+    {
+      "familija": "events:corpus:top_tenants",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 107,
+      "broj_za_ucenje": 338,
+      "broj_mjesovitih_u_testu": 1,
+      "udio_upisa_u_ucenju": 0.8254437869822485,
+      "MSE": {
+        "KM tvrdo": 0.20962565908716427,
+        "KM meko": 0.23200927870260438,
+        "FCM tvrdo": 0.20865652392138698,
+        "FCM meko": 0.24180839750319136
+      }
+    },
+    {
+      "familija": "events:corpus:top_tenants",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 107,
+      "broj_za_ucenje": 338,
+      "broj_mjesovitih_u_testu": 1,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.2662412641468122,
+        "KM meko": 0.199978553467148,
+        "FCM tvrdo": 0.20638901703090737,
+        "FCM meko": 0.20326982939882474
+      }
+    },
+    {
+      "familija": "events:corpus:top_tenants",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 211,
+      "broj_za_ucenje": 338,
+      "broj_mjesovitih_u_testu": 1,
+      "udio_upisa_u_ucenju": 0.8254437869822485,
+      "MSE": {
+        "KM tvrdo": 0.3395613033534797,
+        "KM meko": 0.2880947957841026,
+        "FCM tvrdo": 0.21920700543480823,
+        "FCM meko": 0.2574845383945397
+      }
+    },
+    {
+      "familija": "events:corpus:top_tenants",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 211,
+      "broj_za_ucenje": 338,
+      "broj_mjesovitih_u_testu": 1,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.2402697798367109,
+        "KM meko": 0.22687994214045762,
+        "FCM tvrdo": 0.23376326233438935,
+        "FCM meko": 0.22327190221741608
+      }
+    },
+    {
+      "familija": "events:corpus:top_tenants",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 317,
+      "broj_za_ucenje": 338,
+      "broj_mjesovitih_u_testu": 1,
+      "udio_upisa_u_ucenju": 0.8313609467455622,
+      "MSE": {
+        "KM tvrdo": 0.32791903774434156,
+        "KM meko": 0.2596342888596445,
+        "FCM tvrdo": 0.1999427981594281,
+        "FCM meko": 0.2328278588998165
+      }
+    },
+    {
+      "familija": "events:corpus:top_tenants",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 317,
+      "broj_za_ucenje": 338,
+      "broj_mjesovitih_u_testu": 1,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.294081549277403,
+        "KM meko": 0.2181377698979321,
+        "FCM tvrdo": 0.21586319816181218,
+        "FCM meko": 0.2183200221804941
+      }
+    },
+    {
+      "familija": "events:corpus:top_tenants",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 419,
+      "broj_za_ucenje": 338,
+      "broj_mjesovitih_u_testu": 1,
+      "udio_upisa_u_ucenju": 0.8816568047337278,
+      "MSE": {
+        "KM tvrdo": 0.37043496464071923,
+        "KM meko": 0.30618538053614386,
+        "FCM tvrdo": 0.24226435385151812,
+        "FCM meko": 0.278595471202876
+      }
+    },
+    {
+      "familija": "events:corpus:top_tenants",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 419,
+      "broj_za_ucenje": 338,
+      "broj_mjesovitih_u_testu": 1,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.2722424667802052,
+        "KM meko": 0.1956705420681321,
+        "FCM tvrdo": 0.2308336312194156,
+        "FCM meko": 0.22459805179947892
+      }
+    },
+    {
+      "familija": "events:corpus:top_tenants",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 521,
+      "broj_za_ucenje": 338,
+      "broj_mjesovitih_u_testu": 1,
+      "udio_upisa_u_ucenju": 0.8609467455621301,
+      "MSE": {
+        "KM tvrdo": 0.18867768595041326,
+        "KM meko": 0.20766745725801294,
+        "FCM tvrdo": 0.1716306188609861,
+        "FCM meko": 0.2119785860781802
+      }
+    },
+    {
+      "familija": "events:corpus:top_tenants",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 521,
+      "broj_za_ucenje": 338,
+      "broj_mjesovitih_u_testu": 1,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.27045819225354367,
+        "KM meko": 0.1949248184210405,
+        "FCM tvrdo": 0.2046631497219075,
+        "FCM meko": 0.2155390542060116
+      }
+    },
+    {
+      "familija": "events:corpus:user_segment_topk",
+      "uzorak": "puni",
+      "sjeme": 0,
+      "broj_za_ucenje": 1098,
+      "broj_mjesovitih_u_testu": 39,
+      "udio_upisa_u_ucenju": 0.8169398907103825,
+      "MSE": {
+        "KM tvrdo": 0.20490843162825964,
+        "KM meko": 0.24911935383885422,
+        "FCM tvrdo": 0.21650898379155903,
+        "FCM meko": 0.23929984228043696
+      }
+    },
+    {
+      "familija": "events:corpus:user_segment_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 107,
+      "broj_za_ucenje": 402,
+      "broj_mjesovitih_u_testu": 39,
+      "udio_upisa_u_ucenju": 0.7910447761194029,
+      "MSE": {
+        "KM tvrdo": 0.20794928111281985,
+        "KM meko": 0.25232337373933283,
+        "FCM tvrdo": 0.21864287003762306,
+        "FCM meko": 0.2563241388000501
+      }
+    },
+    {
+      "familija": "events:corpus:user_segment_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 107,
+      "broj_za_ucenje": 402,
+      "broj_mjesovitih_u_testu": 39,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.18018468771913146,
+        "KM meko": 0.18457922047029374,
+        "FCM tvrdo": 0.19932024884278735,
+        "FCM meko": 0.2272036597786521
+      }
+    },
+    {
+      "familija": "events:corpus:user_segment_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 211,
+      "broj_za_ucenje": 402,
+      "broj_mjesovitih_u_testu": 39,
+      "udio_upisa_u_ucenju": 0.8084577114427861,
+      "MSE": {
+        "KM tvrdo": 0.1961477760283824,
+        "KM meko": 0.24106200272682035,
+        "FCM tvrdo": 0.21077667450833706,
+        "FCM meko": 0.23477116152478508
+      }
+    },
+    {
+      "familija": "events:corpus:user_segment_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 211,
+      "broj_za_ucenje": 402,
+      "broj_mjesovitih_u_testu": 39,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.21868402326284783,
+        "KM meko": 0.26231224286162225,
+        "FCM tvrdo": 0.23129454046064687,
+        "FCM meko": 0.27136408259849343
+      }
+    },
+    {
+      "familija": "events:corpus:user_segment_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 317,
+      "broj_za_ucenje": 402,
+      "broj_mjesovitih_u_testu": 39,
+      "udio_upisa_u_ucenju": 0.8109452736318408,
+      "MSE": {
+        "KM tvrdo": 0.2034599762488962,
+        "KM meko": 0.24779771862667377,
+        "FCM tvrdo": 0.2173285275649661,
+        "FCM meko": 0.24122890759377802
+      }
+    },
+    {
+      "familija": "events:corpus:user_segment_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 317,
+      "broj_za_ucenje": 402,
+      "broj_mjesovitih_u_testu": 39,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.21370417475440492,
+        "KM meko": 0.25159641297299756,
+        "FCM tvrdo": 0.20560013186446138,
+        "FCM meko": 0.23073309917231033
+      }
+    },
+    {
+      "familija": "events:corpus:user_segment_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 419,
+      "broj_za_ucenje": 402,
+      "broj_mjesovitih_u_testu": 39,
+      "udio_upisa_u_ucenju": 0.818407960199005,
+      "MSE": {
+        "KM tvrdo": 0.2164996788175293,
+        "KM meko": 0.2583194846343546,
+        "FCM tvrdo": 0.2272057843064862,
+        "FCM meko": 0.24826086745607281
+      }
+    },
+    {
+      "familija": "events:corpus:user_segment_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 419,
+      "broj_za_ucenje": 402,
+      "broj_mjesovitih_u_testu": 39,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.18762482982157414,
+        "KM meko": 0.19439157046829447,
+        "FCM tvrdo": 0.22692456113411139,
+        "FCM meko": 0.2646208741667142
+      }
+    },
+    {
+      "familija": "events:corpus:user_segment_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 521,
+      "broj_za_ucenje": 402,
+      "broj_mjesovitih_u_testu": 39,
+      "udio_upisa_u_ucenju": 0.8532338308457711,
+      "MSE": {
+        "KM tvrdo": 0.21841896169937094,
+        "KM meko": 0.2643039436285725,
+        "FCM tvrdo": 0.22950362899044685,
+        "FCM meko": 0.26455893011449316
+      }
+    },
+    {
+      "familija": "events:corpus:user_segment_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 521,
+      "broj_za_ucenje": 402,
+      "broj_mjesovitih_u_testu": 39,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.21846265612357565,
+        "KM meko": 0.2624367428942065,
+        "FCM tvrdo": 0.2631309017016668,
+        "FCM meko": 0.3380657746597359
+      }
+    },
+    {
+      "familija": "events:corpus:user_value_topk",
+      "uzorak": "puni",
+      "sjeme": 0,
+      "broj_za_ucenje": 1082,
+      "broj_mjesovitih_u_testu": 36,
+      "udio_upisa_u_ucenju": 0.8179297597042514,
+      "MSE": {
+        "KM tvrdo": 0.19106400110883914,
+        "KM meko": 0.1982598407050599,
+        "FCM tvrdo": 0.2798703244638408,
+        "FCM meko": 0.24106156148438782
+      }
+    },
+    {
+      "familija": "events:corpus:user_value_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 107,
+      "broj_za_ucenje": 394,
+      "broj_mjesovitih_u_testu": 36,
+      "udio_upisa_u_ucenju": 0.8096446700507615,
+      "MSE": {
+        "KM tvrdo": 0.29600507842904483,
+        "KM meko": 0.268656371629897,
+        "FCM tvrdo": 0.3221156081857837,
+        "FCM meko": 0.2745560963998638
+      }
+    },
+    {
+      "familija": "events:corpus:user_value_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 107,
+      "broj_za_ucenje": 394,
+      "broj_mjesovitih_u_testu": 36,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.2351349226580719,
+        "KM meko": 0.2572673734292803,
+        "FCM tvrdo": 0.3288715267891271,
+        "FCM meko": 0.294065854442558
+      }
+    },
+    {
+      "familija": "events:corpus:user_value_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 211,
+      "broj_za_ucenje": 394,
+      "broj_mjesovitih_u_testu": 36,
+      "udio_upisa_u_ucenju": 0.8147208121827412,
+      "MSE": {
+        "KM tvrdo": 0.21768747746759112,
+        "KM meko": 0.2236372095959379,
+        "FCM tvrdo": 0.2771552047795157,
+        "FCM meko": 0.24348429902635238
+      }
+    },
+    {
+      "familija": "events:corpus:user_value_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 211,
+      "broj_za_ucenje": 394,
+      "broj_mjesovitih_u_testu": 36,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.22199941452315386,
+        "KM meko": 0.23827574100440452,
+        "FCM tvrdo": 0.22428331114331157,
+        "FCM meko": 0.25357224028375025
+      }
+    },
+    {
+      "familija": "events:corpus:user_value_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 317,
+      "broj_za_ucenje": 394,
+      "broj_mjesovitih_u_testu": 36,
+      "udio_upisa_u_ucenju": 0.8121827411167513,
+      "MSE": {
+        "KM tvrdo": 0.18109370110128972,
+        "KM meko": 0.1901141788268861,
+        "FCM tvrdo": 0.2671553074686193,
+        "FCM meko": 0.22978711721001233
+      }
+    },
+    {
+      "familija": "events:corpus:user_value_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 317,
+      "broj_za_ucenje": 394,
+      "broj_mjesovitih_u_testu": 36,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.23050586832969652,
+        "KM meko": 0.24746810691992915,
+        "FCM tvrdo": 0.23529657017286,
+        "FCM meko": 0.2636274698332491
+      }
+    },
+    {
+      "familija": "events:corpus:user_value_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 419,
+      "broj_za_ucenje": 394,
+      "broj_mjesovitih_u_testu": 36,
+      "udio_upisa_u_ucenju": 0.8071065989847716,
+      "MSE": {
+        "KM tvrdo": 0.2532463453146261,
+        "KM meko": 0.24089946539807008,
+        "FCM tvrdo": 0.27330610431215147,
+        "FCM meko": 0.23250905437763936
+      }
+    },
+    {
+      "familija": "events:corpus:user_value_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 419,
+      "broj_za_ucenje": 394,
+      "broj_mjesovitih_u_testu": 36,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.23391773301341764,
+        "KM meko": 0.22686070257194224,
+        "FCM tvrdo": 0.31640445377859155,
+        "FCM meko": 0.28711119978867883
+      }
+    },
+    {
+      "familija": "events:corpus:user_value_topk",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 521,
+      "broj_za_ucenje": 394,
+      "broj_mjesovitih_u_testu": 36,
+      "udio_upisa_u_ucenju": 0.8121827411167513,
+      "MSE": {
+        "KM tvrdo": 0.27170152904486367,
+        "KM meko": 0.24414164995038937,
+        "FCM tvrdo": 0.408485779398498,
+        "FCM meko": 0.31227134517424776
+      }
+    },
+    {
+      "familija": "events:corpus:user_value_topk",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 521,
+      "broj_za_ucenje": 394,
+      "broj_mjesovitih_u_testu": 36,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.2395556775574317,
+        "KM meko": 0.2523916200719373,
+        "FCM tvrdo": 0.33311153693894835,
+        "FCM meko": 0.2956843960942776
+      }
+    },
+    {
+      "familija": "events:h1_physical:active_users",
+      "uzorak": "puni",
+      "sjeme": 0,
+      "broj_za_ucenje": 1162,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.8132530120481928,
+      "MSE": {
+        "KM tvrdo": 0.12013685925251504,
+        "KM meko": 0.11563547992278751,
+        "FCM tvrdo": 0.1917322405540308,
+        "FCM meko": 0.17856005585290435
+      }
+    },
+    {
+      "familija": "events:h1_physical:active_users",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 107,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.8317972350230415,
+      "MSE": {
+        "KM tvrdo": 0.1254705287971618,
+        "KM meko": 0.11347297755650863,
+        "FCM tvrdo": 0.19403297088528657,
+        "FCM meko": 0.17416526233283133
+      }
+    },
+    {
+      "familija": "events:h1_physical:active_users",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 107,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.15786669450728064,
+        "KM meko": 0.16301805271787695,
+        "FCM tvrdo": 0.2519160554448761,
+        "FCM meko": 0.25977973050559916
+      }
+    },
+    {
+      "familija": "events:h1_physical:active_users",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 211,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.8294930875576036,
+      "MSE": {
+        "KM tvrdo": 0.12485939953597297,
+        "KM meko": 0.12145577922625157,
+        "FCM tvrdo": 0.19103554856854124,
+        "FCM meko": 0.18107834772834153
+      }
+    },
+    {
+      "familija": "events:h1_physical:active_users",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 211,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.18316393668642675,
+        "KM meko": 0.19107315034039787,
+        "FCM tvrdo": 0.23008790260505285,
+        "FCM meko": 0.24117009239908402
+      }
+    },
+    {
+      "familija": "events:h1_physical:active_users",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 317,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.8179723502304147,
+      "MSE": {
+        "KM tvrdo": 0.1312627468907517,
+        "KM meko": 0.11961807107652735,
+        "FCM tvrdo": 0.1981790951727447,
+        "FCM meko": 0.1840977294387224
+      }
+    },
+    {
+      "familija": "events:h1_physical:active_users",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 317,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.16590976710782804,
+        "KM meko": 0.16991400797281012,
+        "FCM tvrdo": 0.25192579715567115,
+        "FCM meko": 0.2594715542922064
+      }
+    },
+    {
+      "familija": "events:h1_physical:active_users",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 419,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.8018433179723502,
+      "MSE": {
+        "KM tvrdo": 0.1280914588057445,
+        "KM meko": 0.11970078036856789,
+        "FCM tvrdo": 0.19610396652822623,
+        "FCM meko": 0.1822249915626358
+      }
+    },
+    {
+      "familija": "events:h1_physical:active_users",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 419,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.17281137048000142,
+        "KM meko": 0.16156923078304203,
+        "FCM tvrdo": 0.23806618386244638,
+        "FCM meko": 0.24841303775721438
+      }
+    },
+    {
+      "familija": "events:h1_physical:active_users",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 521,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.815668202764977,
+      "MSE": {
+        "KM tvrdo": 0.14196825213015005,
+        "KM meko": 0.12216171731928137,
+        "FCM tvrdo": 0.20065289575781634,
+        "FCM meko": 0.17793700014854333
+      }
+    },
+    {
+      "familija": "events:h1_physical:active_users",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 521,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 18,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.22530730430653137,
+        "KM meko": 0.18895939270594433,
+        "FCM tvrdo": 0.25450475760729685,
+        "FCM meko": 0.25668227953660977
+      }
+    },
+    {
+      "familija": "events:h1_physical:tenant_day",
+      "uzorak": "puni",
+      "sjeme": 0,
+      "broj_za_ucenje": 1162,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.8132530120481928,
+      "MSE": {
+        "KM tvrdo": 0.20258196604283854,
+        "KM meko": 0.22555400894620758,
+        "FCM tvrdo": 0.18095609829685547,
+        "FCM meko": 0.22722478578265845
+      }
+    },
+    {
+      "familija": "events:h1_physical:tenant_day",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 107,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.8202764976958525,
+      "MSE": {
+        "KM tvrdo": 0.11184317395886784,
+        "KM meko": 0.16117755559406757,
+        "FCM tvrdo": 0.16383385326512243,
+        "FCM meko": 0.2213817408993184
+      }
+    },
+    {
+      "familija": "events:h1_physical:tenant_day",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 107,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.19409659483876754,
+        "KM meko": 0.20122718342025103,
+        "FCM tvrdo": 0.3274809805804727,
+        "FCM meko": 0.2725835325266884
+      }
+    },
+    {
+      "familija": "events:h1_physical:tenant_day",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 211,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.7949308755760369,
+      "MSE": {
+        "KM tvrdo": 0.14737881791142515,
+        "KM meko": 0.17996097241009326,
+        "FCM tvrdo": 0.22272904360646864,
+        "FCM meko": 0.24154970786542998
+      }
+    },
+    {
+      "familija": "events:h1_physical:tenant_day",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 211,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.093534891180433,
+        "KM meko": 0.12666855336761593,
+        "FCM tvrdo": 0.32163558877664555,
+        "FCM meko": 0.2692442161771944
+      }
+    },
+    {
+      "familija": "events:h1_physical:tenant_day",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 317,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.8179723502304147,
+      "MSE": {
+        "KM tvrdo": 0.21942792894935756,
+        "KM meko": 0.22280087014241723,
+        "FCM tvrdo": 0.21478728210638962,
+        "FCM meko": 0.2425383368464531
+      }
+    },
+    {
+      "familija": "events:h1_physical:tenant_day",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 317,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.2685578442805739,
+        "KM meko": 0.24484942380574767,
+        "FCM tvrdo": 0.190010582010582,
+        "FCM meko": 0.19253187041556916
+      }
+    },
+    {
+      "familija": "events:h1_physical:tenant_day",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 419,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.8179723502304147,
+      "MSE": {
+        "KM tvrdo": 0.11104378309744833,
+        "KM meko": 0.1655755026522633,
+        "FCM tvrdo": 0.18209605811680993,
+        "FCM meko": 0.2316957681730936
+      }
+    },
+    {
+      "familija": "events:h1_physical:tenant_day",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 419,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.14435382524847834,
+        "KM meko": 0.16622015339537974,
+        "FCM tvrdo": 0.32721901430644945,
+        "FCM meko": 0.277718922494222
+      }
+    },
+    {
+      "familija": "events:h1_physical:tenant_day",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 521,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.8225806451612904,
+      "MSE": {
+        "KM tvrdo": 0.19222891599146377,
+        "KM meko": 0.20989694798473227,
+        "FCM tvrdo": 0.15990613263512976,
+        "FCM meko": 0.21142000556461604
+      }
+    },
+    {
+      "familija": "events:h1_physical:tenant_day",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 521,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.20590133977211988,
+        "KM meko": 0.19309751518583462,
+        "FCM tvrdo": 0.3251614053126823,
+        "FCM meko": 0.27667786555782053
+      }
+    },
+    {
+      "familija": "events:h1_physical:user_totals",
+      "uzorak": "puni",
+      "sjeme": 0,
+      "broj_za_ucenje": 1162,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.8132530120481928,
+      "MSE": {
+        "KM tvrdo": 0.20030017791616006,
+        "KM meko": 0.1983866646834056,
+        "FCM tvrdo": 0.1910105680051989,
+        "FCM meko": 0.20723450712351907
+      }
+    },
+    {
+      "familija": "events:h1_physical:user_totals",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 107,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.8087557603686636,
+      "MSE": {
+        "KM tvrdo": 0.14039985187010642,
+        "KM meko": 0.14438975484328587,
+        "FCM tvrdo": 0.2109913124162799,
+        "FCM meko": 0.2114525497383738
+      }
+    },
+    {
+      "familija": "events:h1_physical:user_totals",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 107,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.09475459074083388,
+        "KM meko": 0.12205731654762803,
+        "FCM tvrdo": 0.29379734817126346,
+        "FCM meko": 0.27004152966239864
+      }
+    },
+    {
+      "familija": "events:h1_physical:user_totals",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 211,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.8202764976958525,
+      "MSE": {
+        "KM tvrdo": 0.19202595726159355,
+        "KM meko": 0.19200419753217565,
+        "FCM tvrdo": 0.18354880296174236,
+        "FCM meko": 0.19977245767517396
+      }
+    },
+    {
+      "familija": "events:h1_physical:user_totals",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 211,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.09185842728414002,
+        "KM meko": 0.1208420329364795,
+        "FCM tvrdo": 0.282959056339069,
+        "FCM meko": 0.2666135516647022
+      }
+    },
+    {
+      "familija": "events:h1_physical:user_totals",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 317,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.815668202764977,
+      "MSE": {
+        "KM tvrdo": 0.13527824216963877,
+        "KM meko": 0.15032768394201682,
+        "FCM tvrdo": 0.21230413565319953,
+        "FCM meko": 0.22195880672368828
+      }
+    },
+    {
+      "familija": "events:h1_physical:user_totals",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 317,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.11021306088091805,
+        "KM meko": 0.14184617664083934,
+        "FCM tvrdo": 0.28265880262186327,
+        "FCM meko": 0.26972822699461974
+      }
+    },
+    {
+      "familija": "events:h1_physical:user_totals",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 419,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.8341013824884793,
+      "MSE": {
+        "KM tvrdo": 0.12586640974421584,
+        "KM meko": 0.14567812402445704,
+        "FCM tvrdo": 0.19593239105422708,
+        "FCM meko": 0.216968387491694
+      }
+    },
+    {
+      "familija": "events:h1_physical:user_totals",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 419,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.1902181333219324,
+        "KM meko": 0.20904351664326426,
+        "FCM tvrdo": 0.30467664767283736,
+        "FCM meko": 0.2808841827601663
+      }
+    },
+    {
+      "familija": "events:h1_physical:user_totals",
+      "uzorak": "prirodni_iste_velicine",
+      "sjeme": 521,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.8133640552995391,
+      "MSE": {
+        "KM tvrdo": 0.17503253270146632,
+        "KM meko": 0.18129990192622727,
+        "FCM tvrdo": 0.16601256465966432,
+        "FCM meko": 0.19423795313132597
+      }
+    },
+    {
+      "familija": "events:h1_physical:user_totals",
+      "uzorak": "pola_s_upisom",
+      "sjeme": 521,
+      "broj_za_ucenje": 434,
+      "broj_mjesovitih_u_testu": 6,
+      "udio_upisa_u_ucenju": 0.5,
+      "MSE": {
+        "KM tvrdo": 0.10214504174909556,
+        "KM meko": 0.13703374951377392,
+        "FCM tvrdo": 0.2827763109098409,
+        "FCM meko": 0.2722719879829693
+      }
+    }
+  ]
+}

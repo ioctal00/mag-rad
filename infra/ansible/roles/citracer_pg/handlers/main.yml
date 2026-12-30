@@ -1,0 +1,5 @@
+---
+- name: Restart PostgreSQL for Citracer
+  ansible.builtin.service:
+    name: postgresql
+    state: restarted

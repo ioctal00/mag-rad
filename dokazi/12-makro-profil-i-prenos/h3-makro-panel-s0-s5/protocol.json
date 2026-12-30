@@ -1,0 +1,62 @@
+{
+  "id": "h3-makro-panel-v1",
+  "status": "prospective_protocol_frozen_before_pilot",
+  "created_utc": "2026-12-05T22:05:00Z",
+  "hypothesis": "H3: Similar execution regimes recur and remain accurately localized by the 5-level, 6-family H1 macro-profile under controlled changes in WAN delay, regional data share, event volume (fixed output vs. proportionally scaled output/dimension), and their simultaneous combination.",
+  "schema": "h3_makro_20261205",
+  "regions": ["eu", "us"],
+  "workers_per_region": 2,
+  "shards_per_table": 16,
+  "session_settings": {
+    "work_mem": "4MB",
+    "max_parallel_workers_per_gather": "0"
+  },
+  "fdw_fetch_size": 1000,
+  "seed": 20261205,
+  "families": {
+    "gac_fanin": "SELECT bucket,count(*)::numeric AS n,sum(value) AS total FROM (SELECT bucket,value FROM h3_makro_20261205.eu_events UNION ALL SELECT bucket,value FROM h3_makro_20261205.us_events) t GROUP BY bucket ORDER BY bucket",
+    "regional_aggregate": "SELECT bucket,sum(n) AS n,sum(total) AS total FROM (SELECT * FROM h3_makro_20261205.eu_partial UNION ALL SELECT * FROM h3_makro_20261205.us_partial) t GROUP BY bucket ORDER BY bucket",
+    "repartition_join": "SELECT bucket,sum(n) AS n,sum(total) AS total FROM (SELECT * FROM h3_makro_20261205.eu_joined UNION ALL SELECT * FROM h3_makro_20261205.us_joined) t GROUP BY bucket ORDER BY bucket"
+  },
+  "states": {
+    "S0": {"dataset": "D0", "n_events": 200000, "n_users": 10000, "n_buckets": 8,  "eu_share": 0.5, "delay_ms": 0,  "role": "baseline"},
+    "S1": {"dataset": "D0", "n_events": 200000, "n_users": 10000, "n_buckets": 8,  "eu_share": 0.5, "delay_ms": 60, "role": "wan_only"},
+    "S2": {"dataset": "D2", "n_events": 200000, "n_users": 10000, "n_buckets": 8,  "eu_share": 0.9, "delay_ms": 0,  "role": "skew_only"},
+    "S3": {"dataset": "D3", "n_events": 400000, "n_users": 10000, "n_buckets": 8,  "eu_share": 0.5, "delay_ms": 0,  "role": "volume_2x_fixed_output"},
+    "S4": {"dataset": "D4", "n_events": 400000, "n_users": 20000, "n_buckets": 16, "eu_share": 0.5, "delay_ms": 0,  "role": "volume_2x_proportional"},
+    "S5": {"dataset": "D5", "n_events": 400000, "n_users": 10000, "n_buckets": 8,  "eu_share": 0.9, "delay_ms": 60, "role": "combined_volume_skew_wan"}
+  },
+  "pilot": {
+    "runs": [
+      {"state": "S0", "family": "gac_fanin"},
+      {"state": "S1", "family": "gac_fanin"},
+      {"state": "S4", "family": "repartition_join"},
+      {"state": "S5", "family": "repartition_join"}
+    ]
+  },
+  "main": {
+    "warmups_per_state_family": 1,
+    "measured_per_state_family": 5,
+    "terminal_sentinels_S0": 3,
+    "total_main_runs": 111,
+    "total_with_pilot": 115
+  },
+  "preregistered_criteria": {
+    "K1_structure": "Observed operator-type set per layer, reduction layer, presence of D_rep, D_bc, and spill-layer set match S0 across all 15 contrasts (S1..S5 vs S0 x 3 families). Any genuine planner operator change is reported honestly without relaxing K1.",
+    "K2_layer_isolation": {
+      "S1_wan": "P1-P5 identical to S0 (0% diff on row/byte/fetch/repartition/temp counts); P6 t_ost and u_ost strictly increase with non-overlapping ranges while t_reg stays stable.",
+      "S2_skew": "Global N0 totals (W, R_g, B, K_f, D_rep, T_c sum) within <=2% of S0; Level 1 (P2 LB_reg and EU/US shares of P3/P4/P5) shifts cleanly toward 90/10 (87/13 for join with fixed dimension).",
+      "S3_vol_fixed": "Additive quantities (W, D_rep, gac_fanin B/K_f/T_c) scale ~2x; matched-scaling ratios (gac_fanin DRF=1, B/R_g, regional R_g/R_out=2) stay within <=2%; fixed-output ratios (gac_fanin R_g/R_out, regional DRF) shift ~2x (+/-10%).",
+      "S4_vol_proportional": "All output counts and additive quantities scale ~2x; ALL matched-scaling ratios in P1 and P4 (DRF, B/R_g, R_g/R_out) remain invariant within <=2% under identical SQL text.",
+      "S5_combined": "Superposition without interference: simultaneously exhibits 2x volume in additive counts (matching S3), ~90/10 Level-1 regional split (matching S2), and WAN t_ost/u_ost surge concentrated on EU branch (~90% of fetches)."
+    },
+    "K3_completeness": "100% complete traces, 0 dropped events, exact ExecutorRun segments (buildMacroProfile time.status == valid), exact deterministic result verification, and clean postflight restoration of schemas and network qdisc."
+  },
+  "continuity_targets_S0": {
+    "gac_fanin_fdw_bytes": 4208501,
+    "gac_fanin_coord_temp_blocks_total": 562,
+    "regional_aggregate_fdw_rows": 16,
+    "regional_aggregate_fdw_bytes": 904,
+    "repartition_join_fdw_rows": 16
+  }
+}

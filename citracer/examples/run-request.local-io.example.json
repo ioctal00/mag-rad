@@ -1,0 +1,13 @@
+{
+  "target_id": "gac",
+  "label": "Opt-in local I/O evidence",
+  "logical_question_id": "local_io_diagnostic",
+  "query_variant_id": "io_timing_on",
+  "timeout_seconds": 60,
+  "session_settings": {
+    "track_io_timing": "on",
+    "citracer.capture_buffers": "on",
+    "citracer.capture_timing": "off"
+  },
+  "sql": "SELECT region, sum(amount) FROM global_events GROUP BY region ORDER BY region"
+}

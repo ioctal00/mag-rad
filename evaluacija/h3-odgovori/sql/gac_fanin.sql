@@ -1,0 +1,1 @@
+SELECT bucket,count(*)::numeric AS n,sum(value) AS total FROM (SELECT bucket,value FROM h3_makro_20261205.eu_events UNION ALL SELECT bucket,value FROM h3_makro_20261205.us_events) t GROUP BY bucket ORDER BY bucket

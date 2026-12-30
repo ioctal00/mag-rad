@@ -1,0 +1,50 @@
+{
+  "n_executions": 1962,
+  "n_paths": 3947,
+  "checks": {
+    "tc_decomposition": {
+      "checked": 3947,
+      "mismatch": 0
+    },
+    "internal_stage_uniqueness": {
+      "paths_checked": 557,
+      "issues": 0
+    },
+    "exchange_partition": {
+      "intermediate_exchange": 293,
+      "repartition": 241,
+      "broadcast": 52,
+      "unknown": 0,
+      "inconsistent": 0
+    },
+    "isf_identity": {
+      "checked": 3923,
+      "missing_denom": 0,
+      "max_abs_err": 4.993626059740519e-07
+    },
+    "tw_max_over_w_safety": {
+      "failures": 0
+    },
+    "p_core_availability": {
+      "p_core_8d": {
+        "observed": 3923,
+        "undefined_zero_denominator": 8,
+        "missing": 16
+      },
+      "p_core_9d": {
+        "observed": 3923,
+        "undefined_zero_denominator": 8,
+        "missing": 16
+      },
+      "status_overlap_errors": 0
+    },
+    "semantic_family_splits": {
+      "D1_dev": 20,
+      "D2_retro_param_overlap_with_D1": 4,
+      "D2_retro_panel_overlap_with_D1": 0,
+      "D2_retro_topo_overlap_with_D1": 0,
+      "D2_retro_log_overlap_with_D1": 0,
+      "total_distinct_semantic_families": 54
+    }
+  }
+}

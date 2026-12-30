@@ -1,0 +1,4 @@
+CREATE OR REPLACE FUNCTION citracer_pg_version()
+RETURNS text
+AS 'MODULE_PATHNAME', 'citracer_pg_version'
+LANGUAGE C IMMUTABLE PARALLEL SAFE;

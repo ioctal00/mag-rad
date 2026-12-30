@@ -1,0 +1,56 @@
+{
+  "gac_recreated_session": "64MB",
+  "regions": {
+    "apac": {
+      "postgres_fdw_login": {
+        "setting": "64",
+        "source": "user",
+        "unit": "kB"
+      },
+      "worker_logins_from_citus": [
+        {
+          "success": true,
+          "work_mem": "64kB"
+        },
+        {
+          "success": true,
+          "work_mem": "64kB"
+        }
+      ]
+    },
+    "eu": {
+      "postgres_fdw_login": {
+        "setting": "64",
+        "source": "user",
+        "unit": "kB"
+      },
+      "worker_logins_from_citus": [
+        {
+          "success": true,
+          "work_mem": "64kB"
+        },
+        {
+          "success": true,
+          "work_mem": "64kB"
+        }
+      ]
+    },
+    "us": {
+      "postgres_fdw_login": {
+        "setting": "64",
+        "source": "user",
+        "unit": "kB"
+      },
+      "worker_logins_from_citus": [
+        {
+          "success": true,
+          "work_mem": "64kB"
+        },
+        {
+          "success": true,
+          "work_mem": "64kB"
+        }
+      ]
+    }
+  }
+}

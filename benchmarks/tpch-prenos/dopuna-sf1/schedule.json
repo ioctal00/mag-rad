@@ -1,0 +1,232 @@
+[
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q16.json",
+    "id": "izvorni-r1-q16",
+    "phase": "izvorni",
+    "q": 16,
+    "rep": 1,
+    "sha256": "3d887c7dc3c79b812aee6d1f7d80a539c190512a2f02b64ef0f4ccada4aa4f3e",
+    "sql": "local/tpch-sf1-prenos/sql/main/global/q16.sql",
+    "timeout": 180
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q02.json",
+    "id": "izvorni-r1-q02",
+    "phase": "izvorni",
+    "q": 2,
+    "rep": 1,
+    "sha256": "0abf97dcbb6e26dc3e4f07311ad959d81cd43c75d0f3c3aee9100050099df68e",
+    "sql": "local/tpch-sf1-prenos/sql/main/global/q02.sql",
+    "timeout": 180
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q05.json",
+    "id": "izvorni-r1-q05",
+    "phase": "izvorni",
+    "q": 5,
+    "rep": 1,
+    "sha256": "7870085cc54389d56639279062131b92548646fb19e4aef3dc4f5e52576840a2",
+    "sql": "local/tpch-sf1-prenos/sql/main/global/q05.sql",
+    "timeout": 180
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q07.json",
+    "id": "izvorni-r1-q07",
+    "phase": "izvorni",
+    "q": 7,
+    "rep": 1,
+    "sha256": "66691d01eaad69dad5aa339a9d9180cb75d6012a5f49cca3d188e321f7e0c813",
+    "sql": "local/tpch-sf1-prenos/sql/main/global/q07.sql",
+    "timeout": 180
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q08.json",
+    "id": "izvorni-r1-q08",
+    "phase": "izvorni",
+    "q": 8,
+    "rep": 1,
+    "sha256": "94b1cd832c09db27b3a568c1f237aba2f1fa3fa1c5477f5050c083f0f976a135",
+    "sql": "local/tpch-sf1-prenos/sql/main/global/q08.sql",
+    "timeout": 180
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q11.json",
+    "id": "izvorni-r1-q11",
+    "phase": "izvorni",
+    "q": 11,
+    "rep": 1,
+    "sha256": "319043748a6b9175412a0fb3dbded0c0b7b58432769809a309a729d3dd8b9c7e",
+    "sql": "local/tpch-sf1-prenos/sql/main/global/q11.sql",
+    "timeout": 180
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q17.json",
+    "id": "skupovni-r1-q17",
+    "phase": "skupovni",
+    "q": 17,
+    "rep": 1,
+    "sha256": "a3212128b6f72dedc3ab82b30ae47750e313f68bf2598e0c687c76c42439c05c",
+    "sql": "local/tpch-sf1-dopuna-1201/sql/q17.sql",
+    "timeout": 600
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q20.json",
+    "id": "skupovni-r1-q20",
+    "phase": "skupovni",
+    "q": 20,
+    "rep": 1,
+    "sha256": "f97397c021fcb45ba611c2dda1f4fe94c6963b84edb8c8e67e2ad7e4f804a2d3",
+    "sql": "local/tpch-sf1-dopuna-1201/sql/q20.sql",
+    "timeout": 600
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q21.json",
+    "id": "skupovni-r1-q21",
+    "phase": "skupovni",
+    "q": 21,
+    "rep": 1,
+    "sha256": "52da1eef227e07e231e5ff818b6241a970ab940bb6803a38388006d52317d5d6",
+    "sql": "local/tpch-sf1-dopuna-1201/sql/q21.sql",
+    "timeout": 600
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q02.json",
+    "id": "skupovni-r1-q02",
+    "phase": "skupovni",
+    "q": 2,
+    "rep": 1,
+    "sha256": "b450d97964d1c120eb6652ce755c61f678565806922aa5133a28c4696da7f7d4",
+    "sql": "local/tpch-sf1-dopuna-1201/sql/q2.sql",
+    "timeout": 180
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q16.json",
+    "id": "izvorni-r2-q16",
+    "phase": "izvorni",
+    "q": 16,
+    "rep": 2,
+    "sha256": "3d887c7dc3c79b812aee6d1f7d80a539c190512a2f02b64ef0f4ccada4aa4f3e",
+    "sql": "local/tpch-sf1-prenos/sql/main/global/q16.sql",
+    "timeout": 180
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q02.json",
+    "id": "izvorni-r2-q02",
+    "phase": "izvorni",
+    "q": 2,
+    "rep": 2,
+    "sha256": "0abf97dcbb6e26dc3e4f07311ad959d81cd43c75d0f3c3aee9100050099df68e",
+    "sql": "local/tpch-sf1-prenos/sql/main/global/q02.sql",
+    "timeout": 180
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q05.json",
+    "id": "izvorni-r2-q05",
+    "phase": "izvorni",
+    "q": 5,
+    "rep": 2,
+    "sha256": "7870085cc54389d56639279062131b92548646fb19e4aef3dc4f5e52576840a2",
+    "sql": "local/tpch-sf1-prenos/sql/main/global/q05.sql",
+    "timeout": 180
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q07.json",
+    "id": "izvorni-r2-q07",
+    "phase": "izvorni",
+    "q": 7,
+    "rep": 2,
+    "sha256": "66691d01eaad69dad5aa339a9d9180cb75d6012a5f49cca3d188e321f7e0c813",
+    "sql": "local/tpch-sf1-prenos/sql/main/global/q07.sql",
+    "timeout": 180
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q08.json",
+    "id": "izvorni-r2-q08",
+    "phase": "izvorni",
+    "q": 8,
+    "rep": 2,
+    "sha256": "94b1cd832c09db27b3a568c1f237aba2f1fa3fa1c5477f5050c083f0f976a135",
+    "sql": "local/tpch-sf1-prenos/sql/main/global/q08.sql",
+    "timeout": 180
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q11.json",
+    "id": "izvorni-r2-q11",
+    "phase": "izvorni",
+    "q": 11,
+    "rep": 2,
+    "sha256": "319043748a6b9175412a0fb3dbded0c0b7b58432769809a309a729d3dd8b9c7e",
+    "sql": "local/tpch-sf1-prenos/sql/main/global/q11.sql",
+    "timeout": 180
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q17.json",
+    "id": "skupovni-r2-q17",
+    "phase": "skupovni",
+    "q": 17,
+    "rep": 2,
+    "sha256": "a3212128b6f72dedc3ab82b30ae47750e313f68bf2598e0c687c76c42439c05c",
+    "sql": "local/tpch-sf1-dopuna-1201/sql/q17.sql",
+    "timeout": 600
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q20.json",
+    "id": "skupovni-r2-q20",
+    "phase": "skupovni",
+    "q": 20,
+    "rep": 2,
+    "sha256": "f97397c021fcb45ba611c2dda1f4fe94c6963b84edb8c8e67e2ad7e4f804a2d3",
+    "sql": "local/tpch-sf1-dopuna-1201/sql/q20.sql",
+    "timeout": 600
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q21.json",
+    "id": "skupovni-r2-q21",
+    "phase": "skupovni",
+    "q": 21,
+    "rep": 2,
+    "sha256": "52da1eef227e07e231e5ff818b6241a970ab940bb6803a38388006d52317d5d6",
+    "sql": "local/tpch-sf1-dopuna-1201/sql/q21.sql",
+    "timeout": 600
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q02.json",
+    "id": "skupovni-r2-q02",
+    "phase": "skupovni",
+    "q": 2,
+    "rep": 2,
+    "sha256": "b450d97964d1c120eb6652ce755c61f678565806922aa5133a28c4696da7f7d4",
+    "sql": "local/tpch-sf1-dopuna-1201/sql/q2.sql",
+    "timeout": 180
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q17.json",
+    "id": "izvorni-r1-q17",
+    "phase": "izvorni",
+    "q": 17,
+    "rep": 1,
+    "sha256": "c98fb608a9b4f1716482221f16650d789dd58a627dd8e7c5658e71badd36d17f",
+    "sql": "local/tpch-sf1-prenos/sql/main/global/q17.sql",
+    "timeout": 600
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q21.json",
+    "id": "izvorni-r1-q21",
+    "phase": "izvorni",
+    "q": 21,
+    "rep": 1,
+    "sha256": "4424b1223403e884b29918e04521112a0ebf3ebd205caa4ef7a5cc14bf16614c",
+    "sql": "local/tpch-sf1-prenos/sql/main/global/q21.sql",
+    "timeout": 1800
+  },
+  {
+    "expected": "local/tpch-sf1-prenos/oracle/main/q20.json",
+    "id": "izvorni-r1-q20",
+    "phase": "izvorni",
+    "q": 20,
+    "rep": 1,
+    "sha256": "935ce6b3b86a49bfdd892cd8b919eafac477e4dcc947b25d5251a8295424b311",
+    "sql": "local/tpch-sf1-prenos/sql/main/global/q20.sql",
+    "timeout": 1800
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "machine_id": "eu-worker-1",
+    "name": "cpu_steal_share",
+    "value": 0.012,
+    "unit": "ratio",
+    "scope": "host_window",
+    "query_attributed": false,
+    "window_start": "2026-08-14T10:00:00Z",
+    "window_end": "2026-08-14T10:00:10Z"
+  }
+]

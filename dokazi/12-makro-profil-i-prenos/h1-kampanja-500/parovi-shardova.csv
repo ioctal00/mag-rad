@@ -1,0 +1,9 @@
+id,worker_host,task_node_id,dozvola_shard,dozvola_rows,zahtjev_p16_shard,zahtjev_p16_rows
+m15_prava_p16_rute_2_svi,eu-worker-1,citus_task:0f16f61988c818c24cdb,144659,32,144755,4096
+m15_prava_p16_rute_2_svi,eu-worker-1,citus_task:882faf5324cc70dabc00,144661,0,144757,0
+m15_prava_p16_rute_2_svi,eu-worker-1,citus_task:38b6bac9d508d8ab1ae1,144663,0,144759,0
+m15_prava_p16_rute_2_svi,eu-worker-1,citus_task:7dc3c75b2b8c20bb3d84,144665,0,144761,0
+m15_prava_p16_rute_2_svi,eu-worker-2,citus_task:f9da166776b7ba8a6b39,144658,32,144754,4096
+m15_prava_p16_rute_2_svi,eu-worker-2,citus_task:d32e27efabd66cfe16de,144660,0,144756,0
+m15_prava_p16_rute_2_svi,eu-worker-2,citus_task:73d8ebd5d5c65b46ba8a,144662,0,144758,0
+m15_prava_p16_rute_2_svi,eu-worker-2,citus_task:3dca8a0384ce2da92d1b,144664,0,144760,0

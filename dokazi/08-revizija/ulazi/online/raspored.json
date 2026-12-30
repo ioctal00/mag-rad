@@ -1,0 +1,392 @@
+[
+  {
+    "arm": "idle",
+    "block": 0,
+    "scenario": "gac"
+  },
+  {
+    "arm": "full",
+    "block": 0,
+    "scenario": "gac"
+  },
+  {
+    "arm": "idle",
+    "block": 0,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "full",
+    "block": 0,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "idle",
+    "block": 0,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "full",
+    "block": 0,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "idle",
+    "block": 1,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "full",
+    "block": 1,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "idle",
+    "block": 1,
+    "scenario": "gac"
+  },
+  {
+    "arm": "full",
+    "block": 1,
+    "scenario": "gac"
+  },
+  {
+    "arm": "idle",
+    "block": 1,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "full",
+    "block": 1,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "full",
+    "block": 2,
+    "scenario": "gac"
+  },
+  {
+    "arm": "idle",
+    "block": 2,
+    "scenario": "gac"
+  },
+  {
+    "arm": "full",
+    "block": 2,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "idle",
+    "block": 2,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "idle",
+    "block": 2,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "full",
+    "block": 2,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "full",
+    "block": 3,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "idle",
+    "block": 3,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "full",
+    "block": 3,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "idle",
+    "block": 3,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "full",
+    "block": 3,
+    "scenario": "gac"
+  },
+  {
+    "arm": "idle",
+    "block": 3,
+    "scenario": "gac"
+  },
+  {
+    "arm": "idle",
+    "block": 4,
+    "scenario": "gac"
+  },
+  {
+    "arm": "full",
+    "block": 4,
+    "scenario": "gac"
+  },
+  {
+    "arm": "full",
+    "block": 4,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "idle",
+    "block": 4,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "full",
+    "block": 4,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "idle",
+    "block": 4,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "full",
+    "block": 5,
+    "scenario": "gac"
+  },
+  {
+    "arm": "idle",
+    "block": 5,
+    "scenario": "gac"
+  },
+  {
+    "arm": "full",
+    "block": 5,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "idle",
+    "block": 5,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "idle",
+    "block": 5,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "full",
+    "block": 5,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "idle",
+    "block": 6,
+    "scenario": "gac"
+  },
+  {
+    "arm": "full",
+    "block": 6,
+    "scenario": "gac"
+  },
+  {
+    "arm": "idle",
+    "block": 6,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "full",
+    "block": 6,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "full",
+    "block": 6,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "idle",
+    "block": 6,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "full",
+    "block": 7,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "idle",
+    "block": 7,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "idle",
+    "block": 7,
+    "scenario": "gac"
+  },
+  {
+    "arm": "full",
+    "block": 7,
+    "scenario": "gac"
+  },
+  {
+    "arm": "idle",
+    "block": 7,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "full",
+    "block": 7,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "full",
+    "block": 8,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "idle",
+    "block": 8,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "full",
+    "block": 8,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "idle",
+    "block": 8,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "full",
+    "block": 8,
+    "scenario": "gac"
+  },
+  {
+    "arm": "idle",
+    "block": 8,
+    "scenario": "gac"
+  },
+  {
+    "arm": "idle",
+    "block": 9,
+    "scenario": "gac"
+  },
+  {
+    "arm": "full",
+    "block": 9,
+    "scenario": "gac"
+  },
+  {
+    "arm": "idle",
+    "block": 9,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "full",
+    "block": 9,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "idle",
+    "block": 9,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "full",
+    "block": 9,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "idle",
+    "block": 10,
+    "scenario": "gac"
+  },
+  {
+    "arm": "full",
+    "block": 10,
+    "scenario": "gac"
+  },
+  {
+    "arm": "full",
+    "block": 10,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "idle",
+    "block": 10,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "idle",
+    "block": 10,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "full",
+    "block": 10,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "idle",
+    "block": 11,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "full",
+    "block": 11,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "idle",
+    "block": 11,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "full",
+    "block": 11,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "full",
+    "block": 11,
+    "scenario": "gac"
+  },
+  {
+    "arm": "idle",
+    "block": 11,
+    "scenario": "gac"
+  },
+  {
+    "arm": "full",
+    "block": 12,
+    "scenario": "gac"
+  },
+  {
+    "arm": "idle",
+    "block": 12,
+    "scenario": "gac"
+  },
+  {
+    "arm": "idle",
+    "block": 12,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "full",
+    "block": 12,
+    "scenario": "fdw"
+  },
+  {
+    "arm": "full",
+    "block": 12,
+    "scenario": "fdw_pgbench"
+  },
+  {
+    "arm": "idle",
+    "block": 12,
+    "scenario": "fdw_pgbench"
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "nodes": {
+    "eu-analytics-1": {
+      "disk_free_mb": 4407,
+      "gucs": {
+        "citracer.capture_executor_segments": "on",
+        "citracer.capture_tcp_info": "on",
+        "citracer.enabled": "on",
+        "hash_mem_multiplier": "2",
+        "max_parallel_workers_per_gather": "2",
+        "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+        "work_mem": "4096"
+      },
+      "netem_count": 0,
+      "so_sha256": "0dbddfae0e2ee0578a87ead5a4690707dd1b60b2b493e937b058a2738809208a"
+    },
+    "eu-coord-1": {
+      "disk_free_mb": 29931,
+      "gucs": {
+        "citracer.capture_executor_segments": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.enabled": "on",
+        "hash_mem_multiplier": "2",
+        "max_parallel_workers_per_gather": "2",
+        "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+        "work_mem": "64"
+      },
+      "netem_count": 0,
+      "so_sha256": "0dbddfae0e2ee0578a87ead5a4690707dd1b60b2b493e937b058a2738809208a"
+    },
+    "eu-worker-1": {
+      "disk_free_mb": 22716,
+      "gucs": {
+        "citracer.capture_executor_segments": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.enabled": "on",
+        "hash_mem_multiplier": "2",
+        "max_parallel_workers_per_gather": "2",
+        "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+        "work_mem": "64"
+      },
+      "netem_count": 0,
+      "so_sha256": "0dbddfae0e2ee0578a87ead5a4690707dd1b60b2b493e937b058a2738809208a"
+    },
+    "eu-worker-2": {
+      "disk_free_mb": 29438,
+      "gucs": {
+        "citracer.capture_executor_segments": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.enabled": "on",
+        "hash_mem_multiplier": "2",
+        "max_parallel_workers_per_gather": "2",
+        "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+        "work_mem": "64"
+      },
+      "netem_count": 0,
+      "so_sha256": "0dbddfae0e2ee0578a87ead5a4690707dd1b60b2b493e937b058a2738809208a"
+    },
+    "us-coord-1": {
+      "disk_free_mb": 33580,
+      "gucs": {
+        "citracer.capture_executor_segments": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.enabled": "on",
+        "hash_mem_multiplier": "2",
+        "max_parallel_workers_per_gather": "2",
+        "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+        "work_mem": "64"
+      },
+      "netem_count": 0,
+      "so_sha256": "0dbddfae0e2ee0578a87ead5a4690707dd1b60b2b493e937b058a2738809208a"
+    },
+    "us-worker-1": {
+      "disk_free_mb": 30918,
+      "gucs": {
+        "citracer.capture_executor_segments": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.enabled": "on",
+        "hash_mem_multiplier": "2",
+        "max_parallel_workers_per_gather": "2",
+        "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+        "work_mem": "64"
+      },
+      "netem_count": 0,
+      "so_sha256": "0dbddfae0e2ee0578a87ead5a4690707dd1b60b2b493e937b058a2738809208a"
+    },
+    "us-worker-2": {
+      "disk_free_mb": 34426,
+      "gucs": {
+        "citracer.capture_executor_segments": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.enabled": "on",
+        "hash_mem_multiplier": "2",
+        "max_parallel_workers_per_gather": "2",
+        "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+        "work_mem": "64"
+      },
+      "netem_count": 0,
+      "so_sha256": "0dbddfae0e2ee0578a87ead5a4690707dd1b60b2b493e937b058a2738809208a"
+    }
+  },
+  "utc": "2026-12-08T22:42:11Z"
+}

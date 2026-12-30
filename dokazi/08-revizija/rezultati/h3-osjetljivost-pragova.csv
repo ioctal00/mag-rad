@@ -1,0 +1,397 @@
+skup,metoda,putanja,familija,trazeni_dobitak_posto,dopusteni_rast_MSE,prolazi_A,prolazi_B,prolazi_oba
+kontrolisani panel,KM tvrdo,42,2,30,0.04,True,False,False
+kontrolisani panel,KM tvrdo,42,2,30,0.08,True,False,False
+kontrolisani panel,KM tvrdo,42,2,30,0.12,True,False,False
+kontrolisani panel,KM tvrdo,42,2,40,0.04,True,False,False
+kontrolisani panel,KM tvrdo,42,2,40,0.08,True,False,False
+kontrolisani panel,KM tvrdo,42,2,40,0.12,True,False,False
+kontrolisani panel,KM tvrdo,42,2,50,0.04,False,False,False
+kontrolisani panel,KM tvrdo,42,2,50,0.08,False,False,False
+kontrolisani panel,KM tvrdo,42,2,50,0.12,False,False,False
+kontrolisani panel,KM meko,42,2,30,0.04,True,False,False
+kontrolisani panel,KM meko,42,2,30,0.08,True,False,False
+kontrolisani panel,KM meko,42,2,30,0.12,True,False,False
+kontrolisani panel,KM meko,42,2,40,0.04,True,False,False
+kontrolisani panel,KM meko,42,2,40,0.08,True,False,False
+kontrolisani panel,KM meko,42,2,40,0.12,True,False,False
+kontrolisani panel,KM meko,42,2,50,0.04,False,False,False
+kontrolisani panel,KM meko,42,2,50,0.08,False,False,False
+kontrolisani panel,KM meko,42,2,50,0.12,False,False,False
+kontrolisani panel,FCM tvrdo,42,2,30,0.04,True,False,False
+kontrolisani panel,FCM tvrdo,42,2,30,0.08,True,False,False
+kontrolisani panel,FCM tvrdo,42,2,30,0.12,True,False,False
+kontrolisani panel,FCM tvrdo,42,2,40,0.04,True,False,False
+kontrolisani panel,FCM tvrdo,42,2,40,0.08,True,False,False
+kontrolisani panel,FCM tvrdo,42,2,40,0.12,True,False,False
+kontrolisani panel,FCM tvrdo,42,2,50,0.04,False,False,False
+kontrolisani panel,FCM tvrdo,42,2,50,0.08,False,False,False
+kontrolisani panel,FCM tvrdo,42,2,50,0.12,False,False,False
+kontrolisani panel,FCM meko,42,2,30,0.04,True,False,False
+kontrolisani panel,FCM meko,42,2,30,0.08,True,False,False
+kontrolisani panel,FCM meko,42,2,30,0.12,True,False,False
+kontrolisani panel,FCM meko,42,2,40,0.04,True,False,False
+kontrolisani panel,FCM meko,42,2,40,0.08,True,False,False
+kontrolisani panel,FCM meko,42,2,40,0.12,True,False,False
+kontrolisani panel,FCM meko,42,2,50,0.04,False,False,False
+kontrolisani panel,FCM meko,42,2,50,0.08,False,False,False
+kontrolisani panel,FCM meko,42,2,50,0.12,False,False,False
+lokalizacijski panel,KM tvrdo,8,2,30,0.04,False,False,False
+lokalizacijski panel,KM tvrdo,8,2,30,0.08,False,False,False
+lokalizacijski panel,KM tvrdo,8,2,30,0.12,False,False,False
+lokalizacijski panel,KM tvrdo,8,2,40,0.04,False,False,False
+lokalizacijski panel,KM tvrdo,8,2,40,0.08,False,False,False
+lokalizacijski panel,KM tvrdo,8,2,40,0.12,False,False,False
+lokalizacijski panel,KM tvrdo,8,2,50,0.04,False,False,False
+lokalizacijski panel,KM tvrdo,8,2,50,0.08,False,False,False
+lokalizacijski panel,KM tvrdo,8,2,50,0.12,False,False,False
+lokalizacijski panel,KM meko,8,2,30,0.04,True,False,False
+lokalizacijski panel,KM meko,8,2,30,0.08,True,False,False
+lokalizacijski panel,KM meko,8,2,30,0.12,True,False,False
+lokalizacijski panel,KM meko,8,2,40,0.04,False,False,False
+lokalizacijski panel,KM meko,8,2,40,0.08,False,False,False
+lokalizacijski panel,KM meko,8,2,40,0.12,False,False,False
+lokalizacijski panel,KM meko,8,2,50,0.04,False,False,False
+lokalizacijski panel,KM meko,8,2,50,0.08,False,False,False
+lokalizacijski panel,KM meko,8,2,50,0.12,False,False,False
+lokalizacijski panel,FCM tvrdo,8,2,30,0.04,False,False,False
+lokalizacijski panel,FCM tvrdo,8,2,30,0.08,False,False,False
+lokalizacijski panel,FCM tvrdo,8,2,30,0.12,False,False,False
+lokalizacijski panel,FCM tvrdo,8,2,40,0.04,False,False,False
+lokalizacijski panel,FCM tvrdo,8,2,40,0.08,False,False,False
+lokalizacijski panel,FCM tvrdo,8,2,40,0.12,False,False,False
+lokalizacijski panel,FCM tvrdo,8,2,50,0.04,False,False,False
+lokalizacijski panel,FCM tvrdo,8,2,50,0.08,False,False,False
+lokalizacijski panel,FCM tvrdo,8,2,50,0.12,False,False,False
+lokalizacijski panel,FCM meko,8,2,30,0.04,True,False,False
+lokalizacijski panel,FCM meko,8,2,30,0.08,True,False,False
+lokalizacijski panel,FCM meko,8,2,30,0.12,True,False,False
+lokalizacijski panel,FCM meko,8,2,40,0.04,False,False,False
+lokalizacijski panel,FCM meko,8,2,40,0.08,False,False,False
+lokalizacijski panel,FCM meko,8,2,40,0.12,False,False,False
+lokalizacijski panel,FCM meko,8,2,50,0.04,False,False,False
+lokalizacijski panel,FCM meko,8,2,50,0.08,False,False,False
+lokalizacijski panel,FCM meko,8,2,50,0.12,False,False,False
+mješoviti panel,KM tvrdo,240,8,30,0.04,True,False,False
+mješoviti panel,KM tvrdo,240,8,30,0.08,True,False,False
+mješoviti panel,KM tvrdo,240,8,30,0.12,True,False,False
+mješoviti panel,KM tvrdo,240,8,40,0.04,False,False,False
+mješoviti panel,KM tvrdo,240,8,40,0.08,False,False,False
+mješoviti panel,KM tvrdo,240,8,40,0.12,False,False,False
+mješoviti panel,KM tvrdo,240,8,50,0.04,False,False,False
+mješoviti panel,KM tvrdo,240,8,50,0.08,False,False,False
+mješoviti panel,KM tvrdo,240,8,50,0.12,False,False,False
+mješoviti panel,KM meko,240,8,30,0.04,True,False,False
+mješoviti panel,KM meko,240,8,30,0.08,True,False,False
+mješoviti panel,KM meko,240,8,30,0.12,True,False,False
+mješoviti panel,KM meko,240,8,40,0.04,False,False,False
+mješoviti panel,KM meko,240,8,40,0.08,False,False,False
+mješoviti panel,KM meko,240,8,40,0.12,False,False,False
+mješoviti panel,KM meko,240,8,50,0.04,False,False,False
+mješoviti panel,KM meko,240,8,50,0.08,False,False,False
+mješoviti panel,KM meko,240,8,50,0.12,False,False,False
+mješoviti panel,FCM tvrdo,240,8,30,0.04,True,False,False
+mješoviti panel,FCM tvrdo,240,8,30,0.08,True,False,False
+mješoviti panel,FCM tvrdo,240,8,30,0.12,True,False,False
+mješoviti panel,FCM tvrdo,240,8,40,0.04,False,False,False
+mješoviti panel,FCM tvrdo,240,8,40,0.08,False,False,False
+mješoviti panel,FCM tvrdo,240,8,40,0.12,False,False,False
+mješoviti panel,FCM tvrdo,240,8,50,0.04,False,False,False
+mješoviti panel,FCM tvrdo,240,8,50,0.08,False,False,False
+mješoviti panel,FCM tvrdo,240,8,50,0.12,False,False,False
+mješoviti panel,FCM meko,240,8,30,0.04,True,False,False
+mješoviti panel,FCM meko,240,8,30,0.08,True,False,False
+mješoviti panel,FCM meko,240,8,30,0.12,True,True,True
+mješoviti panel,FCM meko,240,8,40,0.04,False,False,False
+mješoviti panel,FCM meko,240,8,40,0.08,False,False,False
+mješoviti panel,FCM meko,240,8,40,0.12,False,True,False
+mješoviti panel,FCM meko,240,8,50,0.04,False,False,False
+mješoviti panel,FCM meko,240,8,50,0.08,False,False,False
+mješoviti panel,FCM meko,240,8,50,0.12,False,True,False
+nova logistika,KM tvrdo,144,8,30,0.04,False,False,False
+nova logistika,KM tvrdo,144,8,30,0.08,False,False,False
+nova logistika,KM tvrdo,144,8,30,0.12,False,False,False
+nova logistika,KM tvrdo,144,8,40,0.04,False,False,False
+nova logistika,KM tvrdo,144,8,40,0.08,False,False,False
+nova logistika,KM tvrdo,144,8,40,0.12,False,False,False
+nova logistika,KM tvrdo,144,8,50,0.04,False,False,False
+nova logistika,KM tvrdo,144,8,50,0.08,False,False,False
+nova logistika,KM tvrdo,144,8,50,0.12,False,False,False
+nova logistika,KM meko,144,8,30,0.04,False,False,False
+nova logistika,KM meko,144,8,30,0.08,False,False,False
+nova logistika,KM meko,144,8,30,0.12,False,False,False
+nova logistika,KM meko,144,8,40,0.04,False,False,False
+nova logistika,KM meko,144,8,40,0.08,False,False,False
+nova logistika,KM meko,144,8,40,0.12,False,False,False
+nova logistika,KM meko,144,8,50,0.04,False,False,False
+nova logistika,KM meko,144,8,50,0.08,False,False,False
+nova logistika,KM meko,144,8,50,0.12,False,False,False
+nova logistika,FCM tvrdo,144,8,30,0.04,False,False,False
+nova logistika,FCM tvrdo,144,8,30,0.08,False,False,False
+nova logistika,FCM tvrdo,144,8,30,0.12,False,False,False
+nova logistika,FCM tvrdo,144,8,40,0.04,False,False,False
+nova logistika,FCM tvrdo,144,8,40,0.08,False,False,False
+nova logistika,FCM tvrdo,144,8,40,0.12,False,False,False
+nova logistika,FCM tvrdo,144,8,50,0.04,False,False,False
+nova logistika,FCM tvrdo,144,8,50,0.08,False,False,False
+nova logistika,FCM tvrdo,144,8,50,0.12,False,False,False
+nova logistika,FCM meko,144,8,30,0.04,False,False,False
+nova logistika,FCM meko,144,8,30,0.08,False,False,False
+nova logistika,FCM meko,144,8,30,0.12,False,False,False
+nova logistika,FCM meko,144,8,40,0.04,False,False,False
+nova logistika,FCM meko,144,8,40,0.08,False,False,False
+nova logistika,FCM meko,144,8,40,0.12,False,False,False
+nova logistika,FCM meko,144,8,50,0.04,False,False,False
+nova logistika,FCM meko,144,8,50,0.08,False,False,False
+nova logistika,FCM meko,144,8,50,0.12,False,False,False
+novi skup: kontrola,KM tvrdo,24,4,30,0.04,False,False,False
+novi skup: kontrola,KM tvrdo,24,4,30,0.08,False,False,False
+novi skup: kontrola,KM tvrdo,24,4,30,0.12,False,False,False
+novi skup: kontrola,KM tvrdo,24,4,40,0.04,False,False,False
+novi skup: kontrola,KM tvrdo,24,4,40,0.08,False,False,False
+novi skup: kontrola,KM tvrdo,24,4,40,0.12,False,False,False
+novi skup: kontrola,KM tvrdo,24,4,50,0.04,False,False,False
+novi skup: kontrola,KM tvrdo,24,4,50,0.08,False,False,False
+novi skup: kontrola,KM tvrdo,24,4,50,0.12,False,False,False
+novi skup: kontrola,KM meko,24,4,30,0.04,False,False,False
+novi skup: kontrola,KM meko,24,4,30,0.08,False,False,False
+novi skup: kontrola,KM meko,24,4,30,0.12,False,False,False
+novi skup: kontrola,KM meko,24,4,40,0.04,False,False,False
+novi skup: kontrola,KM meko,24,4,40,0.08,False,False,False
+novi skup: kontrola,KM meko,24,4,40,0.12,False,False,False
+novi skup: kontrola,KM meko,24,4,50,0.04,False,False,False
+novi skup: kontrola,KM meko,24,4,50,0.08,False,False,False
+novi skup: kontrola,KM meko,24,4,50,0.12,False,False,False
+novi skup: kontrola,FCM tvrdo,24,4,30,0.04,False,False,False
+novi skup: kontrola,FCM tvrdo,24,4,30,0.08,False,False,False
+novi skup: kontrola,FCM tvrdo,24,4,30,0.12,False,False,False
+novi skup: kontrola,FCM tvrdo,24,4,40,0.04,False,False,False
+novi skup: kontrola,FCM tvrdo,24,4,40,0.08,False,False,False
+novi skup: kontrola,FCM tvrdo,24,4,40,0.12,False,False,False
+novi skup: kontrola,FCM tvrdo,24,4,50,0.04,False,False,False
+novi skup: kontrola,FCM tvrdo,24,4,50,0.08,False,False,False
+novi skup: kontrola,FCM tvrdo,24,4,50,0.12,False,False,False
+novi skup: kontrola,FCM meko,24,4,30,0.04,False,False,False
+novi skup: kontrola,FCM meko,24,4,30,0.08,False,False,False
+novi skup: kontrola,FCM meko,24,4,30,0.12,False,False,False
+novi skup: kontrola,FCM meko,24,4,40,0.04,False,False,False
+novi skup: kontrola,FCM meko,24,4,40,0.08,False,False,False
+novi skup: kontrola,FCM meko,24,4,40,0.12,False,False,False
+novi skup: kontrola,FCM meko,24,4,50,0.04,False,False,False
+novi skup: kontrola,FCM meko,24,4,50,0.08,False,False,False
+novi skup: kontrola,FCM meko,24,4,50,0.12,False,False,False
+novi skup: nove kombinacije,KM tvrdo,36,3,30,0.04,True,False,False
+novi skup: nove kombinacije,KM tvrdo,36,3,30,0.08,True,False,False
+novi skup: nove kombinacije,KM tvrdo,36,3,30,0.12,True,False,False
+novi skup: nove kombinacije,KM tvrdo,36,3,40,0.04,True,False,False
+novi skup: nove kombinacije,KM tvrdo,36,3,40,0.08,True,False,False
+novi skup: nove kombinacije,KM tvrdo,36,3,40,0.12,True,False,False
+novi skup: nove kombinacije,KM tvrdo,36,3,50,0.04,False,False,False
+novi skup: nove kombinacije,KM tvrdo,36,3,50,0.08,False,False,False
+novi skup: nove kombinacije,KM tvrdo,36,3,50,0.12,False,False,False
+novi skup: nove kombinacije,KM meko,36,3,30,0.04,True,False,False
+novi skup: nove kombinacije,KM meko,36,3,30,0.08,True,False,False
+novi skup: nove kombinacije,KM meko,36,3,30,0.12,True,False,False
+novi skup: nove kombinacije,KM meko,36,3,40,0.04,False,False,False
+novi skup: nove kombinacije,KM meko,36,3,40,0.08,False,False,False
+novi skup: nove kombinacije,KM meko,36,3,40,0.12,False,False,False
+novi skup: nove kombinacije,KM meko,36,3,50,0.04,False,False,False
+novi skup: nove kombinacije,KM meko,36,3,50,0.08,False,False,False
+novi skup: nove kombinacije,KM meko,36,3,50,0.12,False,False,False
+novi skup: nove kombinacije,FCM tvrdo,36,3,30,0.04,True,False,False
+novi skup: nove kombinacije,FCM tvrdo,36,3,30,0.08,True,False,False
+novi skup: nove kombinacije,FCM tvrdo,36,3,30,0.12,True,False,False
+novi skup: nove kombinacije,FCM tvrdo,36,3,40,0.04,True,False,False
+novi skup: nove kombinacije,FCM tvrdo,36,3,40,0.08,True,False,False
+novi skup: nove kombinacije,FCM tvrdo,36,3,40,0.12,True,False,False
+novi skup: nove kombinacije,FCM tvrdo,36,3,50,0.04,False,False,False
+novi skup: nove kombinacije,FCM tvrdo,36,3,50,0.08,False,False,False
+novi skup: nove kombinacije,FCM tvrdo,36,3,50,0.12,False,False,False
+novi skup: nove kombinacije,FCM meko,36,3,30,0.04,True,False,False
+novi skup: nove kombinacije,FCM meko,36,3,30,0.08,True,False,False
+novi skup: nove kombinacije,FCM meko,36,3,30,0.12,True,False,False
+novi skup: nove kombinacije,FCM meko,36,3,40,0.04,False,False,False
+novi skup: nove kombinacije,FCM meko,36,3,40,0.08,False,False,False
+novi skup: nove kombinacije,FCM meko,36,3,40,0.12,False,False,False
+novi skup: nove kombinacije,FCM meko,36,3,50,0.04,False,False,False
+novi skup: nove kombinacije,FCM meko,36,3,50,0.08,False,False,False
+novi skup: nove kombinacije,FCM meko,36,3,50,0.12,False,False,False
+parametarski test,KM tvrdo,144,4,30,0.04,False,False,False
+parametarski test,KM tvrdo,144,4,30,0.08,False,False,False
+parametarski test,KM tvrdo,144,4,30,0.12,False,False,False
+parametarski test,KM tvrdo,144,4,40,0.04,False,False,False
+parametarski test,KM tvrdo,144,4,40,0.08,False,False,False
+parametarski test,KM tvrdo,144,4,40,0.12,False,False,False
+parametarski test,KM tvrdo,144,4,50,0.04,False,False,False
+parametarski test,KM tvrdo,144,4,50,0.08,False,False,False
+parametarski test,KM tvrdo,144,4,50,0.12,False,False,False
+parametarski test,KM meko,144,4,30,0.04,False,False,False
+parametarski test,KM meko,144,4,30,0.08,False,True,False
+parametarski test,KM meko,144,4,30,0.12,False,True,False
+parametarski test,KM meko,144,4,40,0.04,False,False,False
+parametarski test,KM meko,144,4,40,0.08,False,True,False
+parametarski test,KM meko,144,4,40,0.12,False,True,False
+parametarski test,KM meko,144,4,50,0.04,False,False,False
+parametarski test,KM meko,144,4,50,0.08,False,True,False
+parametarski test,KM meko,144,4,50,0.12,False,True,False
+parametarski test,FCM tvrdo,144,4,30,0.04,False,False,False
+parametarski test,FCM tvrdo,144,4,30,0.08,False,False,False
+parametarski test,FCM tvrdo,144,4,30,0.12,False,False,False
+parametarski test,FCM tvrdo,144,4,40,0.04,False,False,False
+parametarski test,FCM tvrdo,144,4,40,0.08,False,False,False
+parametarski test,FCM tvrdo,144,4,40,0.12,False,False,False
+parametarski test,FCM tvrdo,144,4,50,0.04,False,False,False
+parametarski test,FCM tvrdo,144,4,50,0.08,False,False,False
+parametarski test,FCM tvrdo,144,4,50,0.12,False,False,False
+parametarski test,FCM meko,144,4,30,0.04,False,False,False
+parametarski test,FCM meko,144,4,30,0.08,False,True,False
+parametarski test,FCM meko,144,4,30,0.12,False,True,False
+parametarski test,FCM meko,144,4,40,0.04,False,False,False
+parametarski test,FCM meko,144,4,40,0.08,False,True,False
+parametarski test,FCM meko,144,4,40,0.12,False,True,False
+parametarski test,FCM meko,144,4,50,0.04,False,False,False
+parametarski test,FCM meko,144,4,50,0.08,False,True,False
+parametarski test,FCM meko,144,4,50,0.12,False,True,False
+stara logistika,KM tvrdo,72,12,30,0.04,True,False,False
+stara logistika,KM tvrdo,72,12,30,0.08,True,False,False
+stara logistika,KM tvrdo,72,12,30,0.12,True,False,False
+stara logistika,KM tvrdo,72,12,40,0.04,False,False,False
+stara logistika,KM tvrdo,72,12,40,0.08,False,False,False
+stara logistika,KM tvrdo,72,12,40,0.12,False,False,False
+stara logistika,KM tvrdo,72,12,50,0.04,False,False,False
+stara logistika,KM tvrdo,72,12,50,0.08,False,False,False
+stara logistika,KM tvrdo,72,12,50,0.12,False,False,False
+stara logistika,KM meko,72,12,30,0.04,True,False,False
+stara logistika,KM meko,72,12,30,0.08,True,False,False
+stara logistika,KM meko,72,12,30,0.12,True,True,True
+stara logistika,KM meko,72,12,40,0.04,True,False,False
+stara logistika,KM meko,72,12,40,0.08,True,False,False
+stara logistika,KM meko,72,12,40,0.12,True,True,True
+stara logistika,KM meko,72,12,50,0.04,False,False,False
+stara logistika,KM meko,72,12,50,0.08,False,False,False
+stara logistika,KM meko,72,12,50,0.12,False,True,False
+stara logistika,FCM tvrdo,72,12,30,0.04,True,False,False
+stara logistika,FCM tvrdo,72,12,30,0.08,True,False,False
+stara logistika,FCM tvrdo,72,12,30,0.12,True,False,False
+stara logistika,FCM tvrdo,72,12,40,0.04,False,False,False
+stara logistika,FCM tvrdo,72,12,40,0.08,False,False,False
+stara logistika,FCM tvrdo,72,12,40,0.12,False,False,False
+stara logistika,FCM tvrdo,72,12,50,0.04,False,False,False
+stara logistika,FCM tvrdo,72,12,50,0.08,False,False,False
+stara logistika,FCM tvrdo,72,12,50,0.12,False,False,False
+stara logistika,FCM meko,72,12,30,0.04,True,False,False
+stara logistika,FCM meko,72,12,30,0.08,True,False,False
+stara logistika,FCM meko,72,12,30,0.12,True,True,True
+stara logistika,FCM meko,72,12,40,0.04,True,False,False
+stara logistika,FCM meko,72,12,40,0.08,True,False,False
+stara logistika,FCM meko,72,12,40,0.12,True,True,True
+stara logistika,FCM meko,72,12,50,0.04,False,False,False
+stara logistika,FCM meko,72,12,50,0.08,False,False,False
+stara logistika,FCM meko,72,12,50,0.12,False,True,False
+topologija: 4 regiona,KM tvrdo,92,11,30,0.04,True,True,True
+topologija: 4 regiona,KM tvrdo,92,11,30,0.08,True,True,True
+topologija: 4 regiona,KM tvrdo,92,11,30,0.12,True,True,True
+topologija: 4 regiona,KM tvrdo,92,11,40,0.04,True,True,True
+topologija: 4 regiona,KM tvrdo,92,11,40,0.08,True,True,True
+topologija: 4 regiona,KM tvrdo,92,11,40,0.12,True,True,True
+topologija: 4 regiona,KM tvrdo,92,11,50,0.04,True,True,True
+topologija: 4 regiona,KM tvrdo,92,11,50,0.08,True,True,True
+topologija: 4 regiona,KM tvrdo,92,11,50,0.12,True,True,True
+topologija: 4 regiona,KM meko,92,11,30,0.04,True,False,False
+topologija: 4 regiona,KM meko,92,11,30,0.08,True,True,True
+topologija: 4 regiona,KM meko,92,11,30,0.12,True,True,True
+topologija: 4 regiona,KM meko,92,11,40,0.04,True,False,False
+topologija: 4 regiona,KM meko,92,11,40,0.08,True,True,True
+topologija: 4 regiona,KM meko,92,11,40,0.12,True,True,True
+topologija: 4 regiona,KM meko,92,11,50,0.04,True,False,False
+topologija: 4 regiona,KM meko,92,11,50,0.08,True,True,True
+topologija: 4 regiona,KM meko,92,11,50,0.12,True,True,True
+topologija: 4 regiona,FCM tvrdo,92,11,30,0.04,True,True,True
+topologija: 4 regiona,FCM tvrdo,92,11,30,0.08,True,True,True
+topologija: 4 regiona,FCM tvrdo,92,11,30,0.12,True,True,True
+topologija: 4 regiona,FCM tvrdo,92,11,40,0.04,True,True,True
+topologija: 4 regiona,FCM tvrdo,92,11,40,0.08,True,True,True
+topologija: 4 regiona,FCM tvrdo,92,11,40,0.12,True,True,True
+topologija: 4 regiona,FCM tvrdo,92,11,50,0.04,True,True,True
+topologija: 4 regiona,FCM tvrdo,92,11,50,0.08,True,True,True
+topologija: 4 regiona,FCM tvrdo,92,11,50,0.12,True,True,True
+topologija: 4 regiona,FCM meko,92,11,30,0.04,True,False,False
+topologija: 4 regiona,FCM meko,92,11,30,0.08,True,True,True
+topologija: 4 regiona,FCM meko,92,11,30,0.12,True,True,True
+topologija: 4 regiona,FCM meko,92,11,40,0.04,True,False,False
+topologija: 4 regiona,FCM meko,92,11,40,0.08,True,True,True
+topologija: 4 regiona,FCM meko,92,11,40,0.12,True,True,True
+topologija: 4 regiona,FCM meko,92,11,50,0.04,False,False,False
+topologija: 4 regiona,FCM meko,92,11,50,0.08,False,True,False
+topologija: 4 regiona,FCM meko,92,11,50,0.12,False,True,False
+topologija: 6 workera,KM tvrdo,68,10,30,0.04,True,True,True
+topologija: 6 workera,KM tvrdo,68,10,30,0.08,True,True,True
+topologija: 6 workera,KM tvrdo,68,10,30,0.12,True,True,True
+topologija: 6 workera,KM tvrdo,68,10,40,0.04,True,True,True
+topologija: 6 workera,KM tvrdo,68,10,40,0.08,True,True,True
+topologija: 6 workera,KM tvrdo,68,10,40,0.12,True,True,True
+topologija: 6 workera,KM tvrdo,68,10,50,0.04,True,True,True
+topologija: 6 workera,KM tvrdo,68,10,50,0.08,True,True,True
+topologija: 6 workera,KM tvrdo,68,10,50,0.12,True,True,True
+topologija: 6 workera,KM meko,68,10,30,0.04,True,True,True
+topologija: 6 workera,KM meko,68,10,30,0.08,True,True,True
+topologija: 6 workera,KM meko,68,10,30,0.12,True,True,True
+topologija: 6 workera,KM meko,68,10,40,0.04,True,True,True
+topologija: 6 workera,KM meko,68,10,40,0.08,True,True,True
+topologija: 6 workera,KM meko,68,10,40,0.12,True,True,True
+topologija: 6 workera,KM meko,68,10,50,0.04,True,True,True
+topologija: 6 workera,KM meko,68,10,50,0.08,True,True,True
+topologija: 6 workera,KM meko,68,10,50,0.12,True,True,True
+topologija: 6 workera,FCM tvrdo,68,10,30,0.04,True,True,True
+topologija: 6 workera,FCM tvrdo,68,10,30,0.08,True,True,True
+topologija: 6 workera,FCM tvrdo,68,10,30,0.12,True,True,True
+topologija: 6 workera,FCM tvrdo,68,10,40,0.04,True,True,True
+topologija: 6 workera,FCM tvrdo,68,10,40,0.08,True,True,True
+topologija: 6 workera,FCM tvrdo,68,10,40,0.12,True,True,True
+topologija: 6 workera,FCM tvrdo,68,10,50,0.04,True,True,True
+topologija: 6 workera,FCM tvrdo,68,10,50,0.08,True,True,True
+topologija: 6 workera,FCM tvrdo,68,10,50,0.12,True,True,True
+topologija: 6 workera,FCM meko,68,10,30,0.04,True,True,True
+topologija: 6 workera,FCM meko,68,10,30,0.08,True,True,True
+topologija: 6 workera,FCM meko,68,10,30,0.12,True,True,True
+topologija: 6 workera,FCM meko,68,10,40,0.04,True,True,True
+topologija: 6 workera,FCM meko,68,10,40,0.08,True,True,True
+topologija: 6 workera,FCM meko,68,10,40,0.12,True,True,True
+topologija: 6 workera,FCM meko,68,10,50,0.04,True,True,True
+topologija: 6 workera,FCM meko,68,10,50,0.08,True,True,True
+topologija: 6 workera,FCM meko,68,10,50,0.12,True,True,True
+topologija: polazna,KM tvrdo,73,11,30,0.04,True,True,True
+topologija: polazna,KM tvrdo,73,11,30,0.08,True,True,True
+topologija: polazna,KM tvrdo,73,11,30,0.12,True,True,True
+topologija: polazna,KM tvrdo,73,11,40,0.04,True,True,True
+topologija: polazna,KM tvrdo,73,11,40,0.08,True,True,True
+topologija: polazna,KM tvrdo,73,11,40,0.12,True,True,True
+topologija: polazna,KM tvrdo,73,11,50,0.04,True,True,True
+topologija: polazna,KM tvrdo,73,11,50,0.08,True,True,True
+topologija: polazna,KM tvrdo,73,11,50,0.12,True,True,True
+topologija: polazna,KM meko,73,11,30,0.04,True,True,True
+topologija: polazna,KM meko,73,11,30,0.08,True,True,True
+topologija: polazna,KM meko,73,11,30,0.12,True,True,True
+topologija: polazna,KM meko,73,11,40,0.04,True,True,True
+topologija: polazna,KM meko,73,11,40,0.08,True,True,True
+topologija: polazna,KM meko,73,11,40,0.12,True,True,True
+topologija: polazna,KM meko,73,11,50,0.04,True,True,True
+topologija: polazna,KM meko,73,11,50,0.08,True,True,True
+topologija: polazna,KM meko,73,11,50,0.12,True,True,True
+topologija: polazna,FCM tvrdo,73,11,30,0.04,True,True,True
+topologija: polazna,FCM tvrdo,73,11,30,0.08,True,True,True
+topologija: polazna,FCM tvrdo,73,11,30,0.12,True,True,True
+topologija: polazna,FCM tvrdo,73,11,40,0.04,True,True,True
+topologija: polazna,FCM tvrdo,73,11,40,0.08,True,True,True
+topologija: polazna,FCM tvrdo,73,11,40,0.12,True,True,True
+topologija: polazna,FCM tvrdo,73,11,50,0.04,True,True,True
+topologija: polazna,FCM tvrdo,73,11,50,0.08,True,True,True
+topologija: polazna,FCM tvrdo,73,11,50,0.12,True,True,True
+topologija: polazna,FCM meko,73,11,30,0.04,True,True,True
+topologija: polazna,FCM meko,73,11,30,0.08,True,True,True
+topologija: polazna,FCM meko,73,11,30,0.12,True,True,True
+topologija: polazna,FCM meko,73,11,40,0.04,True,True,True
+topologija: polazna,FCM meko,73,11,40,0.08,True,True,True
+topologija: polazna,FCM meko,73,11,40,0.12,True,True,True
+topologija: polazna,FCM meko,73,11,50,0.04,True,True,True
+topologija: polazna,FCM meko,73,11,50,0.08,True,True,True
+topologija: polazna,FCM meko,73,11,50,0.12,True,True,True

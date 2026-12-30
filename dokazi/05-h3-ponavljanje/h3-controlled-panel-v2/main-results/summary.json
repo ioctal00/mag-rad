@@ -1,0 +1,59 @@
+{
+  "attempts": 129,
+  "complete": 129,
+  "verified_traces": 129,
+  "states": 21,
+  "measured": 105,
+  "sentinels": 3,
+  "pairs": 18,
+  "factors": {
+    "n": {
+      "pairs": 6,
+      "same_operators": 6,
+      "same_reduction": 6,
+      "same_spill_class": 6,
+      "normalized_flow_stable": 0,
+      "strict_physical_similarity": 0,
+      "same_prototype": 6,
+      "membership_tvd": {
+        "n": 6,
+        "median": 0.00018225648267240768,
+        "mad": 9.44166579999739e-05,
+        "minimum": 8.267144387345132e-05,
+        "maximum": 0.007547645384862987
+      }
+    },
+    "eu_share": {
+      "pairs": 6,
+      "same_operators": 6,
+      "same_reduction": 6,
+      "same_spill_class": 6,
+      "normalized_flow_stable": 6,
+      "strict_physical_similarity": 6,
+      "same_prototype": 6,
+      "membership_tvd": {
+        "n": 6,
+        "median": 0.0023369566000881834,
+        "mad": 0.002336128082899803,
+        "minimum": 0.0,
+        "maximum": 0.026679634342571656
+      }
+    },
+    "delay_ms": {
+      "pairs": 6,
+      "same_operators": 6,
+      "same_reduction": 6,
+      "same_spill_class": 6,
+      "normalized_flow_stable": 6,
+      "strict_physical_similarity": 6,
+      "same_prototype": 6,
+      "membership_tvd": {
+        "n": 6,
+        "median": 0.0,
+        "mad": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      }
+    }
+  }
+}

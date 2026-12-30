@@ -1,0 +1,8 @@
+{
+  "target_id": "gac",
+  "label": "tenant revenue by region",
+  "logical_question_id": "tenant_revenue_by_region",
+  "query_variant_id": "baseline",
+  "timeout_seconds": 900,
+  "sql": "SELECT region, sum(amount) FROM global_events GROUP BY region ORDER BY region"
+}

@@ -1,0 +1,8 @@
+contrast_id,repetition,before_capture,after_capture,input_before,input_after,T_before,T_after,J_before,J_after,T_change_percent,J_change_percent
+local-gac_fdw-sort-volume-1,1,local-gac_fdw-sort-n20000-w128-m64-r1,local-gac_fdw-sort-n80000-w128-m64-r1,40000,160000,50790400,203030528,1269.76,1268.9408,299.741935483871,-0.06451612903225096
+local-gac_fdw-sort-volume-1,2,local-gac_fdw-sort-n20000-w128-m64-r2,local-gac_fdw-sort-n80000-w128-m64-r2,40000,160000,50790400,203030528,1269.76,1268.9408,299.741935483871,-0.06451612903225096
+local-gac_fdw-sort-volume-1,3,local-gac_fdw-sort-n20000-w128-m64-r3,local-gac_fdw-sort-n80000-w128-m64-r3,40000,160000,50790400,203030528,1269.76,1268.9408,299.741935483871,-0.06451612903225096
+local-gac_fdw-hashagg-volume-1,1,local-gac_fdw-hashagg-n20000-w128-m64-g2048-r1,local-gac_fdw-hashagg-n80000-w128-m64-g2048-r1,40000,160000,3170304,13213696,79.2576,82.5856,316.7958656330749,4.1989664082687375
+local-gac_fdw-hashagg-volume-1,2,local-gac_fdw-hashagg-n20000-w128-m64-g2048-r2,local-gac_fdw-hashagg-n80000-w128-m64-g2048-r2,40000,160000,3178496,13246464,79.4624,82.7904,316.7525773195876,4.188144329896911
+local-gac_fdw-hashagg-volume-1,3,local-gac_fdw-hashagg-n20000-w128-m64-g2048-r3,local-gac_fdw-hashagg-n80000-w128-m64-g2048-r3,40000,160000,3178496,13205504,79.4624,82.5344,315.4639175257732,3.865979381443302
+historical-gac-memory,1,h1:main-attempt-02:14,h1:main-attempt-02:13,1000000,1000000,0,49225728,0.0,49.225728,,

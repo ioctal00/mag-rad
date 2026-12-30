@@ -1,0 +1,19 @@
+sql_familija,faktor,osnovno_stanje,promijenjeno_stanje,isti_operatori,isto_mjesto_redukcije,strogi_brojcani_uslov
+gac_fanin,obim podataka,gac_fanin-n200000-eu50-delay0,gac_fanin-n100000-eu50-delay0,True,True,False
+gac_fanin,mrežno kašnjenje,gac_fanin-n200000-eu50-delay0,gac_fanin-n200000-eu50-delay20,True,True,True
+gac_fanin,mrežno kašnjenje,gac_fanin-n200000-eu50-delay0,gac_fanin-n200000-eu50-delay60,True,True,True
+gac_fanin,regionalni udio,gac_fanin-n200000-eu50-delay0,gac_fanin-n200000-eu70-delay0,True,True,True
+gac_fanin,regionalni udio,gac_fanin-n200000-eu50-delay0,gac_fanin-n200000-eu90-delay0,True,True,True
+gac_fanin,obim podataka,gac_fanin-n200000-eu50-delay0,gac_fanin-n400000-eu50-delay0,True,True,False
+regional_aggregate,obim podataka,regional_aggregate-n200000-eu50-delay0,regional_aggregate-n100000-eu50-delay0,True,True,False
+regional_aggregate,mrežno kašnjenje,regional_aggregate-n200000-eu50-delay0,regional_aggregate-n200000-eu50-delay20,True,True,True
+regional_aggregate,mrežno kašnjenje,regional_aggregate-n200000-eu50-delay0,regional_aggregate-n200000-eu50-delay60,True,True,True
+regional_aggregate,regionalni udio,regional_aggregate-n200000-eu50-delay0,regional_aggregate-n200000-eu70-delay0,True,True,True
+regional_aggregate,regionalni udio,regional_aggregate-n200000-eu50-delay0,regional_aggregate-n200000-eu90-delay0,True,True,True
+regional_aggregate,obim podataka,regional_aggregate-n200000-eu50-delay0,regional_aggregate-n400000-eu50-delay0,True,True,False
+repartition_join,obim podataka,repartition_join-n200000-eu50-delay0,repartition_join-n100000-eu50-delay0,True,True,False
+repartition_join,mrežno kašnjenje,repartition_join-n200000-eu50-delay0,repartition_join-n200000-eu50-delay20,True,True,True
+repartition_join,mrežno kašnjenje,repartition_join-n200000-eu50-delay0,repartition_join-n200000-eu50-delay60,True,True,True
+repartition_join,regionalni udio,repartition_join-n200000-eu50-delay0,repartition_join-n200000-eu70-delay0,True,True,True
+repartition_join,regionalni udio,repartition_join-n200000-eu50-delay0,repartition_join-n200000-eu90-delay0,True,True,True
+repartition_join,obim podataka,repartition_join-n200000-eu50-delay0,repartition_join-n400000-eu50-delay0,True,True,False

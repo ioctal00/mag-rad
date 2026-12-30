@@ -1,0 +1,1 @@
+-- Version 0.8 records the current Citus backend global PID through its public SQL API.

@@ -1,0 +1,45 @@
+{
+  "id": "h1-physical-transfer-v2",
+  "status": "frozen_design_before_pilot_not_results",
+  "question": "Does a representation preserve two separately observed physical properties across held-out SQL questions and event volume? This operational motivation of H1 is not human interpretability or a new regime taxonomy.",
+  "tasks": {
+    "A_reduction": {
+      "arms": ["regional", "gac_high"],
+      "answer": "regional_preaggregation or gac_aggregation, inferred from actual Aggregate/Group placement in GAC/regional/worker operator plans; no row-ratio cutoff. Both can have a final GAC aggregate.",
+      "eligibility": "Paired arms must have opposite observed locations and equivalent results. Mixed regional evidence or missing relevant plans is unavailable, not forced into either answer."
+    },
+    "B_gac_spill": {
+      "arms": ["gac_high", "gac_low"],
+      "answer": "Observed GAC operator disk spill from external sort/Sort Space Type Disk, HashAgg Batches >1 or Disk Usage >0. No spill means complete applicable GAC sort/hash-aggregate fields explicitly show in-memory operation. Missing fields or only temp-block evidence is unavailable, not zero.",
+      "eligibility": "Same GAC SQL and result, opposite observed spill states. Labels never come from work_mem or maximum temp-written blocks. A common outcome remains a recorded unrealized contrast, not a reason for post-hoc tuning."
+    }
+  },
+  "questions": ["tenant_day", "user_totals", "active_users", "category_tenant"],
+  "volumes": [250000, 1000000, 4000000],
+  "reference_volume": 1000000,
+  "regions": ["eu", "us"],
+  "workers_per_region": 2,
+  "shards_per_table": 16,
+  "data": "Nested physical event tables from the same deterministic ID formulas; 50:50 regional split in alternating 1000-ID blocks; fixed 10000-row user dimension per region. Event volume, not every relation, scales. Record actual bytes and row counts. No changes to existing corpus schemas.",
+  "arms": ["regional", "gac_high", "gac_low"],
+  "settings": {"gac_high_work_mem": "64MB", "gac_low_work_mem": "64kB", "fetch_size": 1000, "max_parallel_workers_per_gather": 0, "fdw_async_capable": false},
+  "setting_reason": "64kB is the legal low-memory stress setting selected before observing v2 plans; it is not a production recommendation. Earlier 4MB was only a planning candidate. Values are fixed at all volumes. Only GAC work_mem differs between the two identical GAC queries; regional settings are recorded and fixed, not presumed propagated.",
+  "network": "No added delay/loss/bandwidth intervention. Same logical EU/US deployment; record routing/qdisc and measured connection latency. No claim of public WAN evaluation. Network setup/restoration uses existing scoped H3 guard at zero delay only.",
+  "pilot": {"question": "user_totals", "volumes": [250000, 4000000], "arms": ["regional", "gac_high", "gac_low"], "captures": 6, "excluded_from_main": true},
+  "main": {"states": 36, "warmups_per_state": 1, "measured_per_state": 3, "captures": 144},
+  "pilot_gate": "Require strong correct results, complete usable traces, safe resources and observed reduction contrast. Report actual spill contrasts at both extrema. If none exist, do not run the full B panel. If only some exist, declare restricted B scope before main; no silently adjusted per-volume work_mem. Each main warmup additionally audits realization; failures stay in the eligibility table.",
+  "seed": 20260909,
+  "execution": "Single target at a time. Dataset blocks medium, small, large; seeded shuffle of question/arm order within warmup and each repeat round. ANALYZE once per load. No cache flush. Captures include source bundle, trace, result contract, effective settings and resource checks. Warmups/pilot never fill measured slots.",
+  "budget": {"total_planned_captures": 150, "max_attempts_per_main": 154, "max_wall_seconds_per_phase": 21600, "query_timeout_seconds": 120, "writer_swap_limit_kib": 102400},
+  "representations": {"absolute": ["R", "B", "F", "T"], "normalized": ["R/(I+1)", "B/(I+1)", "F/O", "T/(I+1)"]},
+  "definitions": "R/B: region-GAC emitted rows/received application-stream bytes; F: GAC fan-in rows; I: regional input rows; O: final rows; T=MP: maximum statement-root temp-written blocks times observed block size. Denominators unavailable or O=0: no imputation. State coordinate is median of per-capture values, with MAD/range/N=3.",
+  "folds": "Four leave-one-SQL-question-out folds per task. References: other three questions at medium volume, only that task's two arms and realized paired contrasts. Test: held-out question at small and large, paired realized contrasts only. All measured repeats of a question remain together. Fit each representation's own log1p/population-standardization parameters to eligible reference states only; each state has equal weight.",
+  "profiles": "Coordinate-wise median in standardized space of reference states with the same observed task property. At least two different training questions must contribute both properties; otherwise fold unavailable. Profiles are binary task references, not discovered regimes. Do not synthesize six pressure classes.",
+  "score": "Euclidean distance to the two profiles. Raw margin m=d_wrong-d_correct; positive is correct, negative incorrect; isclose tolerance 1e-12 produces unresolved. Also report bounded contrast margin (d_wrong-d_correct)/(d_wrong+d_correct), unavailable if both zero. Raw margins from differently scaled spaces cannot be directly ranked; bounded margins remain descriptive secondary evidence, not a replacement for accuracy.",
+  "primary": "Per task: correct/incorrect/unresolved out of eligible cases, plus eligible/planned (max16), separately small/large and held-out question. A/B share some captures and are never pooled as independent cases. There are 24 unique planned held-out states, up to32 task-specific decisions, not32 independent executions.",
+  "interpretation": "Task-specific directional support only if normalized has more correct answers at BOTH held-out volumes on common eligible cases. Opposite is counterevidence for that task; equal counts means no demonstrated advantage, not equivalence; other results mixed. Reduced applicability explicitly limits conclusions. No universal H1 confirmation, no p-values from four question families, no retuning after scores.",
+  "secondary": "Individual repeat-round sensitivity using the same locked reference-only procedure; report repeated observations separately. Profiles trained on medium cannot establish hardware independence. Do not treat larger margin alone as confirmed H1.",
+  "sanity_tests": ["No held-out question or volume in scaling", "No labels derived from evaluated feature thresholds", "Missing evidence is unavailable", "Intervention renaming changes no physical answer", "Separate A and B labels can coexist", "Same-spill pair is excluded transparently", "Ties unresolved", "SQL equivalence across arms at same volume", "Median ratios computed before aggregation"],
+  "stop": "Stop and preserve attempts on correctness bug, loss/incomplete required capture, unexpected result mismatch, resource failure or failed restoration. No changes to Citracer core during the panel. SQL/setup defects require a versioned correction before main, not a hidden selective rerun.",
+  "historical_relation": "v1 equal 6/6 result remains a simple same-template sanity check. It is not the main H1 closure. v2 does not replace its data or rewrite approved H1. No FCM or human/LLM study."
+}

@@ -1,0 +1,49 @@
+{
+  "calibration": {
+    "accepted_seconds": [
+      15,
+      25
+    ],
+    "arm": "off",
+    "max_attempts": 5,
+    "max_repeat_factor": 32768,
+    "target_seconds": 20
+  },
+  "capture": "full detailed capture across GAC and regional/worker nodes, same auto_explain in both arms",
+  "dataset": "existing EU data, retained last-load manifest and live counts/tenant checks, no reload",
+  "experiment": "collector-fdw-overhead-followup-v1",
+  "failure_policy": "stop and retain on timeout, result mismatch, loss or resource guard failure",
+  "interpretation": "three selected SQL cases, no universal overhead or tool optimization claim",
+  "maximum_memory_full_stall_fraction": 0.02,
+  "maximum_memory_some_stall_fraction": 0.05,
+  "measured_pairs": 7,
+  "measurement": "psql process elapsed including full consumption, excluding controller preparation and downloads",
+  "panel_deadline_seconds": 5400,
+  "queries": [
+    {
+      "id": "fdw_small",
+      "source": "fdw_small.sql",
+      "work_mem": "64MB"
+    },
+    {
+      "id": "fdw_large",
+      "source": "fdw_large.sql",
+      "work_mem": "64MB"
+    },
+    {
+      "id": "fdw_compute",
+      "source": "fdw_compute.sql",
+      "work_mem": "64MB"
+    }
+  ],
+  "seed": 7411,
+  "session_settings": {
+    "jit": "off",
+    "max_parallel_workers_per_gather": "0",
+    "temp_file_limit": "2GB",
+    "work_mem": "64MB"
+  },
+  "timeout_seconds": 120,
+  "warmup_pairs": 1,
+  "writer_swap_limit_kib": 102400
+}

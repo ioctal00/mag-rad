@@ -1,0 +1,206 @@
+{
+  "citracer_dirty": true,
+  "git_head": "a9fd1f15814ae4d355f283d351c0cdbfa6762c05",
+  "nodes": {
+    "apac-coord-1": {
+      "active_clients": 0,
+      "gucs": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_citus_control": "off",
+        "citracer.capture_executor_segments": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.flush_coalesce": "25",
+        "citracer.flush_interval": "100",
+        "citracer.queue_slots": "64",
+        "citracer.spool_fsync": "on",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "netem_count": 0,
+      "so_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c"
+    },
+    "apac-worker-1": {
+      "active_clients": 0,
+      "gucs": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_citus_control": "off",
+        "citracer.capture_executor_segments": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.flush_coalesce": "25",
+        "citracer.flush_interval": "100",
+        "citracer.queue_slots": "64",
+        "citracer.spool_fsync": "on",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "netem_count": 0,
+      "so_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c"
+    },
+    "apac-worker-2": {
+      "active_clients": 0,
+      "gucs": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_citus_control": "off",
+        "citracer.capture_executor_segments": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.flush_coalesce": "25",
+        "citracer.flush_interval": "100",
+        "citracer.queue_slots": "64",
+        "citracer.spool_fsync": "on",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "netem_count": 0,
+      "so_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c"
+    },
+    "eu-analytics-1": {
+      "active_clients": 0,
+      "gucs": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_citus_control": "off",
+        "citracer.capture_executor_segments": "on",
+        "citracer.capture_tcp_info": "on",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.flush_coalesce": "25",
+        "citracer.flush_interval": "100",
+        "citracer.queue_slots": "64",
+        "citracer.spool_fsync": "on",
+        "shared_preload_libraries": "citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "4096"
+      },
+      "netem_count": 0,
+      "so_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c"
+    },
+    "eu-coord-1": {
+      "active_clients": 0,
+      "gucs": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_citus_control": "off",
+        "citracer.capture_executor_segments": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.flush_coalesce": "25",
+        "citracer.flush_interval": "100",
+        "citracer.queue_slots": "64",
+        "citracer.spool_fsync": "on",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "netem_count": 0,
+      "so_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c"
+    },
+    "eu-worker-1": {
+      "active_clients": 0,
+      "gucs": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_citus_control": "off",
+        "citracer.capture_executor_segments": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.flush_coalesce": "25",
+        "citracer.flush_interval": "100",
+        "citracer.queue_slots": "64",
+        "citracer.spool_fsync": "on",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "netem_count": 0,
+      "so_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c"
+    },
+    "eu-worker-2": {
+      "active_clients": 0,
+      "gucs": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_citus_control": "off",
+        "citracer.capture_executor_segments": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.flush_coalesce": "25",
+        "citracer.flush_interval": "100",
+        "citracer.queue_slots": "64",
+        "citracer.spool_fsync": "on",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "netem_count": 0,
+      "so_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c"
+    },
+    "us-coord-1": {
+      "active_clients": 0,
+      "gucs": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_citus_control": "off",
+        "citracer.capture_executor_segments": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.flush_coalesce": "25",
+        "citracer.flush_interval": "100",
+        "citracer.queue_slots": "64",
+        "citracer.spool_fsync": "on",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "netem_count": 0,
+      "so_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c"
+    },
+    "us-worker-1": {
+      "active_clients": 0,
+      "gucs": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_citus_control": "off",
+        "citracer.capture_executor_segments": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.flush_coalesce": "25",
+        "citracer.flush_interval": "100",
+        "citracer.queue_slots": "64",
+        "citracer.spool_fsync": "on",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "netem_count": 0,
+      "so_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c"
+    },
+    "us-worker-2": {
+      "active_clients": 0,
+      "gucs": {
+        "citracer.capture_buffers": "on",
+        "citracer.capture_citus_control": "off",
+        "citracer.capture_executor_segments": "on",
+        "citracer.capture_tcp_info": "off",
+        "citracer.capture_timing": "on",
+        "citracer.enabled": "on",
+        "citracer.flush_coalesce": "25",
+        "citracer.flush_interval": "100",
+        "citracer.queue_slots": "64",
+        "citracer.spool_fsync": "on",
+        "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+        "track_io_timing": "on",
+        "work_mem": "64"
+      },
+      "netem_count": 0,
+      "so_sha256": "3f06ae8fabb35fdf0295688274ecb490f01f115252bdae387c7d8ae14aeb817c"
+    }
+  }
+}

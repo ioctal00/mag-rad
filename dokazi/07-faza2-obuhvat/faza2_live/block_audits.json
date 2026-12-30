@@ -1,0 +1,117 @@
+{
+  "completed_at_unix": 1795616364.5719132,
+  "elapsed_s": 576.99,
+  "total_measured": 168,
+  "guc_pre": {
+    "eu-coord-1": {
+      "work_mem": "64MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "4"
+    },
+    "us-coord-1": {
+      "work_mem": "64MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "4"
+    },
+    "apac-coord-1": {
+      "work_mem": "64MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "4"
+    },
+    "eu-worker-1": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "eu-worker-2": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "us-worker-1": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "us-worker-2": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "apac-worker-1": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "apac-worker-2": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    }
+  },
+  "guc_post": {
+    "eu-coord-1": {
+      "work_mem": "64MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "4"
+    },
+    "us-coord-1": {
+      "work_mem": "64MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "4"
+    },
+    "apac-coord-1": {
+      "work_mem": "64MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "4"
+    },
+    "eu-worker-1": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "eu-worker-2": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "us-worker-1": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "us-worker-2": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "apac-worker-1": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "apac-worker-2": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    }
+  }
+}

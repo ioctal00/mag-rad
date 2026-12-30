@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ioctal00.github.io/citracer/schemas/context-snapshot-v1.json",
+  "title": "Citracer context snapshot",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "context_id", "availability", "content", "collection", "redaction"],
+  "properties": {
+    "schema_version": {"const": "citracer-context-snapshot-v1"},
+    "context_id": {"type": "string", "minLength": 1},
+    "availability": {"enum": ["observed", "partial", "unavailable"]},
+    "content": {
+      "type": "object",
+      "required": ["postgres_settings_by_scope", "citus_settings_by_scope", "fdw_options", "topology", "schema_fingerprints", "software_versions", "environment_ref", "hardware_configuration", "dataset", "node_identity", "instrumentation", "external_context", "declared_session_overrides"],
+      "properties": {
+        "postgres_settings_by_scope": {
+          "type": "object",
+          "required": ["target_backends", "node_snapshots"]
+        },
+        "citus_settings_by_scope": {"type": "object"},
+        "fdw_options": {"type": "object"},
+        "topology": {"type": "object"},
+        "schema_fingerprints": {"type": "object"},
+        "software_versions": {"type": "object"},
+        "environment_ref": {"type": ["string", "null"]},
+        "hardware_configuration": {"type": "object"},
+        "dataset": {"type": "object"},
+        "node_identity": {"type": "object"},
+        "instrumentation": {"type": "object"},
+        "external_context": {"type": "object"},
+        "declared_session_overrides": {"type": "object"}
+      }
+    },
+    "collection": {"type": "object"},
+    "redaction": {"type": "object"}
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "experiment_id": "citracer-popravke-v2",
+  "cell": "eu-us-gac-2c",
+  "postgres_version": "18.7 (Ubuntu 18.7-1.pgdg22.04+5)",
+  "citracer_pg_so_sha256": "6e7a4c802a74dc66e84814629a67ffe4439c45c83b1cb22f2c7f56e9c638ac73",
+  "probe_a_exact_row_and_filter_counters": {
+    "run_id": "20261202T124555.770254Z--probe-4-1-exact-row-filter-counters",
+    "sql": "SELECT count(*) AS matched_rows\nFROM generate_series(1, 1000) AS g(i)\nCROSS JOIN LATERAL generate_series(1, CASE WHEN g.i <= 401 THEN 1 ELSE 0 END) AS s(v)\nWHERE s.v = (CASE WHEN g.i = 1 THEN 1 ELSE -1 END);",
+    "valid": true,
+    "pg_explain_json_actual_rows": 0.0,
+    "pg_explain_json_actual_loops": 1000,
+    "pg_explain_json_rows_removed_by_filter": 0,
+    "naive_explain_rows_total": 0.0,
+    "naive_explain_filter_total": 0,
+    "citracer_exact_rows": 1,
+    "citracer_exact_loops": 1000,
+    "citracer_exact_rows_removed_by_filter": 400,
+    "citracer_effective_rows_total": 1.0,
+    "citracer_effective_rows_source": "citracer_exact_instrumentation",
+    "citracer_effective_filter_total": 400.0
+  },
+  "probe_b_fdw_fetched_rows_and_local_rescan": {
+    "run_id": "20261202T124557.560214Z--probe-4-2-fdw-local-rescan",
+    "sql": "SELECT sum(CASE WHEN EXISTS (\n    SELECT 1\n    FROM (\n        SELECT user_id\n        FROM fdw_eu.users\n        WHERE tenant_id = 1 AND user_id <= 100\n        OFFSET 0\n    ) AS r\n    WHERE r.user_id + g.i = -1\n) THEN 1 ELSE 0 END) AS matched_loops\nFROM generate_series(1, 20) AS g(i);",
+    "valid": true,
+    "foreign_scan_actual_rows": 100.0,
+    "foreign_scan_actual_loops": 20,
+    "foreign_scan_exact_rows": 2000,
+    "fetch_size": 1000,
+    "fetch_batches": 1,
+    "fetched_rows": 100,
+    "fdw_emitted_rows": 2000.0,
+    "rescan_count": 20,
+    "local_rescan_count": 19,
+    "naive_C_over_Kf_Sf": 2.0,
+    "citracer_fetch_utilization": 0.1,
+    "citracer_replay_factor": 20.0,
+    "account_replay_factor": 20.0,
+    "account_fetched_rows_per_batch": 100.0,
+    "fdw_bytes": 1431,
+    "unattributed_tcp_bytes": 0
+  },
+  "probe_c_distributed_regression": {
+    "run_id": "20261202T124559.304968Z--probe-4-1-4-2-distributed-regression",
+    "valid": true,
+    "issue_count": 0,
+    "operator_count_checked": 392,
+    "all_operators_have_exact_counters": true,
+    "unattributed_tcp_bytes": 0,
+    "paths": [
+      {
+        "region": "us",
+        "fdw_emitted_rows": 11.0,
+        "fetched_rows": 11,
+        "fetch_batches": 1,
+        "fetch_size": 1000,
+        "local_rescan_count": 0,
+        "fetch_utilization": 0.011,
+        "replay_factor": 1.0,
+        "fdw_bytes": 792
+      },
+      {
+        "region": "eu",
+        "fdw_emitted_rows": 11.0,
+        "fetched_rows": 11,
+        "fetch_batches": 1,
+        "fetch_size": 1000,
+        "local_rescan_count": 0,
+        "fetch_utilization": 0.011,
+        "replay_factor": 1.0,
+        "fdw_bytes": 792
+      }
+    ]
+  }
+}

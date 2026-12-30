@@ -1,0 +1,20 @@
+{
+  "logical_question_id": "regional_join_01",
+  "transition_id": "regional_join_01_step_1",
+  "label": "Regional join rewrite",
+  "declared_at": "2026-08-14T09:00:00Z",
+  "before_trace_ids": ["replace-with-before-trace-id"],
+  "after_trace_ids": ["replace-with-after-trace-id"],
+  "declared_action": {
+    "action_id": "regional_join_pushdown",
+    "label": "Move join and partial aggregation behind regional FDW boundaries",
+    "description": "SQL rewrite declared by the user"
+  },
+  "result_contract": {
+    "status": "equivalent",
+    "rule": "multiset_sha256",
+    "before_signature": "replace-with-measured-signature",
+    "after_signature": "replace-with-measured-signature",
+    "evidence_ref": "result_equivalence_audit.csv"
+  }
+}

@@ -1,0 +1,5 @@
+state_path_id,semantic_sql_family,W,R_g,C,p_core_8d_status
+corpus:shard-005:shard-005-cond-a06b43187f896d80c90e:eu:b0,events:corpus:tenant_point_rollup,0.0,0.0,0.0,undefined_zero_denominator
+corpus:shard-005:shard-005-cond-f2cb2116290cd7f6f57c:eu:b0,events:corpus:tenant_point_rollup,0.0,0.0,0.0,undefined_zero_denominator
+corpus:shard-010:shard-010-cond-464c0d303c04736da7fb:eu:b0,events:corpus:tenant_point_rollup,0.0,0.0,0.0,undefined_zero_denominator
+corpus:shard-010:shard-010-cond-98b794c0f34808ecf61a:eu:b0,events:corpus:tenant_point_rollup,0.0,0.0,0.0,undefined_zero_denominator

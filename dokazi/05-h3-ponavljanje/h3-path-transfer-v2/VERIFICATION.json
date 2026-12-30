@@ -1,0 +1,12 @@
+{
+  "exact_frozen_formula_code": true,
+  "independent_membership_checks": 252,
+  "no_fit": true,
+  "no_sql": true,
+  "original_model_unchanged": true,
+  "pair_checks": 36,
+  "replay_byte_identical": true,
+  "source_fact_tables": 315,
+  "source_traces": 105,
+  "verified": true
+}

@@ -1,0 +1,4 @@
+comment = 'Structured execution-plan events for Citracer'
+default_version = '0.10.0'
+module_pathname = '$libdir/citracer_pg'
+relocatable = true

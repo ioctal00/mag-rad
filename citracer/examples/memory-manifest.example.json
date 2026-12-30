@@ -1,0 +1,13 @@
+{
+  "episodes": [
+    {
+      "diff": "trace-diff-result.json",
+      "before": "before-trace.json",
+      "after": "after-trace.json",
+      "source": {
+        "case_id": "CASE-JOIN-01",
+        "study_role": "engineering validation"
+      }
+    }
+  ]
+}

@@ -1,0 +1,587 @@
+{
+  "capture_paths": 210,
+  "captures": 105,
+  "coordinate_coverage": {
+    "fdw_local_rejection": 210,
+    "fdw_visit_capacity": 210,
+    "regional_temp_per_output_row": 210,
+    "worker_base_scan_emissions_per_regional_root_emission": 210,
+    "worker_input_isf_max": 210,
+    "worker_temp_per_input_row": 210
+  },
+  "eligible_state_paths": 42,
+  "extrapolation": {
+    "fdw_local_rejection": 0,
+    "fdw_visit_capacity": 0,
+    "regional_temp_per_output_row": 0,
+    "worker_base_scan_emissions_per_regional_root_emission": 0,
+    "worker_input_isf_max": 0,
+    "worker_temp_per_input_row": 0
+  },
+  "factors": [
+    {
+      "coordinates": {
+        "fdw_local_rejection": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 12
+        },
+        "fdw_visit_capacity": {
+          "maximum": 0.009852216748768506,
+          "median": 0.0,
+          "n": 12
+        },
+        "regional_temp_per_output_row": {
+          "maximum": 0.0035523978685612885,
+          "median": 0.0,
+          "n": 12
+        },
+        "worker_base_scan_emissions_per_regional_root_emission": {
+          "maximum": 0.6666666666666666,
+          "median": 0.6176605154796402,
+          "n": 12
+        },
+        "worker_input_isf_max": {
+          "maximum": 0.0008624407072022429,
+          "median": 0.0005388512068617012,
+          "n": 12
+        },
+        "worker_temp_per_input_row": {
+          "maximum": 0.049190570860550994,
+          "median": 0.0,
+          "n": 12
+        }
+      },
+      "eligible_path_pairs": 12,
+      "factor": "volume",
+      "family": "all",
+      "membership_tvd": {
+        "maximum": 0.05695383496100248,
+        "median": 0.02353002727021857,
+        "n": 12
+      },
+      "planned_path_pairs": 12,
+      "same_fcm": 12,
+      "same_kmeans": 12
+    },
+    {
+      "coordinates": {
+        "fdw_local_rejection": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "fdw_visit_capacity": {
+          "maximum": 0.009852216748768506,
+          "median": 0.007407497952548041,
+          "n": 4
+        },
+        "regional_temp_per_output_row": {
+          "maximum": 0.0035523978685612885,
+          "median": 0.0017761989342806443,
+          "n": 4
+        },
+        "worker_base_scan_emissions_per_regional_root_emission": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "worker_input_isf_max": {
+          "maximum": 0.0008624407072022429,
+          "median": 0.0005388512068617012,
+          "n": 4
+        },
+        "worker_temp_per_input_row": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        }
+      },
+      "eligible_path_pairs": 4,
+      "factor": "volume",
+      "family": "h3:gac_fanin",
+      "membership_tvd": {
+        "maximum": 0.0005636720069860865,
+        "median": 0.0003215754818299641,
+        "n": 4
+      },
+      "planned_path_pairs": 4,
+      "same_fcm": 4,
+      "same_kmeans": 4
+    },
+    {
+      "coordinates": {
+        "fdw_local_rejection": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "fdw_visit_capacity": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "regional_temp_per_output_row": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "worker_base_scan_emissions_per_regional_root_emission": {
+          "maximum": 0.6666666666666666,
+          "median": 0.6666666666666666,
+          "n": 4
+        },
+        "worker_input_isf_max": {
+          "maximum": 0.0008624407072022429,
+          "median": 0.0005388512068617012,
+          "n": 4
+        },
+        "worker_temp_per_input_row": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        }
+      },
+      "eligible_path_pairs": 4,
+      "factor": "volume",
+      "family": "h3:regional_aggregate",
+      "membership_tvd": {
+        "maximum": 0.05695383496100248,
+        "median": 0.055859393370164746,
+        "n": 4
+      },
+      "planned_path_pairs": 4,
+      "same_fcm": 4,
+      "same_kmeans": 4
+    },
+    {
+      "coordinates": {
+        "fdw_local_rejection": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "fdw_visit_capacity": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "regional_temp_per_output_row": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "worker_base_scan_emissions_per_regional_root_emission": {
+          "maximum": 0.6329113924050633,
+          "median": 0.6176605154796402,
+          "n": 4
+        },
+        "worker_input_isf_max": {
+          "maximum": 0.0008624407072022429,
+          "median": 0.0005388512068617012,
+          "n": 4
+        },
+        "worker_temp_per_input_row": {
+          "maximum": 0.049190570860550994,
+          "median": 0.048261066642543086,
+          "n": 4
+        }
+      },
+      "eligible_path_pairs": 4,
+      "factor": "volume",
+      "family": "h3:repartition_join",
+      "membership_tvd": {
+        "maximum": 0.024705685683595782,
+        "median": 0.02353002727021857,
+        "n": 4
+      },
+      "planned_path_pairs": 4,
+      "same_fcm": 4,
+      "same_kmeans": 4
+    },
+    {
+      "coordinates": {
+        "fdw_local_rejection": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 12
+        },
+        "fdw_visit_capacity": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 12
+        },
+        "regional_temp_per_output_row": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 12
+        },
+        "worker_base_scan_emissions_per_regional_root_emission": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 12
+        },
+        "worker_input_isf_max": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 12
+        },
+        "worker_temp_per_input_row": {
+          "maximum": 0.015948963317384424,
+          "median": 0.0,
+          "n": 12
+        }
+      },
+      "eligible_path_pairs": 12,
+      "factor": "delay_ms",
+      "family": "all",
+      "membership_tvd": {
+        "maximum": 0.0013394504494104592,
+        "median": 0.0,
+        "n": 12
+      },
+      "planned_path_pairs": 12,
+      "same_fcm": 12,
+      "same_kmeans": 12
+    },
+    {
+      "coordinates": {
+        "fdw_local_rejection": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "fdw_visit_capacity": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "regional_temp_per_output_row": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "worker_base_scan_emissions_per_regional_root_emission": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "worker_input_isf_max": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "worker_temp_per_input_row": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        }
+      },
+      "eligible_path_pairs": 4,
+      "factor": "delay_ms",
+      "family": "h3:gac_fanin",
+      "membership_tvd": {
+        "maximum": 0.0,
+        "median": 0.0,
+        "n": 4
+      },
+      "planned_path_pairs": 4,
+      "same_fcm": 4,
+      "same_kmeans": 4
+    },
+    {
+      "coordinates": {
+        "fdw_local_rejection": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "fdw_visit_capacity": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "regional_temp_per_output_row": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "worker_base_scan_emissions_per_regional_root_emission": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "worker_input_isf_max": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "worker_temp_per_input_row": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        }
+      },
+      "eligible_path_pairs": 4,
+      "factor": "delay_ms",
+      "family": "h3:regional_aggregate",
+      "membership_tvd": {
+        "maximum": 0.0,
+        "median": 0.0,
+        "n": 4
+      },
+      "planned_path_pairs": 4,
+      "same_fcm": 4,
+      "same_kmeans": 4
+    },
+    {
+      "coordinates": {
+        "fdw_local_rejection": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "fdw_visit_capacity": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "regional_temp_per_output_row": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "worker_base_scan_emissions_per_regional_root_emission": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "worker_input_isf_max": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "worker_temp_per_input_row": {
+          "maximum": 0.015948963317384424,
+          "median": 0.0,
+          "n": 4
+        }
+      },
+      "eligible_path_pairs": 4,
+      "factor": "delay_ms",
+      "family": "h3:repartition_join",
+      "membership_tvd": {
+        "maximum": 0.0013394504494104592,
+        "median": 0.0,
+        "n": 4
+      },
+      "planned_path_pairs": 4,
+      "same_fcm": 4,
+      "same_kmeans": 4
+    },
+    {
+      "coordinates": {
+        "fdw_local_rejection": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 12
+        },
+        "fdw_visit_capacity": {
+          "maximum": 0.038834951456310725,
+          "median": 0.0,
+          "n": 12
+        },
+        "regional_temp_per_output_row": {
+          "maximum": 0.014134275618374595,
+          "median": 0.0,
+          "n": 12
+        },
+        "worker_base_scan_emissions_per_regional_root_emission": {
+          "maximum": 1.3333333333333333,
+          "median": 0.3939393939393939,
+          "n": 12
+        },
+        "worker_input_isf_max": {
+          "maximum": 0.0008626266982971746,
+          "median": 7.185972980788665e-05,
+          "n": 12
+        },
+        "worker_temp_per_input_row": {
+          "maximum": 0.1995453397322556,
+          "median": 0.0,
+          "n": 12
+        }
+      },
+      "eligible_path_pairs": 12,
+      "factor": "eu_share",
+      "family": "all",
+      "membership_tvd": {
+        "maximum": 0.1272144309472269,
+        "median": 0.017855200011704757,
+        "n": 12
+      },
+      "planned_path_pairs": 12,
+      "same_fcm": 12,
+      "same_kmeans": 12
+    },
+    {
+      "coordinates": {
+        "fdw_local_rejection": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "fdw_visit_capacity": {
+          "maximum": 0.038834951456310725,
+          "median": 0.00549454534903965,
+          "n": 4
+        },
+        "regional_temp_per_output_row": {
+          "maximum": 0.014134275618374595,
+          "median": 0.001976286438220758,
+          "n": 4
+        },
+        "worker_base_scan_emissions_per_regional_root_emission": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "worker_input_isf_max": {
+          "maximum": 0.0008626266982971746,
+          "median": 7.185972980788665e-05,
+          "n": 4
+        },
+        "worker_temp_per_input_row": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        }
+      },
+      "eligible_path_pairs": 4,
+      "factor": "eu_share",
+      "family": "h3:gac_fanin",
+      "membership_tvd": {
+        "maximum": 0.0014991999782735382,
+        "median": 0.00024336839717635506,
+        "n": 4
+      },
+      "planned_path_pairs": 4,
+      "same_fcm": 4,
+      "same_kmeans": 4
+    },
+    {
+      "coordinates": {
+        "fdw_local_rejection": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "fdw_visit_capacity": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "regional_temp_per_output_row": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "worker_base_scan_emissions_per_regional_root_emission": {
+          "maximum": 1.3333333333333333,
+          "median": 0.5357142857142857,
+          "n": 4
+        },
+        "worker_input_isf_max": {
+          "maximum": 0.0008626266982971746,
+          "median": 7.185972980788665e-05,
+          "n": 4
+        },
+        "worker_temp_per_input_row": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        }
+      },
+      "eligible_path_pairs": 4,
+      "factor": "eu_share",
+      "family": "h3:regional_aggregate",
+      "membership_tvd": {
+        "maximum": 0.1272144309472269,
+        "median": 0.04436958579825108,
+        "n": 4
+      },
+      "planned_path_pairs": 4,
+      "same_fcm": 4,
+      "same_kmeans": 4
+    },
+    {
+      "coordinates": {
+        "fdw_local_rejection": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "fdw_visit_capacity": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "regional_temp_per_output_row": {
+          "maximum": 0.0,
+          "median": 0.0,
+          "n": 4
+        },
+        "worker_base_scan_emissions_per_regional_root_emission": {
+          "maximum": 1.1764705882352942,
+          "median": 0.4975429975429976,
+          "n": 4
+        },
+        "worker_input_isf_max": {
+          "maximum": 0.0008626266982971746,
+          "median": 7.185972980788665e-05,
+          "n": 4
+        },
+        "worker_temp_per_input_row": {
+          "maximum": 0.1995453397322556,
+          "median": 0.029515388479444474,
+          "n": 4
+        }
+      },
+      "eligible_path_pairs": 4,
+      "factor": "eu_share",
+      "family": "h3:repartition_join",
+      "membership_tvd": {
+        "maximum": 0.058959568698647984,
+        "median": 0.017855200011704757,
+        "n": 4
+      },
+      "planned_path_pairs": 4,
+      "same_fcm": 4,
+      "same_kmeans": 4
+    }
+  ],
+  "global_states": 21,
+  "missing_reasons": {
+    "fdw_local_rejection": {},
+    "fdw_visit_capacity": {},
+    "regional_temp_per_output_row": {},
+    "worker_base_scan_emissions_per_regional_root_emission": {},
+    "worker_input_isf_max": {},
+    "worker_temp_per_input_row": {}
+  },
+  "new_sql": false,
+  "original_h3_regraded": false,
+  "refit": false,
+  "repeats": {
+    "fcm_tvd": {
+      "maximum": 0.0019610071769634516,
+      "median": 0.0,
+      "n": 210
+    },
+    "same_fcm": 210,
+    "same_kmeans": 210
+  },
+  "retrospective": true,
+  "state_paths": 42,
+  "unavailable_states": []
+}

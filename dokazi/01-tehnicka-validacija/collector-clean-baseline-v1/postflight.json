@@ -1,0 +1,532 @@
+{
+  "issues": [],
+  "nodes": {
+    "apac-coord-1": {
+      "active_clients": 0,
+      "citus_version": "Citus 14.0.1 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+      "extensions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12"
+      },
+      "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+      "settings": {
+        "citracer.trace_id": {
+          "source": "default",
+          "value": ""
+        },
+        "citus.log_remote_commands": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_executor_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_parser_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_planner_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_statement_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "session_preload_libraries": {
+          "source": "database user",
+          "value": "auto_explain"
+        },
+        "shared_preload_libraries": {
+          "source": "configuration file",
+          "value": "citus,citracer_pg,pg_stat_statements"
+        },
+        "track_functions": {
+          "source": "default",
+          "value": "none"
+        },
+        "track_io_timing": {
+          "source": "configuration file",
+          "value": "on"
+        }
+      },
+      "temporary_view_present": false
+    },
+    "apac-worker-1": {
+      "active_clients": 0,
+      "citus_version": "Citus 14.0.1 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+      "extensions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12"
+      },
+      "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+      "settings": {
+        "citracer.trace_id": {
+          "source": "default",
+          "value": ""
+        },
+        "citus.log_remote_commands": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_executor_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_parser_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_planner_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_statement_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "session_preload_libraries": {
+          "source": "database user",
+          "value": "auto_explain"
+        },
+        "shared_preload_libraries": {
+          "source": "configuration file",
+          "value": "citus,citracer_pg,pg_stat_statements"
+        },
+        "track_functions": {
+          "source": "default",
+          "value": "none"
+        },
+        "track_io_timing": {
+          "source": "configuration file",
+          "value": "on"
+        }
+      },
+      "temporary_view_present": false
+    },
+    "apac-worker-2": {
+      "active_clients": 0,
+      "citus_version": "Citus 14.0.1 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+      "extensions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12"
+      },
+      "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+      "settings": {
+        "citracer.trace_id": {
+          "source": "default",
+          "value": ""
+        },
+        "citus.log_remote_commands": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_executor_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_parser_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_planner_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_statement_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "session_preload_libraries": {
+          "source": "database user",
+          "value": "auto_explain"
+        },
+        "shared_preload_libraries": {
+          "source": "configuration file",
+          "value": "citus,citracer_pg,pg_stat_statements"
+        },
+        "track_functions": {
+          "source": "default",
+          "value": "none"
+        },
+        "track_io_timing": {
+          "source": "configuration file",
+          "value": "on"
+        }
+      },
+      "temporary_view_present": false
+    },
+    "eu-analytics-1": {
+      "active_clients": 0,
+      "citus_version": null,
+      "extensions": {
+        "citracer_pg": "0.10.0",
+        "pg_stat_statements": "1.12",
+        "postgres_fdw": "1.2"
+      },
+      "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+      "settings": {
+        "citracer.trace_id": {
+          "source": "default",
+          "value": ""
+        },
+        "log_executor_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_parser_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_planner_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_statement_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "session_preload_libraries": {
+          "source": "default",
+          "value": ""
+        },
+        "shared_preload_libraries": {
+          "source": "configuration file",
+          "value": "citracer_pg,pg_stat_statements"
+        },
+        "track_functions": {
+          "source": "default",
+          "value": "none"
+        },
+        "track_io_timing": {
+          "source": "configuration file",
+          "value": "on"
+        }
+      },
+      "temporary_view_present": false
+    },
+    "eu-coord-1": {
+      "active_clients": 0,
+      "citus_version": "Citus 14.0.1 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+      "extensions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12"
+      },
+      "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+      "settings": {
+        "citracer.trace_id": {
+          "source": "default",
+          "value": ""
+        },
+        "citus.log_remote_commands": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_executor_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_parser_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_planner_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_statement_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "session_preload_libraries": {
+          "source": "database user",
+          "value": "auto_explain"
+        },
+        "shared_preload_libraries": {
+          "source": "configuration file",
+          "value": "citus,citracer_pg,pg_stat_statements"
+        },
+        "track_functions": {
+          "source": "default",
+          "value": "none"
+        },
+        "track_io_timing": {
+          "source": "configuration file",
+          "value": "on"
+        }
+      },
+      "temporary_view_present": false
+    },
+    "eu-worker-1": {
+      "active_clients": 0,
+      "citus_version": "Citus 14.0.1 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+      "extensions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12"
+      },
+      "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+      "settings": {
+        "citracer.trace_id": {
+          "source": "default",
+          "value": ""
+        },
+        "citus.log_remote_commands": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_executor_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_parser_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_planner_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_statement_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "session_preload_libraries": {
+          "source": "database user",
+          "value": "auto_explain"
+        },
+        "shared_preload_libraries": {
+          "source": "configuration file",
+          "value": "citus,citracer_pg,pg_stat_statements"
+        },
+        "track_functions": {
+          "source": "default",
+          "value": "none"
+        },
+        "track_io_timing": {
+          "source": "configuration file",
+          "value": "on"
+        }
+      },
+      "temporary_view_present": false
+    },
+    "eu-worker-2": {
+      "active_clients": 0,
+      "citus_version": "Citus 14.0.1 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+      "extensions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12"
+      },
+      "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+      "settings": {
+        "citracer.trace_id": {
+          "source": "default",
+          "value": ""
+        },
+        "citus.log_remote_commands": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_executor_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_parser_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_planner_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_statement_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "session_preload_libraries": {
+          "source": "database user",
+          "value": "auto_explain"
+        },
+        "shared_preload_libraries": {
+          "source": "configuration file",
+          "value": "citus,citracer_pg,pg_stat_statements"
+        },
+        "track_functions": {
+          "source": "default",
+          "value": "none"
+        },
+        "track_io_timing": {
+          "source": "configuration file",
+          "value": "on"
+        }
+      },
+      "temporary_view_present": false
+    },
+    "us-coord-1": {
+      "active_clients": 0,
+      "citus_version": "Citus 14.0.1 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+      "extensions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12"
+      },
+      "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+      "settings": {
+        "citracer.trace_id": {
+          "source": "default",
+          "value": ""
+        },
+        "citus.log_remote_commands": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_executor_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_parser_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_planner_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_statement_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "session_preload_libraries": {
+          "source": "database user",
+          "value": "auto_explain"
+        },
+        "shared_preload_libraries": {
+          "source": "configuration file",
+          "value": "citus,citracer_pg,pg_stat_statements"
+        },
+        "track_functions": {
+          "source": "default",
+          "value": "none"
+        },
+        "track_io_timing": {
+          "source": "configuration file",
+          "value": "on"
+        }
+      },
+      "temporary_view_present": false
+    },
+    "us-worker-1": {
+      "active_clients": 0,
+      "citus_version": "Citus 14.0.1 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+      "extensions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12"
+      },
+      "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+      "settings": {
+        "citracer.trace_id": {
+          "source": "default",
+          "value": ""
+        },
+        "citus.log_remote_commands": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_executor_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_parser_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_planner_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_statement_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "session_preload_libraries": {
+          "source": "database user",
+          "value": "auto_explain"
+        },
+        "shared_preload_libraries": {
+          "source": "configuration file",
+          "value": "citus,citracer_pg,pg_stat_statements"
+        },
+        "track_functions": {
+          "source": "default",
+          "value": "none"
+        },
+        "track_io_timing": {
+          "source": "configuration file",
+          "value": "on"
+        }
+      },
+      "temporary_view_present": false
+    },
+    "us-worker-2": {
+      "active_clients": 0,
+      "citus_version": "Citus 14.0.1 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+      "extensions": {
+        "citracer_pg": "0.10.0",
+        "citus": "14.0-1",
+        "pg_stat_statements": "1.12"
+      },
+      "server_version": "18.4 (Ubuntu 18.4-1.pgdg22.04+1)",
+      "settings": {
+        "citracer.trace_id": {
+          "source": "default",
+          "value": ""
+        },
+        "citus.log_remote_commands": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_executor_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_parser_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_planner_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "log_statement_stats": {
+          "source": "default",
+          "value": "off"
+        },
+        "session_preload_libraries": {
+          "source": "database user",
+          "value": "auto_explain"
+        },
+        "shared_preload_libraries": {
+          "source": "configuration file",
+          "value": "citus,citracer_pg,pg_stat_statements"
+        },
+        "track_functions": {
+          "source": "default",
+          "value": "none"
+        },
+        "track_io_timing": {
+          "source": "configuration file",
+          "value": "on"
+        }
+      },
+      "temporary_view_present": false
+    }
+  },
+  "passed": true
+}

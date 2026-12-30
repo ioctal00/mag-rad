@@ -1,0 +1,92 @@
+{
+  "apac-coord-1": {
+    "enp8s0": [
+      "speed_mbps=-1",
+      "driver=virtio_net",
+      "tcp-segmentation-offload: off",
+      "generic-segmentation-offload: on",
+      "generic-receive-offload: on"
+    ]
+  },
+  "apac-worker-1": {
+    "enp8s0": [
+      "speed_mbps=-1",
+      "driver=virtio_net",
+      "tcp-segmentation-offload: off",
+      "generic-segmentation-offload: on",
+      "generic-receive-offload: on"
+    ]
+  },
+  "apac-worker-2": {
+    "enp8s0": [
+      "speed_mbps=-1",
+      "driver=virtio_net",
+      "tcp-segmentation-offload: off",
+      "generic-segmentation-offload: on",
+      "generic-receive-offload: on"
+    ]
+  },
+  "eu-analytics-1": {
+    "enp8s0": [
+      "speed_mbps=-1",
+      "driver=virtio_net",
+      "tcp-segmentation-offload: off",
+      "generic-segmentation-offload: on",
+      "generic-receive-offload: on"
+    ]
+  },
+  "eu-coord-1": {
+    "enp8s0": [
+      "speed_mbps=-1",
+      "driver=virtio_net",
+      "tcp-segmentation-offload: off",
+      "generic-segmentation-offload: on",
+      "generic-receive-offload: on"
+    ]
+  },
+  "eu-worker-1": {
+    "enp8s0": [
+      "speed_mbps=-1",
+      "driver=virtio_net",
+      "tcp-segmentation-offload: off",
+      "generic-segmentation-offload: on",
+      "generic-receive-offload: on"
+    ]
+  },
+  "eu-worker-2": {
+    "enp8s0": [
+      "speed_mbps=-1",
+      "driver=virtio_net",
+      "tcp-segmentation-offload: off",
+      "generic-segmentation-offload: on",
+      "generic-receive-offload: on"
+    ]
+  },
+  "us-coord-1": {
+    "enp8s0": [
+      "speed_mbps=-1",
+      "driver=virtio_net",
+      "tcp-segmentation-offload: off",
+      "generic-segmentation-offload: on",
+      "generic-receive-offload: on"
+    ]
+  },
+  "us-worker-1": {
+    "enp8s0": [
+      "speed_mbps=-1",
+      "driver=virtio_net",
+      "tcp-segmentation-offload: off",
+      "generic-segmentation-offload: on",
+      "generic-receive-offload: on"
+    ]
+  },
+  "us-worker-2": {
+    "enp8s0": [
+      "speed_mbps=-1",
+      "driver=virtio_net",
+      "tcp-segmentation-offload: off",
+      "generic-segmentation-offload: on",
+      "generic-receive-offload: on"
+    ]
+  }
+}

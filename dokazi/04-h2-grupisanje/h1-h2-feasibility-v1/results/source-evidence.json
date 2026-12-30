@@ -1,0 +1,990 @@
+[
+  {
+    "capture_id": "shard-003:shard-003-cond-27e6ec8c0d1431093261:r01",
+    "state_id": "shard-003:shard-003-cond-27e6ec8c0d1431093261",
+    "temp_evidence_nodes": [],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 222487.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 228977.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 233141.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 219571.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-003:shard-003-cond-27e6ec8c0d1431093261:r02",
+    "state_id": "shard-003:shard-003-cond-27e6ec8c0d1431093261",
+    "temp_evidence_nodes": [],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 222487.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 228977.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 233141.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 219571.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-109c31ba461fdca5461b:r01",
+    "state_id": "shard-002:shard-002-cond-109c31ba461fdca5461b",
+    "temp_evidence_nodes": [],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 11907.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 12404.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 12559.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 11750.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-109c31ba461fdca5461b:r02",
+    "state_id": "shard-002:shard-002-cond-109c31ba461fdca5461b",
+    "temp_evidence_nodes": [],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 11907.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 12404.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 12559.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 11750.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-1c854e4e54bf8a912f78:r01",
+    "state_id": "shard-002:shard-002-cond-1c854e4e54bf8a912f78",
+    "temp_evidence_nodes": [],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 477228.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 490656.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 497437.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 470159.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-1c854e4e54bf8a912f78:r02",
+    "state_id": "shard-002:shard-002-cond-1c854e4e54bf8a912f78",
+    "temp_evidence_nodes": [],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 477228.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 490656.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 497437.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 470159.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-196abc46f718549013c8:r01",
+    "state_id": "shard-002:shard-002-cond-196abc46f718549013c8",
+    "temp_evidence_nodes": [
+      {
+        "id": "regional_operator:05c010c745a8cd6fd58c",
+        "kind": "regional_operator",
+        "node_type": "Limit",
+        "temp_written_blocks": 25
+      },
+      {
+        "id": "regional_operator:41eb5b6b6ec3f5026349",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 25
+      },
+      {
+        "id": "regional_operator:4ff6608abee707b61131",
+        "kind": "regional_operator",
+        "node_type": "Sort",
+        "temp_written_blocks": 25
+      },
+      {
+        "id": "regional_operator:71703d8dd05d3159df5b",
+        "kind": "regional_operator",
+        "node_type": "Limit",
+        "temp_written_blocks": 25
+      },
+      {
+        "id": "regional_operator:ac6fe6f147e7d1df20ea",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 25
+      },
+      {
+        "id": "regional_operator:d636083734299ef170fc",
+        "kind": "regional_operator",
+        "node_type": "Sort",
+        "temp_written_blocks": 25
+      }
+    ],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 16045.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 16530.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 16692.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 15537.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-196abc46f718549013c8:r02",
+    "state_id": "shard-002:shard-002-cond-196abc46f718549013c8",
+    "temp_evidence_nodes": [
+      {
+        "id": "regional_operator:0fccb1e3b81365efdc1a",
+        "kind": "regional_operator",
+        "node_type": "Limit",
+        "temp_written_blocks": 25
+      },
+      {
+        "id": "regional_operator:437473963d1ac9d8179f",
+        "kind": "regional_operator",
+        "node_type": "Limit",
+        "temp_written_blocks": 25
+      },
+      {
+        "id": "regional_operator:792c7674020aea4da2eb",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 25
+      },
+      {
+        "id": "regional_operator:b4b2f01e68bdf9feacf5",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 25
+      },
+      {
+        "id": "regional_operator:d3769185ec9119d4a575",
+        "kind": "regional_operator",
+        "node_type": "Sort",
+        "temp_written_blocks": 25
+      },
+      {
+        "id": "regional_operator:e85b592c3bfce7672e4f",
+        "kind": "regional_operator",
+        "node_type": "Sort",
+        "temp_written_blocks": 25
+      }
+    ],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 16045.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 16530.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 16692.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 15537.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-0479a274a486a1166bf6:r01",
+    "state_id": "shard-002:shard-002-cond-0479a274a486a1166bf6",
+    "temp_evidence_nodes": [
+      {
+        "id": "regional_operator:2feaaf38e7e6df3fdf3c",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 66
+      },
+      {
+        "id": "regional_operator:32fa9d115c6fd47b7665",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 66
+      }
+    ],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 11907.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 12404.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 12559.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 11750.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-0479a274a486a1166bf6:r02",
+    "state_id": "shard-002:shard-002-cond-0479a274a486a1166bf6",
+    "temp_evidence_nodes": [
+      {
+        "id": "regional_operator:8e6c84ccf5056d5fa320",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 66
+      },
+      {
+        "id": "regional_operator:cde5db3f29d904a3b58c",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 66
+      }
+    ],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 11907.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 12404.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 12559.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 11750.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-003:shard-003-cond-2d2e7690acd399efe2d6:r01",
+    "state_id": "shard-003:shard-003-cond-2d2e7690acd399efe2d6",
+    "temp_evidence_nodes": [
+      {
+        "id": "regional_operator:2b3d5a26ee673c819731",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 37
+      },
+      {
+        "id": "regional_operator:e3e0691dbde809ea3009",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 37
+      }
+    ],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 4934.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 5125.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 5137.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 4864.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-003:shard-003-cond-2d2e7690acd399efe2d6:r02",
+    "state_id": "shard-003:shard-003-cond-2d2e7690acd399efe2d6",
+    "temp_evidence_nodes": [
+      {
+        "id": "regional_operator:81fe25d4387e13983b2e",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 37
+      },
+      {
+        "id": "regional_operator:c0544b126da514b8fc5d",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 37
+      }
+    ],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 4934.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 5125.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 5137.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 4864.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-0c7af2b49dccfbd25828:r01",
+    "state_id": "shard-002:shard-002-cond-0c7af2b49dccfbd25828",
+    "temp_evidence_nodes": [],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 111427.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 114596.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-0c7af2b49dccfbd25828:r02",
+    "state_id": "shard-002:shard-002-cond-0c7af2b49dccfbd25828",
+    "temp_evidence_nodes": [],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 111427.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 114596.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-11842636f3c078af06ff:r01",
+    "state_id": "shard-002:shard-002-cond-11842636f3c078af06ff",
+    "temp_evidence_nodes": [],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 121960.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 119948.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-11842636f3c078af06ff:r02",
+    "state_id": "shard-002:shard-002-cond-11842636f3c078af06ff",
+    "temp_evidence_nodes": [],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 121960.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 119948.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-1cfea3aa0cb23e37acad:r01",
+    "state_id": "shard-002:shard-002-cond-1cfea3aa0cb23e37acad",
+    "temp_evidence_nodes": [],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 222487.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 228977.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-1cfea3aa0cb23e37acad:r02",
+    "state_id": "shard-002:shard-002-cond-1cfea3aa0cb23e37acad",
+    "temp_evidence_nodes": [],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 222487.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 228977.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-10c4892270535f86e212:r01",
+    "state_id": "shard-002:shard-002-cond-10c4892270535f86e212",
+    "temp_evidence_nodes": [
+      {
+        "id": "regional_operator:55962b72f9b4cda9026e",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 213
+      },
+      {
+        "id": "regional_operator:f44341636c42a5771744",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 215
+      }
+    ],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 16045.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 16530.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 16692.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 15537.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-10c4892270535f86e212:r02",
+    "state_id": "shard-002:shard-002-cond-10c4892270535f86e212",
+    "temp_evidence_nodes": [
+      {
+        "id": "regional_operator:0af18f335d91934b16df",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 213
+      },
+      {
+        "id": "regional_operator:dc54a6f99d8046465f09",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 215
+      }
+    ],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 16045.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 16530.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 16692.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 15537.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-00ac7552a3e6df9a94e9:r01",
+    "state_id": "shard-002:shard-002-cond-00ac7552a3e6df9a94e9",
+    "temp_evidence_nodes": [
+      {
+        "id": "gac_operator:1a332666a559bb9d462f",
+        "kind": "gac_operator",
+        "node_type": "Sort",
+        "temp_written_blocks": 533
+      },
+      {
+        "id": "gac_operator:c6800ba7173909718167",
+        "kind": "gac_operator",
+        "node_type": "CTE Scan",
+        "temp_written_blocks": 533
+      },
+      {
+        "id": "gac_operator:d55c660774169dafe9e5",
+        "kind": "gac_operator",
+        "node_type": "Aggregate",
+        "temp_written_blocks": 533
+      },
+      {
+        "id": "regional_operator:221fc87fea3f751f4462",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 327
+      },
+      {
+        "id": "regional_operator:681f4788350c4beac049",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 326
+      }
+    ],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 59904.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 61701.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 62074.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 58983.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-00ac7552a3e6df9a94e9:r02",
+    "state_id": "shard-002:shard-002-cond-00ac7552a3e6df9a94e9",
+    "temp_evidence_nodes": [
+      {
+        "id": "gac_operator:1a332666a559bb9d462f",
+        "kind": "gac_operator",
+        "node_type": "Sort",
+        "temp_written_blocks": 533
+      },
+      {
+        "id": "gac_operator:c6800ba7173909718167",
+        "kind": "gac_operator",
+        "node_type": "CTE Scan",
+        "temp_written_blocks": 533
+      },
+      {
+        "id": "gac_operator:d55c660774169dafe9e5",
+        "kind": "gac_operator",
+        "node_type": "Aggregate",
+        "temp_written_blocks": 533
+      },
+      {
+        "id": "regional_operator:38d946ab9982efa62e43",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 326
+      },
+      {
+        "id": "regional_operator:ddceadcb2b8d367cda30",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 327
+      }
+    ],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 59904.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 61701.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 62074.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 58983.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-1a65b91f33382081c224:r01",
+    "state_id": "shard-002:shard-002-cond-1a65b91f33382081c224",
+    "temp_evidence_nodes": [
+      {
+        "id": "regional_operator:a299f7fd61df16f1ada1",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 1832
+      },
+      {
+        "id": "regional_operator:bf540556cbfc2d2e0f78",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 1832
+      }
+    ],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 246268.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 253817.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 257566.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 242668.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-002:shard-002-cond-1a65b91f33382081c224:r02",
+    "state_id": "shard-002:shard-002-cond-1a65b91f33382081c224",
+    "temp_evidence_nodes": [
+      {
+        "id": "regional_operator:2ea92bf3363f60046474",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 1832
+      },
+      {
+        "id": "regional_operator:fd12b746a16f766237b6",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 1832
+      }
+    ],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 246268.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 253817.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 257566.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 242668.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-012:shard-012-batch-120-skew-pilo-4d4d6498a560:r01",
+    "state_id": "shard-012:shard-012-batch-120-skew-pilo-4d4d6498a560",
+    "temp_evidence_nodes": [
+      {
+        "id": "regional_operator:ca656c856c5aa9e605f6",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 733
+      },
+      {
+        "id": "regional_operator:ed73e1880f63898756f9",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 733
+      }
+    ],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 11236.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 188764.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 96750.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 103250.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-012:shard-012-batch-120-skew-pilo-4d4d6498a560:r02",
+    "state_id": "shard-012:shard-012-batch-120-skew-pilo-4d4d6498a560",
+    "temp_evidence_nodes": [
+      {
+        "id": "regional_operator:15c5304c1f40bad01651",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 733
+      },
+      {
+        "id": "regional_operator:b1d4cfca8e78610efed4",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 733
+      }
+    ],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 11236.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 188764.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 96750.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 103250.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-012:shard-012-batch-120-skew-pilo-aa0aa1e8f981:r01",
+    "state_id": "shard-012:shard-012-batch-120-skew-pilo-aa0aa1e8f981",
+    "temp_evidence_nodes": [
+      {
+        "id": "regional_operator:20964650bf091ae56b08",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 733
+      },
+      {
+        "id": "regional_operator:72b060a76b3cfb07b139",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 733
+      }
+    ],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 101935.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 98065.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 96750.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 103250.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  },
+  {
+    "capture_id": "shard-012:shard-012-batch-120-skew-pilo-aa0aa1e8f981:r02",
+    "state_id": "shard-012:shard-012-batch-120-skew-pilo-aa0aa1e8f981",
+    "temp_evidence_nodes": [
+      {
+        "id": "regional_operator:303d53b4949f4cf8aa02",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 733
+      },
+      {
+        "id": "regional_operator:42f205d1ae7c404d1953",
+        "kind": "regional_operator",
+        "node_type": "Custom Scan",
+        "temp_written_blocks": 733
+      }
+    ],
+    "worker_source_scan_rows": [
+      {
+        "input_rows": 101935.0,
+        "region": "eu",
+        "worker": "eu-worker-1"
+      },
+      {
+        "input_rows": 98065.0,
+        "region": "eu",
+        "worker": "eu-worker-2"
+      },
+      {
+        "input_rows": 96750.0,
+        "region": "us",
+        "worker": "us-worker-1"
+      },
+      {
+        "input_rows": 103250.0,
+        "region": "us",
+        "worker": "us-worker-2"
+      }
+    ]
+  }
+]

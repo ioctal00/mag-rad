@@ -1,0 +1,54 @@
+{
+  "created_utc": "2026-12-06T03:33:21Z",
+  "description": "H3 Option B cross-schema WAN delay (0 ms vs +60 ms) dose-response panel",
+  "queries": [
+    {
+      "expected_rows": 91,
+      "expected_sha": null,
+      "id": "log_q01_partial",
+      "schema": "logistika",
+      "sql_sha256": "b5c72c0257bed47c138c908b417610409501b8a738479b8e527fd137febd2354"
+    },
+    {
+      "expected_rows": 91,
+      "expected_sha": null,
+      "id": "log_q01_detail",
+      "schema": "logistika",
+      "sql_sha256": "0bd1b62cb06eccc8953e86c25ab7046a91e8851d8c74b05a19ab017fd61a1a67"
+    },
+    {
+      "expected_rows": 1,
+      "expected_sha": "6d00709a6a49bfa4fda84cecf6059dd5523a57ddc8f2d786ffb95bffa2ec1a3a",
+      "id": "tpch_q06",
+      "schema": "tpch",
+      "sql_sha256": "fac356f061cbf3b6a641882da6baacf15ba884c2a000cf5ffd371452f7290b23"
+    },
+    {
+      "expected_rows": 2,
+      "expected_sha": "7d908fb2694134871ed56b5cc3f4a08023a4d1dd55d42646677c4feccd9bb624",
+      "id": "tpch_q12",
+      "schema": "tpch",
+      "sql_sha256": "a1c47870818485aed23d780dc5698f7db763ff44015c3dff6623863a29a2c773"
+    },
+    {
+      "expected_rows": 5,
+      "expected_sha": "cb061ffe3d79abe2e9ffd84cf531e93bb315206ac3c3fddc7bdf309dd3eb0909",
+      "id": "tpch_q04",
+      "schema": "tpch",
+      "sql_sha256": "d6bb3ff55401d7e8fb85e2c2006c5bef44f954159a40acd8d966c46e192313ac"
+    }
+  ],
+  "schedule_count": 42,
+  "session_settings": {
+    "enable_partitionwise_aggregate": "on",
+    "enable_partitionwise_join": "on",
+    "jit": "off",
+    "max_parallel_workers_per_gather": "0",
+    "work_mem": "64MB"
+  },
+  "targets": [
+    "10.7.144.6",
+    "10.7.144.9",
+    "10.7.144.12"
+  ]
+}

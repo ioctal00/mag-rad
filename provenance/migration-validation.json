@@ -1,0 +1,41 @@
+{
+  "backend": {
+    "passed": 663,
+    "skipped": 5,
+    "skip_reason": "Optional archived real captures/panel not copied"
+  },
+  "infra": {
+    "passed": 17,
+    "terraform_validated": [
+      "eu",
+      "us",
+      "apac"
+    ],
+    "ansible_syntax": "all imported playbooks"
+  },
+  "ui": {
+    "build": "passed",
+    "e2e_passed": 21,
+    "e2e_failed": 4,
+    "e2e_skipped": 1,
+    "skip_reason": "Live SQL requires explicit CITRACER_LIVE_E2E=1",
+    "source_and_workbench_test_byte_identical_to_origin": true,
+    "failures": [
+      "desktop inspector visibility",
+      "plan fork centering",
+      "textual plan row count 41 versus 42",
+      "worker label Scan inflow versus Scan input"
+    ]
+  },
+  "extension": {
+    "native_harnesses": "included in backend tests",
+    "full_pg18_build": "not run: local pg_config is PostgreSQL 16.14"
+  },
+  "infrastructure_mutations": "none; copied local state/config/PKI and initialized provider plugins only",
+  "manuscript": "not modified by this migration; concurrently edited by other work",
+  "single_git_root": true,
+  "local_controller_smoke": "passed: health/catalog and synthetic trace retrieval, no SQL",
+  "controller_package": "built successfully from monorepo source",
+  "source_size_bytes": 6214247,
+  "source_file_count": 489
+}

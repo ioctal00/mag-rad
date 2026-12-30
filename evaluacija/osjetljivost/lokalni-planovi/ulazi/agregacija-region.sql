@@ -1,0 +1,23 @@
+-- Jednom u novoj ispitnoj bazi. Prava čitanja dodijeliti samo mjernoj ulozi.
+CREATE SCHEMA h1_main_8fe97c2d7f;
+SET citracer.enabled=off; SET citus.shard_count=16;
+CREATE TABLE h1_main_8fe97c2d7f.users(user_id bigint, active boolean, PRIMARY KEY(user_id)) WITH (autovacuum_enabled=false);
+SELECT create_distributed_table('h1_main_8fe97c2d7f.users','user_id',colocate_with=>'none');
+INSERT INTO h1_main_8fe97c2d7f.users SELECT i,i%5<>0 FROM generate_series(1,10000) i;
+CREATE TABLE h1_main_8fe97c2d7f.events(event_id bigint,tenant_id bigint,user_id bigint,bucket integer,value numeric(12,2),payload text,PRIMARY KEY(tenant_id,event_id)) WITH (autovacuum_enabled=false);
+SELECT create_distributed_table('h1_main_8fe97c2d7f.events','tenant_id',colocate_with=>'none');
+CREATE VIEW h1_main_8fe97c2d7f.partial AS SELECT bucket,count(*) AS n,sum(value) AS total FROM h1_main_8fe97c2d7f.events GROUP BY bucket;
+CREATE VIEW h1_main_8fe97c2d7f.joined AS SELECT e.bucket,count(*) AS n,sum(e.value) AS total FROM h1_main_8fe97c2d7f.events e JOIN h1_main_8fe97c2d7f.users u USING(user_id) WHERE u.active GROUP BY e.bucket;
+ANALYZE h1_main_8fe97c2d7f.users;
+CREATE TABLE h1_main_8fe97c2d7f.fixed_users(user_id bigint PRIMARY KEY,active boolean) WITH(autovacuum_enabled=false);
+SELECT create_reference_table('h1_main_8fe97c2d7f.fixed_users');
+INSERT INTO h1_main_8fe97c2d7f.fixed_users SELECT i,i%5<>0 FROM generate_series(1,10000) i;
+ANALYZE h1_main_8fe97c2d7f.fixed_users;
+CREATE VIEW h1_main_8fe97c2d7f.tenant_day_raw AS SELECT e.tenant_id AS g1,(e.event_id/10000)%28 AS g2,e.value FROM h1_main_8fe97c2d7f.events e;
+CREATE VIEW h1_main_8fe97c2d7f.tenant_day_partial AS SELECT g1,g2,count(*)::numeric AS n,sum(value) AS total FROM (SELECT e.tenant_id AS g1,(e.event_id/10000)%28 AS g2,e.value FROM h1_main_8fe97c2d7f.events e) x GROUP BY g1,g2;
+CREATE VIEW h1_main_8fe97c2d7f.user_totals_raw AS SELECT e.user_id AS g1,0::bigint AS g2,e.value FROM h1_main_8fe97c2d7f.events e;
+CREATE VIEW h1_main_8fe97c2d7f.user_totals_partial AS SELECT g1,g2,count(*)::numeric AS n,sum(value) AS total FROM (SELECT e.user_id AS g1,0::bigint AS g2,e.value FROM h1_main_8fe97c2d7f.events e) x GROUP BY g1,g2;
+CREATE VIEW h1_main_8fe97c2d7f.active_users_raw AS SELECT e.user_id AS g1,0::bigint AS g2,e.value FROM h1_main_8fe97c2d7f.events e JOIN h1_main_8fe97c2d7f.fixed_users u USING(user_id) WHERE u.active;
+CREATE VIEW h1_main_8fe97c2d7f.active_users_partial AS SELECT g1,g2,count(*)::numeric AS n,sum(value) AS total FROM (SELECT e.user_id AS g1,0::bigint AS g2,e.value FROM h1_main_8fe97c2d7f.events e JOIN h1_main_8fe97c2d7f.fixed_users u USING(user_id) WHERE u.active) x GROUP BY g1,g2;
+CREATE VIEW h1_main_8fe97c2d7f.category_tenant_raw AS SELECT e.bucket::bigint AS g1,e.tenant_id AS g2,e.value FROM h1_main_8fe97c2d7f.events e;
+CREATE VIEW h1_main_8fe97c2d7f.category_tenant_partial AS SELECT g1,g2,count(*)::numeric AS n,sum(value) AS total FROM (SELECT e.bucket::bigint AS g1,e.tenant_id AS g2,e.value FROM h1_main_8fe97c2d7f.events e) x GROUP BY g1,g2;

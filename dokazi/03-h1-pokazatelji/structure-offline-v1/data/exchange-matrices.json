@@ -1,0 +1,676 @@
+[
+  {
+    "batch_count": 384,
+    "boundary": [
+      "eu",
+      "repartition_498199429121",
+      "events"
+    ],
+    "byte_sources": {
+      "function_result_scalar": 128,
+      "target_intermediate_file_stat": 256
+    },
+    "capture_id": "20260829T151159.229435Z--reshuffle-join-with-low-memory",
+    "cells": [
+      {
+        "bytes": 2158944,
+        "source": "eu-worker-1",
+        "target": "eu-coord-1"
+      },
+      {
+        "bytes": 1538944,
+        "source": "eu-worker-1",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 2320144,
+        "source": "eu-worker-1",
+        "target": "eu-worker-2"
+      },
+      {
+        "bytes": 2307744,
+        "source": "eu-worker-2",
+        "target": "eu-coord-1"
+      },
+      {
+        "bytes": 2679744,
+        "source": "eu-worker-2",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 1402544,
+        "source": "eu-worker-2",
+        "target": "eu-worker-2"
+      }
+    ],
+    "region": "eu",
+    "remote_share": 0.762937392972828,
+    "repetition": 1,
+    "role": "historical_development_r3w2s32",
+    "source_effective_destinations": 2.86718669532458,
+    "sources": 2,
+    "state_id": "15-reshuffle-low-memory",
+    "target_effective_count": 2.983315143331785,
+    "targets": 3,
+    "total_bytes": 12408064.0
+  },
+  {
+    "batch_count": 384,
+    "boundary": [
+      "eu",
+      "repartition_498199429122",
+      "global_users"
+    ],
+    "byte_sources": {
+      "function_result_scalar": 128,
+      "target_intermediate_file_stat": 256
+    },
+    "capture_id": "20260829T151159.229435Z--reshuffle-join-with-low-memory",
+    "cells": [
+      {
+        "bytes": 3496224,
+        "source": "eu-worker-1",
+        "target": "eu-coord-1"
+      },
+      {
+        "bytes": 3302064,
+        "source": "eu-worker-1",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 2913744,
+        "source": "eu-worker-1",
+        "target": "eu-worker-2"
+      },
+      {
+        "bytes": 3370584,
+        "source": "eu-worker-2",
+        "target": "eu-coord-1"
+      },
+      {
+        "bytes": 3183404,
+        "source": "eu-worker-2",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 2809044,
+        "source": "eu-worker-2",
+        "target": "eu-worker-2"
+      }
+    ],
+    "region": "eu",
+    "remote_share": 0.6796284405651273,
+    "repetition": 1,
+    "role": "historical_development_r3w2s32",
+    "source_effective_destinations": 2.983307599848155,
+    "sources": 2,
+    "state_id": "15-reshuffle-low-memory",
+    "target_effective_count": 2.9833075998491494,
+    "targets": 3,
+    "total_bytes": 19075064.0
+  },
+  {
+    "batch_count": 384,
+    "boundary": [
+      "eu",
+      "repartition_500632125441",
+      "events"
+    ],
+    "byte_sources": {
+      "function_result_scalar": 128,
+      "target_intermediate_file_stat": 256
+    },
+    "capture_id": "20260829T151237.523464Z--reshuffle-join-with-low-memory",
+    "cells": [
+      {
+        "bytes": 2320144,
+        "source": "eu-worker-1",
+        "target": "eu-coord-1"
+      },
+      {
+        "bytes": 2158944,
+        "source": "eu-worker-1",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 1538944,
+        "source": "eu-worker-1",
+        "target": "eu-worker-2"
+      },
+      {
+        "bytes": 1402544,
+        "source": "eu-worker-2",
+        "target": "eu-coord-1"
+      },
+      {
+        "bytes": 2307744,
+        "source": "eu-worker-2",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 2679744,
+        "source": "eu-worker-2",
+        "target": "eu-worker-2"
+      }
+    ],
+    "region": "eu",
+    "remote_share": 0.6100368276630423,
+    "repetition": 2,
+    "role": "historical_development_r3w2s32",
+    "source_effective_destinations": 2.86718669532458,
+    "sources": 2,
+    "state_id": "15-reshuffle-low-memory",
+    "target_effective_count": 2.983315143331785,
+    "targets": 3,
+    "total_bytes": 12408064.0
+  },
+  {
+    "batch_count": 384,
+    "boundary": [
+      "eu",
+      "repartition_500632125442",
+      "global_users"
+    ],
+    "byte_sources": {
+      "function_result_scalar": 128,
+      "target_intermediate_file_stat": 256
+    },
+    "capture_id": "20260829T151237.523464Z--reshuffle-join-with-low-memory",
+    "cells": [
+      {
+        "bytes": 2913744,
+        "source": "eu-worker-1",
+        "target": "eu-coord-1"
+      },
+      {
+        "bytes": 3496224,
+        "source": "eu-worker-1",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 3302064,
+        "source": "eu-worker-1",
+        "target": "eu-worker-2"
+      },
+      {
+        "bytes": 2809044,
+        "source": "eu-worker-2",
+        "target": "eu-coord-1"
+      },
+      {
+        "bytes": 3370584,
+        "source": "eu-worker-2",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 3183404,
+        "source": "eu-worker-2",
+        "target": "eu-worker-2"
+      }
+    ],
+    "region": "eu",
+    "remote_share": 0.649824084469651,
+    "repetition": 2,
+    "role": "historical_development_r3w2s32",
+    "source_effective_destinations": 2.983307599848155,
+    "sources": 2,
+    "state_id": "15-reshuffle-low-memory",
+    "target_effective_count": 2.9833075998491494,
+    "targets": 3,
+    "total_bytes": 19075064.0
+  },
+  {
+    "batch_count": 384,
+    "boundary": [
+      "eu",
+      "repartition_504205672449",
+      "events"
+    ],
+    "byte_sources": {
+      "function_result_scalar": 128,
+      "target_intermediate_file_stat": 256
+    },
+    "capture_id": "20260829T151319.791999Z--reshuffle-join-with-high-memory",
+    "cells": [
+      {
+        "bytes": 2320144,
+        "source": "eu-worker-1",
+        "target": "eu-coord-1"
+      },
+      {
+        "bytes": 2158944,
+        "source": "eu-worker-1",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 1538944,
+        "source": "eu-worker-1",
+        "target": "eu-worker-2"
+      },
+      {
+        "bytes": 1402544,
+        "source": "eu-worker-2",
+        "target": "eu-coord-1"
+      },
+      {
+        "bytes": 2307744,
+        "source": "eu-worker-2",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 2679744,
+        "source": "eu-worker-2",
+        "target": "eu-worker-2"
+      }
+    ],
+    "region": "eu",
+    "remote_share": 0.6100368276630423,
+    "repetition": 1,
+    "role": "historical_development_r3w2s32",
+    "source_effective_destinations": 2.86718669532458,
+    "sources": 2,
+    "state_id": "16-reshuffle-high-memory",
+    "target_effective_count": 2.983315143331785,
+    "targets": 3,
+    "total_bytes": 12408064.0
+  },
+  {
+    "batch_count": 384,
+    "boundary": [
+      "eu",
+      "repartition_504205672450",
+      "global_users"
+    ],
+    "byte_sources": {
+      "function_result_scalar": 128,
+      "target_intermediate_file_stat": 256
+    },
+    "capture_id": "20260829T151319.791999Z--reshuffle-join-with-high-memory",
+    "cells": [
+      {
+        "bytes": 2913744,
+        "source": "eu-worker-1",
+        "target": "eu-coord-1"
+      },
+      {
+        "bytes": 3496224,
+        "source": "eu-worker-1",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 3302064,
+        "source": "eu-worker-1",
+        "target": "eu-worker-2"
+      },
+      {
+        "bytes": 2809044,
+        "source": "eu-worker-2",
+        "target": "eu-coord-1"
+      },
+      {
+        "bytes": 3370584,
+        "source": "eu-worker-2",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 3183404,
+        "source": "eu-worker-2",
+        "target": "eu-worker-2"
+      }
+    ],
+    "region": "eu",
+    "remote_share": 0.649824084469651,
+    "repetition": 1,
+    "role": "historical_development_r3w2s32",
+    "source_effective_destinations": 2.983307599848155,
+    "sources": 2,
+    "state_id": "16-reshuffle-high-memory",
+    "target_effective_count": 2.9833075998491494,
+    "targets": 3,
+    "total_bytes": 19075064.0
+  },
+  {
+    "batch_count": 384,
+    "boundary": [
+      "eu",
+      "repartition_506537705473",
+      "events"
+    ],
+    "byte_sources": {
+      "function_result_scalar": 128,
+      "target_intermediate_file_stat": 256
+    },
+    "capture_id": "20260829T151400.205557Z--reshuffle-join-with-high-memory",
+    "cells": [
+      {
+        "bytes": 1538944,
+        "source": "eu-worker-1",
+        "target": "eu-coord-1"
+      },
+      {
+        "bytes": 2320144,
+        "source": "eu-worker-1",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 2158944,
+        "source": "eu-worker-1",
+        "target": "eu-worker-2"
+      },
+      {
+        "bytes": 2679744,
+        "source": "eu-worker-2",
+        "target": "eu-coord-1"
+      },
+      {
+        "bytes": 1402544,
+        "source": "eu-worker-2",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 2307744,
+        "source": "eu-worker-2",
+        "target": "eu-worker-2"
+      }
+    ],
+    "region": "eu",
+    "remote_share": 0.6270257793641296,
+    "repetition": 2,
+    "role": "historical_development_r3w2s32",
+    "source_effective_destinations": 2.86718669532458,
+    "sources": 2,
+    "state_id": "16-reshuffle-high-memory",
+    "target_effective_count": 2.983315143331785,
+    "targets": 3,
+    "total_bytes": 12408064.0
+  },
+  {
+    "batch_count": 384,
+    "boundary": [
+      "eu",
+      "repartition_506537705474",
+      "global_users"
+    ],
+    "byte_sources": {
+      "function_result_scalar": 128,
+      "target_intermediate_file_stat": 256
+    },
+    "capture_id": "20260829T151400.205557Z--reshuffle-join-with-high-memory",
+    "cells": [
+      {
+        "bytes": 3302064,
+        "source": "eu-worker-1",
+        "target": "eu-coord-1"
+      },
+      {
+        "bytes": 2913744,
+        "source": "eu-worker-1",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 3496224,
+        "source": "eu-worker-1",
+        "target": "eu-worker-2"
+      },
+      {
+        "bytes": 3183404,
+        "source": "eu-worker-2",
+        "target": "eu-coord-1"
+      },
+      {
+        "bytes": 2809044,
+        "source": "eu-worker-2",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 3370584,
+        "source": "eu-worker-2",
+        "target": "eu-worker-2"
+      }
+    ],
+    "region": "eu",
+    "remote_share": 0.6705474749652216,
+    "repetition": 2,
+    "role": "historical_development_r3w2s32",
+    "source_effective_destinations": 2.983307599848155,
+    "sources": 2,
+    "state_id": "16-reshuffle-high-memory",
+    "target_effective_count": 2.9833075998491494,
+    "targets": 3,
+    "total_bytes": 19075064.0
+  },
+  {
+    "batch_count": 64,
+    "boundary": [
+      "apac",
+      "repartition_30320220962817",
+      "line_b80"
+    ],
+    "byte_sources": {
+      "target_intermediate_file_stat": 64
+    },
+    "capture_id": "20261010T122037.504225Z--h1-macro-technical-t09",
+    "cells": [
+      {
+        "bytes": 3320336,
+        "source": "apac-worker-1",
+        "target": "apac-worker-1"
+      },
+      {
+        "bytes": 3320336,
+        "source": "apac-worker-1",
+        "target": "apac-worker-2"
+      },
+      {
+        "bytes": 3320336,
+        "source": "apac-worker-2",
+        "target": "apac-worker-1"
+      },
+      {
+        "bytes": 3320336,
+        "source": "apac-worker-2",
+        "target": "apac-worker-2"
+      }
+    ],
+    "region": "apac",
+    "remote_share": 0.5,
+    "repetition": 1,
+    "role": "technical_development",
+    "source_effective_destinations": 2.0,
+    "sources": 2,
+    "state_id": "T09",
+    "target_effective_count": 2.0,
+    "targets": 2,
+    "total_bytes": 13281344.0
+  },
+  {
+    "batch_count": 64,
+    "boundary": [
+      "eu",
+      "repartition_69819927887873",
+      "line_b80"
+    ],
+    "byte_sources": {
+      "target_intermediate_file_stat": 64
+    },
+    "capture_id": "20261010T122037.504225Z--h1-macro-technical-t09",
+    "cells": [
+      {
+        "bytes": 3320336,
+        "source": "eu-worker-1",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 3320336,
+        "source": "eu-worker-1",
+        "target": "eu-worker-2"
+      },
+      {
+        "bytes": 3320336,
+        "source": "eu-worker-2",
+        "target": "eu-worker-1"
+      },
+      {
+        "bytes": 3320336,
+        "source": "eu-worker-2",
+        "target": "eu-worker-2"
+      }
+    ],
+    "region": "eu",
+    "remote_share": 0.5,
+    "repetition": 1,
+    "role": "technical_development",
+    "source_effective_destinations": 2.0,
+    "sources": 2,
+    "state_id": "T09",
+    "target_effective_count": 2.0,
+    "targets": 2,
+    "total_bytes": 13281344.0
+  },
+  {
+    "batch_count": 64,
+    "boundary": [
+      "us",
+      "repartition_66130232213505",
+      "line_b80"
+    ],
+    "byte_sources": {
+      "target_intermediate_file_stat": 64
+    },
+    "capture_id": "20261010T122037.504225Z--h1-macro-technical-t09",
+    "cells": [
+      {
+        "bytes": 3320336,
+        "source": "us-worker-1",
+        "target": "us-worker-1"
+      },
+      {
+        "bytes": 3320336,
+        "source": "us-worker-1",
+        "target": "us-worker-2"
+      },
+      {
+        "bytes": 3320336,
+        "source": "us-worker-2",
+        "target": "us-worker-1"
+      },
+      {
+        "bytes": 3320336,
+        "source": "us-worker-2",
+        "target": "us-worker-2"
+      }
+    ],
+    "region": "us",
+    "remote_share": 0.5,
+    "repetition": 1,
+    "role": "technical_development",
+    "source_effective_destinations": 2.0,
+    "sources": 2,
+    "state_id": "T09",
+    "target_effective_count": 2.0,
+    "targets": 2,
+    "total_bytes": 13281344.0
+  },
+  {
+    "batch_count": 8,
+    "boundary": [
+      "apac",
+      "repartition_30347718819841",
+      "line_b80"
+    ],
+    "byte_sources": {
+      "target_intermediate_file_stat": 8
+    },
+    "capture_id": "20261010T122910.131402Z--h1-macro-technical-t10",
+    "cells": [
+      {
+        "bytes": 6640084,
+        "source": "apac-worker-1",
+        "target": "apac-worker-1"
+      },
+      {
+        "bytes": 6640084,
+        "source": "apac-worker-2",
+        "target": "apac-worker-1"
+      }
+    ],
+    "region": "apac",
+    "remote_share": 0.5,
+    "repetition": 1,
+    "role": "technical_development",
+    "source_effective_destinations": 1.0,
+    "sources": 2,
+    "state_id": "T10",
+    "target_effective_count": 1.0,
+    "targets": 1,
+    "total_bytes": 13280168.0
+  },
+  {
+    "batch_count": 8,
+    "boundary": [
+      "eu",
+      "repartition_69847660625921",
+      "line_b80"
+    ],
+    "byte_sources": {
+      "target_intermediate_file_stat": 8
+    },
+    "capture_id": "20261010T122910.131402Z--h1-macro-technical-t10",
+    "cells": [
+      {
+        "bytes": 6640084,
+        "source": "eu-worker-1",
+        "target": "eu-worker-2"
+      },
+      {
+        "bytes": 6640084,
+        "source": "eu-worker-2",
+        "target": "eu-worker-2"
+      }
+    ],
+    "region": "eu",
+    "remote_share": 0.5,
+    "repetition": 1,
+    "role": "technical_development",
+    "source_effective_destinations": 1.0,
+    "sources": 2,
+    "state_id": "T10",
+    "target_effective_count": 1.0,
+    "targets": 1,
+    "total_bytes": 13280168.0
+  },
+  {
+    "batch_count": 8,
+    "boundary": [
+      "us",
+      "repartition_66157730070529",
+      "line_b80"
+    ],
+    "byte_sources": {
+      "target_intermediate_file_stat": 8
+    },
+    "capture_id": "20261010T122910.131402Z--h1-macro-technical-t10",
+    "cells": [
+      {
+        "bytes": 6640084,
+        "source": "us-worker-1",
+        "target": "us-worker-2"
+      },
+      {
+        "bytes": 6640084,
+        "source": "us-worker-2",
+        "target": "us-worker-2"
+      }
+    ],
+    "region": "us",
+    "remote_share": 0.5,
+    "repetition": 1,
+    "role": "technical_development",
+    "source_effective_destinations": 1.0,
+    "sources": 2,
+    "state_id": "T10",
+    "target_effective_count": 1.0,
+    "targets": 1,
+    "total_bytes": 13280168.0
+  }
+]

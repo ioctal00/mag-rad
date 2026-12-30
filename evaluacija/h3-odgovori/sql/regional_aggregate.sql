@@ -1,0 +1,1 @@
+SELECT bucket,sum(n) AS n,sum(total) AS total FROM (SELECT * FROM h3_makro_20261205.eu_partial UNION ALL SELECT * FROM h3_makro_20261205.us_partial) t GROUP BY bucket ORDER BY bucket

@@ -1,0 +1,96 @@
+# Isolated experimental cell: EU and US Citus clusters (1 coordinator + 2
+# workers each) and their own GAC node, every machine with 2 vCPU.
+#
+# It runs next to the main topology (configs/systems/eu-us-apac-gac-vps.yml)
+# and shares nothing with it: own resource names (project_tag), own VPC, own
+# Terraform state, inventory, group vars, PKI and Citracer controller, all
+# under infra/local/cells/eu-us-gac-2c/. Operate it only through
+# `make cell-* CELL=eu-us-gac-2c`; see configs/cells/README.md.
+
+cell:
+  id: eu-us-gac-2c
+  purpose: >-
+    Repeat the thesis measurements on the same software, dataset and logical
+    topology with 2 vCPU instead of 1 vCPU per node.
+  # PostgreSQL/Citus settings must equal this system, so the CPU count is the
+  # only intended difference. `make cell-validate` checks it.
+  baseline_system: configs/systems/eu-us-apac-gac-vps.yml
+
+system_id: cell-eu-us-gac-2c
+provider: vultr
+# Always mrc-<cell id>: no resource of the main `master-regimes` topology or
+# of another cell can carry this prefix.
+project_tag: mrc-eu-us-gac-2c
+
+ssh:
+  authorized_keys:
+    laptop: env:MASTER_REGIMES_SSH_PUBLIC_KEY
+  private_key_path: env:MASTER_REGIMES_SSH_PRIVATE_KEY_FILE
+
+access:
+  admin_ipv4_cidrs: env:MASTER_REGIMES_ADMIN_IPV4_CIDRS
+  web_ipv4_cidrs: env:MASTER_REGIMES_WEB_IPV4_CIDRS
+  database_client_ipv4_cidrs: env:MASTER_REGIMES_DATABASE_CLIENT_IPV4_CIDRS
+
+secrets:
+  vultr_api_key: env:VULTR_API_KEY
+  postgres_admin_password: env:MASTER_REGIMES_POSTGRES_ADMIN_PASSWORD
+  app_db_password: env:MASTER_REGIMES_APP_DB_PASSWORD
+  analytics_db_password: env:MASTER_REGIMES_ANALYTICS_DB_PASSWORD
+
+postgres:
+  version: "18"
+  citus_package: "postgresql-18-citus-14.0"
+  app_db: app
+  app_user: app
+  passwords_source: env
+  shared_preload_libraries:
+    - citus
+    - pg_stat_statements
+  max_connections: 300
+  pg_stat_statements_track: all
+  citus_enable_repartition_joins: true
+
+# Same CPU family (high frequency), RAM (2 GB) and region as the main
+# `vhf-1c-2gb` profile; only the vCPU count changes.
+compute_profiles:
+  vps:
+    resource_type: instance
+    coordinator_plan: vhf-2c-2gb
+    worker_plan: vhf-2c-2gb
+    analytics_plan: vhf-2c-2gb
+    web_portal_plan: vhf-1c-2gb
+
+active_profile: vps
+
+regions:
+  eu:
+    vultr_region: ams
+    worker_count: 2
+    tags: ["eu", "citus", "cell", "eu-us-gac-2c"]
+  us:
+    # Logical region colocated in AMS, as in the main topology.
+    vultr_region: ams
+    worker_count: 2
+    tags: ["us", "citus", "cell", "eu-us-gac-2c", "logical-region"]
+
+global_analytics:
+  enabled: true
+  anchor_region: eu
+  vultr_region: ams
+  attach_vpc: true
+  postgresql_enabled: true
+  app_db: analytics
+  app_user: analytics
+  public_access_cidrs: env:MASTER_REGIMES_GAC_PUBLIC_ACCESS_CIDRS
+
+web_portal:
+  enabled: false
+
+tools:
+  citus_datagen:
+    enabled: false
+  psql_benchmarks:
+    enabled: false
+  analytics_client:
+    enabled: false

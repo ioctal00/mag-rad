@@ -1,0 +1,152 @@
+{
+  "apac-coord-1": {
+    "customer": {
+      "colocation_id": 232,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "lineitem": {
+      "colocation_id": 234,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "nation": {
+      "colocation_id": 230,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "orders": {
+      "colocation_id": 234,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "part": {
+      "colocation_id": 231,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "partsupp": {
+      "colocation_id": 231,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "region": {
+      "colocation_id": 229,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "supplier": {
+      "colocation_id": 233,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    }
+  },
+  "eu-coord-1": {
+    "customer": {
+      "colocation_id": 518,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "lineitem": {
+      "colocation_id": 520,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "nation": {
+      "colocation_id": 516,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "orders": {
+      "colocation_id": 520,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "part": {
+      "colocation_id": 517,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "partsupp": {
+      "colocation_id": 517,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "region": {
+      "colocation_id": 515,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "supplier": {
+      "colocation_id": 519,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    }
+  },
+  "us-coord-1": {
+    "customer": {
+      "colocation_id": 422,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "lineitem": {
+      "colocation_id": 424,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "nation": {
+      "colocation_id": 420,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "orders": {
+      "colocation_id": 424,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "part": {
+      "colocation_id": 421,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "partsupp": {
+      "colocation_id": 421,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "region": {
+      "colocation_id": 419,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    },
+    "supplier": {
+      "colocation_id": 423,
+      "placements": 16,
+      "shards": 16,
+      "worker_groups": 2
+    }
+  }
+}

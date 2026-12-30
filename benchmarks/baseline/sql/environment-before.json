@@ -1,0 +1,359 @@
+{
+  "apac-coord-1": {
+    "active_clients": 0,
+    "config_sha256": "b77e3e0ac1de2941b900a5c153a3e1786dcde81ce9eeb94a19bd64c8860f9f5e",
+    "mapped": {
+      "auto_explain": true,
+      "citracer": true,
+      "pg_stat_statements": true
+    },
+    "role_options": {
+      "auto_explain.log_min_duration": "0",
+      "session_preload_libraries": "auto_explain"
+    },
+    "services": {
+      "citracer-agent": "active",
+      "citracer-controller": "inactive"
+    },
+    "settings": {
+      "citracer.capture_buffers": "on",
+      "citracer.capture_executor_segments": "on",
+      "citracer.capture_tcp_info": "off",
+      "citracer.capture_timing": "on",
+      "compute_query_id": "auto",
+      "jit": "on",
+      "local_preload_libraries": "",
+      "log_duration": "off",
+      "log_min_duration_sample": "-1",
+      "log_min_duration_statement": "-1",
+      "log_statement": "none",
+      "max_parallel_workers_per_gather": "2",
+      "session_preload_libraries": "auto_explain",
+      "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+      "track_io_timing": "on",
+      "track_wal_io_timing": "off",
+      "work_mem": "64"
+    }
+  },
+  "apac-worker-1": {
+    "active_clients": 0,
+    "config_sha256": "70e1da95e45ed521ac46228d386d06c60241094ae73f600898551a150edf5d79",
+    "mapped": {
+      "auto_explain": true,
+      "citracer": true,
+      "pg_stat_statements": true
+    },
+    "role_options": {
+      "auto_explain.log_min_duration": "0",
+      "session_preload_libraries": "auto_explain"
+    },
+    "services": {
+      "citracer-agent": "active",
+      "citracer-controller": "inactive"
+    },
+    "settings": {
+      "citracer.capture_buffers": "on",
+      "citracer.capture_executor_segments": "on",
+      "citracer.capture_tcp_info": "off",
+      "citracer.capture_timing": "on",
+      "compute_query_id": "auto",
+      "jit": "on",
+      "local_preload_libraries": "",
+      "log_duration": "off",
+      "log_min_duration_sample": "-1",
+      "log_min_duration_statement": "-1",
+      "log_statement": "none",
+      "max_parallel_workers_per_gather": "2",
+      "session_preload_libraries": "auto_explain",
+      "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+      "track_io_timing": "on",
+      "track_wal_io_timing": "off",
+      "work_mem": "64"
+    }
+  },
+  "apac-worker-2": {
+    "active_clients": 0,
+    "config_sha256": "381f9ea904bb66b1bc8e5c86391955761140b0bfcc6e7b83df04ac69ba160270",
+    "mapped": {
+      "auto_explain": true,
+      "citracer": true,
+      "pg_stat_statements": true
+    },
+    "role_options": {
+      "auto_explain.log_min_duration": "0",
+      "session_preload_libraries": "auto_explain"
+    },
+    "services": {
+      "citracer-agent": "active",
+      "citracer-controller": "inactive"
+    },
+    "settings": {
+      "citracer.capture_buffers": "on",
+      "citracer.capture_executor_segments": "on",
+      "citracer.capture_tcp_info": "off",
+      "citracer.capture_timing": "on",
+      "compute_query_id": "auto",
+      "jit": "on",
+      "local_preload_libraries": "",
+      "log_duration": "off",
+      "log_min_duration_sample": "-1",
+      "log_min_duration_statement": "-1",
+      "log_statement": "none",
+      "max_parallel_workers_per_gather": "2",
+      "session_preload_libraries": "auto_explain",
+      "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+      "track_io_timing": "on",
+      "track_wal_io_timing": "off",
+      "work_mem": "64"
+    }
+  },
+  "eu-analytics-1": {
+    "active_clients": 0,
+    "config_sha256": "3598276375a2445bc128738403254422c34c460a0f67585d922f608d161df08e",
+    "mapped": {
+      "auto_explain": false,
+      "citracer": true,
+      "pg_stat_statements": true
+    },
+    "role_options": {},
+    "services": {
+      "citracer-agent": "active",
+      "citracer-controller": "active"
+    },
+    "settings": {
+      "citracer.capture_buffers": "on",
+      "citracer.capture_executor_segments": "on",
+      "citracer.capture_tcp_info": "on",
+      "citracer.capture_timing": "on",
+      "compute_query_id": "auto",
+      "jit": "on",
+      "local_preload_libraries": "",
+      "log_duration": "off",
+      "log_min_duration_sample": "-1",
+      "log_min_duration_statement": "-1",
+      "log_statement": "none",
+      "max_parallel_workers_per_gather": "2",
+      "session_preload_libraries": "",
+      "shared_preload_libraries": "citracer_pg,pg_stat_statements",
+      "track_io_timing": "on",
+      "track_wal_io_timing": "off",
+      "work_mem": "4096"
+    }
+  },
+  "eu-coord-1": {
+    "active_clients": 0,
+    "config_sha256": "31c98e1bd418eed496103813f881298e2a9067d6f5762c396d919ca41b655dec",
+    "mapped": {
+      "auto_explain": true,
+      "citracer": true,
+      "pg_stat_statements": true
+    },
+    "role_options": {
+      "auto_explain.log_min_duration": "0",
+      "session_preload_libraries": "auto_explain"
+    },
+    "services": {
+      "citracer-agent": "active",
+      "citracer-controller": "inactive"
+    },
+    "settings": {
+      "citracer.capture_buffers": "on",
+      "citracer.capture_executor_segments": "on",
+      "citracer.capture_tcp_info": "off",
+      "citracer.capture_timing": "on",
+      "compute_query_id": "auto",
+      "jit": "on",
+      "local_preload_libraries": "",
+      "log_duration": "off",
+      "log_min_duration_sample": "-1",
+      "log_min_duration_statement": "-1",
+      "log_statement": "none",
+      "max_parallel_workers_per_gather": "2",
+      "session_preload_libraries": "auto_explain",
+      "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+      "track_io_timing": "on",
+      "track_wal_io_timing": "off",
+      "work_mem": "64"
+    }
+  },
+  "eu-worker-1": {
+    "active_clients": 0,
+    "config_sha256": "66380302012159c509bf8eb775254aada181edc6e116917119cb72ced60c2a6f",
+    "mapped": {
+      "auto_explain": true,
+      "citracer": true,
+      "pg_stat_statements": true
+    },
+    "role_options": {
+      "auto_explain.log_min_duration": "0",
+      "session_preload_libraries": "auto_explain"
+    },
+    "services": {
+      "citracer-agent": "active",
+      "citracer-controller": "inactive"
+    },
+    "settings": {
+      "citracer.capture_buffers": "on",
+      "citracer.capture_executor_segments": "on",
+      "citracer.capture_tcp_info": "off",
+      "citracer.capture_timing": "on",
+      "compute_query_id": "auto",
+      "jit": "on",
+      "local_preload_libraries": "",
+      "log_duration": "off",
+      "log_min_duration_sample": "-1",
+      "log_min_duration_statement": "-1",
+      "log_statement": "none",
+      "max_parallel_workers_per_gather": "2",
+      "session_preload_libraries": "auto_explain",
+      "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+      "track_io_timing": "on",
+      "track_wal_io_timing": "off",
+      "work_mem": "64"
+    }
+  },
+  "eu-worker-2": {
+    "active_clients": 0,
+    "config_sha256": "a5cac52fbf0c13f3651792fde611548f000250d67d71d86e4949d0a3a3a1a5bb",
+    "mapped": {
+      "auto_explain": true,
+      "citracer": true,
+      "pg_stat_statements": true
+    },
+    "role_options": {
+      "auto_explain.log_min_duration": "0",
+      "session_preload_libraries": "auto_explain"
+    },
+    "services": {
+      "citracer-agent": "active",
+      "citracer-controller": "inactive"
+    },
+    "settings": {
+      "citracer.capture_buffers": "on",
+      "citracer.capture_executor_segments": "on",
+      "citracer.capture_tcp_info": "off",
+      "citracer.capture_timing": "on",
+      "compute_query_id": "auto",
+      "jit": "on",
+      "local_preload_libraries": "",
+      "log_duration": "off",
+      "log_min_duration_sample": "-1",
+      "log_min_duration_statement": "-1",
+      "log_statement": "none",
+      "max_parallel_workers_per_gather": "2",
+      "session_preload_libraries": "auto_explain",
+      "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+      "track_io_timing": "on",
+      "track_wal_io_timing": "off",
+      "work_mem": "64"
+    }
+  },
+  "us-coord-1": {
+    "active_clients": 0,
+    "config_sha256": "0c2d953a4828ebb7dacbe18ad1845fd04ca4f3535441c582ba5a239eccc8d2b7",
+    "mapped": {
+      "auto_explain": true,
+      "citracer": true,
+      "pg_stat_statements": true
+    },
+    "role_options": {
+      "auto_explain.log_min_duration": "0",
+      "session_preload_libraries": "auto_explain"
+    },
+    "services": {
+      "citracer-agent": "active",
+      "citracer-controller": "inactive"
+    },
+    "settings": {
+      "citracer.capture_buffers": "on",
+      "citracer.capture_executor_segments": "on",
+      "citracer.capture_tcp_info": "off",
+      "citracer.capture_timing": "on",
+      "compute_query_id": "auto",
+      "jit": "on",
+      "local_preload_libraries": "",
+      "log_duration": "off",
+      "log_min_duration_sample": "-1",
+      "log_min_duration_statement": "-1",
+      "log_statement": "none",
+      "max_parallel_workers_per_gather": "2",
+      "session_preload_libraries": "auto_explain",
+      "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+      "track_io_timing": "on",
+      "track_wal_io_timing": "off",
+      "work_mem": "64"
+    }
+  },
+  "us-worker-1": {
+    "active_clients": 0,
+    "config_sha256": "6b02d43dca4f177899f363b38ba18f49ec73d30c5fa6abafe8fbe94fbd6d333a",
+    "mapped": {
+      "auto_explain": true,
+      "citracer": true,
+      "pg_stat_statements": true
+    },
+    "role_options": {
+      "auto_explain.log_min_duration": "0",
+      "session_preload_libraries": "auto_explain"
+    },
+    "services": {
+      "citracer-agent": "active",
+      "citracer-controller": "inactive"
+    },
+    "settings": {
+      "citracer.capture_buffers": "on",
+      "citracer.capture_executor_segments": "on",
+      "citracer.capture_tcp_info": "off",
+      "citracer.capture_timing": "on",
+      "compute_query_id": "auto",
+      "jit": "on",
+      "local_preload_libraries": "",
+      "log_duration": "off",
+      "log_min_duration_sample": "-1",
+      "log_min_duration_statement": "-1",
+      "log_statement": "none",
+      "max_parallel_workers_per_gather": "2",
+      "session_preload_libraries": "auto_explain",
+      "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+      "track_io_timing": "on",
+      "track_wal_io_timing": "off",
+      "work_mem": "64"
+    }
+  },
+  "us-worker-2": {
+    "active_clients": 0,
+    "config_sha256": "2a281e88ec9de8ce108cb0859c61015af20f82a8068c555b00a7713587cb0496",
+    "mapped": {
+      "auto_explain": true,
+      "citracer": true,
+      "pg_stat_statements": true
+    },
+    "role_options": {
+      "auto_explain.log_min_duration": "0",
+      "session_preload_libraries": "auto_explain"
+    },
+    "services": {
+      "citracer-agent": "active",
+      "citracer-controller": "inactive"
+    },
+    "settings": {
+      "citracer.capture_buffers": "on",
+      "citracer.capture_executor_segments": "on",
+      "citracer.capture_tcp_info": "off",
+      "citracer.capture_timing": "on",
+      "compute_query_id": "auto",
+      "jit": "on",
+      "local_preload_libraries": "",
+      "log_duration": "off",
+      "log_min_duration_sample": "-1",
+      "log_min_duration_statement": "-1",
+      "log_statement": "none",
+      "max_parallel_workers_per_gather": "2",
+      "session_preload_libraries": "auto_explain",
+      "shared_preload_libraries": "citus,citracer_pg,pg_stat_statements",
+      "track_io_timing": "on",
+      "track_wal_io_timing": "off",
+      "work_mem": "64"
+    }
+  }
+}

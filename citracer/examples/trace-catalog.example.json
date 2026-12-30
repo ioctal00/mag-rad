@@ -1,0 +1,19 @@
+{
+  "schema_version": "citracer-trace-catalog-v1",
+  "query_templates": [],
+  "examples": [
+    {
+      "example_id": "synthetic-contract",
+      "title": "Synthetic contract example",
+      "description": "Generated from tests.fixtures.trace_bundle; exercises rendering and contracts, not measured experimental evidence.",
+      "trace_path": "traces/synthetic-contract.json",
+      "tags": [
+        "synthetic",
+        "contract"
+      ],
+      "facts": {
+        "synthetic": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,1702 @@
+label,node,pid,op,strategy,method,hash_batches,agg_batches,disk_kib,inclusive_blocks
+L1-11-after-1,eu-analytics-1,359887,Sort,,quicksort,,,,3047
+L1-11-after-1,eu-analytics-1,359887,Aggregate,Sorted,,,,,3047
+L1-11-after-1,eu-analytics-1,359887,Merge Append,,,,,,3047
+L1-11-after-1,eu-analytics-1,359887,Aggregate,Sorted,,,,,1525
+L1-11-after-1,eu-analytics-1,359887,Sort,,external merge,,,,1525
+L1-11-after-1,eu-analytics-1,359887,Hash Join,,,,,,988
+L1-11-after-1,eu-analytics-1,359887,Hash,,,2,,,661
+L1-11-after-1,eu-analytics-1,359887,Aggregate,Sorted,,,,,1522
+L1-11-after-1,eu-analytics-1,359887,Sort,,external merge,,,,1522
+L1-11-after-1,eu-analytics-1,359887,Hash Join,,,,,,985
+L1-11-after-1,eu-analytics-1,359887,Hash,,,2,,,661
+L1-11-after-1,eu-coord-1,190783,Custom Scan,,,,,,561
+L1-11-after-1,eu-coord-1,190783,Sort,,external sort,,,,6957
+L1-11-after-1,eu-coord-1,190783,Custom Scan,,,,,,1115
+L1-11-after-1,us-coord-1,187969,Custom Scan,,,,,,561
+L1-11-after-1,us-coord-1,187969,Sort,,external sort,,,,6957
+L1-11-after-1,us-coord-1,187969,Custom Scan,,,,,,1115
+L1-11-after-2,eu-analytics-1,360173,Sort,,quicksort,,,,3047
+L1-11-after-2,eu-analytics-1,360173,Aggregate,Sorted,,,,,3047
+L1-11-after-2,eu-analytics-1,360173,Merge Append,,,,,,3047
+L1-11-after-2,eu-analytics-1,360173,Aggregate,Sorted,,,,,1525
+L1-11-after-2,eu-analytics-1,360173,Sort,,external merge,,,,1525
+L1-11-after-2,eu-analytics-1,360173,Hash Join,,,,,,988
+L1-11-after-2,eu-analytics-1,360173,Hash,,,2,,,661
+L1-11-after-2,eu-analytics-1,360173,Aggregate,Sorted,,,,,1522
+L1-11-after-2,eu-analytics-1,360173,Sort,,external merge,,,,1522
+L1-11-after-2,eu-analytics-1,360173,Hash Join,,,,,,985
+L1-11-after-2,eu-analytics-1,360173,Hash,,,2,,,661
+L1-11-after-2,eu-coord-1,190940,Custom Scan,,,,,,561
+L1-11-after-2,eu-coord-1,190940,Sort,,external sort,,,,6957
+L1-11-after-2,eu-coord-1,190940,Custom Scan,,,,,,1115
+L1-11-after-2,us-coord-1,188126,Custom Scan,,,,,,561
+L1-11-after-2,us-coord-1,188126,Sort,,external sort,,,,6957
+L1-11-after-2,us-coord-1,188126,Custom Scan,,,,,,1115
+L1-11-after-warm,eu-analytics-1,359636,Sort,,quicksort,,,,3047
+L1-11-after-warm,eu-analytics-1,359636,Aggregate,Sorted,,,,,3047
+L1-11-after-warm,eu-analytics-1,359636,Merge Append,,,,,,3047
+L1-11-after-warm,eu-analytics-1,359636,Aggregate,Sorted,,,,,1525
+L1-11-after-warm,eu-analytics-1,359636,Sort,,external merge,,,,1525
+L1-11-after-warm,eu-analytics-1,359636,Hash Join,,,,,,988
+L1-11-after-warm,eu-analytics-1,359636,Hash,,,2,,,661
+L1-11-after-warm,eu-analytics-1,359636,Aggregate,Sorted,,,,,1522
+L1-11-after-warm,eu-analytics-1,359636,Sort,,external merge,,,,1522
+L1-11-after-warm,eu-analytics-1,359636,Hash Join,,,,,,985
+L1-11-after-warm,eu-analytics-1,359636,Hash,,,2,,,661
+L1-11-after-warm,eu-coord-1,190657,Custom Scan,,,,,,561
+L1-11-after-warm,eu-coord-1,190657,Sort,,external sort,,,,6957
+L1-11-after-warm,eu-coord-1,190657,Custom Scan,,,,,,1115
+L1-11-after-warm,us-coord-1,187843,Custom Scan,,,,,,561
+L1-11-after-warm,us-coord-1,187843,Sort,,external sort,,,,6957
+L1-11-after-warm,us-coord-1,187843,Custom Scan,,,,,,1115
+L1-11-before-1,eu-analytics-1,359746,Sort,,quicksort,,,,9748
+L1-11-before-1,eu-analytics-1,359746,Aggregate,Sorted,,,,,9748
+L1-11-before-1,eu-analytics-1,359746,Sort,,external merge,,,,9748
+L1-11-before-1,eu-analytics-1,359746,Merge Join,,,,,,8673
+L1-11-before-1,eu-analytics-1,359746,Sort,,external merge,,,,4706
+L1-11-before-1,eu-analytics-1,359746,CTE Scan,,,,,,2424
+L1-11-before-1,eu-analytics-1,359746,Sort,,external sort,,,,3967
+L1-11-before-1,eu-analytics-1,359746,CTE Scan,,,,,,1239
+L1-11-before-1,eu-coord-1,190706,Custom Scan,,,,,,561
+L1-11-before-1,eu-coord-1,190706,Custom Scan,,,,,,1115
+L1-11-before-1,us-coord-1,187892,Custom Scan,,,,,,561
+L1-11-before-1,us-coord-1,187892,Custom Scan,,,,,,1115
+L1-11-before-2,eu-analytics-1,360027,Sort,,quicksort,,,,9748
+L1-11-before-2,eu-analytics-1,360027,Aggregate,Sorted,,,,,9748
+L1-11-before-2,eu-analytics-1,360027,Sort,,external merge,,,,9748
+L1-11-before-2,eu-analytics-1,360027,Merge Join,,,,,,8673
+L1-11-before-2,eu-analytics-1,360027,Sort,,external merge,,,,4706
+L1-11-before-2,eu-analytics-1,360027,CTE Scan,,,,,,2424
+L1-11-before-2,eu-analytics-1,360027,Sort,,external sort,,,,3967
+L1-11-before-2,eu-analytics-1,360027,CTE Scan,,,,,,1239
+L1-11-before-2,eu-coord-1,190860,Custom Scan,,,,,,561
+L1-11-before-2,eu-coord-1,190860,Custom Scan,,,,,,1115
+L1-11-before-2,us-coord-1,188046,Custom Scan,,,,,,561
+L1-11-before-2,us-coord-1,188046,Custom Scan,,,,,,1115
+L1-11-before-warm,eu-analytics-1,359526,Sort,,quicksort,,,,9748
+L1-11-before-warm,eu-analytics-1,359526,Aggregate,Sorted,,,,,9748
+L1-11-before-warm,eu-analytics-1,359526,Sort,,external merge,,,,9748
+L1-11-before-warm,eu-analytics-1,359526,Merge Join,,,,,,8673
+L1-11-before-warm,eu-analytics-1,359526,Sort,,external merge,,,,4706
+L1-11-before-warm,eu-analytics-1,359526,CTE Scan,,,,,,2424
+L1-11-before-warm,eu-analytics-1,359526,Sort,,external sort,,,,3967
+L1-11-before-warm,eu-analytics-1,359526,CTE Scan,,,,,,1239
+L1-11-before-warm,eu-coord-1,190607,Custom Scan,,,,,,561
+L1-11-before-warm,eu-coord-1,190607,Custom Scan,,,,,,1115
+L1-11-before-warm,us-coord-1,187794,Custom Scan,,,,,,561
+L1-11-before-warm,us-coord-1,187794,Custom Scan,,,,,,1115
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,35
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,35
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,18
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,8
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,37
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,37
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,20
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,11
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,12
+L1-11-push-1,eu-worker-1,267922,Sort,,quicksort,,,,12
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,12
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,8
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,60
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,60
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,37
+L1-11-push-1,eu-worker-1,267922,Hash,,,4,,,16
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,14
+L1-11-push-1,eu-worker-1,267922,Sort,,quicksort,,,,14
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,14
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,10
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,26
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,26
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,15
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,8
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,37
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,37
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,20
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,11
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,27
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,27
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,16
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,9
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,28
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,28
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,17
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,10
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,27
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,27
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,16
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,9
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,45
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,45
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,34
+L1-11-push-1,eu-worker-1,267922,Hash,,,4,,,22
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,37
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,37
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,20
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,11
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,18
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,18
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,12
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,8
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,26
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,26
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,15
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,8
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,12
+L1-11-push-1,eu-worker-1,267922,Sort,,quicksort,,,,12
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,12
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,8
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,39
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,39
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,28
+L1-11-push-1,eu-worker-1,267922,Hash,,,4,,,16
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,26
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,26
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,15
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,8
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,15
+L1-11-push-1,eu-worker-1,267922,Sort,,quicksort,,,,15
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,15
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,11
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,14
+L1-11-push-1,eu-worker-1,267922,Sort,,quicksort,,,,14
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,14
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,10
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,24
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,24
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,13
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,6
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,27
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,27
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,15
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,8
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,26
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,26
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,14
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,8
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,25
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,25
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,14
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,8
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,59
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,59
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,36
+L1-11-push-1,eu-worker-1,267922,Hash,,,4,,,16
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,34
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,34
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,17
+L1-11-push-1,eu-worker-1,267922,Hash,,,2,,,8
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,42
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,42
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,31
+L1-11-push-1,eu-worker-1,267922,Hash,,,4,,,19
+L1-11-push-1,eu-worker-1,267922,Aggregate,Sorted,,,,,71
+L1-11-push-1,eu-worker-1,267922,Sort,,external merge,,,,71
+L1-11-push-1,eu-worker-1,267922,Hash Join,,,,,,42
+L1-11-push-1,eu-worker-1,267922,Hash,,,4,,,18
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,29
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,29
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,18
+L1-11-push-1,eu-worker-2,266972,Hash,,,2,,,11
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,39
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,39
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,21
+L1-11-push-1,eu-worker-2,266972,Hash,,,2,,,11
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,13
+L1-11-push-1,eu-worker-2,266972,Sort,,quicksort,,,,13
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,13
+L1-11-push-1,eu-worker-2,266972,Hash,,,2,,,9
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,27
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,27
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,16
+L1-11-push-1,eu-worker-2,266972,Hash,,,2,,,9
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,46
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,46
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,23
+L1-11-push-1,eu-worker-2,266972,Hash,,,2,,,11
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,36
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,36
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,19
+L1-11-push-1,eu-worker-2,266972,Hash,,,2,,,10
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,61
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,61
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,38
+L1-11-push-1,eu-worker-2,266972,Hash,,,4,,,18
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,27
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,27
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,16
+L1-11-push-1,eu-worker-2,266972,Hash,,,2,,,9
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,32
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,32
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,15
+L1-11-push-1,eu-worker-2,266972,Hash,,,2,,,6
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,64
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,64
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,41
+L1-11-push-1,eu-worker-2,266972,Hash,,,4,,,21
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,11
+L1-11-push-1,eu-worker-2,266972,Sort,,quicksort,,,,11
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,11
+L1-11-push-1,eu-worker-2,266972,Hash,,,2,,,7
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,50
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,50
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,33
+L1-11-push-1,eu-worker-2,266972,Hash,,,4,,,18
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,12
+L1-11-push-1,eu-worker-2,266972,Sort,,quicksort,,,,12
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,12
+L1-11-push-1,eu-worker-2,266972,Hash,,,2,,,8
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,54
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,54
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,25
+L1-11-push-1,eu-worker-2,266972,Hash,,,2,,,10
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,11
+L1-11-push-1,eu-worker-2,266972,Sort,,quicksort,,,,11
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,11
+L1-11-push-1,eu-worker-2,266972,Hash,,,2,,,7
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,12
+L1-11-push-1,eu-worker-2,266972,Sort,,quicksort,,,,12
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,12
+L1-11-push-1,eu-worker-2,266972,Hash,,,2,,,8
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,28
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,28
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,16
+L1-11-push-1,eu-worker-2,266972,Hash,,,2,,,9
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,62
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,62
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,39
+L1-11-push-1,eu-worker-2,266972,Hash,,,4,,,18
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,34
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,34
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,17
+L1-11-push-1,eu-worker-2,266972,Hash,,,2,,,8
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,102
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,102
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,31
+L1-11-push-1,eu-worker-2,266972,Hash,,,2,,,11
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,39
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,39
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,28
+L1-11-push-1,eu-worker-2,266972,Hash,,,4,,,16
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,14
+L1-11-push-1,eu-worker-2,266972,Sort,,quicksort,,,,14
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,14
+L1-11-push-1,eu-worker-2,266972,Hash,,,2,,,10
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,47
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,47
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,36
+L1-11-push-1,eu-worker-2,266972,Hash,,,4,,,24
+L1-11-push-1,eu-worker-2,266972,Aggregate,Sorted,,,,,52
+L1-11-push-1,eu-worker-2,266972,Sort,,external merge,,,,52
+L1-11-push-1,eu-worker-2,266972,Hash Join,,,,,,34
+L1-11-push-1,eu-worker-2,266972,Hash,,,4,,,18
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,17
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,17
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,12
+L1-11-push-1,us-worker-1,245231,Hash,,,2,,,8
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,26
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,26
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,15
+L1-11-push-1,us-worker-1,245231,Hash,,,2,,,9
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,46
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,46
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,23
+L1-11-push-1,us-worker-1,245231,Hash,,,2,,,11
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,74
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,74
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,45
+L1-11-push-1,us-worker-1,245231,Hash,,,4,,,21
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,53
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,53
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,36
+L1-11-push-1,us-worker-1,245231,Hash,,,4,,,21
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,78
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,78
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,43
+L1-11-push-1,us-worker-1,245231,Hash,,,4,,,15
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,36
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,36
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,19
+L1-11-push-1,us-worker-1,245231,Hash,,,2,,,10
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,13
+L1-11-push-1,us-worker-1,245231,Sort,,quicksort,,,,13
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,13
+L1-11-push-1,us-worker-1,245231,Hash,,,2,,,9
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,42
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,42
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,19
+L1-11-push-1,us-worker-1,245231,Hash,,,2,,,7
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,33
+L1-11-push-1,us-worker-1,245231,Sort,,quicksort,,,,33
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,33
+L1-11-push-1,us-worker-1,245231,Hash,,,4,,,24
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,42
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,42
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,19
+L1-11-push-1,us-worker-1,245231,Hash,,,2,,,7
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,27
+L1-11-push-1,us-worker-1,245231,Sort,,quicksort,,,,27
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,27
+L1-11-push-1,us-worker-1,245231,Hash,,,4,,,18
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,13
+L1-11-push-1,us-worker-1,245231,Sort,,quicksort,,,,13
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,13
+L1-11-push-1,us-worker-1,245231,Hash,,,2,,,9
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,37
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,37
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,20
+L1-11-push-1,us-worker-1,245231,Hash,,,2,,,11
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,35
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,35
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,18
+L1-11-push-1,us-worker-1,245231,Hash,,,2,,,8
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,44
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,44
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,33
+L1-11-push-1,us-worker-1,245231,Hash,,,4,,,21
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,74
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,74
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,45
+L1-11-push-1,us-worker-1,245231,Hash,,,4,,,21
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,10
+L1-11-push-1,us-worker-1,245231,Sort,,quicksort,,,,10
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,10
+L1-11-push-1,us-worker-1,245231,Hash,,,2,,,6
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,36
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,36
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,19
+L1-11-push-1,us-worker-1,245231,Hash,,,2,,,10
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,54
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,54
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,37
+L1-11-push-1,us-worker-1,245231,Hash,,,4,,,21
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,45
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,45
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,22
+L1-11-push-1,us-worker-1,245231,Hash,,,2,,,10
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,27
+L1-11-push-1,us-worker-1,245231,Sort,,quicksort,,,,27
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,27
+L1-11-push-1,us-worker-1,245231,Hash,,,4,,,18
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,61
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,61
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,38
+L1-11-push-1,us-worker-1,245231,Hash,,,4,,,18
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,37
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,37
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,20
+L1-11-push-1,us-worker-1,245231,Hash,,,2,,,10
+L1-11-push-1,us-worker-1,245231,Aggregate,Sorted,,,,,19
+L1-11-push-1,us-worker-1,245231,Sort,,external merge,,,,19
+L1-11-push-1,us-worker-1,245231,Hash Join,,,,,,13
+L1-11-push-1,us-worker-1,245231,Hash,,,2,,,9
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,41
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,41
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,30
+L1-11-push-1,us-worker-2,246002,Hash,,,4,,,18
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,10
+L1-11-push-1,us-worker-2,246002,Sort,,quicksort,,,,10
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,10
+L1-11-push-1,us-worker-2,246002,Hash,,,2,,,6
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,32
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,32
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,27
+L1-11-push-1,us-worker-2,246002,Hash,,,4,,,18
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,41
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,41
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,18
+L1-11-push-1,us-worker-2,246002,Hash,,,2,,,6
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,47
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,47
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,23
+L1-11-push-1,us-worker-2,246002,Hash,,,2,,,11
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,28
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,28
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,17
+L1-11-push-1,us-worker-2,246002,Hash,,,2,,,10
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,35
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,35
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,18
+L1-11-push-1,us-worker-2,246002,Hash,,,2,,,8
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,28
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,28
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,17
+L1-11-push-1,us-worker-2,246002,Hash,,,2,,,10
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,17
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,17
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,11
+L1-11-push-1,us-worker-2,246002,Hash,,,2,,,7
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,34
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,34
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,17
+L1-11-push-1,us-worker-2,246002,Hash,,,2,,,7
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,52
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,52
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,35
+L1-11-push-1,us-worker-2,246002,Hash,,,4,,,18
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,11
+L1-11-push-1,us-worker-2,246002,Sort,,quicksort,,,,11
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,11
+L1-11-push-1,us-worker-2,246002,Hash,,,2,,,7
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,44
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,44
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,33
+L1-11-push-1,us-worker-2,246002,Hash,,,4,,,21
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,13
+L1-11-push-1,us-worker-2,246002,Sort,,quicksort,,,,13
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,13
+L1-11-push-1,us-worker-2,246002,Hash,,,2,,,9
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,51
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,51
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,34
+L1-11-push-1,us-worker-2,246002,Hash,,,4,,,18
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,29
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,29
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,18
+L1-11-push-1,us-worker-2,246002,Hash,,,2,,,11
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,12
+L1-11-push-1,us-worker-2,246002,Sort,,quicksort,,,,12
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,12
+L1-11-push-1,us-worker-2,246002,Hash,,,2,,,8
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,38
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,38
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,20
+L1-11-push-1,us-worker-2,246002,Hash,,,2,,,11
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,35
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,35
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,18
+L1-11-push-1,us-worker-2,246002,Hash,,,2,,,9
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,5
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,5
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,52
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,52
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,35
+L1-11-push-1,us-worker-2,246002,Hash,,,4,,,18
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,51
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,51
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,34
+L1-11-push-1,us-worker-2,246002,Hash,,,4,,,18
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,44
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,44
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,33
+L1-11-push-1,us-worker-2,246002,Hash,,,4,,,21
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,38
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,38
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,27
+L1-11-push-1,us-worker-2,246002,Hash,,,4,,,15
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,27
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,27
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,16
+L1-11-push-1,us-worker-2,246002,Hash,,,2,,,9
+L1-11-push-1,us-worker-2,246002,Aggregate,Sorted,,,,,31
+L1-11-push-1,us-worker-2,246002,Sort,,external merge,,,,31
+L1-11-push-1,us-worker-2,246002,Hash Join,,,,,,25
+L1-11-push-1,us-worker-2,246002,Hash,,,4,,,16
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,35
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,35
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,18
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,8
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,37
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,37
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,20
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,11
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,12
+L1-11-push-2,eu-worker-1,267999,Sort,,quicksort,,,,12
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,12
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,8
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,60
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,60
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,37
+L1-11-push-2,eu-worker-1,267999,Hash,,,4,,,16
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,14
+L1-11-push-2,eu-worker-1,267999,Sort,,quicksort,,,,14
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,14
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,10
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,26
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,26
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,15
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,8
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,37
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,37
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,20
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,11
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,27
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,27
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,16
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,9
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,28
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,28
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,17
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,10
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,27
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,27
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,16
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,9
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,45
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,45
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,34
+L1-11-push-2,eu-worker-1,267999,Hash,,,4,,,22
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,37
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,37
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,20
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,11
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,18
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,18
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,12
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,8
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,26
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,26
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,15
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,8
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,12
+L1-11-push-2,eu-worker-1,267999,Sort,,quicksort,,,,12
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,12
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,8
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,39
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,39
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,28
+L1-11-push-2,eu-worker-1,267999,Hash,,,4,,,16
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,26
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,26
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,15
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,8
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,15
+L1-11-push-2,eu-worker-1,267999,Sort,,quicksort,,,,15
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,15
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,11
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,14
+L1-11-push-2,eu-worker-1,267999,Sort,,quicksort,,,,14
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,14
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,10
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,24
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,24
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,13
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,6
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,27
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,27
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,15
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,8
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,26
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,26
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,14
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,8
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,25
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,25
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,14
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,8
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,59
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,59
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,36
+L1-11-push-2,eu-worker-1,267999,Hash,,,4,,,16
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,34
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,34
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,17
+L1-11-push-2,eu-worker-1,267999,Hash,,,2,,,8
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,42
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,42
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,31
+L1-11-push-2,eu-worker-1,267999,Hash,,,4,,,19
+L1-11-push-2,eu-worker-1,267999,Aggregate,Sorted,,,,,71
+L1-11-push-2,eu-worker-1,267999,Sort,,external merge,,,,71
+L1-11-push-2,eu-worker-1,267999,Hash Join,,,,,,42
+L1-11-push-2,eu-worker-1,267999,Hash,,,4,,,18
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,29
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,29
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,18
+L1-11-push-2,eu-worker-2,267049,Hash,,,2,,,11
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,39
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,39
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,21
+L1-11-push-2,eu-worker-2,267049,Hash,,,2,,,11
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,13
+L1-11-push-2,eu-worker-2,267049,Sort,,quicksort,,,,13
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,13
+L1-11-push-2,eu-worker-2,267049,Hash,,,2,,,9
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,27
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,27
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,16
+L1-11-push-2,eu-worker-2,267049,Hash,,,2,,,9
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,46
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,46
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,23
+L1-11-push-2,eu-worker-2,267049,Hash,,,2,,,11
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,36
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,36
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,19
+L1-11-push-2,eu-worker-2,267049,Hash,,,2,,,10
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,61
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,61
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,38
+L1-11-push-2,eu-worker-2,267049,Hash,,,4,,,18
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,27
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,27
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,16
+L1-11-push-2,eu-worker-2,267049,Hash,,,2,,,9
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,32
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,32
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,15
+L1-11-push-2,eu-worker-2,267049,Hash,,,2,,,6
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,64
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,64
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,41
+L1-11-push-2,eu-worker-2,267049,Hash,,,4,,,21
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,11
+L1-11-push-2,eu-worker-2,267049,Sort,,quicksort,,,,11
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,11
+L1-11-push-2,eu-worker-2,267049,Hash,,,2,,,7
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,50
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,50
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,33
+L1-11-push-2,eu-worker-2,267049,Hash,,,4,,,18
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,12
+L1-11-push-2,eu-worker-2,267049,Sort,,quicksort,,,,12
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,12
+L1-11-push-2,eu-worker-2,267049,Hash,,,2,,,8
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,54
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,54
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,25
+L1-11-push-2,eu-worker-2,267049,Hash,,,2,,,10
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,11
+L1-11-push-2,eu-worker-2,267049,Sort,,quicksort,,,,11
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,11
+L1-11-push-2,eu-worker-2,267049,Hash,,,2,,,7
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,12
+L1-11-push-2,eu-worker-2,267049,Sort,,quicksort,,,,12
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,12
+L1-11-push-2,eu-worker-2,267049,Hash,,,2,,,8
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,28
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,28
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,16
+L1-11-push-2,eu-worker-2,267049,Hash,,,2,,,9
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,62
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,62
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,39
+L1-11-push-2,eu-worker-2,267049,Hash,,,4,,,18
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,34
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,34
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,17
+L1-11-push-2,eu-worker-2,267049,Hash,,,2,,,8
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,102
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,102
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,31
+L1-11-push-2,eu-worker-2,267049,Hash,,,2,,,11
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,39
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,39
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,28
+L1-11-push-2,eu-worker-2,267049,Hash,,,4,,,16
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,14
+L1-11-push-2,eu-worker-2,267049,Sort,,quicksort,,,,14
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,14
+L1-11-push-2,eu-worker-2,267049,Hash,,,2,,,10
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,47
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,47
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,36
+L1-11-push-2,eu-worker-2,267049,Hash,,,4,,,24
+L1-11-push-2,eu-worker-2,267049,Aggregate,Sorted,,,,,52
+L1-11-push-2,eu-worker-2,267049,Sort,,external merge,,,,52
+L1-11-push-2,eu-worker-2,267049,Hash Join,,,,,,34
+L1-11-push-2,eu-worker-2,267049,Hash,,,4,,,18
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,17
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,17
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,12
+L1-11-push-2,us-worker-1,245308,Hash,,,2,,,8
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,26
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,26
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,15
+L1-11-push-2,us-worker-1,245308,Hash,,,2,,,9
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,46
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,46
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,23
+L1-11-push-2,us-worker-1,245308,Hash,,,2,,,11
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,74
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,74
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,45
+L1-11-push-2,us-worker-1,245308,Hash,,,4,,,21
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,53
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,53
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,36
+L1-11-push-2,us-worker-1,245308,Hash,,,4,,,21
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,78
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,78
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,43
+L1-11-push-2,us-worker-1,245308,Hash,,,4,,,15
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,36
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,36
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,19
+L1-11-push-2,us-worker-1,245308,Hash,,,2,,,10
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,13
+L1-11-push-2,us-worker-1,245308,Sort,,quicksort,,,,13
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,13
+L1-11-push-2,us-worker-1,245308,Hash,,,2,,,9
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,42
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,42
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,19
+L1-11-push-2,us-worker-1,245308,Hash,,,2,,,7
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,33
+L1-11-push-2,us-worker-1,245308,Sort,,quicksort,,,,33
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,33
+L1-11-push-2,us-worker-1,245308,Hash,,,4,,,24
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,42
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,42
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,19
+L1-11-push-2,us-worker-1,245308,Hash,,,2,,,7
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,27
+L1-11-push-2,us-worker-1,245308,Sort,,quicksort,,,,27
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,27
+L1-11-push-2,us-worker-1,245308,Hash,,,4,,,18
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,13
+L1-11-push-2,us-worker-1,245308,Sort,,quicksort,,,,13
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,13
+L1-11-push-2,us-worker-1,245308,Hash,,,2,,,9
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,37
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,37
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,20
+L1-11-push-2,us-worker-1,245308,Hash,,,2,,,11
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,35
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,35
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,18
+L1-11-push-2,us-worker-1,245308,Hash,,,2,,,8
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,44
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,44
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,33
+L1-11-push-2,us-worker-1,245308,Hash,,,4,,,21
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,74
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,74
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,45
+L1-11-push-2,us-worker-1,245308,Hash,,,4,,,21
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,10
+L1-11-push-2,us-worker-1,245308,Sort,,quicksort,,,,10
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,10
+L1-11-push-2,us-worker-1,245308,Hash,,,2,,,6
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,36
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,36
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,19
+L1-11-push-2,us-worker-1,245308,Hash,,,2,,,10
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,54
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,54
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,37
+L1-11-push-2,us-worker-1,245308,Hash,,,4,,,21
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,45
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,45
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,22
+L1-11-push-2,us-worker-1,245308,Hash,,,2,,,10
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,27
+L1-11-push-2,us-worker-1,245308,Sort,,quicksort,,,,27
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,27
+L1-11-push-2,us-worker-1,245308,Hash,,,4,,,18
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,61
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,61
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,38
+L1-11-push-2,us-worker-1,245308,Hash,,,4,,,18
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,37
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,37
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,20
+L1-11-push-2,us-worker-1,245308,Hash,,,2,,,10
+L1-11-push-2,us-worker-1,245308,Aggregate,Sorted,,,,,19
+L1-11-push-2,us-worker-1,245308,Sort,,external merge,,,,19
+L1-11-push-2,us-worker-1,245308,Hash Join,,,,,,13
+L1-11-push-2,us-worker-1,245308,Hash,,,2,,,9
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,41
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,41
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,30
+L1-11-push-2,us-worker-2,246079,Hash,,,4,,,18
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,10
+L1-11-push-2,us-worker-2,246079,Sort,,quicksort,,,,10
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,10
+L1-11-push-2,us-worker-2,246079,Hash,,,2,,,6
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,32
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,32
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,27
+L1-11-push-2,us-worker-2,246079,Hash,,,4,,,18
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,41
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,41
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,18
+L1-11-push-2,us-worker-2,246079,Hash,,,2,,,6
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,47
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,47
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,23
+L1-11-push-2,us-worker-2,246079,Hash,,,2,,,11
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,28
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,28
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,17
+L1-11-push-2,us-worker-2,246079,Hash,,,2,,,10
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,35
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,35
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,18
+L1-11-push-2,us-worker-2,246079,Hash,,,2,,,8
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,28
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,28
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,17
+L1-11-push-2,us-worker-2,246079,Hash,,,2,,,10
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,17
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,17
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,11
+L1-11-push-2,us-worker-2,246079,Hash,,,2,,,7
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,34
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,34
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,17
+L1-11-push-2,us-worker-2,246079,Hash,,,2,,,7
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,52
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,52
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,35
+L1-11-push-2,us-worker-2,246079,Hash,,,4,,,18
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,11
+L1-11-push-2,us-worker-2,246079,Sort,,quicksort,,,,11
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,11
+L1-11-push-2,us-worker-2,246079,Hash,,,2,,,7
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,44
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,44
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,33
+L1-11-push-2,us-worker-2,246079,Hash,,,4,,,21
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,13
+L1-11-push-2,us-worker-2,246079,Sort,,quicksort,,,,13
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,13
+L1-11-push-2,us-worker-2,246079,Hash,,,2,,,9
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,51
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,51
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,34
+L1-11-push-2,us-worker-2,246079,Hash,,,4,,,18
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,29
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,29
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,18
+L1-11-push-2,us-worker-2,246079,Hash,,,2,,,11
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,12
+L1-11-push-2,us-worker-2,246079,Sort,,quicksort,,,,12
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,12
+L1-11-push-2,us-worker-2,246079,Hash,,,2,,,8
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,38
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,38
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,20
+L1-11-push-2,us-worker-2,246079,Hash,,,2,,,11
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,35
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,35
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,18
+L1-11-push-2,us-worker-2,246079,Hash,,,2,,,9
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,5
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,5
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,52
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,52
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,35
+L1-11-push-2,us-worker-2,246079,Hash,,,4,,,18
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,51
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,51
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,34
+L1-11-push-2,us-worker-2,246079,Hash,,,4,,,18
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,44
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,44
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,33
+L1-11-push-2,us-worker-2,246079,Hash,,,4,,,21
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,38
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,38
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,27
+L1-11-push-2,us-worker-2,246079,Hash,,,4,,,15
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,27
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,27
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,16
+L1-11-push-2,us-worker-2,246079,Hash,,,2,,,9
+L1-11-push-2,us-worker-2,246079,Aggregate,Sorted,,,,,31
+L1-11-push-2,us-worker-2,246079,Sort,,external merge,,,,31
+L1-11-push-2,us-worker-2,246079,Hash Join,,,,,,25
+L1-11-push-2,us-worker-2,246079,Hash,,,4,,,16
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,35
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,35
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,18
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,8
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,37
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,37
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,20
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,11
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,12
+L1-11-push-warm,eu-worker-1,267872,Sort,,quicksort,,,,12
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,12
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,8
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,60
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,60
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,37
+L1-11-push-warm,eu-worker-1,267872,Hash,,,4,,,16
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,14
+L1-11-push-warm,eu-worker-1,267872,Sort,,quicksort,,,,14
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,14
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,10
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,26
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,26
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,15
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,8
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,37
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,37
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,20
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,11
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,27
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,27
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,16
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,9
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,28
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,28
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,17
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,10
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,27
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,27
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,16
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,9
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,45
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,45
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,34
+L1-11-push-warm,eu-worker-1,267872,Hash,,,4,,,22
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,37
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,37
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,20
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,11
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,18
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,18
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,12
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,8
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,26
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,26
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,15
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,8
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,12
+L1-11-push-warm,eu-worker-1,267872,Sort,,quicksort,,,,12
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,12
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,8
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,39
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,39
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,28
+L1-11-push-warm,eu-worker-1,267872,Hash,,,4,,,16
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,26
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,26
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,15
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,8
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,15
+L1-11-push-warm,eu-worker-1,267872,Sort,,quicksort,,,,15
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,15
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,11
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,14
+L1-11-push-warm,eu-worker-1,267872,Sort,,quicksort,,,,14
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,14
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,10
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,24
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,24
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,13
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,6
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,27
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,27
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,15
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,8
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,26
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,26
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,14
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,8
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,25
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,25
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,14
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,8
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,59
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,59
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,36
+L1-11-push-warm,eu-worker-1,267872,Hash,,,4,,,16
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,34
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,34
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,17
+L1-11-push-warm,eu-worker-1,267872,Hash,,,2,,,8
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,42
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,42
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,31
+L1-11-push-warm,eu-worker-1,267872,Hash,,,4,,,19
+L1-11-push-warm,eu-worker-1,267872,Aggregate,Sorted,,,,,71
+L1-11-push-warm,eu-worker-1,267872,Sort,,external merge,,,,71
+L1-11-push-warm,eu-worker-1,267872,Hash Join,,,,,,42
+L1-11-push-warm,eu-worker-1,267872,Hash,,,4,,,18
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,29
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,29
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,18
+L1-11-push-warm,eu-worker-2,266923,Hash,,,2,,,11
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,39
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,39
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,21
+L1-11-push-warm,eu-worker-2,266923,Hash,,,2,,,11
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,13
+L1-11-push-warm,eu-worker-2,266923,Sort,,quicksort,,,,13
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,13
+L1-11-push-warm,eu-worker-2,266923,Hash,,,2,,,9
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,27
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,27
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,16
+L1-11-push-warm,eu-worker-2,266923,Hash,,,2,,,9
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,46
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,46
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,23
+L1-11-push-warm,eu-worker-2,266923,Hash,,,2,,,11
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,36
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,36
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,19
+L1-11-push-warm,eu-worker-2,266923,Hash,,,2,,,10
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,61
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,61
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,38
+L1-11-push-warm,eu-worker-2,266923,Hash,,,4,,,18
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,27
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,27
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,16
+L1-11-push-warm,eu-worker-2,266923,Hash,,,2,,,9
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,32
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,32
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,15
+L1-11-push-warm,eu-worker-2,266923,Hash,,,2,,,6
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,64
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,64
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,41
+L1-11-push-warm,eu-worker-2,266923,Hash,,,4,,,21
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,11
+L1-11-push-warm,eu-worker-2,266923,Sort,,quicksort,,,,11
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,11
+L1-11-push-warm,eu-worker-2,266923,Hash,,,2,,,7
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,50
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,50
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,33
+L1-11-push-warm,eu-worker-2,266923,Hash,,,4,,,18
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,12
+L1-11-push-warm,eu-worker-2,266923,Sort,,quicksort,,,,12
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,12
+L1-11-push-warm,eu-worker-2,266923,Hash,,,2,,,8
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,54
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,54
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,25
+L1-11-push-warm,eu-worker-2,266923,Hash,,,2,,,10
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,11
+L1-11-push-warm,eu-worker-2,266923,Sort,,quicksort,,,,11
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,11
+L1-11-push-warm,eu-worker-2,266923,Hash,,,2,,,7
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,12
+L1-11-push-warm,eu-worker-2,266923,Sort,,quicksort,,,,12
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,12
+L1-11-push-warm,eu-worker-2,266923,Hash,,,2,,,8
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,28
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,28
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,16
+L1-11-push-warm,eu-worker-2,266923,Hash,,,2,,,9
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,62
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,62
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,39
+L1-11-push-warm,eu-worker-2,266923,Hash,,,4,,,18
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,34
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,34
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,17
+L1-11-push-warm,eu-worker-2,266923,Hash,,,2,,,8
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,102
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,102
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,31
+L1-11-push-warm,eu-worker-2,266923,Hash,,,2,,,11
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,39
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,39
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,28
+L1-11-push-warm,eu-worker-2,266923,Hash,,,4,,,16
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,14
+L1-11-push-warm,eu-worker-2,266923,Sort,,quicksort,,,,14
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,14
+L1-11-push-warm,eu-worker-2,266923,Hash,,,2,,,10
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,47
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,47
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,36
+L1-11-push-warm,eu-worker-2,266923,Hash,,,4,,,24
+L1-11-push-warm,eu-worker-2,266923,Aggregate,Sorted,,,,,52
+L1-11-push-warm,eu-worker-2,266923,Sort,,external merge,,,,52
+L1-11-push-warm,eu-worker-2,266923,Hash Join,,,,,,34
+L1-11-push-warm,eu-worker-2,266923,Hash,,,4,,,18
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,17
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,17
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,12
+L1-11-push-warm,us-worker-1,245182,Hash,,,2,,,8
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,26
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,26
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,15
+L1-11-push-warm,us-worker-1,245182,Hash,,,2,,,9
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,46
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,46
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,23
+L1-11-push-warm,us-worker-1,245182,Hash,,,2,,,11
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,74
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,74
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,45
+L1-11-push-warm,us-worker-1,245182,Hash,,,4,,,21
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,53
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,53
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,36
+L1-11-push-warm,us-worker-1,245182,Hash,,,4,,,21
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,78
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,78
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,43
+L1-11-push-warm,us-worker-1,245182,Hash,,,4,,,15
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,36
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,36
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,19
+L1-11-push-warm,us-worker-1,245182,Hash,,,2,,,10
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,13
+L1-11-push-warm,us-worker-1,245182,Sort,,quicksort,,,,13
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,13
+L1-11-push-warm,us-worker-1,245182,Hash,,,2,,,9
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,42
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,42
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,19
+L1-11-push-warm,us-worker-1,245182,Hash,,,2,,,7
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,33
+L1-11-push-warm,us-worker-1,245182,Sort,,quicksort,,,,33
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,33
+L1-11-push-warm,us-worker-1,245182,Hash,,,4,,,24
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,42
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,42
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,19
+L1-11-push-warm,us-worker-1,245182,Hash,,,2,,,7
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,27
+L1-11-push-warm,us-worker-1,245182,Sort,,quicksort,,,,27
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,27
+L1-11-push-warm,us-worker-1,245182,Hash,,,4,,,18
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,13
+L1-11-push-warm,us-worker-1,245182,Sort,,quicksort,,,,13
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,13
+L1-11-push-warm,us-worker-1,245182,Hash,,,2,,,9
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,37
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,37
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,20
+L1-11-push-warm,us-worker-1,245182,Hash,,,2,,,11
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,35
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,35
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,18
+L1-11-push-warm,us-worker-1,245182,Hash,,,2,,,8
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,44
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,44
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,33
+L1-11-push-warm,us-worker-1,245182,Hash,,,4,,,21
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,74
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,74
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,45
+L1-11-push-warm,us-worker-1,245182,Hash,,,4,,,21
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,10
+L1-11-push-warm,us-worker-1,245182,Sort,,quicksort,,,,10
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,10
+L1-11-push-warm,us-worker-1,245182,Hash,,,2,,,6
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,36
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,36
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,19
+L1-11-push-warm,us-worker-1,245182,Hash,,,2,,,10
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,54
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,54
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,37
+L1-11-push-warm,us-worker-1,245182,Hash,,,4,,,21
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,45
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,45
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,22
+L1-11-push-warm,us-worker-1,245182,Hash,,,2,,,10
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,27
+L1-11-push-warm,us-worker-1,245182,Sort,,quicksort,,,,27
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,27
+L1-11-push-warm,us-worker-1,245182,Hash,,,4,,,18
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,61
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,61
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,38
+L1-11-push-warm,us-worker-1,245182,Hash,,,4,,,18
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,37
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,37
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,20
+L1-11-push-warm,us-worker-1,245182,Hash,,,2,,,10
+L1-11-push-warm,us-worker-1,245182,Aggregate,Sorted,,,,,19
+L1-11-push-warm,us-worker-1,245182,Sort,,external merge,,,,19
+L1-11-push-warm,us-worker-1,245182,Hash Join,,,,,,13
+L1-11-push-warm,us-worker-1,245182,Hash,,,2,,,9
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,41
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,41
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,30
+L1-11-push-warm,us-worker-2,245953,Hash,,,4,,,18
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,10
+L1-11-push-warm,us-worker-2,245953,Sort,,quicksort,,,,10
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,10
+L1-11-push-warm,us-worker-2,245953,Hash,,,2,,,6
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,32
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,32
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,27
+L1-11-push-warm,us-worker-2,245953,Hash,,,4,,,18
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,41
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,41
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,18
+L1-11-push-warm,us-worker-2,245953,Hash,,,2,,,6
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,47
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,47
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,23
+L1-11-push-warm,us-worker-2,245953,Hash,,,2,,,11
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,28
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,28
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,17
+L1-11-push-warm,us-worker-2,245953,Hash,,,2,,,10
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,35
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,35
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,18
+L1-11-push-warm,us-worker-2,245953,Hash,,,2,,,8
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,28
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,28
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,17
+L1-11-push-warm,us-worker-2,245953,Hash,,,2,,,10
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,17
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,17
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,11
+L1-11-push-warm,us-worker-2,245953,Hash,,,2,,,7
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,34
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,34
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,17
+L1-11-push-warm,us-worker-2,245953,Hash,,,2,,,7
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,52
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,52
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,35
+L1-11-push-warm,us-worker-2,245953,Hash,,,4,,,18
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,11
+L1-11-push-warm,us-worker-2,245953,Sort,,quicksort,,,,11
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,11
+L1-11-push-warm,us-worker-2,245953,Hash,,,2,,,7
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,44
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,44
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,33
+L1-11-push-warm,us-worker-2,245953,Hash,,,4,,,21
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,13
+L1-11-push-warm,us-worker-2,245953,Sort,,quicksort,,,,13
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,13
+L1-11-push-warm,us-worker-2,245953,Hash,,,2,,,9
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,51
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,51
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,34
+L1-11-push-warm,us-worker-2,245953,Hash,,,4,,,18
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,29
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,29
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,18
+L1-11-push-warm,us-worker-2,245953,Hash,,,2,,,11
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,12
+L1-11-push-warm,us-worker-2,245953,Sort,,quicksort,,,,12
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,12
+L1-11-push-warm,us-worker-2,245953,Hash,,,2,,,8
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,38
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,38
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,20
+L1-11-push-warm,us-worker-2,245953,Hash,,,2,,,11
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,35
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,35
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,18
+L1-11-push-warm,us-worker-2,245953,Hash,,,2,,,9
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,5
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,5
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,52
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,52
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,35
+L1-11-push-warm,us-worker-2,245953,Hash,,,4,,,18
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,51
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,51
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,34
+L1-11-push-warm,us-worker-2,245953,Hash,,,4,,,18
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,44
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,44
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,33
+L1-11-push-warm,us-worker-2,245953,Hash,,,4,,,21
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,38
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,38
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,27
+L1-11-push-warm,us-worker-2,245953,Hash,,,4,,,15
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,27
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,27
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,16
+L1-11-push-warm,us-worker-2,245953,Hash,,,2,,,9
+L1-11-push-warm,us-worker-2,245953,Aggregate,Sorted,,,,,31
+L1-11-push-warm,us-worker-2,245953,Sort,,external merge,,,,31
+L1-11-push-warm,us-worker-2,245953,Hash Join,,,,,,25
+L1-11-push-warm,us-worker-2,245953,Hash,,,4,,,16
+L1-after-1,us-worker-1,242489,Aggregate,Sorted,,,,,7
+L1-after-1,us-worker-1,242489,Sort,,quicksort,,,,7
+L1-after-1,us-worker-1,242489,Hash Join,,,,,,7
+L1-after-1,us-worker-1,242489,Hash,,,2,,,5
+L1-after-1,us-worker-1,242489,Aggregate,Sorted,,,,,8
+L1-after-1,us-worker-1,242489,Sort,,quicksort,,,,8
+L1-after-1,us-worker-1,242489,Hash Join,,,,,,8
+L1-after-1,us-worker-1,242489,Hash,,,2,,,6
+L1-after-1,us-worker-1,242489,Aggregate,Sorted,,,,,22
+L1-after-1,us-worker-1,242489,Sort,,external merge,,,,22
+L1-after-1,us-worker-1,242489,Hash Join,,,,,,14
+L1-after-1,us-worker-1,242489,Hash,,,2,,,9
+L1-after-1,us-worker-1,242491,Aggregate,Sorted,,,,,9
+L1-after-1,us-worker-1,242491,Sort,,quicksort,,,,9
+L1-after-1,us-worker-1,242491,Hash Join,,,,,,9
+L1-after-1,us-worker-1,242491,Hash,,,2,,,6
+L1-after-1,us-worker-1,242491,Aggregate,Sorted,,,,,11
+L1-after-1,us-worker-1,242491,Sort,,quicksort,,,,11
+L1-after-1,us-worker-1,242491,Hash Join,,,,,,11
+L1-after-1,us-worker-1,242491,Hash,,,2,,,8
+L1-after-1,us-worker-1,242490,Aggregate,Sorted,,,,,24
+L1-after-1,us-worker-1,242490,Sort,,external merge,,,,24
+L1-after-1,us-worker-1,242490,Hash Join,,,,,,15
+L1-after-1,us-worker-1,242490,Hash,,,2,,,9
+L1-after-1,us-worker-1,242489,Aggregate,Sorted,,,,,7
+L1-after-1,us-worker-1,242489,Sort,,quicksort,,,,7
+L1-after-1,us-worker-1,242489,Hash Join,,,,,,7
+L1-after-1,us-worker-1,242489,Hash,,,2,,,5
+L1-after-1,us-worker-1,242489,Aggregate,Sorted,,,,,20
+L1-after-1,us-worker-1,242489,Sort,,external merge,,,,20
+L1-after-1,us-worker-1,242489,Hash Join,,,,,,14
+L1-after-1,us-worker-1,242489,Hash,,,2,,,9
+L1-after-1,us-worker-1,242491,Aggregate,Sorted,,,,,8
+L1-after-1,us-worker-1,242491,Sort,,quicksort,,,,8
+L1-after-1,us-worker-1,242491,Hash Join,,,,,,8
+L1-after-1,us-worker-1,242491,Hash,,,2,,,5
+L1-after-1,us-worker-1,242490,Aggregate,Sorted,,,,,10
+L1-after-1,us-worker-1,242490,Sort,,quicksort,,,,10
+L1-after-1,us-worker-1,242490,Hash Join,,,,,,10
+L1-after-1,us-worker-1,242490,Hash,,,2,,,7
+L1-after-1,us-worker-1,242493,Aggregate,Sorted,,,,,12
+L1-after-1,us-worker-1,242493,Sort,,quicksort,,,,12
+L1-after-1,us-worker-1,242493,Hash Join,,,,,,12
+L1-after-1,us-worker-1,242493,Hash,,,2,,,8
+L1-after-1,us-worker-1,242492,Aggregate,Sorted,,,,,25
+L1-after-1,us-worker-1,242492,Sort,,external merge,,,,25
+L1-after-1,us-worker-1,242492,Hash Join,,,,,,16
+L1-after-1,us-worker-1,242492,Hash,,,2,,,11
+L1-after-1,us-worker-1,242495,Aggregate,Sorted,,,,,24
+L1-after-1,us-worker-1,242495,Sort,,external merge,,,,24
+L1-after-1,us-worker-1,242495,Hash Join,,,,,,15
+L1-after-1,us-worker-1,242495,Hash,,,2,,,10
+L1-after-1,us-worker-1,242498,Aggregate,Sorted,,,,,10
+L1-after-1,us-worker-1,242498,Sort,,quicksort,,,,10
+L1-after-1,us-worker-1,242498,Hash Join,,,,,,10
+L1-after-1,us-worker-1,242498,Hash,,,2,,,8
+L1-after-1,us-worker-2,243206,Aggregate,Sorted,,,,,9
+L1-after-1,us-worker-2,243206,Sort,,quicksort,,,,9
+L1-after-1,us-worker-2,243206,Hash Join,,,,,,9
+L1-after-1,us-worker-2,243206,Hash,,,2,,,7
+L1-after-1,us-worker-2,243206,Aggregate,Sorted,,,,,10
+L1-after-1,us-worker-2,243206,Sort,,quicksort,,,,10
+L1-after-1,us-worker-2,243206,Hash Join,,,,,,10
+L1-after-1,us-worker-2,243206,Hash,,,2,,,8
+L1-after-1,us-worker-2,243207,Aggregate,Sorted,,,,,10
+L1-after-1,us-worker-2,243207,Sort,,quicksort,,,,10
+L1-after-1,us-worker-2,243207,Hash Join,,,,,,10
+L1-after-1,us-worker-2,243207,Hash,,,2,,,7
+L1-after-1,us-worker-2,243208,Aggregate,Sorted,,,,,23
+L1-after-1,us-worker-2,243208,Sort,,external merge,,,,23
+L1-after-1,us-worker-2,243208,Hash Join,,,,,,13
+L1-after-1,us-worker-2,243208,Hash,,,2,,,7
+L1-after-1,us-worker-2,243211,Aggregate,Sorted,,,,,11
+L1-after-1,us-worker-2,243211,Sort,,quicksort,,,,11
+L1-after-1,us-worker-2,243211,Hash Join,,,,,,11
+L1-after-1,us-worker-2,243211,Hash,,,2,,,8
+L1-after-1,us-worker-2,243206,Aggregate,Sorted,,,,,29
+L1-after-1,us-worker-2,243206,Sort,,external merge,,,,29
+L1-after-1,us-worker-2,243206,Hash Join,,,,,,18
+L1-after-1,us-worker-2,243206,Hash,,,2,,,11
+L1-after-1,us-worker-2,243208,Aggregate,Sorted,,,,,11
+L1-after-1,us-worker-2,243208,Sort,,quicksort,,,,11
+L1-after-1,us-worker-2,243208,Hash Join,,,,,,11
+L1-after-1,us-worker-2,243208,Hash,,,2,,,8
+L1-after-1,us-worker-2,243207,Aggregate,Sorted,,,,,13
+L1-after-1,us-worker-2,243207,Sort,,quicksort,,,,13
+L1-after-1,us-worker-2,243207,Hash Join,,,,,,13
+L1-after-1,us-worker-2,243207,Hash,,,2,,,9
+L1-after-1,us-worker-2,243209,Aggregate,Sorted,,,,,10
+L1-after-1,us-worker-2,243209,Sort,,quicksort,,,,10
+L1-after-1,us-worker-2,243209,Hash Join,,,,,,10
+L1-after-1,us-worker-2,243209,Hash,,,2,,,6
+L1-after-1,us-worker-2,243210,Aggregate,Sorted,,,,,32
+L1-after-1,us-worker-2,243210,Sort,,external merge,,,,32
+L1-after-1,us-worker-2,243210,Hash Join,,,,,,27
+L1-after-1,us-worker-2,243210,Hash,,,4,,,18
+L1-after-1,us-worker-2,243211,Aggregate,Sorted,,,,,13
+L1-after-1,us-worker-2,243211,Sort,,quicksort,,,,13
+L1-after-1,us-worker-2,243211,Hash Join,,,,,,13
+L1-after-1,us-worker-2,243211,Hash,,,2,,,9
+L1-after-1,us-worker-2,243206,Aggregate,Sorted,,,,,19
+L1-after-1,us-worker-2,243206,Sort,,external merge,,,,19
+L1-after-1,us-worker-2,243206,Hash Join,,,,,,13
+L1-after-1,us-worker-2,243206,Hash,,,2,,,9
+L1-after-1,us-worker-2,243213,Aggregate,Sorted,,,,,9
+L1-after-1,us-worker-2,243213,Sort,,quicksort,,,,9
+L1-after-1,us-worker-2,243213,Hash Join,,,,,,9
+L1-after-1,us-worker-2,243213,Hash,,,2,,,6
+L1-after-1,us-worker-2,243215,Aggregate,Sorted,,,,,17
+L1-after-1,us-worker-2,243215,Sort,,external merge,,,,17
+L1-after-1,us-worker-2,243215,Hash Join,,,,,,11
+L1-after-1,us-worker-2,243215,Hash,,,2,,,7
+L1-after-1,us-worker-2,243214,Aggregate,Sorted,,,,,10
+L1-after-1,us-worker-2,243214,Sort,,quicksort,,,,10
+L1-after-1,us-worker-2,243214,Hash Join,,,,,,10
+L1-after-1,us-worker-2,243214,Hash,,,2,,,7
+L1-after-2,us-worker-1,242604,Aggregate,Sorted,,,,,7
+L1-after-2,us-worker-1,242604,Sort,,quicksort,,,,7
+L1-after-2,us-worker-1,242604,Hash Join,,,,,,7
+L1-after-2,us-worker-1,242604,Hash,,,2,,,5
+L1-after-2,us-worker-1,242604,Aggregate,Sorted,,,,,8
+L1-after-2,us-worker-1,242604,Sort,,quicksort,,,,8
+L1-after-2,us-worker-1,242604,Hash Join,,,,,,8
+L1-after-2,us-worker-1,242604,Hash,,,2,,,6
+L1-after-2,us-worker-1,242606,Aggregate,Sorted,,,,,22
+L1-after-2,us-worker-1,242606,Sort,,external merge,,,,22
+L1-after-2,us-worker-1,242606,Hash Join,,,,,,14
+L1-after-2,us-worker-1,242606,Hash,,,2,,,9
+L1-after-2,us-worker-1,242604,Aggregate,Sorted,,,,,9
+L1-after-2,us-worker-1,242604,Sort,,quicksort,,,,9
+L1-after-2,us-worker-1,242604,Hash Join,,,,,,9
+L1-after-2,us-worker-1,242604,Hash,,,2,,,6
+L1-after-2,us-worker-1,242605,Aggregate,Sorted,,,,,24
+L1-after-2,us-worker-1,242605,Sort,,external merge,,,,24
+L1-after-2,us-worker-1,242605,Hash Join,,,,,,15
+L1-after-2,us-worker-1,242605,Hash,,,2,,,9
+L1-after-2,us-worker-1,242606,Aggregate,Sorted,,,,,11
+L1-after-2,us-worker-1,242606,Sort,,quicksort,,,,11
+L1-after-2,us-worker-1,242606,Hash Join,,,,,,11
+L1-after-2,us-worker-1,242606,Hash,,,2,,,8
+L1-after-2,us-worker-1,242604,Aggregate,Sorted,,,,,12
+L1-after-2,us-worker-1,242604,Sort,,quicksort,,,,12
+L1-after-2,us-worker-1,242604,Hash Join,,,,,,12
+L1-after-2,us-worker-1,242604,Hash,,,2,,,8
+L1-after-2,us-worker-1,242605,Aggregate,Sorted,,,,,10
+L1-after-2,us-worker-1,242605,Sort,,quicksort,,,,10
+L1-after-2,us-worker-1,242605,Hash Join,,,,,,10
+L1-after-2,us-worker-1,242605,Hash,,,2,,,7
+L1-after-2,us-worker-1,242609,Aggregate,Sorted,,,,,7
+L1-after-2,us-worker-1,242609,Sort,,quicksort,,,,7
+L1-after-2,us-worker-1,242609,Hash Join,,,,,,7
+L1-after-2,us-worker-1,242609,Hash,,,2,,,5
+L1-after-2,us-worker-1,242606,Aggregate,Sorted,,,,,10
+L1-after-2,us-worker-1,242606,Sort,,quicksort,,,,10
+L1-after-2,us-worker-1,242606,Hash Join,,,,,,10
+L1-after-2,us-worker-1,242606,Hash,,,2,,,8
+L1-after-2,us-worker-1,242610,Aggregate,Sorted,,,,,8
+L1-after-2,us-worker-1,242610,Sort,,quicksort,,,,8
+L1-after-2,us-worker-1,242610,Hash Join,,,,,,8
+L1-after-2,us-worker-1,242610,Hash,,,2,,,5
+L1-after-2,us-worker-1,242607,Aggregate,Sorted,,,,,24
+L1-after-2,us-worker-1,242607,Sort,,external merge,,,,24
+L1-after-2,us-worker-1,242607,Hash Join,,,,,,15
+L1-after-2,us-worker-1,242607,Hash,,,2,,,10
+L1-after-2,us-worker-1,242611,Aggregate,Sorted,,,,,20
+L1-after-2,us-worker-1,242611,Sort,,external merge,,,,20
+L1-after-2,us-worker-1,242611,Hash Join,,,,,,14
+L1-after-2,us-worker-1,242611,Hash,,,2,,,9
+L1-after-2,us-worker-1,242609,Aggregate,Sorted,,,,,25
+L1-after-2,us-worker-1,242609,Sort,,external merge,,,,25
+L1-after-2,us-worker-1,242609,Hash Join,,,,,,16
+L1-after-2,us-worker-1,242609,Hash,,,2,,,11
+L1-after-2,us-worker-2,243325,Aggregate,Sorted,,,,,9
+L1-after-2,us-worker-2,243325,Sort,,quicksort,,,,9
+L1-after-2,us-worker-2,243325,Hash Join,,,,,,9
+L1-after-2,us-worker-2,243325,Hash,,,2,,,7
+L1-after-2,us-worker-2,243325,Aggregate,Sorted,,,,,10
+L1-after-2,us-worker-2,243325,Sort,,quicksort,,,,10
+L1-after-2,us-worker-2,243325,Hash Join,,,,,,10
+L1-after-2,us-worker-2,243325,Hash,,,2,,,8
+L1-after-2,us-worker-2,243326,Aggregate,Sorted,,,,,10
+L1-after-2,us-worker-2,243326,Sort,,quicksort,,,,10
+L1-after-2,us-worker-2,243326,Hash Join,,,,,,10
+L1-after-2,us-worker-2,243326,Hash,,,2,,,7
+L1-after-2,us-worker-2,243327,Aggregate,Sorted,,,,,23
+L1-after-2,us-worker-2,243327,Sort,,external merge,,,,23
+L1-after-2,us-worker-2,243327,Hash Join,,,,,,13
+L1-after-2,us-worker-2,243327,Hash,,,2,,,7
+L1-after-2,us-worker-2,243325,Aggregate,Sorted,,,,,29
+L1-after-2,us-worker-2,243325,Sort,,external merge,,,,29
+L1-after-2,us-worker-2,243325,Hash Join,,,,,,18
+L1-after-2,us-worker-2,243325,Hash,,,2,,,11
+L1-after-2,us-worker-2,243328,Aggregate,Sorted,,,,,13
+L1-after-2,us-worker-2,243328,Sort,,quicksort,,,,13
+L1-after-2,us-worker-2,243328,Hash Join,,,,,,13
+L1-after-2,us-worker-2,243328,Hash,,,2,,,9
+L1-after-2,us-worker-2,243326,Aggregate,Sorted,,,,,32
+L1-after-2,us-worker-2,243326,Sort,,external merge,,,,32
+L1-after-2,us-worker-2,243326,Hash Join,,,,,,27
+L1-after-2,us-worker-2,243326,Hash,,,4,,,18
+L1-after-2,us-worker-2,243327,Aggregate,Sorted,,,,,11
+L1-after-2,us-worker-2,243327,Sort,,quicksort,,,,11
+L1-after-2,us-worker-2,243327,Hash Join,,,,,,11
+L1-after-2,us-worker-2,243327,Hash,,,2,,,8
+L1-after-2,us-worker-2,243329,Aggregate,Sorted,,,,,10
+L1-after-2,us-worker-2,243329,Sort,,quicksort,,,,10
+L1-after-2,us-worker-2,243329,Hash Join,,,,,,10
+L1-after-2,us-worker-2,243329,Hash,,,2,,,6
+L1-after-2,us-worker-2,243330,Aggregate,Sorted,,,,,9
+L1-after-2,us-worker-2,243330,Sort,,quicksort,,,,9
+L1-after-2,us-worker-2,243330,Hash Join,,,,,,9
+L1-after-2,us-worker-2,243330,Hash,,,2,,,6
+L1-after-2,us-worker-2,243325,Aggregate,Sorted,,,,,17
+L1-after-2,us-worker-2,243325,Sort,,external merge,,,,17
+L1-after-2,us-worker-2,243325,Hash Join,,,,,,11
+L1-after-2,us-worker-2,243325,Hash,,,2,,,7
+L1-after-2,us-worker-2,243334,Aggregate,Sorted,,,,,11
+L1-after-2,us-worker-2,243334,Sort,,quicksort,,,,11
+L1-after-2,us-worker-2,243334,Hash Join,,,,,,11
+L1-after-2,us-worker-2,243334,Hash,,,2,,,8
+L1-after-2,us-worker-2,243331,Aggregate,Sorted,,,,,19
+L1-after-2,us-worker-2,243331,Sort,,external merge,,,,19
+L1-after-2,us-worker-2,243331,Hash Join,,,,,,13
+L1-after-2,us-worker-2,243331,Hash,,,2,,,9
+L1-after-2,us-worker-2,243326,Aggregate,Sorted,,,,,13
+L1-after-2,us-worker-2,243326,Sort,,quicksort,,,,13
+L1-after-2,us-worker-2,243326,Hash Join,,,,,,13
+L1-after-2,us-worker-2,243326,Hash,,,2,,,9
+L1-after-2,us-worker-2,243333,Aggregate,Sorted,,,,,10
+L1-after-2,us-worker-2,243333,Sort,,quicksort,,,,10
+L1-after-2,us-worker-2,243333,Hash Join,,,,,,10
+L1-after-2,us-worker-2,243333,Hash,,,2,,,7
+L1-after-warm,us-worker-1,242373,Aggregate,Sorted,,,,,7
+L1-after-warm,us-worker-1,242373,Sort,,quicksort,,,,7
+L1-after-warm,us-worker-1,242373,Hash Join,,,,,,7
+L1-after-warm,us-worker-1,242373,Hash,,,2,,,5
+L1-after-warm,us-worker-1,242373,Aggregate,Sorted,,,,,8
+L1-after-warm,us-worker-1,242373,Sort,,quicksort,,,,8
+L1-after-warm,us-worker-1,242373,Hash Join,,,,,,8
+L1-after-warm,us-worker-1,242373,Hash,,,2,,,6
+L1-after-warm,us-worker-1,242373,Aggregate,Sorted,,,,,9
+L1-after-warm,us-worker-1,242373,Sort,,quicksort,,,,9
+L1-after-warm,us-worker-1,242373,Hash Join,,,,,,9
+L1-after-warm,us-worker-1,242373,Hash,,,2,,,6
+L1-after-warm,us-worker-1,242373,Aggregate,Sorted,,,,,7
+L1-after-warm,us-worker-1,242373,Sort,,quicksort,,,,7
+L1-after-warm,us-worker-1,242373,Hash Join,,,,,,7
+L1-after-warm,us-worker-1,242373,Hash,,,2,,,5
+L1-after-warm,us-worker-1,242375,Aggregate,Sorted,,,,,24
+L1-after-warm,us-worker-1,242375,Sort,,external merge,,,,24
+L1-after-warm,us-worker-1,242375,Hash Join,,,,,,15
+L1-after-warm,us-worker-1,242375,Hash,,,2,,,9
+L1-after-warm,us-worker-1,242374,Aggregate,Sorted,,,,,22
+L1-after-warm,us-worker-1,242374,Sort,,external merge,,,,22
+L1-after-warm,us-worker-1,242374,Hash Join,,,,,,14
+L1-after-warm,us-worker-1,242374,Hash,,,2,,,9
+L1-after-warm,us-worker-1,242376,Aggregate,Sorted,,,,,11
+L1-after-warm,us-worker-1,242376,Sort,,quicksort,,,,11
+L1-after-warm,us-worker-1,242376,Hash Join,,,,,,11
+L1-after-warm,us-worker-1,242376,Hash,,,2,,,8
+L1-after-warm,us-worker-1,242378,Aggregate,Sorted,,,,,10
+L1-after-warm,us-worker-1,242378,Sort,,quicksort,,,,10
+L1-after-warm,us-worker-1,242378,Hash Join,,,,,,10
+L1-after-warm,us-worker-1,242378,Hash,,,2,,,8
+L1-after-warm,us-worker-1,242375,Aggregate,Sorted,,,,,12
+L1-after-warm,us-worker-1,242375,Sort,,quicksort,,,,12
+L1-after-warm,us-worker-1,242375,Hash Join,,,,,,12
+L1-after-warm,us-worker-1,242375,Hash,,,2,,,8
+L1-after-warm,us-worker-1,242374,Aggregate,Sorted,,,,,10
+L1-after-warm,us-worker-1,242374,Sort,,quicksort,,,,10
+L1-after-warm,us-worker-1,242374,Hash Join,,,,,,10
+L1-after-warm,us-worker-1,242374,Hash,,,2,,,7
+L1-after-warm,us-worker-1,242373,Aggregate,Sorted,,,,,20
+L1-after-warm,us-worker-1,242373,Sort,,external merge,,,,20
+L1-after-warm,us-worker-1,242373,Hash Join,,,,,,14
+L1-after-warm,us-worker-1,242373,Hash,,,2,,,9
+L1-after-warm,us-worker-1,242381,Aggregate,Sorted,,,,,8
+L1-after-warm,us-worker-1,242381,Sort,,quicksort,,,,8
+L1-after-warm,us-worker-1,242381,Hash Join,,,,,,8
+L1-after-warm,us-worker-1,242381,Hash,,,2,,,5
+L1-after-warm,us-worker-1,242380,Aggregate,Sorted,,,,,24
+L1-after-warm,us-worker-1,242380,Sort,,external merge,,,,24
+L1-after-warm,us-worker-1,242380,Hash Join,,,,,,15
+L1-after-warm,us-worker-1,242380,Hash,,,2,,,10
+L1-after-warm,us-worker-1,242382,Aggregate,Sorted,,,,,25
+L1-after-warm,us-worker-1,242382,Sort,,external merge,,,,25
+L1-after-warm,us-worker-1,242382,Hash Join,,,,,,16
+L1-after-warm,us-worker-1,242382,Hash,,,2,,,11
+L1-after-warm,us-worker-2,243087,Aggregate,Sorted,,,,,9
+L1-after-warm,us-worker-2,243087,Sort,,quicksort,,,,9
+L1-after-warm,us-worker-2,243087,Hash Join,,,,,,9
+L1-after-warm,us-worker-2,243087,Hash,,,2,,,7
+L1-after-warm,us-worker-2,243087,Aggregate,Sorted,,,,,10
+L1-after-warm,us-worker-2,243087,Sort,,quicksort,,,,10
+L1-after-warm,us-worker-2,243087,Hash Join,,,,,,10
+L1-after-warm,us-worker-2,243087,Hash,,,2,,,8
+L1-after-warm,us-worker-2,243089,Aggregate,Sorted,,,,,10
+L1-after-warm,us-worker-2,243089,Sort,,quicksort,,,,10
+L1-after-warm,us-worker-2,243089,Hash Join,,,,,,10
+L1-after-warm,us-worker-2,243089,Hash,,,2,,,7
+L1-after-warm,us-worker-2,243088,Aggregate,Sorted,,,,,23
+L1-after-warm,us-worker-2,243088,Sort,,external merge,,,,23
+L1-after-warm,us-worker-2,243088,Hash Join,,,,,,13
+L1-after-warm,us-worker-2,243088,Hash,,,2,,,7
+L1-after-warm,us-worker-2,243089,Aggregate,Sorted,,,,,11
+L1-after-warm,us-worker-2,243089,Sort,,quicksort,,,,11
+L1-after-warm,us-worker-2,243089,Hash Join,,,,,,11
+L1-after-warm,us-worker-2,243089,Hash,,,2,,,8
+L1-after-warm,us-worker-2,243087,Aggregate,Sorted,,,,,29
+L1-after-warm,us-worker-2,243087,Sort,,external merge,,,,29
+L1-after-warm,us-worker-2,243087,Hash Join,,,,,,18
+L1-after-warm,us-worker-2,243087,Hash,,,2,,,11
+L1-after-warm,us-worker-2,243088,Aggregate,Sorted,,,,,10
+L1-after-warm,us-worker-2,243088,Sort,,quicksort,,,,10
+L1-after-warm,us-worker-2,243088,Hash Join,,,,,,10
+L1-after-warm,us-worker-2,243088,Hash,,,2,,,7
+L1-after-warm,us-worker-2,243092,Aggregate,Sorted,,,,,13
+L1-after-warm,us-worker-2,243092,Sort,,quicksort,,,,13
+L1-after-warm,us-worker-2,243092,Hash Join,,,,,,13
+L1-after-warm,us-worker-2,243092,Hash,,,2,,,9
+L1-after-warm,us-worker-2,243090,Aggregate,Sorted,,,,,10
+L1-after-warm,us-worker-2,243090,Sort,,quicksort,,,,10
+L1-after-warm,us-worker-2,243090,Hash Join,,,,,,10
+L1-after-warm,us-worker-2,243090,Hash,,,2,,,6
+L1-after-warm,us-worker-2,243091,Aggregate,Sorted,,,,,32
+L1-after-warm,us-worker-2,243091,Sort,,external merge,,,,32
+L1-after-warm,us-worker-2,243091,Hash Join,,,,,,27
+L1-after-warm,us-worker-2,243091,Hash,,,4,,,18
+L1-after-warm,us-worker-2,243095,Aggregate,Sorted,,,,,17
+L1-after-warm,us-worker-2,243095,Sort,,external merge,,,,17
+L1-after-warm,us-worker-2,243095,Hash Join,,,,,,11
+L1-after-warm,us-worker-2,243095,Hash,,,2,,,7
+L1-after-warm,us-worker-2,243096,Aggregate,Sorted,,,,,9
+L1-after-warm,us-worker-2,243096,Sort,,quicksort,,,,9
+L1-after-warm,us-worker-2,243096,Hash Join,,,,,,9
+L1-after-warm,us-worker-2,243096,Hash,,,2,,,6
+L1-after-warm,us-worker-2,243093,Aggregate,Sorted,,,,,19
+L1-after-warm,us-worker-2,243093,Sort,,external merge,,,,19
+L1-after-warm,us-worker-2,243093,Hash Join,,,,,,13
+L1-after-warm,us-worker-2,243093,Hash,,,2,,,9
+L1-after-warm,us-worker-2,243094,Aggregate,Sorted,,,,,11
+L1-after-warm,us-worker-2,243094,Sort,,quicksort,,,,11
+L1-after-warm,us-worker-2,243094,Hash Join,,,,,,11
+L1-after-warm,us-worker-2,243094,Hash,,,2,,,8
+L1-after-warm,us-worker-2,243089,Aggregate,Sorted,,,,,13
+L1-after-warm,us-worker-2,243089,Sort,,quicksort,,,,13
+L1-after-warm,us-worker-2,243089,Hash Join,,,,,,13
+L1-after-warm,us-worker-2,243089,Hash,,,2,,,9
+L1-before-1,eu-analytics-1,356304,Sort,,quicksort,,,,1090
+L1-before-1,eu-analytics-1,356304,Aggregate,Sorted,,,,,1090
+L1-before-1,eu-analytics-1,356304,Sort,,quicksort,,,,1090
+L1-before-1,eu-analytics-1,356304,Hash Join,,,,,,1090
+L1-before-1,eu-analytics-1,356304,CTE Scan,,,,,,1090
+L1-before-1,eu-coord-1,189219,Custom Scan,,,,,,558
+L1-before-1,us-coord-1,186461,Custom Scan,,,,,,113
+L1-before-1,us-coord-1,186461,Custom Scan,,,,,,446
+L1-before-2,eu-analytics-1,356526,Sort,,quicksort,,,,1090
+L1-before-2,eu-analytics-1,356526,Aggregate,Sorted,,,,,1090
+L1-before-2,eu-analytics-1,356526,Sort,,quicksort,,,,1090
+L1-before-2,eu-analytics-1,356526,Hash Join,,,,,,1090
+L1-before-2,eu-analytics-1,356526,CTE Scan,,,,,,1090
+L1-before-2,eu-coord-1,189317,Custom Scan,,,,,,558
+L1-before-2,us-coord-1,186559,Custom Scan,,,,,,113
+L1-before-2,us-coord-1,186559,Custom Scan,,,,,,446
+L1-before-warm,eu-analytics-1,356004,Sort,,quicksort,,,,1090
+L1-before-warm,eu-analytics-1,356004,Aggregate,Sorted,,,,,1090
+L1-before-warm,eu-analytics-1,356004,Sort,,quicksort,,,,1090
+L1-before-warm,eu-analytics-1,356004,Hash Join,,,,,,1090
+L1-before-warm,eu-analytics-1,356004,CTE Scan,,,,,,1090
+L1-before-warm,eu-coord-1,189117,Custom Scan,,,,,,558
+L1-before-warm,us-coord-1,186360,Custom Scan,,,,,,113
+L1-before-warm,us-coord-1,186360,Custom Scan,,,,,,446
+L1-control-agg,eu-analytics-1,357310,Aggregate,Plain,,,,,739
+L1-control-agg,eu-analytics-1,357310,Aggregate,Hashed,,,85,1904,739
+L1-control-agg,eu-analytics-1,357310,Function Scan,,,,,,52
+L1-control-join,eu-analytics-1,357505,Aggregate,Plain,,,,,160
+L1-control-join,eu-analytics-1,357505,Hash Join,,,,,,160
+L1-control-join,eu-analytics-1,357505,Function Scan,,,,,,31
+L1-control-join,eu-analytics-1,357505,Hash,,,8,,,73
+L1-control-join,eu-analytics-1,357505,Function Scan,,,,,,31
+L1-control-sort,eu-analytics-1,357117,Aggregate,Plain,,,,,168
+L1-control-sort,eu-analytics-1,357117,Sort,,external merge,,,,168
+L1-control-sort,eu-analytics-1,357117,Function Scan,,,,,,21
+L1-op-agg,eu-analytics-1,361275,Aggregate,Plain,,,,,687
+L1-op-agg,eu-analytics-1,361275,Aggregate,Hashed,,,85,1904,687
+L1-op-join,eu-analytics-1,361501,Aggregate,Plain,,,,,98
+L1-op-join,eu-analytics-1,361501,Hash Join,,,,,,98
+L1-op-join,eu-analytics-1,361501,Hash,,,8,,,42
+L1-op-sort,eu-analytics-1,361051,Aggregate,Plain,,,,,147
+L1-op-sort,eu-analytics-1,361051,Sort,,external merge,,,,147
+L1-scoped-worker1,eu-worker-2,264636,Aggregate,Plain,,,,,14202
+L1-scoped-worker1,eu-worker-2,264636,Limit,,,,,,14202
+L1-scoped-worker1,eu-worker-2,264636,Sort,,external merge,,,,14202
+L1-scoped-worker2,eu-worker-1,265617,Aggregate,Plain,,,,,14202
+L1-scoped-worker2,eu-worker-1,265617,Limit,,,,,,14202
+L1-scoped-worker2,eu-worker-1,265617,Sort,,external merge,,,,14202

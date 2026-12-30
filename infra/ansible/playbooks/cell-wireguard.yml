@@ -1,0 +1,157 @@
+---
+# WireGuard links of a geo-separated cell (configs/cells/README.md).
+#
+# The GAC (wireguard_role=hub) keeps one link to every database node whose VPC
+# is in another Vultr region (wireguard_role=spoke); cells.py sets these roles
+# in the cell inventory. The links carry the nodes' private VPC addresses
+# unchanged: the hub routes each spoke's private /32 into wg0 with its own
+# private address as source, and each spoke routes the hub's private /32 back.
+# FDW, the Citracer controller and its agents therefore keep using private_ip,
+# exactly as inside one VPC. wg0 has no address of its own (Table = off).
+#
+# Without wireguard_role in the inventory (main topology, single-VPC cells)
+# every task is skipped.
+- name: Check topology inputs
+  ansible.builtin.import_playbook: infra-guard.yml
+
+- name: WireGuard between the GAC and remote-region database nodes
+  hosts: all
+  become: true
+  vars_files:
+    - "{{ lookup('env', 'INFRA_GROUP_VARS_FILE') | default(playbook_dir ~ '/../group_vars/all.yml', true) }}"
+  vars:
+    wireguard_port: 51820
+    wireguard_interface: wg0
+    wireguard_hub: >-
+      {{ groups.get('analytics_clients', []) | select('in', groups['all'])
+         | map('extract', hostvars) | selectattr('wireguard_role', 'defined')
+         | selectattr('wireguard_role', 'equalto', 'hub') | map(attribute='inventory_hostname')
+         | first | default('') }}
+    wireguard_spokes: >-
+      {{ groups['all'] | map('extract', hostvars) | selectattr('wireguard_role', 'defined')
+         | selectattr('wireguard_role', 'equalto', 'spoke')
+         | map(attribute='inventory_hostname') | list }}
+    wireguard_peers: >-
+      {{ wireguard_spokes if wireguard_role | default('') == 'hub'
+         else ([wireguard_hub] if wireguard_role | default('') == 'spoke' else []) }}
+  tasks:
+    - name: Hub and spokes are consistent
+      ansible.builtin.assert:
+        that:
+          - wireguard_hub | length > 0
+          - wireguard_spokes | length > 0
+          - hostvars[wireguard_hub].private_ip | default('') | length > 0
+        fail_msg: "Inventory sets wireguard_role, but there is no single hub with spokes."
+        quiet: true
+      run_once: true
+      when: groups['all'] | map('extract', hostvars) | selectattr('wireguard_role', 'defined') | list | length > 0
+
+    - name: Install WireGuard tools
+      ansible.builtin.apt:
+        name: wireguard-tools
+        state: present
+        update_cache: true
+        cache_valid_time: 3600
+      when: wireguard_role is defined
+
+    - name: Create the WireGuard private key once
+      ansible.builtin.shell: |
+        set -euo pipefail
+        umask 077
+        wg genkey > /etc/wireguard/{{ wireguard_interface }}.key
+      args:
+        executable: /bin/bash
+        creates: "/etc/wireguard/{{ wireguard_interface }}.key"
+      when: wireguard_role is defined
+
+    - name: Read the WireGuard public key
+      ansible.builtin.shell: "wg pubkey < /etc/wireguard/{{ wireguard_interface }}.key"
+      register: wireguard_pubkey_cmd
+      changed_when: false
+      when: wireguard_role is defined
+
+    - name: Publish the public key to the other hosts
+      ansible.builtin.set_fact:
+        wireguard_public_key: "{{ wireguard_pubkey_cmd.stdout | trim }}"
+      when: wireguard_role is defined
+
+    - name: Check whether UFW is active
+      ansible.builtin.command:
+        argv: [ufw, status]
+      register: wireguard_ufw_status
+      changed_when: false
+      failed_when: false
+      when: wireguard_role is defined
+
+    - name: Allow WireGuard from the peers through UFW
+      ansible.builtin.command:
+        argv:
+          - ufw
+          - allow
+          - proto
+          - udp
+          - from
+          - "{{ hostvars[item].ansible_host }}"
+          - to
+          - any
+          - port
+          - "{{ wireguard_port | string }}"
+      loop: "{{ wireguard_peers }}"
+      register: wireguard_ufw_allow
+      changed_when: "'Rule added' in wireguard_ufw_allow.stdout"
+      when:
+        - wireguard_role is defined
+        - "'Status: active' in wireguard_ufw_status.stdout"
+
+    - name: Write the WireGuard configuration
+      ansible.builtin.copy:
+        dest: "/etc/wireguard/{{ wireguard_interface }}.conf"
+        owner: root
+        group: root
+        mode: "0600"
+        content: |
+          # Managed by playbooks/cell-wireguard.yml ({{ infra_inventory_cell | default('main') }}).
+          [Interface]
+          ListenPort = {{ wireguard_port }}
+          Table = off
+          PostUp = wg set %i private-key /etc/wireguard/%i.key
+          {% for peer in wireguard_peers %}
+          PostUp = ip route replace {{ hostvars[peer].private_ip }}/32 dev %i src {{ private_ip }}
+          {% endfor %}
+          {% for peer in wireguard_peers %}
+
+          # {{ peer }}
+          [Peer]
+          PublicKey = {{ hostvars[peer].wireguard_public_key }}
+          AllowedIPs = {{ hostvars[peer].private_ip }}/32
+          Endpoint = {{ hostvars[peer].ansible_host }}:{{ wireguard_port }}
+          PersistentKeepalive = 25
+          {% endfor %}
+      register: wireguard_config
+      when: wireguard_role is defined
+
+    - name: Start WireGuard at boot
+      ansible.builtin.systemd:
+        name: "wg-quick@{{ wireguard_interface }}"
+        enabled: true
+        state: "{{ 'restarted' if wireguard_config is changed else 'started' }}"
+      when: wireguard_role is defined
+
+    - name: Reach every peer over its private address
+      ansible.builtin.command:
+        argv: [ping, -c, "3", -W, "2", "{{ hostvars[item].private_ip }}"]
+      loop: "{{ wireguard_peers }}"
+      register: wireguard_ping
+      changed_when: false
+      retries: 5
+      delay: 3
+      until: wireguard_ping.rc == 0
+      when: wireguard_role is defined
+
+    - name: Round-trip time to each peer
+      ansible.builtin.debug:
+        msg: "{{ item.item }}: {{ item.stdout_lines | last }}"
+      loop: "{{ wireguard_ping.results | default([]) }}"
+      loop_control:
+        label: "{{ item.item | default('') }}"
+      when: wireguard_role is defined and wireguard_role == 'hub'

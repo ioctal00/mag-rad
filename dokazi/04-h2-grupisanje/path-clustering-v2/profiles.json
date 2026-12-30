@@ -1,0 +1,772 @@
+[
+  {
+    "algorithm": "fcm",
+    "cluster": 0,
+    "coordinates": {
+      "fdw_local_rejection": {
+        "center": 0.009138136434649537,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.032465
+      },
+      "fdw_visit_capacity": {
+        "center": 0.9713495682587837,
+        "median": 0.9950248756218906,
+        "p10": 0.9179090909090909,
+        "p90": 0.9995002498750625
+      },
+      "regional_temp_per_output_row": {
+        "center": 43.684366828575186,
+        "median": 48.68096,
+        "p10": 30.007296,
+        "p90": 54.20783497468079
+      },
+      "worker_base_scan_emissions_per_regional_root_emission": {
+        "center": 1.1093068116349185,
+        "median": 1.0,
+        "p10": 1.0,
+        "p90": 1.2
+      },
+      "worker_input_isf_max": {
+        "center": 0.030050792006332212,
+        "median": 0.025983909545553407,
+        "p10": 0.00831721150189324,
+        "p90": 0.09080011986814496
+      },
+      "worker_temp_per_input_row": {
+        "center": 0.010483665037136955,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0
+      }
+    },
+    "evidence": {
+      "observed_regional_aggregate": {
+        "known": 587,
+        "positive": 0
+      },
+      "observed_worker_join": {
+        "known": 587,
+        "positive": 41
+      },
+      "regional_operator_spill_present": {
+        "known": 587,
+        "positive": 9
+      },
+      "worker_operator_spill_present": {
+        "known": 587,
+        "positive": 1
+      }
+    },
+    "families": {
+      "dba_local_memory_topk": 271,
+      "distinct_active_users": 14,
+      "event_filter_summary": 68,
+      "event_full_scan_summary": 34,
+      "event_raw_wide_sample": 14,
+      "global_user_topk": 40,
+      "joined_event_sample": 9,
+      "joined_event_summary": 14,
+      "joined_user_value_topk": 9,
+      "tenant_tier_daily_join": 2,
+      "top_tenants": 8,
+      "user_segment_topk": 37,
+      "user_value_topk": 67
+    },
+    "max_membership_median": 0.9715465645714564,
+    "paths": 587,
+    "representatives": [
+      404,
+      558,
+      580
+    ],
+    "states": 264
+  },
+  {
+    "algorithm": "fcm",
+    "cluster": 1,
+    "coordinates": {
+      "fdw_local_rejection": {
+        "center": 0.6354934973697439,
+        "median": 0.7739005,
+        "p10": 0.547288,
+        "p90": 0.9651315789473685
+      },
+      "fdw_visit_capacity": {
+        "center": 0.9573072595055767,
+        "median": 0.9900990099009901,
+        "p10": 0.76,
+        "p90": 0.999000999000999
+      },
+      "regional_temp_per_output_row": {
+        "center": 47.71740123500706,
+        "median": 46.006272,
+        "p10": 30.007296,
+        "p90": 76.92018779342723
+      },
+      "worker_base_scan_emissions_per_regional_root_emission": {
+        "center": 1.6319771942868289,
+        "median": 1.0,
+        "p10": 1.0,
+        "p90": 57.43092336162338
+      },
+      "worker_input_isf_max": {
+        "center": 0.03423372391222846,
+        "median": 0.028000000000000025,
+        "p10": 0.009763256971476064,
+        "p90": 0.0860719874804381
+      },
+      "worker_temp_per_input_row": {
+        "center": 0.1531952151347731,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 123.36469333333338
+      }
+    },
+    "evidence": {
+      "observed_regional_aggregate": {
+        "known": 90,
+        "positive": 0
+      },
+      "observed_worker_join": {
+        "known": 90,
+        "positive": 32
+      },
+      "regional_operator_spill_present": {
+        "known": 90,
+        "positive": 8
+      },
+      "worker_operator_spill_present": {
+        "known": 90,
+        "positive": 16
+      }
+    },
+    "families": {
+      "event_filter_summary": 4,
+      "event_full_scan_summary": 6,
+      "global_user_topk": 36,
+      "joined_event_sample": 8,
+      "joined_event_summary": 8,
+      "joined_user_value_topk": 8,
+      "tenant_tier_daily_join": 2,
+      "top_tenants": 10,
+      "user_segment_topk": 8
+    },
+    "max_membership_median": 0.903351283212162,
+    "paths": 90,
+    "representatives": [
+      664,
+      446,
+      468
+    ],
+    "states": 62
+  },
+  {
+    "algorithm": "fcm",
+    "cluster": 2,
+    "coordinates": {
+      "fdw_local_rejection": {
+        "center": 0.03296734283432956,
+        "median": 0.032116,
+        "p10": 0.0,
+        "p90": 0.03249
+      },
+      "fdw_visit_capacity": {
+        "center": 0.9768758767209315,
+        "median": 0.998003992015968,
+        "p10": 0.9900990099009901,
+        "p90": 1.0
+      },
+      "regional_temp_per_output_row": {
+        "center": 74.4788197988845,
+        "median": 61.6448,
+        "p10": 45.654016,
+        "p90": 567.3779199999999
+      },
+      "worker_base_scan_emissions_per_regional_root_emission": {
+        "center": 3.0965078775656933,
+        "median": 2.7589884760270156,
+        "p10": 1.2,
+        "p90": 4.874450246959167
+      },
+      "worker_input_isf_max": {
+        "center": 0.03359598598535129,
+        "median": 0.028000000000000025,
+        "p10": 0.013936781680449317,
+        "p90": 0.04834423091655082
+      },
+      "worker_temp_per_input_row": {
+        "center": 67.44349493491254,
+        "median": 93.87996108710911,
+        "p10": 32.017066666666665,
+        "p90": 135.74144
+      }
+    },
+    "evidence": {
+      "observed_regional_aggregate": {
+        "known": 96,
+        "positive": 0
+      },
+      "observed_worker_join": {
+        "known": 96,
+        "positive": 65
+      },
+      "regional_operator_spill_present": {
+        "known": 96,
+        "positive": 17
+      },
+      "worker_operator_spill_present": {
+        "known": 96,
+        "positive": 96
+      }
+    },
+    "families": {
+      "joined_event_sample": 17,
+      "joined_event_summary": 13,
+      "joined_user_value_topk": 17,
+      "user_segment_topk": 18,
+      "user_value_topk": 31
+    },
+    "max_membership_median": 0.9327987156794645,
+    "paths": 96,
+    "representatives": [
+      22,
+      12,
+      8
+    ],
+    "states": 55
+  },
+  {
+    "algorithm": "fcm",
+    "cluster": 3,
+    "coordinates": {
+      "fdw_local_rejection": {
+        "center": 0.007464694303886849,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0
+      },
+      "fdw_visit_capacity": {
+        "center": 0.23093885112949478,
+        "median": 0.2475,
+        "p10": 0.013,
+        "p90": 0.9145454545454546
+      },
+      "regional_temp_per_output_row": {
+        "center": 5145.075952261801,
+        "median": 11209.386666666667,
+        "p10": 1638.4,
+        "p90": 70903.99418181818
+      },
+      "worker_base_scan_emissions_per_regional_root_emission": {
+        "center": 468.59572011965963,
+        "median": 193.5685,
+        "p10": 33.333333333333336,
+        "p90": 2578.821
+      },
+      "worker_input_isf_max": {
+        "center": 0.03204214481092402,
+        "median": 0.02553984071507942,
+        "p10": 0.00014460569126684142,
+        "p90": 0.040864281378698686
+      },
+      "worker_temp_per_input_row": {
+        "center": 0.19529016647854033,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0
+      }
+    },
+    "evidence": {
+      "observed_regional_aggregate": {
+        "known": 88,
+        "positive": 15
+      },
+      "observed_worker_join": {
+        "known": 88,
+        "positive": 0
+      },
+      "regional_operator_spill_present": {
+        "known": 88,
+        "positive": 52
+      },
+      "worker_operator_spill_present": {
+        "known": 88,
+        "positive": 5
+      }
+    },
+    "families": {
+      "dba_local_memory_topk": 34,
+      "distinct_active_users": 6,
+      "event_raw_wide_sample": 48
+    },
+    "max_membership_median": 0.6881035819085657,
+    "paths": 88,
+    "representatives": [
+      233,
+      768,
+      833
+    ],
+    "states": 42
+  },
+  {
+    "algorithm": "fcm",
+    "cluster": 4,
+    "coordinates": {
+      "fdw_local_rejection": {
+        "center": 0.008305712256985185,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0
+      },
+      "fdw_visit_capacity": {
+        "center": 0.07732516507443171,
+        "median": 0.011,
+        "p10": 0.005,
+        "p90": 0.1
+      },
+      "regional_temp_per_output_row": {
+        "center": 0.2906497374562314,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0
+      },
+      "worker_base_scan_emissions_per_regional_root_emission": {
+        "center": 491.63808284245056,
+        "median": 451.464,
+        "p10": 126.748,
+        "p90": 37357.478787878834
+      },
+      "worker_input_isf_max": {
+        "center": 0.05500324850722685,
+        "median": 0.02819151794757313,
+        "p10": 0.0,
+        "p90": 0.19999999999999996
+      },
+      "worker_temp_per_input_row": {
+        "center": 0.4427642076226443,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 51.13340870177592
+      }
+    },
+    "evidence": {
+      "observed_regional_aggregate": {
+        "known": 75,
+        "positive": 22
+      },
+      "observed_worker_join": {
+        "known": 75,
+        "positive": 15
+      },
+      "regional_operator_spill_present": {
+        "known": 75,
+        "positive": 0
+      },
+      "worker_operator_spill_present": {
+        "known": 75,
+        "positive": 18
+      }
+    },
+    "families": {
+      "dba_local_memory_topk": 23,
+      "distinct_active_users": 8,
+      "event_raw_wide_sample": 2,
+      "top_tenants": 27,
+      "user_segment_topk": 15
+    },
+    "max_membership_median": 0.6412283368581685,
+    "paths": 75,
+    "representatives": [
+      279,
+      108,
+      742
+    ],
+    "states": 47
+  },
+  {
+    "algorithm": "kmeans",
+    "cluster": 0,
+    "coordinates": {
+      "fdw_local_rejection": {
+        "center": 0.008434613562644709,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.032465
+      },
+      "fdw_visit_capacity": {
+        "center": 0.972026265610184,
+        "median": 0.9950248756218906,
+        "p10": 0.9179090909090909,
+        "p90": 0.9995002498750625
+      },
+      "regional_temp_per_output_row": {
+        "center": 39.807466166082534,
+        "median": 48.68096,
+        "p10": 30.007296,
+        "p90": 54.20783497468079
+      },
+      "worker_base_scan_emissions_per_regional_root_emission": {
+        "center": 1.1138259406610445,
+        "median": 1.0,
+        "p10": 1.0,
+        "p90": 1.2
+      },
+      "worker_input_isf_max": {
+        "center": 0.04281069235561118,
+        "median": 0.025983909545553407,
+        "p10": 0.00831721150189324,
+        "p90": 0.09080011986814496
+      },
+      "worker_temp_per_input_row": {
+        "center": 0.0034382806556690565,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0
+      }
+    },
+    "evidence": {
+      "observed_regional_aggregate": {
+        "known": 587,
+        "positive": 0
+      },
+      "observed_worker_join": {
+        "known": 587,
+        "positive": 41
+      },
+      "regional_operator_spill_present": {
+        "known": 587,
+        "positive": 9
+      },
+      "worker_operator_spill_present": {
+        "known": 587,
+        "positive": 1
+      }
+    },
+    "families": {
+      "dba_local_memory_topk": 271,
+      "distinct_active_users": 14,
+      "event_filter_summary": 68,
+      "event_full_scan_summary": 34,
+      "event_raw_wide_sample": 14,
+      "global_user_topk": 40,
+      "joined_event_sample": 9,
+      "joined_event_summary": 14,
+      "joined_user_value_topk": 9,
+      "tenant_tier_daily_join": 2,
+      "top_tenants": 8,
+      "user_segment_topk": 37,
+      "user_value_topk": 67
+    },
+    "max_membership_median": 1.0,
+    "paths": 587,
+    "representatives": [
+      432,
+      456,
+      582
+    ],
+    "states": 264
+  },
+  {
+    "algorithm": "kmeans",
+    "cluster": 1,
+    "coordinates": {
+      "fdw_local_rejection": {
+        "center": 0.02182909395578278,
+        "median": 0.032116,
+        "p10": 0.0,
+        "p90": 0.03249
+      },
+      "fdw_visit_capacity": {
+        "center": 0.989162799148013,
+        "median": 0.998003992015968,
+        "p10": 0.9900990099009901,
+        "p90": 1.0
+      },
+      "regional_temp_per_output_row": {
+        "center": 87.50747961458477,
+        "median": 61.6448,
+        "p10": 45.654016,
+        "p90": 567.3779199999999
+      },
+      "worker_base_scan_emissions_per_regional_root_emission": {
+        "center": 3.007139212019624,
+        "median": 2.7589884760270156,
+        "p10": 1.2,
+        "p90": 4.874450246959167
+      },
+      "worker_input_isf_max": {
+        "center": 0.03041957154881884,
+        "median": 0.028000000000000025,
+        "p10": 0.013936781680449317,
+        "p90": 0.04834423091655082
+      },
+      "worker_temp_per_input_row": {
+        "center": 76.59838701450506,
+        "median": 93.87996108710911,
+        "p10": 32.017066666666665,
+        "p90": 135.74144
+      }
+    },
+    "evidence": {
+      "observed_regional_aggregate": {
+        "known": 96,
+        "positive": 0
+      },
+      "observed_worker_join": {
+        "known": 96,
+        "positive": 65
+      },
+      "regional_operator_spill_present": {
+        "known": 96,
+        "positive": 17
+      },
+      "worker_operator_spill_present": {
+        "known": 96,
+        "positive": 96
+      }
+    },
+    "families": {
+      "joined_event_sample": 17,
+      "joined_event_summary": 13,
+      "joined_user_value_topk": 17,
+      "user_segment_topk": 18,
+      "user_value_topk": 31
+    },
+    "max_membership_median": 1.0,
+    "paths": 96,
+    "representatives": [
+      22,
+      12,
+      390
+    ],
+    "states": 55
+  },
+  {
+    "algorithm": "kmeans",
+    "cluster": 2,
+    "coordinates": {
+      "fdw_local_rejection": {
+        "center": 0.722853503013878,
+        "median": 0.7739005,
+        "p10": 0.547288,
+        "p90": 0.9651315789473685
+      },
+      "fdw_visit_capacity": {
+        "center": 0.9308581105599485,
+        "median": 0.9900990099009901,
+        "p10": 0.76,
+        "p90": 0.999000999000999
+      },
+      "regional_temp_per_output_row": {
+        "center": 40.65207341355127,
+        "median": 46.006272,
+        "p10": 30.007296,
+        "p90": 76.92018779342723
+      },
+      "worker_base_scan_emissions_per_regional_root_emission": {
+        "center": 4.023441375256643,
+        "median": 1.0,
+        "p10": 1.0,
+        "p90": 57.43092336162338
+      },
+      "worker_input_isf_max": {
+        "center": 0.051048217791233585,
+        "median": 0.028000000000000025,
+        "p10": 0.009763256971476064,
+        "p90": 0.0860719874804381
+      },
+      "worker_temp_per_input_row": {
+        "center": 1.371457960402085,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 123.36469333333338
+      }
+    },
+    "evidence": {
+      "observed_regional_aggregate": {
+        "known": 90,
+        "positive": 0
+      },
+      "observed_worker_join": {
+        "known": 90,
+        "positive": 32
+      },
+      "regional_operator_spill_present": {
+        "known": 90,
+        "positive": 8
+      },
+      "worker_operator_spill_present": {
+        "known": 90,
+        "positive": 16
+      }
+    },
+    "families": {
+      "event_filter_summary": 4,
+      "event_full_scan_summary": 6,
+      "global_user_topk": 36,
+      "joined_event_sample": 8,
+      "joined_event_summary": 8,
+      "joined_user_value_topk": 8,
+      "tenant_tier_daily_join": 2,
+      "top_tenants": 10,
+      "user_segment_topk": 8
+    },
+    "max_membership_median": 1.0,
+    "paths": 90,
+    "representatives": [
+      435,
+      457,
+      402
+    ],
+    "states": 62
+  },
+  {
+    "algorithm": "kmeans",
+    "cluster": 3,
+    "coordinates": {
+      "fdw_local_rejection": {
+        "center": 7.632783294297951e-17,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0
+      },
+      "fdw_visit_capacity": {
+        "center": 0.3651435388522077,
+        "median": 0.2475,
+        "p10": 0.013,
+        "p90": 0.9145454545454546
+      },
+      "regional_temp_per_output_row": {
+        "center": 10334.598189099515,
+        "median": 11209.386666666667,
+        "p10": 1638.4,
+        "p90": 70903.99418181818
+      },
+      "worker_base_scan_emissions_per_regional_root_emission": {
+        "center": 288.3525679486198,
+        "median": 193.5685,
+        "p10": 33.333333333333336,
+        "p90": 2578.821
+      },
+      "worker_input_isf_max": {
+        "center": 0.021783679080153013,
+        "median": 0.02553984071507942,
+        "p10": 0.00014460569126684142,
+        "p90": 0.040864281378698686
+      },
+      "worker_temp_per_input_row": {
+        "center": 0.2514856075914362,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0
+      }
+    },
+    "evidence": {
+      "observed_regional_aggregate": {
+        "known": 88,
+        "positive": 15
+      },
+      "observed_worker_join": {
+        "known": 88,
+        "positive": 0
+      },
+      "regional_operator_spill_present": {
+        "known": 88,
+        "positive": 52
+      },
+      "worker_operator_spill_present": {
+        "known": 88,
+        "positive": 5
+      }
+    },
+    "families": {
+      "dba_local_memory_topk": 34,
+      "distinct_active_users": 6,
+      "event_raw_wide_sample": 48
+    },
+    "max_membership_median": 1.0,
+    "paths": 88,
+    "representatives": [
+      91,
+      250,
+      567
+    ],
+    "states": 42
+  },
+  {
+    "algorithm": "kmeans",
+    "cluster": 4,
+    "coordinates": {
+      "fdw_local_rejection": {
+        "center": 0.0005230796004897418,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0
+      },
+      "fdw_visit_capacity": {
+        "center": 0.04276692434993586,
+        "median": 0.011,
+        "p10": 0.005,
+        "p90": 0.1
+      },
+      "regional_temp_per_output_row": {
+        "center": 0.0,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0
+      },
+      "worker_base_scan_emissions_per_regional_root_emission": {
+        "center": 923.5607827502791,
+        "median": 451.464,
+        "p10": 126.748,
+        "p90": 37357.478787878834
+      },
+      "worker_input_isf_max": {
+        "center": 0.08139155036520535,
+        "median": 0.02819151794757313,
+        "p10": 0.0,
+        "p90": 0.19999999999999996
+      },
+      "worker_temp_per_input_row": {
+        "center": 1.2572712163302258,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 51.13340870177592
+      }
+    },
+    "evidence": {
+      "observed_regional_aggregate": {
+        "known": 75,
+        "positive": 22
+      },
+      "observed_worker_join": {
+        "known": 75,
+        "positive": 15
+      },
+      "regional_operator_spill_present": {
+        "known": 75,
+        "positive": 0
+      },
+      "worker_operator_spill_present": {
+        "known": 75,
+        "positive": 18
+      }
+    },
+    "families": {
+      "dba_local_memory_topk": 23,
+      "distinct_active_users": 8,
+      "event_raw_wide_sample": 2,
+      "top_tenants": 27,
+      "user_segment_topk": 15
+    },
+    "max_membership_median": 1.0,
+    "paths": 75,
+    "representatives": [
+      522,
+      279,
+      429
+    ],
+    "states": 47
+  }
+]

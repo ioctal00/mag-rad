@@ -1,0 +1,171 @@
+{
+  "0c71787b4b450e2aad63e6c3ee5810aba657da95d6e3ac3b32ff89f64e37c6fd": {
+    "postavke": {
+      "enable_hashjoin": "off",
+      "enable_mergejoin": "off",
+      "enable_nestloop": "off"
+    },
+    "semantika": "ordered",
+    "sql": "select\n  e.user_segment,\n  e.user_status,\n  count(*) as events_count,\n  round(sum(e.value::numeric), 6) as total_value\nfrom fdw_eu.mr_joined_events_repartition e\nwhere e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 30::int)\n  and (0::bigint = 0 or e.tenant_id = 0::bigint)\n  and mod(e.tenant_id, 1::bigint) = 0\n  and e.user_id <= 2147483647::bigint\ngroup by e.user_segment, e.user_status\norder by total_value desc, e.user_segment, e.user_status\nlimit 50"
+  },
+  "1d3371ac6392bc483d53ae0bf807996e50b0e98273c2f63499a4e9f30391c00b": {
+    "postavke": {
+      "enable_hashjoin": "off",
+      "enable_mergejoin": "off",
+      "enable_nestloop": "off"
+    },
+    "semantika": "unordered_multiset",
+    "sql": "with regional_result as (\n  select 'eu'::text as source_region, count(*) as events_count,\n         count(distinct e.tenant_id) as tenant_count,\n         count(distinct e.user_id) as user_count,\n         sum(e.value::numeric) as total_value\n  from fdw_eu.mr_joined_events_repartition e\n  where e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 30::int)\n  and mod(e.tenant_id, 1::bigint) = 0\n  and e.user_id <= 2147483647::bigint\n  union all\n  select 'us'::text, count(*), count(distinct e.tenant_id),\n         count(distinct e.user_id), sum(e.value::numeric)\n  from fdw_us.mr_joined_events_repartition e\n  where e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 30::int)\n  and mod(e.tenant_id, 1::bigint) = 0\n  and e.user_id <= 2147483647::bigint\n  union all\n  select 'apac'::text, count(*), count(distinct e.tenant_id),\n         count(distinct e.user_id), sum(e.value::numeric)\n  from fdw_apac.mr_joined_events_repartition e\n  where e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 30::int)\n  and mod(e.tenant_id, 1::bigint) = 0\n  and e.user_id <= 2147483647::bigint\n)\nselect sum(events_count)::bigint as events_count,\n       sum(tenant_count)::bigint as tenant_count,\n       sum(user_count)::bigint as user_count,\n       round(sum(total_value), 6) as total_value,\n       round(sum(total_value) / nullif(sum(events_count), 0), 6) as avg_value\nfrom regional_result"
+  },
+  "2a970017ba72752a555e89ebdeb08cfd94e60bad9b7cdd44326306fdbf30c8bf": {
+    "postavke": {
+      "enable_hashjoin": "off",
+      "enable_mergejoin": "off",
+      "enable_nestloop": "off"
+    },
+    "semantika": "ordered",
+    "sql": "select\n  e.event_id,\n  e.tenant_id,\n  e.user_id,\n  e.user_segment,\n  e.user_status,\n  e.value\nfrom fdw_eu.mr_joined_events_repartition e\nwhere e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 30::int)\n  and (0::bigint = 0 or e.tenant_id = 0::bigint)\n  and mod(e.tenant_id, 1::bigint) = 0\n  and e.user_id <= 2147483647::bigint\norder by e.event_id, e.tenant_id, e.user_id\nlimit 100"
+  },
+  "2bbd5b02a9489957a622bf98ead3cd4c34e57d3d2c4048a5a34abcb36d8aa493": {
+    "postavke": {
+      "enable_hashjoin": "off",
+      "enable_mergejoin": "off",
+      "enable_nestloop": "off"
+    },
+    "semantika": "ordered",
+    "sql": "select\n  e.event_id,\n  e.tenant_id,\n  e.user_id,\n  e.user_segment,\n  e.user_status,\n  e.value\nfrom fdw_eu.mr_joined_events_repartition e\nwhere e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 1::int)\n  and (0::bigint = 0 or e.tenant_id = 0::bigint)\n  and mod(e.tenant_id, 16::bigint) = 0\n  and e.user_id <= 5::bigint\norder by e.event_id, e.tenant_id, e.user_id\nlimit 100"
+  },
+  "367c9fd50af4e18e1dc1c4208057b9c8d2d17b318061b66345900561de06f55d": {
+    "postavke": {
+      "enable_hashjoin": "off",
+      "enable_mergejoin": "off",
+      "enable_nestloop": "off"
+    },
+    "semantika": "ordered",
+    "sql": "select\n  e.tenant_id,\n  e.user_id,\n  e.user_segment,\n  e.user_status,\n  count(*) as events_count,\n  round(sum(e.value::numeric), 6) as total_value\nfrom fdw_eu.mr_joined_events_repartition e\nwhere e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 7::int)\n  and (0::bigint = 0 or e.tenant_id = 0::bigint)\n  and mod(e.tenant_id, 4::bigint) = 0\n  and e.user_id <= 25::bigint\ngroup by e.tenant_id, e.user_id, e.user_segment, e.user_status\norder by total_value desc, e.tenant_id, e.user_id\nlimit 100"
+  },
+  "48a21978c9595fe4dabf5dbbde46376e6e78373d574b5329b437e10a6258b17d": {
+    "postavke": {
+      "enable_hashjoin": "off",
+      "enable_mergejoin": "off",
+      "enable_nestloop": "off"
+    },
+    "semantika": "ordered",
+    "sql": "with regional_result as (\n  select 'eu'::text as source_region, e.tenant_id, e.user_id,\n         e.user_segment, e.user_status, count(*) as events_count,\n         sum(e.value::numeric) as total_value\n  from fdw_eu.mr_joined_events_repartition e\n  where e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 30::int)\n  and mod(e.tenant_id, 1::bigint) = 0\n  and e.user_id <= 2147483647::bigint\n  group by e.tenant_id, e.user_id, e.user_segment, e.user_status\n  union all\n  select 'us'::text, e.tenant_id, e.user_id,\n         e.user_segment, e.user_status, count(*), sum(e.value::numeric)\n  from fdw_us.mr_joined_events_repartition e\n  where e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 30::int)\n  and mod(e.tenant_id, 1::bigint) = 0\n  and e.user_id <= 2147483647::bigint\n  group by e.tenant_id, e.user_id, e.user_segment, e.user_status\n  union all\n  select 'apac'::text, e.tenant_id, e.user_id,\n         e.user_segment, e.user_status, count(*), sum(e.value::numeric)\n  from fdw_apac.mr_joined_events_repartition e\n  where e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 30::int)\n  and mod(e.tenant_id, 1::bigint) = 0\n  and e.user_id <= 2147483647::bigint\n  group by e.tenant_id, e.user_id, e.user_segment, e.user_status\n)\nselect tenant_id, user_id, user_segment, user_status,\n       sum(events_count)::bigint as events_count,\n       round(sum(total_value), 6) as total_value\nfrom regional_result\ngroup by tenant_id, user_id, user_segment, user_status\norder by total_value desc, tenant_id, user_id\nlimit 100"
+  },
+  "6a3b3a0229d6411fc154d888241625c6d4abaf5645d0602bccfd151b151bb843": {
+    "postavke": {
+      "enable_hashjoin": "off",
+      "enable_mergejoin": "off",
+      "enable_nestloop": "off"
+    },
+    "semantika": "ordered",
+    "sql": "with regional_result as (\n  select * from (\n    select 'eu'::text as source_region, e.event_id, e.tenant_id, e.user_id,\n           e.user_segment, e.user_status, e.value\n    from fdw_eu.mr_joined_events_repartition e\n    where e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 30::int)\n  and mod(e.tenant_id, 1::bigint) = 0\n  and e.user_id <= 2147483647::bigint\n    order by e.event_id, e.tenant_id, e.user_id\n    limit 100\n  ) eu_rows\n  union all\n  select * from (\n    select 'us'::text, e.event_id, e.tenant_id, e.user_id,\n           e.user_segment, e.user_status, e.value\n    from fdw_us.mr_joined_events_repartition e\n    where e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 30::int)\n  and mod(e.tenant_id, 1::bigint) = 0\n  and e.user_id <= 2147483647::bigint\n    order by e.event_id, e.tenant_id, e.user_id\n    limit 100\n  ) us_rows\n  union all\n  select * from (\n    select 'apac'::text, e.event_id, e.tenant_id, e.user_id,\n           e.user_segment, e.user_status, e.value\n    from fdw_apac.mr_joined_events_repartition e\n    where e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 30::int)\n  and mod(e.tenant_id, 1::bigint) = 0\n  and e.user_id <= 2147483647::bigint\n    order by e.event_id, e.tenant_id, e.user_id\n    limit 100\n  ) apac_rows\n)\nselect source_region, event_id, tenant_id, user_id, user_segment, user_status, value\nfrom regional_result\norder by event_id, source_region, tenant_id, user_id\nlimit 100"
+  },
+  "7a0167a9a91d6a52022839a6923447a9e95fe8d9f30ec63fa5c8d5c4e079fdf3": {
+    "postavke": {
+      "enable_hashjoin": "off",
+      "enable_mergejoin": "off",
+      "enable_nestloop": "off"
+    },
+    "semantika": "ordered",
+    "sql": "select\n  e.user_segment,\n  e.user_status,\n  count(*) as events_count,\n  round(sum(e.value::numeric), 6) as total_value\nfrom fdw_eu.mr_joined_events_repartition e\nwhere e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 1::int)\n  and (0::bigint = 0 or e.tenant_id = 0::bigint)\n  and mod(e.tenant_id, 16::bigint) = 0\n  and e.user_id <= 5::bigint\ngroup by e.user_segment, e.user_status\norder by total_value desc, e.user_segment, e.user_status\nlimit 50"
+  },
+  "854398e9996109cb070c3ed9e35721a748b7a5349fff9e6a81cf73f82f161ea3": {
+    "postavke": {
+      "enable_hashjoin": "off",
+      "enable_mergejoin": "off",
+      "enable_nestloop": "off"
+    },
+    "semantika": "ordered",
+    "sql": "select\n  e.tenant_id,\n  e.user_id,\n  e.user_segment,\n  e.user_status,\n  count(*) as events_count,\n  round(sum(e.value::numeric), 6) as total_value\nfrom fdw_eu.mr_joined_events_repartition e\nwhere e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 30::int)\n  and (0::bigint = 0 or e.tenant_id = 0::bigint)\n  and mod(e.tenant_id, 1::bigint) = 0\n  and e.user_id <= 2147483647::bigint\ngroup by e.tenant_id, e.user_id, e.user_segment, e.user_status\norder by total_value desc, e.tenant_id, e.user_id\nlimit 100"
+  },
+  "87391f05d95d81c9a0cac7637b8fa6a5182fedfcdb1d8c5b0b54002b0f037c74": {
+    "postavke": {
+      "enable_hashjoin": "off",
+      "enable_mergejoin": "off",
+      "enable_nestloop": "off"
+    },
+    "semantika": "ordered",
+    "sql": "with regional_result as (\n  select 'eu'::text as source_region, e.user_segment, e.user_status,\n         count(*) as events_count, sum(e.value::numeric) as total_value\n  from fdw_eu.mr_joined_events_repartition e\n  where e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 30::int)\n  and mod(e.tenant_id, 1::bigint) = 0\n  and e.user_id <= 2147483647::bigint\n  group by e.user_segment, e.user_status\n  union all\n  select 'us'::text, e.user_segment, e.user_status,\n         count(*), sum(e.value::numeric)\n  from fdw_us.mr_joined_events_repartition e\n  where e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 30::int)\n  and mod(e.tenant_id, 1::bigint) = 0\n  and e.user_id <= 2147483647::bigint\n  group by e.user_segment, e.user_status\n  union all\n  select 'apac'::text, e.user_segment, e.user_status,\n         count(*), sum(e.value::numeric)\n  from fdw_apac.mr_joined_events_repartition e\n  where e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 30::int)\n  and mod(e.tenant_id, 1::bigint) = 0\n  and e.user_id <= 2147483647::bigint\n  group by e.user_segment, e.user_status\n)\nselect user_segment, user_status,\n       sum(events_count)::bigint as events_count,\n       round(sum(total_value), 6) as total_value\nfrom regional_result\ngroup by user_segment, user_status\norder by total_value desc, user_segment, user_status\nlimit 100"
+  },
+  "87feacca86f11134e59904f15bc46546c6d937c81cc674748c49fd15a6387162": {
+    "postavke": {
+      "enable_hashjoin": "off",
+      "enable_mergejoin": "off",
+      "enable_nestloop": "off"
+    },
+    "semantika": "ordered",
+    "sql": "select\n  e.user_segment,\n  e.user_status,\n  count(*) as events_count,\n  round(sum(e.value::numeric), 6) as total_value\nfrom fdw_eu.mr_joined_events_repartition e\nwhere e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 30::int)\n  and (1::bigint = 0 or e.tenant_id = 1::bigint)\n  and mod(e.tenant_id, 1::bigint) = 0\n  and e.user_id <= 2147483647::bigint\ngroup by e.user_segment, e.user_status\norder by total_value desc, e.user_segment, e.user_status\nlimit 50"
+  },
+  "972fa430eb0903ea7f3aa1b21a17f1b644d7f20a3bd296517750264b792c41d3": {
+    "postavke": {
+      "max_parallel_workers_per_gather": "0",
+      "work_mem": "64MB"
+    },
+    "semantika": "ordered",
+    "sql": "SELECT g1,g2,sum(n)::numeric AS n,sum(total) AS total FROM (SELECT * FROM h1_main_8fe97c2d7f.eu_user_totals_partial UNION ALL SELECT * FROM h1_main_8fe97c2d7f.us_user_totals_partial) q GROUP BY g1,g2 ORDER BY total DESC,g1,g2 LIMIT 50"
+  },
+  "977e0b3dbfc107f39cd816cdc43e67f5e33794696fa93c96ce918025a9bdb3b7": {
+    "postavke": {
+      "max_parallel_workers_per_gather": "0",
+      "work_mem": "64MB"
+    },
+    "semantika": "ordered",
+    "sql": "SELECT g1,g2,sum(n)::numeric AS n,sum(total) AS total FROM (SELECT * FROM h1_main_8fe97c2d7f.eu_active_users_partial UNION ALL SELECT * FROM h1_main_8fe97c2d7f.us_active_users_partial) q GROUP BY g1,g2 ORDER BY total DESC,g1,g2 LIMIT 50"
+  },
+  "9a34ec6ac067aba7664643b228b836957613f00fa58ac6cb2c239aca78fc572c": {
+    "postavke": {
+      "enable_hashjoin": "off",
+      "enable_mergejoin": "off",
+      "enable_nestloop": "off"
+    },
+    "semantika": "unordered_multiset",
+    "sql": "select\n  count(*) as events_count,\n  count(distinct e.tenant_id) as tenant_count,\n  count(distinct e.user_id) as user_count,\n  round(sum(e.value::numeric), 6) as total_value,\n  round(avg(e.value::numeric), 6) as avg_value\nfrom fdw_eu.mr_joined_events_repartition e\nwhere e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 1::int)\n  and (0::bigint = 0 or e.tenant_id = 0::bigint)\n  and mod(e.tenant_id, 16::bigint) = 0\n  and e.user_id <= 5::bigint"
+  },
+  "a8aa660779618cdb3b27d130025cd0338008b92c9ccd8c50eeb0d6ea940a7b5b": {
+    "postavke": {
+      "enable_hashjoin": "off",
+      "enable_mergejoin": "off",
+      "enable_nestloop": "off"
+    },
+    "semantika": "ordered",
+    "sql": "select\n  e.user_segment,\n  e.user_status,\n  count(*) as events_count,\n  round(sum(e.value::numeric), 6) as total_value\nfrom fdw_eu.mr_joined_events_repartition e\nwhere e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 7::int)\n  and (0::bigint = 0 or e.tenant_id = 0::bigint)\n  and mod(e.tenant_id, 4::bigint) = 0\n  and e.user_id <= 25::bigint\ngroup by e.user_segment, e.user_status\norder by total_value desc, e.user_segment, e.user_status\nlimit 50"
+  },
+  "b6f72aa936e421d2775baca51808c0fefb0de8a971543227ace07d8592ac870c": {
+    "postavke": {
+      "enable_hashjoin": "off",
+      "enable_mergejoin": "off",
+      "enable_nestloop": "off"
+    },
+    "semantika": "ordered",
+    "sql": "select\n  e.event_id,\n  e.tenant_id,\n  e.user_id,\n  e.user_segment,\n  e.user_status,\n  e.value\nfrom fdw_eu.mr_joined_events_repartition e\nwhere e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 7::int)\n  and (0::bigint = 0 or e.tenant_id = 0::bigint)\n  and mod(e.tenant_id, 4::bigint) = 0\n  and e.user_id <= 25::bigint\norder by e.event_id, e.tenant_id, e.user_id\nlimit 100"
+  },
+  "bf75933494c22bcd6c871ade062606364879095b6ecc5d844c6e302a6bd650f8": {
+    "postavke": {
+      "enable_hashjoin": "off",
+      "enable_mergejoin": "off",
+      "enable_nestloop": "off"
+    },
+    "semantika": "unordered_multiset",
+    "sql": "select\n  count(*) as events_count,\n  count(distinct e.tenant_id) as tenant_count,\n  count(distinct e.user_id) as user_count,\n  round(sum(e.value::numeric), 6) as total_value,\n  round(avg(e.value::numeric), 6) as avg_value\nfrom fdw_eu.mr_joined_events_repartition e\nwhere e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 30::int)\n  and (0::bigint = 0 or e.tenant_id = 0::bigint)\n  and mod(e.tenant_id, 1::bigint) = 0\n  and e.user_id <= 2147483647::bigint"
+  },
+  "c4bd0ac5418584d90747e16b43737297ce8288b4859959bf897725a4fd7be387": {
+    "postavke": {
+      "enable_hashjoin": "off",
+      "enable_mergejoin": "off",
+      "enable_nestloop": "off"
+    },
+    "semantika": "ordered",
+    "sql": "select\n  e.tenant_id,\n  e.user_id,\n  e.user_segment,\n  e.user_status,\n  count(*) as events_count,\n  round(sum(e.value::numeric), 6) as total_value\nfrom fdw_eu.mr_joined_events_repartition e\nwhere e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 1::int)\n  and (0::bigint = 0 or e.tenant_id = 0::bigint)\n  and mod(e.tenant_id, 16::bigint) = 0\n  and e.user_id <= 5::bigint\ngroup by e.tenant_id, e.user_id, e.user_segment, e.user_status\norder by total_value desc, e.tenant_id, e.user_id\nlimit 100"
+  },
+  "da5c4f0944813cbc433563c591f90dd23ffaa672c5c77dcecee9b4d816b44536": {
+    "postavke": {
+      "enable_hashjoin": "off",
+      "enable_mergejoin": "off",
+      "enable_nestloop": "off"
+    },
+    "semantika": "unordered_multiset",
+    "sql": "select\n  count(*) as events_count,\n  count(distinct e.tenant_id) as tenant_count,\n  count(distinct e.user_id) as user_count,\n  round(sum(e.value::numeric), 6) as total_value,\n  round(avg(e.value::numeric), 6) as avg_value\nfrom fdw_eu.mr_joined_events_repartition e\nwhere e.created_at >= coalesce(\n  to_timestamp(nullif(1782864000, 0)),\n  now()\n) - make_interval(days => 7::int)\n  and (0::bigint = 0 or e.tenant_id = 0::bigint)\n  and mod(e.tenant_id, 4::bigint) = 0\n  and e.user_id <= 25::bigint"
+  }
+}

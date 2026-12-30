@@ -1,0 +1,26 @@
+{
+  "biblioteka_sha256": "0dbddfae0e2ee0578a87ead5a4690707dd1b60b2b493e937b058a2738809208a",
+  "fajlovi": {
+    "DOPUNA-PRIJE-MJERENJA.md": "deb4cf917b0245c9344c5288c71ffbcc67e826919dcca48c1ded3e0676a1d887",
+    "PROTOKOL.md": "adf3fab43c710490e4a17b534b4a852e8683169fa5ea8d86f0eee968bf57b145",
+    "raspored.csv": "5f78b09afddf994a8ff339950a5d0a9255bfb469586d9aa1ab43189a68285586",
+    "skripte/bez_snimanja.py": "be30414e717037788d1ddb29c817918efed2c6453663d55168b3f6eca261ca6e",
+    "skripte/izmjene.py": "918db06d3a0ff72a6e52177f9125b65d57e41aa6e468e7d4a4b0160f39ade459",
+    "skripte/izvrsenje.py": "980afe41bb4b687873666382ae6afe5e34bd17e4bf915baaa80e414eb89adc1b",
+    "skripte/obracun.py": "d07c3fef3d6ead1dc058263fef033388bc122c062544512fd95c9774d8925275",
+    "skripte/ogled.py": "2680c942a7f9d6597a2f0166a79411ad5c01c438928904599061f51309cc9fc5",
+    "skripte/pomoc.py": "5dececa1493279068db97c1c78e591896799f7c1e6ca8a5bd7dd4a5c45ea0d1d",
+    "skripte/stanje.py": "a6e24b399f0668f3996e04e76cb4a72dbafa8d53d757351122bb8b6c58d07549",
+    "sql/1-regionalno-brojanje.sql": "b3b7ce3a871810bd6a96f77519a8c48b7143912c680b3d1b822173a3ed12a190",
+    "sql/2-fdw-tok.sql": "585a82694fb5dc611f622327cbc3a80877514733809caa68a2d04b2d66f17892",
+    "sql/3-gac-obrada.sql": "fb39b82de9298cfb0be0692b859ea7765f77c2d82814e53f1da55969aa0cf839",
+    "sql/4-nekolocirano-spajanje.sql": "057eb57f7db23dddc6a8729d59113d9d3fe2c3f1ebf35a1b779a28ef5bdaf034"
+  },
+  "ocekivani_odgovori": {
+    "1": "event_count\n213670\n",
+    "2": "source_region,event_count,total_value,first_event_at,last_event_at\neu,207046,103711455.100000,1999-12-31 00:00:00+00,2000-01-01 00:00:00+00\nus,6624,3322046.790000,2026-06-30 00:00:00+00,2026-06-30 23:59:50+00\n",
+    "3": "source_region,event_count,total_value,first_event_at,last_event_at,hash_lengths\neu,207046,103711455.100000,1999-12-31 00:00:00+00,2000-01-01 00:00:00+00,6625472\nus,6624,3322046.790000,2026-06-30 00:00:00+00,2026-06-30 23:59:50+00,211968\n",
+    "4": "joined_rows,tenant_count,total_value\n207046,500,103711455.100000\n"
+  },
+  "utc": "2026-12-15T05:25:50Z"
+}

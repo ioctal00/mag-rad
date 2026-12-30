@@ -1,0 +1,934 @@
+{
+  "accuracy": {
+    "regional_statement": {
+      "accuracy": 1.0,
+      "accuracy_status": "applicable",
+      "change_outcomes": {
+        "exact": 76
+      },
+      "exact_changes": 76,
+      "known_changes": 76,
+      "known_unchanged": 290,
+      "reference_coverage": {
+        "comparable": 366
+      }
+    },
+    "worker_statement": {
+      "accuracy": 0.0,
+      "accuracy_status": "applicable",
+      "change_outcomes": {
+        "unresolved_statement_scope": 2689
+      },
+      "exact_changes": 0,
+      "known_changes": 2689,
+      "known_unchanged": 11327,
+      "reference_coverage": {
+        "comparable": 14016,
+        "unknown": 384
+      }
+    },
+    "worker_total": {
+      "accuracy": 1.0,
+      "accuracy_status": "applicable",
+      "change_outcomes": {
+        "exact": 174
+      },
+      "exact_changes": 174,
+      "known_changes": 174,
+      "known_unchanged": 546,
+      "reference_coverage": {
+        "comparable": 720,
+        "unknown": 8
+      }
+    }
+  },
+  "accuracy_by_contrast": {
+    "combined_memory_bits": {
+      "regional_statement": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 19
+        },
+        "exact_changes": 19,
+        "known_changes": 19,
+        "known_unchanged": 41,
+        "reference_coverage": {
+          "comparable": 60
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 673
+        },
+        "exact_changes": 0,
+        "known_changes": 673,
+        "known_unchanged": 1663,
+        "reference_coverage": {
+          "comparable": 2336
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 44
+        },
+        "exact_changes": 44,
+        "known_changes": 44,
+        "known_unchanged": 76,
+        "reference_coverage": {
+          "comparable": 120
+        }
+      }
+    },
+    "memory_bit_swap": {
+      "regional_statement": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 19
+        },
+        "exact_changes": 19,
+        "known_changes": 19,
+        "known_unchanged": 41,
+        "reference_coverage": {
+          "comparable": 60
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 670
+        },
+        "exact_changes": 0,
+        "known_changes": 670,
+        "known_unchanged": 1666,
+        "reference_coverage": {
+          "comparable": 2336
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 42
+        },
+        "exact_changes": 42,
+        "known_changes": 42,
+        "known_unchanged": 78,
+        "reference_coverage": {
+          "comparable": 120
+        }
+      }
+    },
+    "regional_memory_bit": {
+      "regional_statement": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 38
+        },
+        "exact_changes": 38,
+        "known_changes": 38,
+        "known_unchanged": 82,
+        "reference_coverage": {
+          "comparable": 120
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 3
+        },
+        "exact_changes": 0,
+        "known_changes": 3,
+        "known_unchanged": 4669,
+        "reference_coverage": {
+          "comparable": 4672
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 2
+        },
+        "exact_changes": 2,
+        "known_changes": 2,
+        "known_unchanged": 238,
+        "reference_coverage": {
+          "comparable": 240
+        }
+      }
+    },
+    "same_state_repeat": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 6,
+        "reference_coverage": {
+          "comparable": 6
+        }
+      },
+      "worker_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "unknown": 384
+        }
+      },
+      "worker_total": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "unknown": 8
+        }
+      }
+    },
+    "worker_memory_bit": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 120,
+        "reference_coverage": {
+          "comparable": 120
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1343
+        },
+        "exact_changes": 0,
+        "known_changes": 1343,
+        "known_unchanged": 3329,
+        "reference_coverage": {
+          "comparable": 4672
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 86
+        },
+        "exact_changes": 86,
+        "known_changes": 86,
+        "known_unchanged": 154,
+        "reference_coverage": {
+          "comparable": 240
+        }
+      }
+    }
+  },
+  "accuracy_by_family": {
+    "aggregate": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 12,
+        "reference_coverage": {
+          "comparable": 12
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 256
+        },
+        "exact_changes": 0,
+        "known_changes": 256,
+        "known_unchanged": 128,
+        "reference_coverage": {
+          "comparable": 384
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 16
+        },
+        "exact_changes": 16,
+        "known_changes": 16,
+        "known_unchanged": 8,
+        "reference_coverage": {
+          "comparable": 24
+        }
+      }
+    },
+    "coordinator_local_join": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 78,
+        "reference_coverage": {
+          "comparable": 78
+        }
+      },
+      "worker_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 2496,
+        "reference_coverage": {
+          "comparable": 2496
+        }
+      },
+      "worker_total": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 156,
+        "reference_coverage": {
+          "comparable": 156
+        }
+      }
+    },
+    "derived_side_join": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 78,
+        "reference_coverage": {
+          "comparable": 78
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 9
+        },
+        "exact_changes": 0,
+        "known_changes": 9,
+        "known_unchanged": 4983,
+        "reference_coverage": {
+          "comparable": 4992
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 6
+        },
+        "exact_changes": 6,
+        "known_changes": 6,
+        "known_unchanged": 150,
+        "reference_coverage": {
+          "comparable": 156
+        }
+      }
+    },
+    "detail_join": {
+      "regional_statement": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 8
+        },
+        "exact_changes": 8,
+        "known_changes": 8,
+        "known_unchanged": 4,
+        "reference_coverage": {
+          "comparable": 12
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 248
+        },
+        "exact_changes": 0,
+        "known_changes": 248,
+        "known_unchanged": 136,
+        "reference_coverage": {
+          "comparable": 384
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 16
+        },
+        "exact_changes": 16,
+        "known_changes": 16,
+        "known_unchanged": 8,
+        "reference_coverage": {
+          "comparable": 24
+        }
+      }
+    },
+    "existence": {
+      "regional_statement": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 52
+        },
+        "exact_changes": 52,
+        "known_changes": 52,
+        "known_unchanged": 26,
+        "reference_coverage": {
+          "comparable": 78
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 1664
+        },
+        "exact_changes": 0,
+        "known_changes": 1664,
+        "known_unchanged": 832,
+        "reference_coverage": {
+          "comparable": 2496
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 104
+        },
+        "exact_changes": 104,
+        "known_changes": 104,
+        "known_unchanged": 52,
+        "reference_coverage": {
+          "comparable": 156
+        }
+      }
+    },
+    "full_order": {
+      "regional_statement": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 8
+        },
+        "exact_changes": 8,
+        "known_changes": 8,
+        "known_unchanged": 4,
+        "reference_coverage": {
+          "comparable": 12
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 256
+        },
+        "exact_changes": 0,
+        "known_changes": 256,
+        "known_unchanged": 128,
+        "reference_coverage": {
+          "comparable": 384
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 16
+        },
+        "exact_changes": 16,
+        "known_changes": 16,
+        "known_unchanged": 8,
+        "reference_coverage": {
+          "comparable": 24
+        }
+      }
+    },
+    "gac_fdw_multiregion_event_filter_summary": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 2,
+        "reference_coverage": {
+          "comparable": 2
+        }
+      },
+      "worker_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "unknown": 128
+        }
+      },
+      "worker_total": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "unknown": 4
+        }
+      }
+    },
+    "gac_fdw_multiregion_global_user_join": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 4,
+        "reference_coverage": {
+          "comparable": 4
+        }
+      },
+      "worker_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "unknown": 256
+        }
+      },
+      "worker_total": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "unknown": 4
+        }
+      }
+    },
+    "ordered_per_entity": {
+      "regional_statement": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 8
+        },
+        "exact_changes": 8,
+        "known_changes": 8,
+        "known_unchanged": 4,
+        "reference_coverage": {
+          "comparable": 12
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 256
+        },
+        "exact_changes": 0,
+        "known_changes": 256,
+        "known_unchanged": 128,
+        "reference_coverage": {
+          "comparable": 384
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 16
+        },
+        "exact_changes": 16,
+        "known_changes": 16,
+        "known_unchanged": 8,
+        "reference_coverage": {
+          "comparable": 24
+        }
+      }
+    },
+    "ordered_statistic": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 78,
+        "reference_coverage": {
+          "comparable": 78
+        }
+      },
+      "worker_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 2496,
+        "reference_coverage": {
+          "comparable": 2496
+        }
+      },
+      "worker_total": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 156,
+        "reference_coverage": {
+          "comparable": 156
+        }
+      }
+    }
+  },
+  "accuracy_by_population": {
+    "main_corpus": {
+      "regional_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 6,
+        "reference_coverage": {
+          "comparable": 6
+        }
+      },
+      "worker_statement": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "unknown": 384
+        }
+      },
+      "worker_total": {
+        "accuracy": null,
+        "accuracy_status": "not_applicable",
+        "change_outcomes": {},
+        "exact_changes": 0,
+        "known_changes": 0,
+        "known_unchanged": 0,
+        "reference_coverage": {
+          "unknown": 8
+        }
+      }
+    },
+    "reference_mixture": {
+      "regional_statement": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 76
+        },
+        "exact_changes": 76,
+        "known_changes": 76,
+        "known_unchanged": 284,
+        "reference_coverage": {
+          "comparable": 360
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2689
+        },
+        "exact_changes": 0,
+        "known_changes": 2689,
+        "known_unchanged": 11327,
+        "reference_coverage": {
+          "comparable": 14016
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 174
+        },
+        "exact_changes": 174,
+        "known_changes": 174,
+        "known_unchanged": 546,
+        "reference_coverage": {
+          "comparable": 720
+        }
+      }
+    }
+  },
+  "accuracy_by_repetition": {
+    "None": {
+      "regional_statement": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 76
+        },
+        "exact_changes": 76,
+        "known_changes": 76,
+        "known_unchanged": 290,
+        "reference_coverage": {
+          "comparable": 366
+        }
+      },
+      "worker_statement": {
+        "accuracy": 0.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "unresolved_statement_scope": 2689
+        },
+        "exact_changes": 0,
+        "known_changes": 2689,
+        "known_unchanged": 11327,
+        "reference_coverage": {
+          "comparable": 14016,
+          "unknown": 384
+        }
+      },
+      "worker_total": {
+        "accuracy": 1.0,
+        "accuracy_status": "applicable",
+        "change_outcomes": {
+          "exact": 174
+        },
+        "exact_changes": 174,
+        "known_changes": 174,
+        "known_unchanged": 546,
+        "reference_coverage": {
+          "comparable": 720,
+          "unknown": 8
+        }
+      }
+    }
+  },
+  "by_contrast": {
+    "combined_memory_bits": {
+      "regional_statement:exact": 19,
+      "regional_statement:exact_unchanged": 41,
+      "worker_statement:statement_scope_not_reported": 1663,
+      "worker_statement:unresolved_statement_scope": 673,
+      "worker_total:exact": 44,
+      "worker_total:exact_unchanged": 76
+    },
+    "memory_bit_swap": {
+      "regional_statement:exact": 19,
+      "regional_statement:exact_unchanged": 41,
+      "worker_statement:statement_scope_not_reported": 1666,
+      "worker_statement:unresolved_statement_scope": 670,
+      "worker_total:exact": 42,
+      "worker_total:exact_unchanged": 78
+    },
+    "regional_memory_bit": {
+      "regional_statement:exact": 38,
+      "regional_statement:exact_unchanged": 82,
+      "worker_statement:statement_scope_not_reported": 4669,
+      "worker_statement:unresolved_statement_scope": 3,
+      "worker_total:exact": 2,
+      "worker_total:exact_unchanged": 238
+    },
+    "same_state_repeat": {
+      "regional_statement:exact_unchanged": 6,
+      "worker_statement:reference_unavailable": 384,
+      "worker_total:reference_unavailable": 8
+    },
+    "worker_memory_bit": {
+      "regional_statement:exact_unchanged": 120,
+      "worker_statement:statement_scope_not_reported": 3329,
+      "worker_statement:unresolved_statement_scope": 1343,
+      "worker_total:exact": 86,
+      "worker_total:exact_unchanged": 154
+    }
+  },
+  "by_family": {
+    "aggregate": {
+      "regional_statement:exact_unchanged": 12,
+      "worker_statement:statement_scope_not_reported": 128,
+      "worker_statement:unresolved_statement_scope": 256,
+      "worker_total:exact": 16,
+      "worker_total:exact_unchanged": 8
+    },
+    "coordinator_local_join": {
+      "regional_statement:exact_unchanged": 78,
+      "worker_statement:statement_scope_not_reported": 2496,
+      "worker_total:exact_unchanged": 156
+    },
+    "derived_side_join": {
+      "regional_statement:exact_unchanged": 78,
+      "worker_statement:statement_scope_not_reported": 4983,
+      "worker_statement:unresolved_statement_scope": 9,
+      "worker_total:exact": 6,
+      "worker_total:exact_unchanged": 150
+    },
+    "detail_join": {
+      "regional_statement:exact": 8,
+      "regional_statement:exact_unchanged": 4,
+      "worker_statement:statement_scope_not_reported": 136,
+      "worker_statement:unresolved_statement_scope": 248,
+      "worker_total:exact": 16,
+      "worker_total:exact_unchanged": 8
+    },
+    "existence": {
+      "regional_statement:exact": 52,
+      "regional_statement:exact_unchanged": 26,
+      "worker_statement:statement_scope_not_reported": 832,
+      "worker_statement:unresolved_statement_scope": 1664,
+      "worker_total:exact": 104,
+      "worker_total:exact_unchanged": 52
+    },
+    "full_order": {
+      "regional_statement:exact": 8,
+      "regional_statement:exact_unchanged": 4,
+      "worker_statement:statement_scope_not_reported": 128,
+      "worker_statement:unresolved_statement_scope": 256,
+      "worker_total:exact": 16,
+      "worker_total:exact_unchanged": 8
+    },
+    "gac_fdw_multiregion_event_filter_summary": {
+      "regional_statement:exact_unchanged": 2,
+      "worker_statement:reference_unavailable": 128,
+      "worker_total:reference_unavailable": 4
+    },
+    "gac_fdw_multiregion_global_user_join": {
+      "regional_statement:exact_unchanged": 4,
+      "worker_statement:reference_unavailable": 256,
+      "worker_total:reference_unavailable": 4
+    },
+    "ordered_per_entity": {
+      "regional_statement:exact": 8,
+      "regional_statement:exact_unchanged": 4,
+      "worker_statement:statement_scope_not_reported": 128,
+      "worker_statement:unresolved_statement_scope": 256,
+      "worker_total:exact": 16,
+      "worker_total:exact_unchanged": 8
+    },
+    "ordered_statistic": {
+      "regional_statement:exact_unchanged": 78,
+      "worker_statement:statement_scope_not_reported": 2496,
+      "worker_total:exact_unchanged": 156
+    }
+  },
+  "claims": {
+    "exact": 250,
+    "exact_unchanged": 836,
+    "superseded_channel": 366,
+    "uncheckable_claim": 8
+  },
+  "claims_by_population": {
+    "main_corpus": {
+      "exact_unchanged": 6,
+      "superseded_channel": 6,
+      "uncheckable_claim": 8
+    },
+    "reference_mixture": {
+      "exact": 250,
+      "exact_unchanged": 830,
+      "superseded_channel": 360
+    }
+  },
+  "claims_by_resolution": {
+    "regional_statement": {
+      "exact": 76,
+      "exact_unchanged": 290,
+      "superseded_channel": 366
+    },
+    "worker_statement": {},
+    "worker_total": {
+      "exact": 174,
+      "exact_unchanged": 546,
+      "uncheckable_claim": 8
+    }
+  },
+  "counts": {
+    "pairs_evaluated": 362,
+    "pairs_reference_unavailable": 750,
+    "regional_statement:exact": 76,
+    "regional_statement:exact_unchanged": 290,
+    "worker_statement:reference_unavailable": 384,
+    "worker_statement:statement_scope_not_reported": 11327,
+    "worker_statement:unresolved_statement_scope": 2689,
+    "worker_total:exact": 174,
+    "worker_total:exact_unchanged": 546,
+    "worker_total:reference_unavailable": 8
+  },
+  "distinct_states_evaluated": 242,
+  "families_evaluated": [
+    "aggregate",
+    "coordinator_local_join",
+    "derived_side_join",
+    "detail_join",
+    "existence",
+    "full_order",
+    "gac_fdw_multiregion_event_filter_summary",
+    "gac_fdw_multiregion_global_user_join",
+    "ordered_per_entity",
+    "ordered_statistic"
+  ],
+  "limits": [
+    "Retrospective source-reference validation.",
+    "Worker totals are not individual worker statement localization.",
+    "Shared endpoints and roots are not independent experimental samples."
+  ],
+  "pair_coverage_by_population": {
+    "main_corpus": {
+      "evaluated": 2,
+      "reference_unavailable": 750
+    },
+    "reference_mixture": {
+      "evaluated": 360
+    }
+  },
+  "pairs_planned": 1112,
+  "reported_claim_count": 1460,
+  "result_signature_compatibility": {
+    "equal": 360,
+    "unavailable": 752
+  },
+  "source_captures_evaluated": 244
+}

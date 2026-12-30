@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ioctal00.github.io/citracer/schemas/trace-diff-result-v1.json",
+  "title": "Citracer typed trace diff result",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["schema_version", "diff_id", "transition_manifest", "before", "after", "construction_status", "comparability", "alignment", "context_diff", "outcome", "semantic_analysis", "changes", "change_count", "changes_sha256", "changes_truncated", "views", "interpretation"],
+  "properties": {
+    "schema_version": {"const": "citracer-trace-diff-result-v1"},
+    "diff_id": {"type": "string", "minLength": 1},
+    "transition_manifest": {"$ref": "transition-manifest.schema.json"},
+    "before": {"type": "object"},
+    "after": {"type": "object"},
+    "construction_status": {
+      "type": "object",
+      "required": ["status", "limitations", "warnings"],
+      "properties": {
+        "status": {"enum": ["complete", "partial"]},
+        "limitations": {"type": "array", "items": {"type": "string"}},
+        "warnings": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "comparability": {
+      "type": "object",
+      "required": ["level", "performance_comparable", "mechanism_comparable", "context_availability", "limitations"],
+      "properties": {
+        "level": {"enum": ["exact", "structural", "semantic_stage", "mechanism", "outcome_only"]},
+        "performance_comparable": {"type": "boolean"},
+        "mechanism_comparable": {"type": "boolean"},
+        "context_availability": {"enum": ["observed", "partial", "unavailable"]},
+        "limitations": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "alignment": {
+      "type": "object",
+      "required": ["level", "same_plan_fingerprint", "scopes", "levels"],
+      "properties": {
+        "level": {"enum": ["identity_exact", "path_exact", "structural", "semantic_stage", "mechanism", "unmatched"]},
+        "same_sql": {"type": ["boolean", "null"]},
+        "same_plan_fingerprint": {"type": "boolean"},
+        "scopes": {
+          "type": "object",
+          "required": ["operators", "distributed_stages", "task_placement", "mechanisms"],
+          "properties": {
+            "operators": {"$ref": "#/$defs/alignmentScope"},
+            "distributed_stages": {"$ref": "#/$defs/alignmentScope"},
+            "task_placement": {"$ref": "#/$defs/alignmentScope"},
+            "mechanisms": {"type": "object"}
+          }
+        }
+      }
+    },
+    "context_diff": {"type": "object"},
+    "outcome": {"type": "object"},
+    "semantic_analysis": {
+      "type": "object",
+      "required": ["schema_version", "analysis_id", "observations", "observation_count", "qualitative_transition_signature", "quantitative_transition_vector"],
+      "properties": {
+        "schema_version": {"const": "citracer-transition-analysis-v1"},
+        "analysis_id": {"type": "string", "minLength": 1},
+        "observations": {"type": "array", "items": {"$ref": "#/$defs/semanticObservation"}},
+        "observation_count": {"type": "integer", "minimum": 0},
+        "qualitative_transition_signature": {"type": "object"},
+        "quantitative_transition_vector": {"type": "object"}
+      }
+    },
+    "changes": {"type": "array", "items": {"type": "object", "required": ["change_id", "type", "scope", "alignment_level", "measurement_kind", "evidence_refs"]}},
+    "change_count": {"type": "integer", "minimum": 0},
+    "changes_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "changes_truncated": {"type": "boolean"},
+    "views": {
+      "type": "object",
+      "required": ["temporal", "structural", "data_flow", "placement", "resources", "outcome_context", "regime"]
+    },
+    "interpretation": {"type": "object"}
+  },
+  "$defs": {
+    "alignmentScope": {
+      "type": "object",
+      "required": ["level", "before_count", "after_count", "matched_count", "coverage", "evidence_basis"],
+      "properties": {
+        "level": {"enum": ["identity_exact", "path_exact", "structural", "semantic_stage", "mechanism", "unmatched"]},
+        "before_count": {"type": "integer", "minimum": 0},
+        "after_count": {"type": "integer", "minimum": 0},
+        "matched_count": {"type": "integer", "minimum": 0},
+        "coverage": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "evidence_basis": {"type": "string"}
+      }
+    },
+    "semanticObservation": {
+      "type": "object",
+      "required": ["observation_id", "rule_id", "rule_version", "category", "phenomenon", "scope", "priority", "direction", "alignment_level", "supporting_change_ids", "summary"],
+      "properties": {
+        "observation_id": {"type": "string", "minLength": 1},
+        "rule_id": {"type": "string", "minLength": 1},
+        "rule_version": {"type": "string", "minLength": 1},
+        "category": {"type": "string", "minLength": 1},
+        "phenomenon": {"type": "string", "minLength": 1},
+        "scope": {"type": "string", "minLength": 1},
+        "priority": {"type": "integer"},
+        "direction": {"type": "string", "minLength": 1},
+        "alignment_level": {"enum": ["identity_exact", "path_exact", "structural", "semantic_stage", "mechanism", "unmatched"]},
+        "supporting_change_ids": {"type": "array", "items": {"type": "string"}},
+        "summary": {"type": "object"}
+      }
+    }
+  }
+}

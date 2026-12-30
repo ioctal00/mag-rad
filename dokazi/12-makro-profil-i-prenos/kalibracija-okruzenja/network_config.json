@@ -1,0 +1,3980 @@
+{
+  "format_version": 1,
+  "inventory_sha256": "a8884bd7722ee63bab4647423db96e1eb3ca12e899e00f97c0f5db16f0f122a9",
+  "source_commit": "395ad04549a53862f4fb8ad6e2d3003467969360",
+  "scope": "Main installation, probe traffic only; regional names are logical.",
+  "node_aliases": [
+    "apac-coord-1",
+    "apac-worker-1",
+    "apac-worker-2",
+    "eu-coord-1",
+    "eu-worker-1",
+    "eu-worker-2",
+    "us-coord-1",
+    "us-worker-1",
+    "us-worker-2",
+    "eu-analytics-1"
+  ],
+  "target": [
+    "eu-analytics-1",
+    "eu-coord-1"
+  ],
+  "control": [
+    "eu-analytics-1",
+    "apac-coord-1"
+  ],
+  "protocol": {
+    "timing": "See start_utc/end_utc in each raw record. Serial, two consecutive repetitions per direction per phase.",
+    "icmp": "IPv4 echo with 93-byte payload, 16 probes spaced 65 ms per repetition; rounded ping output; RTT includes both paths.",
+    "jitter": "RTT sample standard deviation in ms (n-1); UDP jitter_ms separately from iperf3 end.sum (receiver interarrival variation).",
+    "udp": "One IPv4 UDP stream, 2 s, 1 Mbit/s offered, 1000 byte payload. Loss from iperf3 end.sum.",
+    "tcp": "Single unidirectional IPv4 iperf3 data stream, 2 s, no omitted warmup; receiver payload bits/s divided by 1e6.",
+    "direction": "Source sends bulk data or initiates ping. TCP ACKs take reverse path.",
+    "one_way": "No synchronized timestamps. Half median RTT is a symmetry heuristic, including in asymmetric profiles.",
+    "uncertainty": "Two throughput repetitions; observed min and max, no confidence interval or sustained-capacity estimate.",
+    "isolation": "GAC egress IPv4 to EU coordinator, iperf3 TCP/UDP source or destination probe port, or ICMP datagrams of 121 bytes. A concurrent packet matching those same selectors would also qualify. No SQL workload generated or traced. Temporary peer-scoped input rules permit iperf3.",
+    "probe_port": 48371
+  },
+  "coverage": {
+    "baseline_directed": 24,
+    "other_phases_directed": 4,
+    "excluded": "Interregional worker pairs, web portal and SQL traffic outside panel."
+  },
+  "profiles": [
+    {
+      "id": "baseline",
+      "configured_netem": {
+        "egress": null,
+        "delay_ms": 0,
+        "variation_ms": 0,
+        "distribution": null,
+        "rate_mbit_s": null,
+        "intentional_loss_pct": 0
+      },
+      "branch_counters": [],
+      "directions": [
+        {
+          "source": "eu-analytics-1",
+          "destination": "apac-coord-1",
+          "source_ip": "10.7.144.3",
+          "destination_ip": "10.7.144.12",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.248,
+          "rtt_ms": {
+            "median": 0.496,
+            "min": 0.409,
+            "max": 0.65,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.06389378156425432,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1573.1186767738402,
+            "min": 1452.8858265541448,
+            "max": 1693.3515269935356,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.506,
+                0.459,
+                0.484,
+                0.462,
+                0.549,
+                0.536,
+                0.633,
+                0.551,
+                0.65,
+                0.57,
+                0.5,
+                0.473,
+                0.431,
+                0.42,
+                0.482,
+                0.512
+              ],
+              "median_rtt_ms": 0.503,
+              "rtt_sample_sd_ms": 0.06541750530248001,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.03378833824623323,
+              "tcp_receiver_mbps": 1693.3515269935356,
+              "tcp_receiver_seconds": 2.044082,
+              "raw": {
+                "ping": "raw/baseline-eu-analytics-1-apac-coord-1-1-ping__eu-analytics-1.json",
+                "tcp": "raw/baseline-eu-analytics-1-apac-coord-1-1-tcp__eu-analytics-1.json",
+                "udp": "raw/baseline-eu-analytics-1-apac-coord-1-1-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:22:52.340080+00:00",
+              "end_utc": "2026-12-03T23:22:58.130386+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.472,
+                0.427,
+                0.501,
+                0.492,
+                0.426,
+                0.52,
+                0.409,
+                0.488,
+                0.436,
+                0.424,
+                0.409,
+                0.535,
+                0.507,
+                0.599,
+                0.535,
+                0.592
+              ],
+              "median_rtt_ms": 0.49,
+              "rtt_sample_sd_ms": 0.061181151781683006,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.03585843772189466,
+              "tcp_receiver_mbps": 1452.8858265541448,
+              "tcp_receiver_seconds": 2.045353,
+              "raw": {
+                "ping": "raw/baseline-eu-analytics-1-apac-coord-1-2-ping__eu-analytics-1.json",
+                "tcp": "raw/baseline-eu-analytics-1-apac-coord-1-2-tcp__eu-analytics-1.json",
+                "udp": "raw/baseline-eu-analytics-1-apac-coord-1-2-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:22:58.131124+00:00",
+              "end_utc": "2026-12-03T23:23:03.914059+00:00"
+            }
+          ]
+        },
+        {
+          "source": "apac-coord-1",
+          "destination": "eu-analytics-1",
+          "source_ip": "10.7.144.12",
+          "destination_ip": "10.7.144.3",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.2345,
+          "rtt_ms": {
+            "median": 0.469,
+            "min": 0.363,
+            "max": 0.672,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.06626459060268867,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1420.9181987323987,
+            "min": 1397.8433857286248,
+            "max": 1443.9930117361725,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.581,
+                0.385,
+                0.456,
+                0.554,
+                0.491,
+                0.425,
+                0.496,
+                0.47,
+                0.575,
+                0.536,
+                0.672,
+                0.46,
+                0.39,
+                0.528,
+                0.544,
+                0.43
+              ],
+              "median_rtt_ms": 0.4935,
+              "rtt_sample_sd_ms": 0.07706358305537923,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.0398324116892882,
+              "tcp_receiver_mbps": 1443.9930117361725,
+              "tcp_receiver_seconds": 2.043426,
+              "raw": {
+                "ping": "raw/baseline-apac-coord-1-eu-analytics-1-1-ping__apac-coord-1.json",
+                "tcp": "raw/baseline-apac-coord-1-eu-analytics-1-1-tcp__apac-coord-1.json",
+                "udp": "raw/baseline-apac-coord-1-eu-analytics-1-1-udp__apac-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:23:04.799412+00:00",
+              "end_utc": "2026-12-03T23:23:10.567973+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.456,
+                0.471,
+                0.485,
+                0.494,
+                0.37,
+                0.424,
+                0.492,
+                0.408,
+                0.472,
+                0.438,
+                0.471,
+                0.459,
+                0.441,
+                0.363,
+                0.421,
+                0.468
+              ],
+              "median_rtt_ms": 0.4575,
+              "rtt_sample_sd_ms": 0.03993865087022011,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.022436609632117917,
+              "tcp_receiver_mbps": 1397.8433857286248,
+              "tcp_receiver_seconds": 2.043377,
+              "raw": {
+                "ping": "raw/baseline-apac-coord-1-eu-analytics-1-2-ping__apac-coord-1.json",
+                "tcp": "raw/baseline-apac-coord-1-eu-analytics-1-2-tcp__apac-coord-1.json",
+                "udp": "raw/baseline-apac-coord-1-eu-analytics-1-2-udp__apac-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:23:10.568750+00:00",
+              "end_utc": "2026-12-03T23:23:16.335796+00:00"
+            }
+          ]
+        },
+        {
+          "source": "apac-coord-1",
+          "destination": "apac-worker-1",
+          "source_ip": "10.7.144.12",
+          "destination_ip": "10.7.144.10",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.24825,
+          "rtt_ms": {
+            "median": 0.4965,
+            "min": 0.348,
+            "max": 0.61,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.06312927564568113,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1350.2932145816317,
+            "min": 1338.2154228892268,
+            "max": 1362.3710062740367,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.348,
+                0.459,
+                0.458,
+                0.384,
+                0.352,
+                0.555,
+                0.53,
+                0.524,
+                0.517,
+                0.44,
+                0.545,
+                0.535,
+                0.526,
+                0.546,
+                0.454,
+                0.478
+              ],
+              "median_rtt_ms": 0.4975,
+              "rtt_sample_sd_ms": 0.06895816968762054,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.043463308425994,
+              "tcp_receiver_mbps": 1338.2154228892268,
+              "tcp_receiver_seconds": 2.041965,
+              "raw": {
+                "ping": "raw/baseline-apac-coord-1-apac-worker-1-1-ping__apac-coord-1.json",
+                "tcp": "raw/baseline-apac-coord-1-apac-worker-1-1-tcp__apac-coord-1.json",
+                "udp": "raw/baseline-apac-coord-1-apac-worker-1-1-udp__apac-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:23:17.217856+00:00",
+              "end_utc": "2026-12-03T23:23:22.975548+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.4,
+                0.528,
+                0.468,
+                0.476,
+                0.522,
+                0.555,
+                0.446,
+                0.563,
+                0.419,
+                0.448,
+                0.546,
+                0.61,
+                0.485,
+                0.465,
+                0.508,
+                0.535
+              ],
+              "median_rtt_ms": 0.4965,
+              "rtt_sample_sd_ms": 0.05712894771187954,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.037420176599122085,
+              "tcp_receiver_mbps": 1362.3710062740367,
+              "tcp_receiver_seconds": 2.042704,
+              "raw": {
+                "ping": "raw/baseline-apac-coord-1-apac-worker-1-2-ping__apac-coord-1.json",
+                "tcp": "raw/baseline-apac-coord-1-apac-worker-1-2-tcp__apac-coord-1.json",
+                "udp": "raw/baseline-apac-coord-1-apac-worker-1-2-udp__apac-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:23:22.976451+00:00",
+              "end_utc": "2026-12-03T23:23:28.739449+00:00"
+            }
+          ]
+        },
+        {
+          "source": "apac-worker-1",
+          "destination": "apac-coord-1",
+          "source_ip": "10.7.144.10",
+          "destination_ip": "10.7.144.12",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.24875,
+          "rtt_ms": {
+            "median": 0.4975,
+            "min": 0.393,
+            "max": 0.73,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.08029857965843039,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1896.5280892506034,
+            "min": 1891.3929035598794,
+            "max": 1901.6632749413272,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.535,
+                0.73,
+                0.466,
+                0.604,
+                0.4,
+                0.424,
+                0.547,
+                0.619,
+                0.446,
+                0.465,
+                0.428,
+                0.591,
+                0.464,
+                0.499,
+                0.56,
+                0.453
+              ],
+              "median_rtt_ms": 0.48250000000000004,
+              "rtt_sample_sd_ms": 0.08930096584024161,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.038503263922776025,
+              "tcp_receiver_mbps": 1901.6632749413272,
+              "tcp_receiver_seconds": 2.041832,
+              "raw": {
+                "ping": "raw/baseline-apac-worker-1-apac-coord-1-1-ping__apac-worker-1.json",
+                "tcp": "raw/baseline-apac-worker-1-apac-coord-1-1-tcp__apac-worker-1.json",
+                "udp": "raw/baseline-apac-worker-1-apac-coord-1-1-udp__apac-worker-1.json"
+              },
+              "start_utc": "2026-12-03T23:23:29.603032+00:00",
+              "end_utc": "2026-12-03T23:23:35.352965+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.423,
+                0.625,
+                0.508,
+                0.496,
+                0.54,
+                0.54,
+                0.554,
+                0.471,
+                0.422,
+                0.555,
+                0.461,
+                0.652,
+                0.583,
+                0.479,
+                0.393,
+                0.47
+              ],
+              "median_rtt_ms": 0.502,
+              "rtt_sample_sd_ms": 0.07310038759587166,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.03643977707182132,
+              "tcp_receiver_mbps": 1891.3929035598794,
+              "tcp_receiver_seconds": 2.041277,
+              "raw": {
+                "ping": "raw/baseline-apac-worker-1-apac-coord-1-2-ping__apac-worker-1.json",
+                "tcp": "raw/baseline-apac-worker-1-apac-coord-1-2-tcp__apac-worker-1.json",
+                "udp": "raw/baseline-apac-worker-1-apac-coord-1-2-udp__apac-worker-1.json"
+              },
+              "start_utc": "2026-12-03T23:23:35.354487+00:00",
+              "end_utc": "2026-12-03T23:23:41.107510+00:00"
+            }
+          ]
+        },
+        {
+          "source": "apac-coord-1",
+          "destination": "apac-worker-2",
+          "source_ip": "10.7.144.12",
+          "destination_ip": "10.7.144.11",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.21275,
+          "rtt_ms": {
+            "median": 0.4255,
+            "min": 0.336,
+            "max": 0.492,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.04430292306310593,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1340.5131273895931,
+            "min": 1336.9249604684296,
+            "max": 1344.1012943107569,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.409,
+                0.441,
+                0.46,
+                0.46,
+                0.445,
+                0.456,
+                0.47,
+                0.399,
+                0.346,
+                0.392,
+                0.355,
+                0.381,
+                0.446,
+                0.408,
+                0.406,
+                0.423
+              ],
+              "median_rtt_ms": 0.416,
+              "rtt_sample_sd_ms": 0.03796659716118894,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.03207777037979193,
+              "tcp_receiver_mbps": 1336.9249604684296,
+              "tcp_receiver_seconds": 2.043936,
+              "raw": {
+                "ping": "raw/baseline-apac-coord-1-apac-worker-2-1-ping__apac-coord-1.json",
+                "tcp": "raw/baseline-apac-coord-1-apac-worker-2-1-tcp__apac-coord-1.json",
+                "udp": "raw/baseline-apac-coord-1-apac-worker-2-1-udp__apac-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:23:43.164313+00:00",
+              "end_utc": "2026-12-03T23:23:48.934187+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.385,
+                0.491,
+                0.477,
+                0.492,
+                0.43,
+                0.336,
+                0.474,
+                0.43,
+                0.385,
+                0.406,
+                0.392,
+                0.357,
+                0.487,
+                0.367,
+                0.449,
+                0.428
+              ],
+              "median_rtt_ms": 0.429,
+              "rtt_sample_sd_ms": 0.05097433994995259,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.0241702639574143,
+              "tcp_receiver_mbps": 1344.1012943107569,
+              "tcp_receiver_seconds": 2.043945,
+              "raw": {
+                "ping": "raw/baseline-apac-coord-1-apac-worker-2-2-ping__apac-coord-1.json",
+                "tcp": "raw/baseline-apac-coord-1-apac-worker-2-2-tcp__apac-coord-1.json",
+                "udp": "raw/baseline-apac-coord-1-apac-worker-2-2-udp__apac-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:23:48.935149+00:00",
+              "end_utc": "2026-12-03T23:23:54.698175+00:00"
+            }
+          ]
+        },
+        {
+          "source": "apac-worker-2",
+          "destination": "apac-coord-1",
+          "source_ip": "10.7.144.11",
+          "destination_ip": "10.7.144.12",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.2145,
+          "rtt_ms": {
+            "median": 0.429,
+            "min": 0.311,
+            "max": 0.518,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.03788522565038573,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1464.2802310948646,
+            "min": 1454.6330088273073,
+            "max": 1473.9274533624216,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.41,
+                0.399,
+                0.463,
+                0.311,
+                0.486,
+                0.405,
+                0.437,
+                0.414,
+                0.428,
+                0.448,
+                0.404,
+                0.414,
+                0.446,
+                0.403,
+                0.432,
+                0.409
+              ],
+              "median_rtt_ms": 0.414,
+              "rtt_sample_sd_ms": 0.03789409584618691,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.020681948436310868,
+              "tcp_receiver_mbps": 1454.6330088273073,
+              "tcp_receiver_seconds": 2.044338,
+              "raw": {
+                "ping": "raw/baseline-apac-worker-2-apac-coord-1-1-ping__apac-worker-2.json",
+                "tcp": "raw/baseline-apac-worker-2-apac-coord-1-1-tcp__apac-worker-2.json",
+                "udp": "raw/baseline-apac-worker-2-apac-coord-1-1-udp__apac-worker-2.json"
+              },
+              "start_utc": "2026-12-03T23:23:55.594870+00:00",
+              "end_utc": "2026-12-03T23:24:01.369787+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.439,
+                0.518,
+                0.456,
+                0.441,
+                0.43,
+                0.393,
+                0.407,
+                0.414,
+                0.393,
+                0.488,
+                0.419,
+                0.459,
+                0.489,
+                0.418,
+                0.433,
+                0.462
+              ],
+              "median_rtt_ms": 0.436,
+              "rtt_sample_sd_ms": 0.03570848405257963,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.025621723904364156,
+              "tcp_receiver_mbps": 1473.9274533624216,
+              "tcp_receiver_seconds": 2.043899,
+              "raw": {
+                "ping": "raw/baseline-apac-worker-2-apac-coord-1-2-ping__apac-worker-2.json",
+                "tcp": "raw/baseline-apac-worker-2-apac-coord-1-2-tcp__apac-worker-2.json",
+                "udp": "raw/baseline-apac-worker-2-apac-coord-1-2-udp__apac-worker-2.json"
+              },
+              "start_utc": "2026-12-03T23:24:01.370904+00:00",
+              "end_utc": "2026-12-03T23:24:07.134078+00:00"
+            }
+          ]
+        },
+        {
+          "source": "apac-worker-1",
+          "destination": "apac-worker-2",
+          "source_ip": "10.7.144.10",
+          "destination_ip": "10.7.144.11",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.223,
+          "rtt_ms": {
+            "median": 0.446,
+            "min": 0.293,
+            "max": 0.568,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.047239512831745475,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1904.7242852410593,
+            "min": 1871.88749699328,
+            "max": 1937.5610734888387,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.454,
+                0.382,
+                0.456,
+                0.465,
+                0.48,
+                0.426,
+                0.431,
+                0.446,
+                0.477,
+                0.448,
+                0.439,
+                0.387,
+                0.464,
+                0.568,
+                0.496,
+                0.447
+              ],
+              "median_rtt_ms": 0.451,
+              "rtt_sample_sd_ms": 0.04285615475051394,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.0249789542655597,
+              "tcp_receiver_mbps": 1871.88749699328,
+              "tcp_receiver_seconds": 2.041261,
+              "raw": {
+                "ping": "raw/baseline-apac-worker-1-apac-worker-2-1-ping__apac-worker-1.json",
+                "tcp": "raw/baseline-apac-worker-1-apac-worker-2-1-tcp__apac-worker-1.json",
+                "udp": "raw/baseline-apac-worker-1-apac-worker-2-1-udp__apac-worker-1.json"
+              },
+              "start_utc": "2026-12-03T23:24:08.033481+00:00",
+              "end_utc": "2026-12-03T23:24:13.782774+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.393,
+                0.293,
+                0.409,
+                0.407,
+                0.415,
+                0.446,
+                0.424,
+                0.467,
+                0.478,
+                0.419,
+                0.417,
+                0.465,
+                0.467,
+                0.418,
+                0.491,
+                0.376
+              ],
+              "median_rtt_ms": 0.4185,
+              "rtt_sample_sd_ms": 0.04788802042264851,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.034244831867982314,
+              "tcp_receiver_mbps": 1937.5610734888387,
+              "tcp_receiver_seconds": 2.041344,
+              "raw": {
+                "ping": "raw/baseline-apac-worker-1-apac-worker-2-2-ping__apac-worker-1.json",
+                "tcp": "raw/baseline-apac-worker-1-apac-worker-2-2-tcp__apac-worker-1.json",
+                "udp": "raw/baseline-apac-worker-1-apac-worker-2-2-udp__apac-worker-1.json"
+              },
+              "start_utc": "2026-12-03T23:24:13.784061+00:00",
+              "end_utc": "2026-12-03T23:24:19.530436+00:00"
+            }
+          ]
+        },
+        {
+          "source": "apac-worker-2",
+          "destination": "apac-worker-1",
+          "source_ip": "10.7.144.11",
+          "destination_ip": "10.7.144.10",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.2215,
+          "rtt_ms": {
+            "median": 0.443,
+            "min": 0.371,
+            "max": 0.512,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.029990791597508084,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1325.9856987680423,
+            "min": 1233.2991453326404,
+            "max": 1418.6722522034445,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.512,
+                0.436,
+                0.446,
+                0.508,
+                0.482,
+                0.456,
+                0.469,
+                0.435,
+                0.452,
+                0.438,
+                0.44,
+                0.45,
+                0.446,
+                0.428,
+                0.451,
+                0.483
+              ],
+              "median_rtt_ms": 0.4505,
+              "rtt_sample_sd_ms": 0.025579940057266225,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.05212326490495534,
+              "tcp_receiver_mbps": 1418.6722522034445,
+              "tcp_receiver_seconds": 2.041463,
+              "raw": {
+                "ping": "raw/baseline-apac-worker-2-apac-worker-1-1-ping__apac-worker-2.json",
+                "tcp": "raw/baseline-apac-worker-2-apac-worker-1-1-tcp__apac-worker-2.json",
+                "udp": "raw/baseline-apac-worker-2-apac-worker-1-1-udp__apac-worker-2.json"
+              },
+              "start_utc": "2026-12-03T23:24:20.377571+00:00",
+              "end_utc": "2026-12-03T23:24:26.124774+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.443,
+                0.443,
+                0.502,
+                0.45,
+                0.414,
+                0.445,
+                0.441,
+                0.404,
+                0.416,
+                0.43,
+                0.431,
+                0.429,
+                0.467,
+                0.407,
+                0.425,
+                0.371
+              ],
+              "median_rtt_ms": 0.4305,
+              "rtt_sample_sd_ms": 0.029110994486619662,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.040637524908660544,
+              "tcp_receiver_mbps": 1233.2991453326404,
+              "tcp_receiver_seconds": 2.041379,
+              "raw": {
+                "ping": "raw/baseline-apac-worker-2-apac-worker-1-2-ping__apac-worker-2.json",
+                "tcp": "raw/baseline-apac-worker-2-apac-worker-1-2-tcp__apac-worker-2.json",
+                "udp": "raw/baseline-apac-worker-2-apac-worker-1-2-udp__apac-worker-2.json"
+              },
+              "start_utc": "2026-12-03T23:24:26.126067+00:00",
+              "end_utc": "2026-12-03T23:24:31.876572+00:00"
+            }
+          ]
+        },
+        {
+          "source": "eu-analytics-1",
+          "destination": "eu-coord-1",
+          "source_ip": "10.7.144.3",
+          "destination_ip": "10.7.144.6",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.19825,
+          "rtt_ms": {
+            "median": 0.3965,
+            "min": 0.333,
+            "max": 2.39,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.4463575421604842,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1355.8819679392295,
+            "min": 1335.7048593215318,
+            "max": 1376.0590765569273,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.407,
+                0.397,
+                0.385,
+                0.385,
+                0.396,
+                0.333,
+                2.39,
+                0.439,
+                0.405,
+                0.417,
+                2.0,
+                0.403,
+                0.443,
+                0.436,
+                0.334,
+                0.375
+              ],
+              "median_rtt_ms": 0.404,
+              "rtt_sample_sd_ms": 0.6191200173095144,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.110797377241995,
+              "tcp_receiver_mbps": 1376.0590765569273,
+              "tcp_receiver_seconds": 2.043721,
+              "raw": {
+                "ping": "raw/baseline-eu-analytics-1-eu-coord-1-1-ping__eu-analytics-1.json",
+                "tcp": "raw/baseline-eu-analytics-1-eu-coord-1-1-tcp__eu-analytics-1.json",
+                "udp": "raw/baseline-eu-analytics-1-eu-coord-1-1-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:24:34.088496+00:00",
+              "end_utc": "2026-12-03T23:24:41.028022+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.385,
+                0.376,
+                0.382,
+                0.393,
+                0.381,
+                0.427,
+                0.405,
+                0.429,
+                0.363,
+                0.373,
+                0.386,
+                0.421,
+                0.382,
+                0.406,
+                0.358,
+                0.415
+              ],
+              "median_rtt_ms": 0.3855,
+              "rtt_sample_sd_ms": 0.022126530078919588,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.03510573700398097,
+              "tcp_receiver_mbps": 1335.7048593215318,
+              "tcp_receiver_seconds": 2.045018,
+              "raw": {
+                "ping": "raw/baseline-eu-analytics-1-eu-coord-1-2-ping__eu-analytics-1.json",
+                "tcp": "raw/baseline-eu-analytics-1-eu-coord-1-2-tcp__eu-analytics-1.json",
+                "udp": "raw/baseline-eu-analytics-1-eu-coord-1-2-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:24:41.029458+00:00",
+              "end_utc": "2026-12-03T23:24:46.806811+00:00"
+            }
+          ]
+        },
+        {
+          "source": "eu-coord-1",
+          "destination": "eu-analytics-1",
+          "source_ip": "10.7.144.6",
+          "destination_ip": "10.7.144.3",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.20825,
+          "rtt_ms": {
+            "median": 0.4165,
+            "min": 0.341,
+            "max": 0.453,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.03035322962037313,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1177.3359921289034,
+            "min": 1155.9189540155535,
+            "max": 1198.753030242253,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.411,
+                0.403,
+                0.411,
+                0.437,
+                0.426,
+                0.449,
+                0.436,
+                0.416,
+                0.361,
+                0.379,
+                0.405,
+                0.425,
+                0.4,
+                0.425,
+                0.425,
+                0.44
+              ],
+              "median_rtt_ms": 0.4205,
+              "rtt_sample_sd_ms": 0.022855980253170795,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.020196523347693774,
+              "tcp_receiver_mbps": 1198.753030242253,
+              "tcp_receiver_seconds": 2.044226,
+              "raw": {
+                "ping": "raw/baseline-eu-coord-1-eu-analytics-1-1-ping__eu-coord-1.json",
+                "tcp": "raw/baseline-eu-coord-1-eu-analytics-1-1-tcp__eu-coord-1.json",
+                "udp": "raw/baseline-eu-coord-1-eu-analytics-1-1-udp__eu-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:24:47.717785+00:00",
+              "end_utc": "2026-12-03T23:24:53.494450+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.402,
+                0.449,
+                0.417,
+                0.415,
+                0.445,
+                0.398,
+                0.442,
+                0.451,
+                0.453,
+                0.355,
+                0.341,
+                0.347,
+                0.401,
+                0.407,
+                0.438,
+                0.432
+              ],
+              "median_rtt_ms": 0.416,
+              "rtt_sample_sd_ms": 0.03708273407755511,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.021313474555680063,
+              "tcp_receiver_mbps": 1155.9189540155535,
+              "tcp_receiver_seconds": 2.043778,
+              "raw": {
+                "ping": "raw/baseline-eu-coord-1-eu-analytics-1-2-ping__eu-coord-1.json",
+                "tcp": "raw/baseline-eu-coord-1-eu-analytics-1-2-tcp__eu-coord-1.json",
+                "udp": "raw/baseline-eu-coord-1-eu-analytics-1-2-udp__eu-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:24:53.495880+00:00",
+              "end_utc": "2026-12-03T23:24:59.265792+00:00"
+            }
+          ]
+        },
+        {
+          "source": "eu-coord-1",
+          "destination": "eu-worker-1",
+          "source_ip": "10.7.144.6",
+          "destination_ip": "10.7.144.5",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.1975,
+          "rtt_ms": {
+            "median": 0.395,
+            "min": 0.353,
+            "max": 10.1,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 1.8372280353376509,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 721.0193988018643,
+            "min": 709.5997061631687,
+            "max": 732.43909144056,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                1.7,
+                0.398,
+                0.435,
+                0.433,
+                4.38,
+                0.398,
+                0.398,
+                0.394,
+                0.39,
+                0.388,
+                0.427,
+                0.768,
+                0.467,
+                0.419,
+                0.372,
+                0.396
+              ],
+              "median_rtt_ms": 0.4085,
+              "rtt_sample_sd_ms": 1.0197727994509365,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.0242150099443305,
+              "tcp_receiver_mbps": 732.43909144056,
+              "tcp_receiver_seconds": 2.045788,
+              "raw": {
+                "ping": "raw/baseline-eu-coord-1-eu-worker-1-1-ping__eu-coord-1.json",
+                "tcp": "raw/baseline-eu-coord-1-eu-worker-1-1-tcp__eu-coord-1.json",
+                "udp": "raw/baseline-eu-coord-1-eu-worker-1-1-udp__eu-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:25:01.513272+00:00",
+              "end_utc": "2026-12-03T23:25:07.290134+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.37,
+                0.354,
+                0.36,
+                0.375,
+                0.386,
+                0.383,
+                1.43,
+                0.362,
+                0.353,
+                0.393,
+                10.1,
+                0.403,
+                0.45,
+                0.369,
+                0.372,
+                0.378
+              ],
+              "median_rtt_ms": 0.3765,
+              "rtt_sample_sd_ms": 2.427008800286201,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.09859256750330445,
+              "tcp_receiver_mbps": 709.5997061631687,
+              "tcp_receiver_seconds": 2.039227,
+              "raw": {
+                "ping": "raw/baseline-eu-coord-1-eu-worker-1-2-ping__eu-coord-1.json",
+                "tcp": "raw/baseline-eu-coord-1-eu-worker-1-2-tcp__eu-coord-1.json",
+                "udp": "raw/baseline-eu-coord-1-eu-worker-1-2-udp__eu-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:25:07.292329+00:00",
+              "end_utc": "2026-12-03T23:25:13.061737+00:00"
+            }
+          ]
+        },
+        {
+          "source": "eu-worker-1",
+          "destination": "eu-coord-1",
+          "source_ip": "10.7.144.5",
+          "destination_ip": "10.7.144.6",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.19325,
+          "rtt_ms": {
+            "median": 0.3865,
+            "min": 0.318,
+            "max": 3.25,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.5079896136543002,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1304.986897205225,
+            "min": 1212.6688684385224,
+            "max": 1397.3049259719273,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.404,
+                0.388,
+                0.411,
+                0.352,
+                0.384,
+                0.383,
+                0.429,
+                0.606,
+                0.439,
+                0.338,
+                0.419,
+                0.433,
+                0.342,
+                0.35,
+                0.358,
+                0.458
+              ],
+              "median_rtt_ms": 0.396,
+              "rtt_sample_sd_ms": 0.06514688531823042,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.0352208601448332,
+              "tcp_receiver_mbps": 1212.6688684385224,
+              "tcp_receiver_seconds": 2.050167,
+              "raw": {
+                "ping": "raw/baseline-eu-worker-1-eu-coord-1-1-ping__eu-worker-1.json",
+                "tcp": "raw/baseline-eu-worker-1-eu-coord-1-1-tcp__eu-worker-1.json",
+                "udp": "raw/baseline-eu-worker-1-eu-coord-1-1-udp__eu-worker-1.json"
+              },
+              "start_utc": "2026-12-03T23:25:13.969642+00:00",
+              "end_utc": "2026-12-03T23:25:19.742880+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.372,
+                0.388,
+                0.385,
+                0.344,
+                0.384,
+                0.379,
+                0.433,
+                0.437,
+                0.391,
+                0.337,
+                0.318,
+                0.332,
+                0.35,
+                3.25,
+                0.405,
+                0.559
+              ],
+              "median_rtt_ms": 0.3845,
+              "rtt_sample_sd_ms": 0.7178482662327279,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.03387887973048042,
+              "tcp_receiver_mbps": 1397.3049259719273,
+              "tcp_receiver_seconds": 2.043414,
+              "raw": {
+                "ping": "raw/baseline-eu-worker-1-eu-coord-1-2-ping__eu-worker-1.json",
+                "tcp": "raw/baseline-eu-worker-1-eu-coord-1-2-tcp__eu-worker-1.json",
+                "udp": "raw/baseline-eu-worker-1-eu-coord-1-2-udp__eu-worker-1.json"
+              },
+              "start_utc": "2026-12-03T23:25:19.744399+00:00",
+              "end_utc": "2026-12-03T23:25:25.506948+00:00"
+            }
+          ]
+        },
+        {
+          "source": "eu-coord-1",
+          "destination": "eu-worker-2",
+          "source_ip": "10.7.144.6",
+          "destination_ip": "10.7.144.4",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.199,
+          "rtt_ms": {
+            "median": 0.398,
+            "min": 0.326,
+            "max": 0.743,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.07245292548469194,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1135.0375816847195,
+            "min": 1013.8556739753042,
+            "max": 1256.2194893941346,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.405,
+                0.435,
+                0.378,
+                0.387,
+                0.36,
+                0.399,
+                0.416,
+                0.37,
+                0.427,
+                0.408,
+                0.385,
+                0.474,
+                0.365,
+                0.492,
+                0.361,
+                0.491
+              ],
+              "median_rtt_ms": 0.402,
+              "rtt_sample_sd_ms": 0.04410739733876847,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.026677386377267624,
+              "tcp_receiver_mbps": 1256.2194893941346,
+              "tcp_receiver_seconds": 2.044199,
+              "raw": {
+                "ping": "raw/baseline-eu-coord-1-eu-worker-2-1-ping__eu-coord-1.json",
+                "tcp": "raw/baseline-eu-coord-1-eu-worker-2-1-tcp__eu-coord-1.json",
+                "udp": "raw/baseline-eu-coord-1-eu-worker-2-1-udp__eu-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:25:27.487024+00:00",
+              "end_utc": "2026-12-03T23:25:33.289634+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.371,
+                0.407,
+                0.464,
+                0.441,
+                0.405,
+                0.368,
+                0.379,
+                0.375,
+                0.36,
+                0.372,
+                0.368,
+                0.397,
+                0.424,
+                0.426,
+                0.326,
+                0.743
+              ],
+              "median_rtt_ms": 0.388,
+              "rtt_sample_sd_ms": 0.09429872745694928,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.04681586857977285,
+              "tcp_receiver_mbps": 1013.8556739753042,
+              "tcp_receiver_seconds": 2.044704,
+              "raw": {
+                "ping": "raw/baseline-eu-coord-1-eu-worker-2-2-ping__eu-coord-1.json",
+                "tcp": "raw/baseline-eu-coord-1-eu-worker-2-2-tcp__eu-coord-1.json",
+                "udp": "raw/baseline-eu-coord-1-eu-worker-2-2-udp__eu-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:25:33.292441+00:00",
+              "end_utc": "2026-12-03T23:25:39.088963+00:00"
+            }
+          ]
+        },
+        {
+          "source": "eu-worker-2",
+          "destination": "eu-coord-1",
+          "source_ip": "10.7.144.4",
+          "destination_ip": "10.7.144.6",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.20400000000000001,
+          "rtt_ms": {
+            "median": 0.40800000000000003,
+            "min": 0.346,
+            "max": 0.996,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.10752816585254722,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1552.4279643771395,
+            "min": 1480.9221346252662,
+            "max": 1623.9337941290128,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.399,
+                0.363,
+                0.402,
+                0.384,
+                0.346,
+                0.431,
+                0.417,
+                0.383,
+                0.996,
+                0.41,
+                0.434,
+                0.398,
+                0.447,
+                0.411,
+                0.431,
+                0.401
+              ],
+              "median_rtt_ms": 0.406,
+              "rtt_sample_sd_ms": 0.1503778435585952,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.029574544317695392,
+              "tcp_receiver_mbps": 1623.9337941290128,
+              "tcp_receiver_seconds": 2.04429,
+              "raw": {
+                "ping": "raw/baseline-eu-worker-2-eu-coord-1-1-ping__eu-worker-2.json",
+                "tcp": "raw/baseline-eu-worker-2-eu-coord-1-1-tcp__eu-worker-2.json",
+                "udp": "raw/baseline-eu-worker-2-eu-coord-1-1-udp__eu-worker-2.json"
+              },
+              "start_utc": "2026-12-03T23:25:39.977039+00:00",
+              "end_utc": "2026-12-03T23:25:45.743088+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.438,
+                0.413,
+                0.372,
+                0.417,
+                0.387,
+                0.415,
+                0.406,
+                0.385,
+                0.453,
+                0.397,
+                0.403,
+                0.385,
+                0.454,
+                0.377,
+                0.415,
+                0.466
+              ],
+              "median_rtt_ms": 0.4095,
+              "rtt_sample_sd_ms": 0.02866581878591063,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.020948268855766124,
+              "tcp_receiver_mbps": 1480.9221346252662,
+              "tcp_receiver_seconds": 2.04345,
+              "raw": {
+                "ping": "raw/baseline-eu-worker-2-eu-coord-1-2-ping__eu-worker-2.json",
+                "tcp": "raw/baseline-eu-worker-2-eu-coord-1-2-tcp__eu-worker-2.json",
+                "udp": "raw/baseline-eu-worker-2-eu-coord-1-2-udp__eu-worker-2.json"
+              },
+              "start_utc": "2026-12-03T23:25:45.745271+00:00",
+              "end_utc": "2026-12-03T23:25:51.519221+00:00"
+            }
+          ]
+        },
+        {
+          "source": "eu-worker-1",
+          "destination": "eu-worker-2",
+          "source_ip": "10.7.144.5",
+          "destination_ip": "10.7.144.4",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.21975,
+          "rtt_ms": {
+            "median": 0.4395,
+            "min": 0.339,
+            "max": 0.502,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.041084050354710494,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1394.6144504759798,
+            "min": 1393.8126789366052,
+            "max": 1395.4162220153544,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.452,
+                0.396,
+                0.464,
+                0.419,
+                0.352,
+                0.502,
+                0.431,
+                0.454,
+                0.473,
+                0.421,
+                0.391,
+                0.448,
+                0.462,
+                0.483,
+                0.483,
+                0.449
+              ],
+              "median_rtt_ms": 0.4505,
+              "rtt_sample_sd_ms": 0.03919183588453085,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.022804199355882723,
+              "tcp_receiver_mbps": 1395.4162220153544,
+              "tcp_receiver_seconds": 2.043174,
+              "raw": {
+                "ping": "raw/baseline-eu-worker-1-eu-worker-2-1-ping__eu-worker-1.json",
+                "tcp": "raw/baseline-eu-worker-1-eu-worker-2-1-tcp__eu-worker-1.json",
+                "udp": "raw/baseline-eu-worker-1-eu-worker-2-1-udp__eu-worker-1.json"
+              },
+              "start_utc": "2026-12-03T23:25:52.402082+00:00",
+              "end_utc": "2026-12-03T23:25:58.168253+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.369,
+                0.441,
+                0.457,
+                0.408,
+                0.45,
+                0.344,
+                0.423,
+                0.443,
+                0.433,
+                0.429,
+                0.47,
+                0.461,
+                0.438,
+                0.436,
+                0.339,
+                0.377
+              ],
+              "median_rtt_ms": 0.4345,
+              "rtt_sample_sd_ms": 0.040979466402903134,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.04314622315342686,
+              "tcp_receiver_mbps": 1393.8126789366052,
+              "tcp_receiver_seconds": 2.04402,
+              "raw": {
+                "ping": "raw/baseline-eu-worker-1-eu-worker-2-2-ping__eu-worker-1.json",
+                "tcp": "raw/baseline-eu-worker-1-eu-worker-2-2-tcp__eu-worker-1.json",
+                "udp": "raw/baseline-eu-worker-1-eu-worker-2-2-udp__eu-worker-1.json"
+              },
+              "start_utc": "2026-12-03T23:25:58.170350+00:00",
+              "end_utc": "2026-12-03T23:26:03.947177+00:00"
+            }
+          ]
+        },
+        {
+          "source": "eu-worker-2",
+          "destination": "eu-worker-1",
+          "source_ip": "10.7.144.4",
+          "destination_ip": "10.7.144.5",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.20225,
+          "rtt_ms": {
+            "median": 0.4045,
+            "min": 0.326,
+            "max": 0.476,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.042190129846346916,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1524.9243374678736,
+            "min": 1483.02553462744,
+            "max": 1566.823140308307,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.37,
+                0.4,
+                0.368,
+                0.463,
+                0.363,
+                0.387,
+                0.326,
+                0.47,
+                0.365,
+                0.405,
+                0.442,
+                0.423,
+                0.425,
+                0.395,
+                0.427,
+                0.401
+              ],
+              "median_rtt_ms": 0.4005,
+              "rtt_sample_sd_ms": 0.038879086066075846,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.0356129680782934,
+              "tcp_receiver_mbps": 1566.823140308307,
+              "tcp_receiver_seconds": 2.044519,
+              "raw": {
+                "ping": "raw/baseline-eu-worker-2-eu-worker-1-1-ping__eu-worker-2.json",
+                "tcp": "raw/baseline-eu-worker-2-eu-worker-1-1-tcp__eu-worker-2.json",
+                "udp": "raw/baseline-eu-worker-2-eu-worker-1-1-udp__eu-worker-2.json"
+              },
+              "start_utc": "2026-12-03T23:26:04.818590+00:00",
+              "end_utc": "2026-12-03T23:26:10.581949+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.404,
+                0.476,
+                0.406,
+                0.35,
+                0.346,
+                0.446,
+                0.436,
+                0.447,
+                0.417,
+                0.394,
+                0.339,
+                0.335,
+                0.475,
+                0.372,
+                0.417,
+                0.433
+              ],
+              "median_rtt_ms": 0.4115,
+              "rtt_sample_sd_ms": 0.04646320228596675,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.03079852257352309,
+              "tcp_receiver_mbps": 1483.02553462744,
+              "tcp_receiver_seconds": 2.044087,
+              "raw": {
+                "ping": "raw/baseline-eu-worker-2-eu-worker-1-2-ping__eu-worker-2.json",
+                "tcp": "raw/baseline-eu-worker-2-eu-worker-1-2-tcp__eu-worker-2.json",
+                "udp": "raw/baseline-eu-worker-2-eu-worker-1-2-udp__eu-worker-2.json"
+              },
+              "start_utc": "2026-12-03T23:26:10.584150+00:00",
+              "end_utc": "2026-12-03T23:26:16.333813+00:00"
+            }
+          ]
+        },
+        {
+          "source": "eu-analytics-1",
+          "destination": "us-coord-1",
+          "source_ip": "10.7.144.3",
+          "destination_ip": "10.7.144.9",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.19625,
+          "rtt_ms": {
+            "median": 0.3925,
+            "min": 0.28,
+            "max": 0.503,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.055932121520124146,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1616.8459494107901,
+            "min": 1614.1878246082172,
+            "max": 1619.5040742133633,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.483,
+                0.389,
+                0.43,
+                0.462,
+                0.503,
+                0.336,
+                0.394,
+                0.438,
+                0.336,
+                0.365,
+                0.331,
+                0.396,
+                0.309,
+                0.421,
+                0.365,
+                0.347
+              ],
+              "median_rtt_ms": 0.3915,
+              "rtt_sample_sd_ms": 0.05786705309010761,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.030391462506933,
+              "tcp_receiver_mbps": 1619.5040742133633,
+              "tcp_receiver_seconds": 2.042112,
+              "raw": {
+                "ping": "raw/baseline-eu-analytics-1-us-coord-1-1-ping__eu-analytics-1.json",
+                "tcp": "raw/baseline-eu-analytics-1-us-coord-1-1-tcp__eu-analytics-1.json",
+                "udp": "raw/baseline-eu-analytics-1-us-coord-1-1-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:26:18.305134+00:00",
+              "end_utc": "2026-12-03T23:26:25.106539+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.433,
+                0.395,
+                0.487,
+                0.362,
+                0.411,
+                0.391,
+                0.424,
+                0.28,
+                0.356,
+                0.359,
+                0.471,
+                0.335,
+                0.476,
+                0.374,
+                0.354,
+                0.418
+              ],
+              "median_rtt_ms": 0.393,
+              "rtt_sample_sd_ms": 0.055819799354709244,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.022831137772725715,
+              "tcp_receiver_mbps": 1614.1878246082172,
+              "tcp_receiver_seconds": 2.041692,
+              "raw": {
+                "ping": "raw/baseline-eu-analytics-1-us-coord-1-2-ping__eu-analytics-1.json",
+                "tcp": "raw/baseline-eu-analytics-1-us-coord-1-2-tcp__eu-analytics-1.json",
+                "udp": "raw/baseline-eu-analytics-1-us-coord-1-2-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:26:25.108629+00:00",
+              "end_utc": "2026-12-03T23:26:30.870323+00:00"
+            }
+          ]
+        },
+        {
+          "source": "us-coord-1",
+          "destination": "eu-analytics-1",
+          "source_ip": "10.7.144.9",
+          "destination_ip": "10.7.144.3",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.201,
+          "rtt_ms": {
+            "median": 0.402,
+            "min": 0.313,
+            "max": 0.491,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.042080651729743915,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1572.6702606968552,
+            "min": 1554.6584156354102,
+            "max": 1590.6821057583002,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.429,
+                0.392,
+                0.367,
+                0.389,
+                0.416,
+                0.408,
+                0.448,
+                0.4,
+                0.472,
+                0.437,
+                0.392,
+                0.434,
+                0.419,
+                0.431,
+                0.426,
+                0.383
+              ],
+              "median_rtt_ms": 0.4175,
+              "rtt_sample_sd_ms": 0.0272132780090896,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.03227486456124845,
+              "tcp_receiver_mbps": 1554.6584156354102,
+              "tcp_receiver_seconds": 2.040957,
+              "raw": {
+                "ping": "raw/baseline-us-coord-1-eu-analytics-1-1-ping__us-coord-1.json",
+                "tcp": "raw/baseline-us-coord-1-eu-analytics-1-1-tcp__us-coord-1.json",
+                "udp": "raw/baseline-us-coord-1-eu-analytics-1-1-udp__us-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:26:31.726854+00:00",
+              "end_utc": "2026-12-03T23:26:37.484742+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.351,
+                0.404,
+                0.491,
+                0.433,
+                0.359,
+                0.399,
+                0.366,
+                0.368,
+                0.313,
+                0.486,
+                0.376,
+                0.341,
+                0.404,
+                0.326,
+                0.4,
+                0.409
+              ],
+              "median_rtt_ms": 0.3875,
+              "rtt_sample_sd_ms": 0.05056464509252817,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.029747741618090993,
+              "tcp_receiver_mbps": 1590.6821057583002,
+              "tcp_receiver_seconds": 2.04088,
+              "raw": {
+                "ping": "raw/baseline-us-coord-1-eu-analytics-1-2-ping__us-coord-1.json",
+                "tcp": "raw/baseline-us-coord-1-eu-analytics-1-2-tcp__us-coord-1.json",
+                "udp": "raw/baseline-us-coord-1-eu-analytics-1-2-udp__us-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:26:37.487762+00:00",
+              "end_utc": "2026-12-03T23:26:43.251817+00:00"
+            }
+          ]
+        },
+        {
+          "source": "us-coord-1",
+          "destination": "us-worker-1",
+          "source_ip": "10.7.144.9",
+          "destination_ip": "10.7.144.8",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.2225,
+          "rtt_ms": {
+            "median": 0.445,
+            "min": 0.323,
+            "max": 0.552,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.052981347524236035,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1532.929299616373,
+            "min": 1509.251018957427,
+            "max": 1556.6075802753192,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.477,
+                0.376,
+                0.357,
+                0.42,
+                0.475,
+                0.39,
+                0.445,
+                0.428,
+                0.436,
+                0.323,
+                0.422,
+                0.383,
+                0.449,
+                0.419,
+                0.425,
+                0.478
+              ],
+              "median_rtt_ms": 0.4235,
+              "rtt_sample_sd_ms": 0.04398404066628409,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.03722870124094088,
+              "tcp_receiver_mbps": 1556.6075802753192,
+              "tcp_receiver_seconds": 2.044464,
+              "raw": {
+                "ping": "raw/baseline-us-coord-1-us-worker-1-1-ping__us-coord-1.json",
+                "tcp": "raw/baseline-us-coord-1-us-worker-1-1-tcp__us-coord-1.json",
+                "udp": "raw/baseline-us-coord-1-us-worker-1-1-udp__us-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:26:45.236128+00:00",
+              "end_utc": "2026-12-03T23:26:51.037970+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.476,
+                0.409,
+                0.479,
+                0.459,
+                0.494,
+                0.552,
+                0.42,
+                0.475,
+                0.455,
+                0.535,
+                0.51,
+                0.489,
+                0.369,
+                0.42,
+                0.531,
+                0.445
+              ],
+              "median_rtt_ms": 0.4755,
+              "rtt_sample_sd_ms": 0.04982753589465703,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.03501552540404247,
+              "tcp_receiver_mbps": 1509.251018957427,
+              "tcp_receiver_seconds": 2.044001,
+              "raw": {
+                "ping": "raw/baseline-us-coord-1-us-worker-1-2-ping__us-coord-1.json",
+                "tcp": "raw/baseline-us-coord-1-us-worker-1-2-tcp__us-coord-1.json",
+                "udp": "raw/baseline-us-coord-1-us-worker-1-2-udp__us-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:26:51.044383+00:00",
+              "end_utc": "2026-12-03T23:26:56.816414+00:00"
+            }
+          ]
+        },
+        {
+          "source": "us-worker-1",
+          "destination": "us-coord-1",
+          "source_ip": "10.7.144.8",
+          "destination_ip": "10.7.144.9",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.20725,
+          "rtt_ms": {
+            "median": 0.4145,
+            "min": 0.294,
+            "max": 0.517,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.037641721447728545,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1487.9282550331868,
+            "min": 1474.1330055480146,
+            "max": 1501.723504518359,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.373,
+                0.443,
+                0.443,
+                0.383,
+                0.455,
+                0.436,
+                0.393,
+                0.416,
+                0.438,
+                0.413,
+                0.374,
+                0.517,
+                0.393,
+                0.387,
+                0.456,
+                0.399
+              ],
+              "median_rtt_ms": 0.4145,
+              "rtt_sample_sd_ms": 0.03857022815592358,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.031734672110463866,
+              "tcp_receiver_mbps": 1474.1330055480146,
+              "tcp_receiver_seconds": 2.043614,
+              "raw": {
+                "ping": "raw/baseline-us-worker-1-us-coord-1-1-ping__us-worker-1.json",
+                "tcp": "raw/baseline-us-worker-1-us-coord-1-1-tcp__us-worker-1.json",
+                "udp": "raw/baseline-us-worker-1-us-coord-1-1-udp__us-worker-1.json"
+              },
+              "start_utc": "2026-12-03T23:26:57.707699+00:00",
+              "end_utc": "2026-12-03T23:27:03.493050+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.422,
+                0.389,
+                0.393,
+                0.446,
+                0.406,
+                0.411,
+                0.429,
+                0.454,
+                0.426,
+                0.437,
+                0.424,
+                0.403,
+                0.404,
+                0.294,
+                0.39,
+                0.447
+              ],
+              "median_rtt_ms": 0.4165,
+              "rtt_sample_sd_ms": 0.03738175802892814,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.0371226118051903,
+              "tcp_receiver_mbps": 1501.723504518359,
+              "tcp_receiver_seconds": 2.043773,
+              "raw": {
+                "ping": "raw/baseline-us-worker-1-us-coord-1-2-ping__us-worker-1.json",
+                "tcp": "raw/baseline-us-worker-1-us-coord-1-2-tcp__us-worker-1.json",
+                "udp": "raw/baseline-us-worker-1-us-coord-1-2-udp__us-worker-1.json"
+              },
+              "start_utc": "2026-12-03T23:27:03.499740+00:00",
+              "end_utc": "2026-12-03T23:27:09.287381+00:00"
+            }
+          ]
+        },
+        {
+          "source": "us-coord-1",
+          "destination": "us-worker-2",
+          "source_ip": "10.7.144.9",
+          "destination_ip": "10.7.144.7",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.17625,
+          "rtt_ms": {
+            "median": 0.3525,
+            "min": 0.301,
+            "max": 0.509,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.054247705094911766,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1552.5133661746527,
+            "min": 1511.5195714006525,
+            "max": 1593.5071609486529,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.4,
+                0.464,
+                0.468,
+                0.489,
+                0.327,
+                0.509,
+                0.328,
+                0.399,
+                0.389,
+                0.332,
+                0.301,
+                0.34,
+                0.395,
+                0.363,
+                0.372,
+                0.305
+              ],
+              "median_rtt_ms": 0.3805,
+              "rtt_sample_sd_ms": 0.06602395398641314,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.02449721759686061,
+              "tcp_receiver_mbps": 1511.5195714006525,
+              "tcp_receiver_seconds": 2.041627,
+              "raw": {
+                "ping": "raw/baseline-us-coord-1-us-worker-2-1-ping__us-coord-1.json",
+                "tcp": "raw/baseline-us-coord-1-us-worker-2-1-tcp__us-coord-1.json",
+                "udp": "raw/baseline-us-coord-1-us-worker-2-1-udp__us-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:27:11.340945+00:00",
+              "end_utc": "2026-12-03T23:27:17.115182+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.348,
+                0.309,
+                0.362,
+                0.337,
+                0.34,
+                0.407,
+                0.319,
+                0.315,
+                0.338,
+                0.357,
+                0.378,
+                0.412,
+                0.391,
+                0.337,
+                0.315,
+                0.341
+              ],
+              "median_rtt_ms": 0.3405,
+              "rtt_sample_sd_ms": 0.03215353790798144,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.04038252369000996,
+              "tcp_receiver_mbps": 1593.5071609486529,
+              "tcp_receiver_seconds": 2.04121,
+              "raw": {
+                "ping": "raw/baseline-us-coord-1-us-worker-2-2-ping__us-coord-1.json",
+                "tcp": "raw/baseline-us-coord-1-us-worker-2-2-tcp__us-coord-1.json",
+                "udp": "raw/baseline-us-coord-1-us-worker-2-2-udp__us-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:27:17.117865+00:00",
+              "end_utc": "2026-12-03T23:27:22.882658+00:00"
+            }
+          ]
+        },
+        {
+          "source": "us-worker-2",
+          "destination": "us-coord-1",
+          "source_ip": "10.7.144.7",
+          "destination_ip": "10.7.144.9",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.201,
+          "rtt_ms": {
+            "median": 0.402,
+            "min": 0.315,
+            "max": 0.566,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.06643017192462687,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1387.878074532371,
+            "min": 1384.208588969071,
+            "max": 1391.5475600956713,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.391,
+                0.389,
+                0.475,
+                0.405,
+                0.36,
+                0.344,
+                0.359,
+                0.315,
+                0.359,
+                0.398,
+                0.365,
+                0.431,
+                0.399,
+                0.38,
+                0.37,
+                0.46
+              ],
+              "median_rtt_ms": 0.3845,
+              "rtt_sample_sd_ms": 0.04144554660434983,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.038499284579592785,
+              "tcp_receiver_mbps": 1384.208588969071,
+              "tcp_receiver_seconds": 2.042294,
+              "raw": {
+                "ping": "raw/baseline-us-worker-2-us-coord-1-1-ping__us-worker-2.json",
+                "tcp": "raw/baseline-us-worker-2-us-coord-1-1-tcp__us-worker-2.json",
+                "udp": "raw/baseline-us-worker-2-us-coord-1-1-udp__us-worker-2.json"
+              },
+              "start_utc": "2026-12-03T23:27:23.766302+00:00",
+              "end_utc": "2026-12-03T23:27:29.528773+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.56,
+                0.415,
+                0.41,
+                0.566,
+                0.447,
+                0.389,
+                0.519,
+                0.343,
+                0.488,
+                0.433,
+                0.509,
+                0.485,
+                0.427,
+                0.336,
+                0.317,
+                0.46
+              ],
+              "median_rtt_ms": 0.44,
+              "rtt_sample_sd_ms": 0.07549746132597218,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.025739301701950122,
+              "tcp_receiver_mbps": 1391.5475600956713,
+              "tcp_receiver_seconds": 2.042826,
+              "raw": {
+                "ping": "raw/baseline-us-worker-2-us-coord-1-2-ping__us-worker-2.json",
+                "tcp": "raw/baseline-us-worker-2-us-coord-1-2-tcp__us-worker-2.json",
+                "udp": "raw/baseline-us-worker-2-us-coord-1-2-udp__us-worker-2.json"
+              },
+              "start_utc": "2026-12-03T23:27:29.531787+00:00",
+              "end_utc": "2026-12-03T23:27:35.296479+00:00"
+            }
+          ]
+        },
+        {
+          "source": "us-worker-1",
+          "destination": "us-worker-2",
+          "source_ip": "10.7.144.8",
+          "destination_ip": "10.7.144.7",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.237,
+          "rtt_ms": {
+            "median": 0.474,
+            "min": 0.332,
+            "max": 0.579,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.055203134772489844,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1497.3914160938396,
+            "min": 1497.0255781127744,
+            "max": 1497.7572540749047,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.501,
+                0.506,
+                0.501,
+                0.446,
+                0.496,
+                0.482,
+                0.431,
+                0.37,
+                0.54,
+                0.448,
+                0.579,
+                0.467,
+                0.443,
+                0.438,
+                0.332,
+                0.476
+              ],
+              "median_rtt_ms": 0.47150000000000003,
+              "rtt_sample_sd_ms": 0.05999222171804163,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.059434646785382975,
+              "tcp_receiver_mbps": 1497.0255781127744,
+              "tcp_receiver_seconds": 2.041081,
+              "raw": {
+                "ping": "raw/baseline-us-worker-1-us-worker-2-1-ping__us-worker-1.json",
+                "tcp": "raw/baseline-us-worker-1-us-worker-2-1-tcp__us-worker-1.json",
+                "udp": "raw/baseline-us-worker-1-us-worker-2-1-udp__us-worker-1.json"
+              },
+              "start_utc": "2026-12-03T23:27:36.183683+00:00",
+              "end_utc": "2026-12-03T23:27:41.933457+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.484,
+                0.573,
+                0.458,
+                0.523,
+                0.521,
+                0.452,
+                0.388,
+                0.49,
+                0.435,
+                0.471,
+                0.376,
+                0.508,
+                0.537,
+                0.466,
+                0.493,
+                0.472
+              ],
+              "median_rtt_ms": 0.478,
+              "rtt_sample_sd_ms": 0.051213889717536584,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.035868263933618576,
+              "tcp_receiver_mbps": 1497.7572540749047,
+              "tcp_receiver_seconds": 2.040784,
+              "raw": {
+                "ping": "raw/baseline-us-worker-1-us-worker-2-2-ping__us-worker-1.json",
+                "tcp": "raw/baseline-us-worker-1-us-worker-2-2-tcp__us-worker-1.json",
+                "udp": "raw/baseline-us-worker-1-us-worker-2-2-udp__us-worker-1.json"
+              },
+              "start_utc": "2026-12-03T23:27:41.936157+00:00",
+              "end_utc": "2026-12-03T23:27:47.689175+00:00"
+            }
+          ]
+        },
+        {
+          "source": "us-worker-2",
+          "destination": "us-worker-1",
+          "source_ip": "10.7.144.7",
+          "destination_ip": "10.7.144.8",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.23775,
+          "rtt_ms": {
+            "median": 0.4755,
+            "min": 0.377,
+            "max": 0.624,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.062368951319624395,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1212.8554077387525,
+            "min": 1143.5099048864627,
+            "max": 1282.2009105910422,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.438,
+                0.552,
+                0.377,
+                0.475,
+                0.566,
+                0.608,
+                0.59,
+                0.476,
+                0.447,
+                0.459,
+                0.438,
+                0.444,
+                0.527,
+                0.624,
+                0.523,
+                0.557
+              ],
+              "median_rtt_ms": 0.4995,
+              "rtt_sample_sd_ms": 0.07197844005904361,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.04976487264286337,
+              "tcp_receiver_mbps": 1143.5099048864627,
+              "tcp_receiver_seconds": 2.043032,
+              "raw": {
+                "ping": "raw/baseline-us-worker-2-us-worker-1-1-ping__us-worker-2.json",
+                "tcp": "raw/baseline-us-worker-2-us-worker-1-1-tcp__us-worker-2.json",
+                "udp": "raw/baseline-us-worker-2-us-worker-1-1-udp__us-worker-2.json"
+              },
+              "start_utc": "2026-12-03T23:27:48.554776+00:00",
+              "end_utc": "2026-12-03T23:27:54.319646+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.412,
+                0.482,
+                0.434,
+                0.549,
+                0.439,
+                0.419,
+                0.549,
+                0.574,
+                0.445,
+                0.478,
+                0.46,
+                0.474,
+                0.539,
+                0.482,
+                0.458,
+                0.458
+              ],
+              "median_rtt_ms": 0.46699999999999997,
+              "rtt_sample_sd_ms": 0.04937813281200496,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.05970287784707684,
+              "tcp_receiver_mbps": 1282.2009105910422,
+              "tcp_receiver_seconds": 2.042849,
+              "raw": {
+                "ping": "raw/baseline-us-worker-2-us-worker-1-2-ping__us-worker-2.json",
+                "tcp": "raw/baseline-us-worker-2-us-worker-1-2-tcp__us-worker-2.json",
+                "udp": "raw/baseline-us-worker-2-us-worker-1-2-udp__us-worker-2.json"
+              },
+              "start_utc": "2026-12-03T23:27:54.322525+00:00",
+              "end_utc": "2026-12-03T23:28:00.083690+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delay8",
+      "configured_netem": {
+        "egress": [
+          "eu-analytics-1",
+          "eu-coord-1"
+        ],
+        "delay_ms": 8,
+        "variation_ms": 0,
+        "distribution": null,
+        "rate_mbit_s": null,
+        "intentional_loss_pct": 0
+      },
+      "branch_counters": [
+        {
+          "checkpoint": "empty",
+          "bytes": 0,
+          "packets": 0,
+          "qdisc_drops": 0,
+          "matched_redirect_packets": {
+            "icmp": 0,
+            "tcp_sport": 0,
+            "tcp_dport": 0,
+            "udp_sport": 0,
+            "udp_dport": 0
+          },
+          "file": "raw/delay8-empty__eu-analytics-1.json"
+        },
+        {
+          "checkpoint": "after-eu-analytics-1-eu-coord-1",
+          "bytes": 871074976,
+          "packets": 595243,
+          "qdisc_drops": 0,
+          "matched_redirect_packets": {
+            "icmp": 32,
+            "tcp_sport": 0,
+            "tcp_dport": 594707,
+            "udp_sport": 0,
+            "udp_dport": 502
+          },
+          "file": "raw/delay8-after-eu-analytics-1-eu-coord-1__eu-analytics-1.json",
+          "packet_delta": 595243,
+          "matched_packet_delta": 595241
+        },
+        {
+          "checkpoint": "after-eu-coord-1-eu-analytics-1",
+          "bytes": 873872921,
+          "packets": 637628,
+          "qdisc_drops": 0,
+          "matched_redirect_packets": {
+            "icmp": 64,
+            "tcp_sport": 42351,
+            "tcp_dport": 594707,
+            "udp_sport": 2,
+            "udp_dport": 502
+          },
+          "file": "raw/delay8-after-eu-coord-1-eu-analytics-1__eu-analytics-1.json",
+          "packet_delta": 42385,
+          "matched_packet_delta": 42385
+        },
+        {
+          "checkpoint": "after-eu-analytics-1-apac-coord-1",
+          "bytes": 873872991,
+          "packets": 637629,
+          "qdisc_drops": 0,
+          "matched_redirect_packets": {
+            "icmp": 64,
+            "tcp_sport": 42351,
+            "tcp_dport": 594707,
+            "udp_sport": 2,
+            "udp_dport": 502
+          },
+          "file": "raw/delay8-after-eu-analytics-1-apac-coord-1__eu-analytics-1.json",
+          "packet_delta": 1,
+          "matched_packet_delta": 0
+        },
+        {
+          "checkpoint": "after-apac-coord-1-eu-analytics-1",
+          "bytes": 873872991,
+          "packets": 637629,
+          "qdisc_drops": 0,
+          "matched_redirect_packets": {
+            "icmp": 64,
+            "tcp_sport": 42351,
+            "tcp_dport": 594707,
+            "udp_sport": 2,
+            "udp_dport": 502
+          },
+          "file": "raw/delay8-after-apac-coord-1-eu-analytics-1__eu-analytics-1.json",
+          "packet_delta": 0,
+          "matched_packet_delta": 0
+        }
+      ],
+      "directions": [
+        {
+          "source": "eu-analytics-1",
+          "destination": "eu-coord-1",
+          "source_ip": "10.7.144.3",
+          "destination_ip": "10.7.144.6",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 8,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 4.255,
+          "rtt_ms": {
+            "median": 8.51,
+            "min": 8.36,
+            "max": 8.76,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.10185378514511435,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1609.0976882034747,
+            "min": 1592.0611160492278,
+            "max": 1626.1342603577218,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                8.52,
+                8.55,
+                8.37,
+                8.48,
+                8.4,
+                8.52,
+                8.47,
+                8.75,
+                8.36,
+                8.46,
+                8.43,
+                8.43,
+                8.45,
+                8.51,
+                8.51,
+                8.58
+              ],
+              "median_rtt_ms": 8.475000000000001,
+              "rtt_sample_sd_ms": 0.09357483636106463,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.03171767691171322,
+              "tcp_receiver_mbps": 1592.0611160492278,
+              "tcp_receiver_seconds": 2.043064,
+              "raw": {
+                "ping": "raw/delay8-eu-analytics-1-eu-coord-1-1-ping__eu-analytics-1.json",
+                "tcp": "raw/delay8-eu-analytics-1-eu-coord-1-1-tcp__eu-analytics-1.json",
+                "udp": "raw/delay8-eu-analytics-1-eu-coord-1-1-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:28:21.638426+00:00",
+              "end_utc": "2026-12-03T23:28:27.475292+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                8.76,
+                8.48,
+                8.57,
+                8.44,
+                8.53,
+                8.64,
+                8.48,
+                8.62,
+                8.42,
+                8.54,
+                8.62,
+                8.65,
+                8.52,
+                8.5,
+                8.71,
+                8.45
+              ],
+              "median_rtt_ms": 8.535,
+              "rtt_sample_sd_ms": 0.09988117940833512,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.0587841494241839,
+              "tcp_receiver_mbps": 1626.1342603577218,
+              "tcp_receiver_seconds": 2.044103,
+              "raw": {
+                "ping": "raw/delay8-eu-analytics-1-eu-coord-1-2-ping__eu-analytics-1.json",
+                "tcp": "raw/delay8-eu-analytics-1-eu-coord-1-2-tcp__eu-analytics-1.json",
+                "udp": "raw/delay8-eu-analytics-1-eu-coord-1-2-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:28:27.478326+00:00",
+              "end_utc": "2026-12-03T23:28:33.314394+00:00"
+            }
+          ]
+        },
+        {
+          "source": "eu-coord-1",
+          "destination": "eu-analytics-1",
+          "source_ip": "10.7.144.6",
+          "destination_ip": "10.7.144.3",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 8,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 4.2575,
+          "rtt_ms": {
+            "median": 8.515,
+            "min": 8.41,
+            "max": 8.73,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.07461460118286117,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1272.1428656094358,
+            "min": 1251.4481032132292,
+            "max": 1292.8376280056427,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                8.42,
+                8.52,
+                8.53,
+                8.57,
+                8.49,
+                8.51,
+                8.49,
+                8.45,
+                8.49,
+                8.52,
+                8.46,
+                8.56,
+                8.56,
+                8.62,
+                8.55,
+                8.41
+              ],
+              "median_rtt_ms": 8.515,
+              "rtt_sample_sd_ms": 0.056741372325079774,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.026268325265563025,
+              "tcp_receiver_mbps": 1251.4481032132292,
+              "tcp_receiver_seconds": 2.043614,
+              "raw": {
+                "ping": "raw/delay8-eu-coord-1-eu-analytics-1-1-ping__eu-coord-1.json",
+                "tcp": "raw/delay8-eu-coord-1-eu-analytics-1-1-tcp__eu-coord-1.json",
+                "udp": "raw/delay8-eu-coord-1-eu-analytics-1-1-udp__eu-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:28:34.317188+00:00",
+              "end_utc": "2026-12-03T23:28:40.144160+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                8.55,
+                8.44,
+                8.66,
+                8.43,
+                8.73,
+                8.5,
+                8.64,
+                8.61,
+                8.53,
+                8.43,
+                8.48,
+                8.59,
+                8.49,
+                8.59,
+                8.51,
+                8.49
+              ],
+              "median_rtt_ms": 8.52,
+              "rtt_sample_sd_ms": 0.08788012668781658,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.0362990211225516,
+              "tcp_receiver_mbps": 1292.8376280056427,
+              "tcp_receiver_seconds": 2.043074,
+              "raw": {
+                "ping": "raw/delay8-eu-coord-1-eu-analytics-1-2-ping__eu-coord-1.json",
+                "tcp": "raw/delay8-eu-coord-1-eu-analytics-1-2-tcp__eu-coord-1.json",
+                "udp": "raw/delay8-eu-coord-1-eu-analytics-1-2-udp__eu-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:28:40.146992+00:00",
+              "end_utc": "2026-12-03T23:28:45.980146+00:00"
+            }
+          ]
+        },
+        {
+          "source": "eu-analytics-1",
+          "destination": "apac-coord-1",
+          "source_ip": "10.7.144.3",
+          "destination_ip": "10.7.144.12",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.2175,
+          "rtt_ms": {
+            "median": 0.435,
+            "min": 0.325,
+            "max": 0.518,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.0416798473775919,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1677.524310135383,
+            "min": 1661.3337475993073,
+            "max": 1693.714872671459,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.448,
+                0.403,
+                0.325,
+                0.391,
+                0.473,
+                0.397,
+                0.449,
+                0.427,
+                0.417,
+                0.476,
+                0.518,
+                0.449,
+                0.469,
+                0.403,
+                0.441,
+                0.486
+              ],
+              "median_rtt_ms": 0.4445,
+              "rtt_sample_sd_ms": 0.046386061124724376,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.03043190700111727,
+              "tcp_receiver_mbps": 1661.3337475993073,
+              "tcp_receiver_seconds": 2.040557,
+              "raw": {
+                "ping": "raw/delay8-eu-analytics-1-apac-coord-1-1-ping__eu-analytics-1.json",
+                "tcp": "raw/delay8-eu-analytics-1-apac-coord-1-1-tcp__eu-analytics-1.json",
+                "udp": "raw/delay8-eu-analytics-1-apac-coord-1-1-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:28:46.978639+00:00",
+              "end_utc": "2026-12-03T23:28:52.750292+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.401,
+                0.435,
+                0.516,
+                0.434,
+                0.473,
+                0.509,
+                0.435,
+                0.493,
+                0.452,
+                0.415,
+                0.425,
+                0.435,
+                0.387,
+                0.434,
+                0.42,
+                0.408
+              ],
+              "median_rtt_ms": 0.4345,
+              "rtt_sample_sd_ms": 0.03765279980736271,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.028129707064082812,
+              "tcp_receiver_mbps": 1693.714872671459,
+              "tcp_receiver_seconds": 2.040548,
+              "raw": {
+                "ping": "raw/delay8-eu-analytics-1-apac-coord-1-2-ping__eu-analytics-1.json",
+                "tcp": "raw/delay8-eu-analytics-1-apac-coord-1-2-tcp__eu-analytics-1.json",
+                "udp": "raw/delay8-eu-analytics-1-apac-coord-1-2-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:28:52.754247+00:00",
+              "end_utc": "2026-12-03T23:28:58.517931+00:00"
+            }
+          ]
+        },
+        {
+          "source": "apac-coord-1",
+          "destination": "eu-analytics-1",
+          "source_ip": "10.7.144.12",
+          "destination_ip": "10.7.144.3",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.2195,
+          "rtt_ms": {
+            "median": 0.439,
+            "min": 0.357,
+            "max": 0.523,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.04228597676115761,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1225.48119088667,
+            "min": 1165.5797930556364,
+            "max": 1285.3825887177038,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.402,
+                0.389,
+                0.415,
+                0.453,
+                0.429,
+                0.419,
+                0.414,
+                0.378,
+                0.436,
+                0.425,
+                0.508,
+                0.479,
+                0.442,
+                0.423,
+                0.433,
+                0.409
+              ],
+              "median_rtt_ms": 0.424,
+              "rtt_sample_sd_ms": 0.032091276073101235,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.06264692658678883,
+              "tcp_receiver_mbps": 1285.3825887177038,
+              "tcp_receiver_seconds": 2.042687,
+              "raw": {
+                "ping": "raw/delay8-apac-coord-1-eu-analytics-1-1-ping__apac-coord-1.json",
+                "tcp": "raw/delay8-apac-coord-1-eu-analytics-1-1-tcp__apac-coord-1.json",
+                "udp": "raw/delay8-apac-coord-1-eu-analytics-1-1-udp__apac-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:28:59.494191+00:00",
+              "end_utc": "2026-12-03T23:29:05.267406+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.509,
+                0.512,
+                0.456,
+                0.402,
+                0.522,
+                0.452,
+                0.482,
+                0.523,
+                0.48,
+                0.479,
+                0.418,
+                0.45,
+                0.451,
+                0.42,
+                0.357,
+                0.452
+              ],
+              "median_rtt_ms": 0.454,
+              "rtt_sample_sd_ms": 0.046060422273357424,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.03474842682576307,
+              "tcp_receiver_mbps": 1165.5797930556364,
+              "tcp_receiver_seconds": 2.043931,
+              "raw": {
+                "ping": "raw/delay8-apac-coord-1-eu-analytics-1-2-ping__apac-coord-1.json",
+                "tcp": "raw/delay8-apac-coord-1-eu-analytics-1-2-tcp__apac-coord-1.json",
+                "udp": "raw/delay8-apac-coord-1-eu-analytics-1-2-udp__apac-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:29:05.270605+00:00",
+              "end_utc": "2026-12-03T23:29:11.031450+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "variable",
+      "configured_netem": {
+        "egress": [
+          "eu-analytics-1",
+          "eu-coord-1"
+        ],
+        "delay_ms": 20,
+        "variation_ms": 4,
+        "distribution": "normal",
+        "rate_mbit_s": 30,
+        "intentional_loss_pct": 0
+      },
+      "branch_counters": [
+        {
+          "checkpoint": "empty",
+          "bytes": 0,
+          "packets": 0,
+          "qdisc_drops": 0,
+          "matched_redirect_packets": {
+            "icmp": 0,
+            "tcp_sport": 0,
+            "tcp_dport": 0,
+            "udp_sport": 0,
+            "udp_dport": 0
+          },
+          "file": "raw/variable-empty__eu-analytics-1.json"
+        },
+        {
+          "checkpoint": "after-eu-analytics-1-eu-coord-1",
+          "bytes": 15441637,
+          "packets": 10794,
+          "qdisc_drops": 0,
+          "matched_redirect_packets": {
+            "icmp": 32,
+            "tcp_sport": 0,
+            "tcp_dport": 10258,
+            "udp_sport": 0,
+            "udp_dport": 502
+          },
+          "file": "raw/variable-after-eu-analytics-1-eu-coord-1__eu-analytics-1.json",
+          "packet_delta": 10794,
+          "matched_packet_delta": 10792
+        },
+        {
+          "checkpoint": "after-eu-coord-1-eu-analytics-1",
+          "bytes": 18186919,
+          "packets": 52456,
+          "qdisc_drops": 0,
+          "matched_redirect_packets": {
+            "icmp": 64,
+            "tcp_sport": 41628,
+            "tcp_dport": 10258,
+            "udp_sport": 2,
+            "udp_dport": 502
+          },
+          "file": "raw/variable-after-eu-coord-1-eu-analytics-1__eu-analytics-1.json",
+          "packet_delta": 41662,
+          "matched_packet_delta": 41662
+        },
+        {
+          "checkpoint": "after-eu-analytics-1-apac-coord-1",
+          "bytes": 18186989,
+          "packets": 52457,
+          "qdisc_drops": 0,
+          "matched_redirect_packets": {
+            "icmp": 64,
+            "tcp_sport": 41628,
+            "tcp_dport": 10258,
+            "udp_sport": 2,
+            "udp_dport": 502
+          },
+          "file": "raw/variable-after-eu-analytics-1-apac-coord-1__eu-analytics-1.json",
+          "packet_delta": 1,
+          "matched_packet_delta": 0
+        },
+        {
+          "checkpoint": "after-apac-coord-1-eu-analytics-1",
+          "bytes": 18186989,
+          "packets": 52457,
+          "qdisc_drops": 0,
+          "matched_redirect_packets": {
+            "icmp": 64,
+            "tcp_sport": 41628,
+            "tcp_dport": 10258,
+            "udp_sport": 2,
+            "udp_dport": 502
+          },
+          "file": "raw/variable-after-apac-coord-1-eu-analytics-1__eu-analytics-1.json",
+          "packet_delta": 0,
+          "matched_packet_delta": 0
+        }
+      ],
+      "directions": [
+        {
+          "source": "eu-analytics-1",
+          "destination": "eu-coord-1",
+          "source_ip": "10.7.144.3",
+          "destination_ip": "10.7.144.6",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 20,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 10.600000000000001,
+          "rtt_ms": {
+            "median": 21.200000000000003,
+            "min": 15.5,
+            "max": 28.1,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 3.050621301076331,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 27.093241100470433,
+            "min": 27.069397122996687,
+            "max": 27.11708507794418,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                17.7,
+                20.5,
+                20.3,
+                18.4,
+                28.1,
+                19.7,
+                17.8,
+                21.1,
+                21.7,
+                24.9,
+                18.5,
+                24.5,
+                22.2,
+                22.9,
+                22.8,
+                22.4
+              ],
+              "median_rtt_ms": 21.4,
+              "rtt_sample_sd_ms": 2.848091466227867,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 4.888264540000567,
+              "tcp_receiver_mbps": 27.11708507794418,
+              "tcp_receiver_seconds": 2.088097,
+              "raw": {
+                "ping": "raw/variable-eu-analytics-1-eu-coord-1-1-ping__eu-analytics-1.json",
+                "tcp": "raw/variable-eu-analytics-1-eu-coord-1-1-tcp__eu-analytics-1.json",
+                "udp": "raw/variable-eu-analytics-1-eu-coord-1-1-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:29:12.833878+00:00",
+              "end_utc": "2026-12-03T23:29:18.969012+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                15.7,
+                20.0,
+                22.8,
+                17.4,
+                25.0,
+                23.0,
+                19.5,
+                22.4,
+                17.2,
+                24.3,
+                22.7,
+                18.1,
+                26.0,
+                15.5,
+                19.6,
+                21.3
+              ],
+              "median_rtt_ms": 20.65,
+              "rtt_sample_sd_ms": 3.281659895032797,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 4.869606266426646,
+              "tcp_receiver_mbps": 27.069397122996687,
+              "tcp_receiver_seconds": 2.053039,
+              "raw": {
+                "ping": "raw/variable-eu-analytics-1-eu-coord-1-2-ping__eu-analytics-1.json",
+                "tcp": "raw/variable-eu-analytics-1-eu-coord-1-2-tcp__eu-analytics-1.json",
+                "udp": "raw/variable-eu-analytics-1-eu-coord-1-2-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:29:18.972224+00:00",
+              "end_utc": "2026-12-03T23:29:25.028839+00:00"
+            }
+          ]
+        },
+        {
+          "source": "eu-coord-1",
+          "destination": "eu-analytics-1",
+          "source_ip": "10.7.144.6",
+          "destination_ip": "10.7.144.3",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 20,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 9.975,
+          "rtt_ms": {
+            "median": 19.95,
+            "min": 13.3,
+            "max": 28.0,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 3.9008477159747987,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1038.282757357676,
+            "min": 975.686452372963,
+            "max": 1100.879062342389,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                18.4,
+                15.2,
+                25.9,
+                21.9,
+                13.3,
+                22.2,
+                26.7,
+                17.8,
+                19.4,
+                19.1,
+                19.2,
+                17.7,
+                28.0,
+                17.1,
+                17.8,
+                17.4
+              ],
+              "median_rtt_ms": 18.75,
+              "rtt_sample_sd_ms": 4.115534594679043,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.03479811128778455,
+              "tcp_receiver_mbps": 975.686452372963,
+              "tcp_receiver_seconds": 2.035493,
+              "raw": {
+                "ping": "raw/variable-eu-coord-1-eu-analytics-1-1-ping__eu-coord-1.json",
+                "tcp": "raw/variable-eu-coord-1-eu-analytics-1-1-tcp__eu-coord-1.json",
+                "udp": "raw/variable-eu-coord-1-eu-analytics-1-1-udp__eu-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:29:26.013229+00:00",
+              "end_utc": "2026-12-03T23:29:32.085470+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                27.3,
+                23.4,
+                19.7,
+                21.4,
+                23.6,
+                22.9,
+                13.4,
+                19.7,
+                21.6,
+                22.0,
+                22.8,
+                25.4,
+                17.0,
+                26.0,
+                16.9,
+                20.2
+              ],
+              "median_rtt_ms": 21.8,
+              "rtt_sample_sd_ms": 3.6166225035706083,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.14592027284123832,
+              "tcp_receiver_mbps": 1100.879062342389,
+              "tcp_receiver_seconds": 2.040233,
+              "raw": {
+                "ping": "raw/variable-eu-coord-1-eu-analytics-1-2-ping__eu-coord-1.json",
+                "tcp": "raw/variable-eu-coord-1-eu-analytics-1-2-tcp__eu-coord-1.json",
+                "udp": "raw/variable-eu-coord-1-eu-analytics-1-2-udp__eu-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:29:32.088460+00:00",
+              "end_utc": "2026-12-03T23:29:38.166657+00:00"
+            }
+          ]
+        },
+        {
+          "source": "eu-analytics-1",
+          "destination": "apac-coord-1",
+          "source_ip": "10.7.144.3",
+          "destination_ip": "10.7.144.12",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.22925,
+          "rtt_ms": {
+            "median": 0.4585,
+            "min": 0.384,
+            "max": 0.603,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.05912322254028773,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1682.3617670623728,
+            "min": 1680.9832306908836,
+            "max": 1683.740303433862,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.397,
+                0.424,
+                0.532,
+                0.4,
+                0.424,
+                0.417,
+                0.503,
+                0.596,
+                0.537,
+                0.445,
+                0.459,
+                0.43,
+                0.603,
+                0.476,
+                0.413,
+                0.421
+              ],
+              "median_rtt_ms": 0.4375,
+              "rtt_sample_sd_ms": 0.06741584259900141,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.0417667308817771,
+              "tcp_receiver_mbps": 1683.740303433862,
+              "tcp_receiver_seconds": 2.040181,
+              "raw": {
+                "ping": "raw/variable-eu-analytics-1-apac-coord-1-1-ping__eu-analytics-1.json",
+                "tcp": "raw/variable-eu-analytics-1-apac-coord-1-1-tcp__eu-analytics-1.json",
+                "udp": "raw/variable-eu-analytics-1-apac-coord-1-1-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:29:39.182508+00:00",
+              "end_utc": "2026-12-03T23:29:44.940373+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.384,
+                0.458,
+                0.419,
+                0.468,
+                0.404,
+                0.566,
+                0.545,
+                0.435,
+                0.51,
+                0.483,
+                0.392,
+                0.501,
+                0.497,
+                0.471,
+                0.475,
+                0.454
+              ],
+              "median_rtt_ms": 0.46950000000000003,
+              "rtt_sample_sd_ms": 0.05175696410468192,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.03576609718222138,
+              "tcp_receiver_mbps": 1680.9832306908836,
+              "tcp_receiver_seconds": 2.044151,
+              "raw": {
+                "ping": "raw/variable-eu-analytics-1-apac-coord-1-2-ping__eu-analytics-1.json",
+                "tcp": "raw/variable-eu-analytics-1-apac-coord-1-2-tcp__eu-analytics-1.json",
+                "udp": "raw/variable-eu-analytics-1-apac-coord-1-2-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:29:44.943733+00:00",
+              "end_utc": "2026-12-03T23:29:50.708397+00:00"
+            }
+          ]
+        },
+        {
+          "source": "apac-coord-1",
+          "destination": "eu-analytics-1",
+          "source_ip": "10.7.144.12",
+          "destination_ip": "10.7.144.3",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.21375,
+          "rtt_ms": {
+            "median": 0.4275,
+            "min": 0.335,
+            "max": 0.639,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.06665510652460509,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1277.0256651399304,
+            "min": 1208.5263924452067,
+            "max": 1345.5249378346543,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.366,
+                0.425,
+                0.373,
+                0.377,
+                0.459,
+                0.429,
+                0.497,
+                0.396,
+                0.353,
+                0.386,
+                0.335,
+                0.442,
+                0.358,
+                0.432,
+                0.423,
+                0.358
+              ],
+              "median_rtt_ms": 0.391,
+              "rtt_sample_sd_ms": 0.04491171896064545,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.028517906483252618,
+              "tcp_receiver_mbps": 1345.5249378346543,
+              "tcp_receiver_seconds": 2.043341,
+              "raw": {
+                "ping": "raw/variable-apac-coord-1-eu-analytics-1-1-ping__apac-coord-1.json",
+                "tcp": "raw/variable-apac-coord-1-eu-analytics-1-1-tcp__apac-coord-1.json",
+                "udp": "raw/variable-apac-coord-1-eu-analytics-1-1-udp__apac-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:29:51.711266+00:00",
+              "end_utc": "2026-12-03T23:29:57.493880+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.426,
+                0.401,
+                0.44,
+                0.479,
+                0.465,
+                0.432,
+                0.386,
+                0.381,
+                0.43,
+                0.508,
+                0.401,
+                0.434,
+                0.465,
+                0.464,
+                0.608,
+                0.639
+              ],
+              "median_rtt_ms": 0.437,
+              "rtt_sample_sd_ms": 0.07269614272206378,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.21585843480066733,
+              "tcp_receiver_mbps": 1208.5263924452067,
+              "tcp_receiver_seconds": 2.043312,
+              "raw": {
+                "ping": "raw/variable-apac-coord-1-eu-analytics-1-2-ping__apac-coord-1.json",
+                "tcp": "raw/variable-apac-coord-1-eu-analytics-1-2-tcp__apac-coord-1.json",
+                "udp": "raw/variable-apac-coord-1-eu-analytics-1-2-udp__apac-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:29:57.497122+00:00",
+              "end_utc": "2026-12-03T23:30:03.257568+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "restored",
+      "configured_netem": {
+        "egress": null,
+        "delay_ms": 0,
+        "variation_ms": 0,
+        "distribution": null,
+        "rate_mbit_s": null,
+        "intentional_loss_pct": 0
+      },
+      "branch_counters": [],
+      "directions": [
+        {
+          "source": "eu-analytics-1",
+          "destination": "eu-coord-1",
+          "source_ip": "10.7.144.3",
+          "destination_ip": "10.7.144.6",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.21125,
+          "rtt_ms": {
+            "median": 0.4225,
+            "min": 0.373,
+            "max": 3.96,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.7527878769624369,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1501.103709959396,
+            "min": 1446.7936348570984,
+            "max": 1555.4137850616935,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.414,
+                3.96,
+                0.416,
+                0.476,
+                0.42,
+                0.373,
+                0.405,
+                0.388,
+                0.441,
+                0.417,
+                0.409,
+                0.374,
+                0.462,
+                0.392,
+                0.408,
+                0.436
+              ],
+              "median_rtt_ms": 0.415,
+              "rtt_sample_sd_ms": 0.8865999074178461,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.32708202718010115,
+              "tcp_receiver_mbps": 1446.7936348570984,
+              "tcp_receiver_seconds": 2.043819,
+              "raw": {
+                "ping": "raw/restored-eu-analytics-1-eu-coord-1-1-ping__eu-analytics-1.json",
+                "tcp": "raw/restored-eu-analytics-1-eu-coord-1-1-tcp__eu-analytics-1.json",
+                "udp": "raw/restored-eu-analytics-1-eu-coord-1-1-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:30:04.699071+00:00",
+              "end_utc": "2026-12-03T23:30:10.456211+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.46,
+                0.435,
+                0.556,
+                0.442,
+                0.424,
+                0.443,
+                0.425,
+                0.383,
+                0.421,
+                0.378,
+                0.42,
+                0.429,
+                0.455,
+                2.91,
+                0.494,
+                0.393
+              ],
+              "median_rtt_ms": 0.432,
+              "rtt_sample_sd_ms": 0.6196854578466939,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.05390398884947493,
+              "tcp_receiver_mbps": 1555.4137850616935,
+              "tcp_receiver_seconds": 2.045359,
+              "raw": {
+                "ping": "raw/restored-eu-analytics-1-eu-coord-1-2-ping__eu-analytics-1.json",
+                "tcp": "raw/restored-eu-analytics-1-eu-coord-1-2-tcp__eu-analytics-1.json",
+                "udp": "raw/restored-eu-analytics-1-eu-coord-1-2-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:30:10.459780+00:00",
+              "end_utc": "2026-12-03T23:30:16.223334+00:00"
+            }
+          ]
+        },
+        {
+          "source": "eu-coord-1",
+          "destination": "eu-analytics-1",
+          "source_ip": "10.7.144.6",
+          "destination_ip": "10.7.144.3",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.2085,
+          "rtt_ms": {
+            "median": 0.417,
+            "min": 0.338,
+            "max": 2.82,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.42724496141727825,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1127.4692258304822,
+            "min": 992.6782128808782,
+            "max": 1262.260238780086,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.378,
+                0.363,
+                0.481,
+                0.431,
+                0.428,
+                0.505,
+                0.426,
+                0.465,
+                2.82,
+                0.399,
+                0.402,
+                0.487,
+                0.463,
+                0.392,
+                0.459,
+                0.459
+              ],
+              "median_rtt_ms": 0.445,
+              "rtt_sample_sd_ms": 0.5974497886852083,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.14599657283661113,
+              "tcp_receiver_mbps": 992.6782128808782,
+              "tcp_receiver_seconds": 2.04396,
+              "raw": {
+                "ping": "raw/restored-eu-coord-1-eu-analytics-1-1-ping__eu-coord-1.json",
+                "tcp": "raw/restored-eu-coord-1-eu-analytics-1-1-tcp__eu-coord-1.json",
+                "udp": "raw/restored-eu-coord-1-eu-analytics-1-1-udp__eu-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:30:17.129378+00:00",
+              "end_utc": "2026-12-03T23:30:22.990537+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.375,
+                0.378,
+                0.424,
+                0.338,
+                0.423,
+                0.39,
+                0.384,
+                0.573,
+                0.398,
+                0.411,
+                0.343,
+                0.38,
+                0.429,
+                0.444,
+                0.389,
+                0.386
+              ],
+              "median_rtt_ms": 0.3895,
+              "rtt_sample_sd_ms": 0.05350821588005589,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.0317225852878661,
+              "tcp_receiver_mbps": 1262.260238780086,
+              "tcp_receiver_seconds": 2.043554,
+              "raw": {
+                "ping": "raw/restored-eu-coord-1-eu-analytics-1-2-ping__eu-coord-1.json",
+                "tcp": "raw/restored-eu-coord-1-eu-analytics-1-2-tcp__eu-coord-1.json",
+                "udp": "raw/restored-eu-coord-1-eu-analytics-1-2-udp__eu-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:30:22.994039+00:00",
+              "end_utc": "2026-12-03T23:30:28.768531+00:00"
+            }
+          ]
+        },
+        {
+          "source": "eu-analytics-1",
+          "destination": "apac-coord-1",
+          "source_ip": "10.7.144.3",
+          "destination_ip": "10.7.144.12",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.213,
+          "rtt_ms": {
+            "median": 0.426,
+            "min": 0.368,
+            "max": 0.598,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.06335288234652708,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1628.0463627113731,
+            "min": 1620.3561611475445,
+            "max": 1635.736564275202,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.398,
+                0.467,
+                0.465,
+                0.404,
+                0.422,
+                0.439,
+                0.448,
+                0.435,
+                0.391,
+                0.399,
+                0.372,
+                0.368,
+                0.416,
+                0.598,
+                0.432,
+                0.524
+              ],
+              "median_rtt_ms": 0.427,
+              "rtt_sample_sd_ms": 0.05838821228067642,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.041260619072170324,
+              "tcp_receiver_mbps": 1620.3561611475445,
+              "tcp_receiver_seconds": 2.040391,
+              "raw": {
+                "ping": "raw/restored-eu-analytics-1-apac-coord-1-1-ping__eu-analytics-1.json",
+                "tcp": "raw/restored-eu-analytics-1-apac-coord-1-1-tcp__eu-analytics-1.json",
+                "udp": "raw/restored-eu-analytics-1-apac-coord-1-1-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:30:29.644079+00:00",
+              "end_utc": "2026-12-03T23:30:35.398913+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.573,
+                0.5,
+                0.372,
+                0.399,
+                0.461,
+                0.41,
+                0.5,
+                0.455,
+                0.483,
+                0.595,
+                0.372,
+                0.43,
+                0.375,
+                0.415,
+                0.383,
+                0.4
+              ],
+              "median_rtt_ms": 0.4225,
+              "rtt_sample_sd_ms": 0.06958277444885334,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.04862387340727287,
+              "tcp_receiver_mbps": 1635.736564275202,
+              "tcp_receiver_seconds": 2.040437,
+              "raw": {
+                "ping": "raw/restored-eu-analytics-1-apac-coord-1-2-ping__eu-analytics-1.json",
+                "tcp": "raw/restored-eu-analytics-1-apac-coord-1-2-tcp__eu-analytics-1.json",
+                "udp": "raw/restored-eu-analytics-1-apac-coord-1-2-udp__eu-analytics-1.json"
+              },
+              "start_utc": "2026-12-03T23:30:35.403348+00:00",
+              "end_utc": "2026-12-03T23:30:41.226479+00:00"
+            }
+          ]
+        },
+        {
+          "source": "apac-coord-1",
+          "destination": "eu-analytics-1",
+          "source_ip": "10.7.144.12",
+          "destination_ip": "10.7.144.3",
+          "source_interface": "enp8s0",
+          "configured_forward_added_delay_ms": 0,
+          "configured_return_added_delay_ms": 0,
+          "one_way_measured_ms": null,
+          "half_median_rtt_symmetry_estimate_ms": 0.2145,
+          "rtt_ms": {
+            "median": 0.429,
+            "min": 0.334,
+            "max": 0.537,
+            "samples": 32
+          },
+          "rtt_sample_sd_ms": 0.06282579601693314,
+          "icmp_sent": 32,
+          "icmp_received": 32,
+          "icmp_loss_fraction": 0.0,
+          "tcp_receiver_mbps": {
+            "median": 1323.625445926442,
+            "min": 1248.3383568246265,
+            "max": 1398.9125350282575,
+            "samples": 2
+          },
+          "repetitions": [
+            {
+              "repetition": 1,
+              "rtt_ms": [
+                0.456,
+                0.45,
+                0.418,
+                0.418,
+                0.525,
+                0.489,
+                0.526,
+                0.365,
+                0.388,
+                0.348,
+                0.334,
+                0.507,
+                0.432,
+                0.349,
+                0.368,
+                0.361
+              ],
+              "median_rtt_ms": 0.418,
+              "rtt_sample_sd_ms": 0.06571745075193752,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.03606357079042692,
+              "tcp_receiver_mbps": 1398.9125350282575,
+              "tcp_receiver_seconds": 2.044064,
+              "raw": {
+                "ping": "raw/restored-apac-coord-1-eu-analytics-1-1-ping__apac-coord-1.json",
+                "tcp": "raw/restored-apac-coord-1-eu-analytics-1-1-tcp__apac-coord-1.json",
+                "udp": "raw/restored-apac-coord-1-eu-analytics-1-1-udp__apac-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:30:42.097182+00:00",
+              "end_utc": "2026-12-03T23:30:48.000162+00:00"
+            },
+            {
+              "repetition": 2,
+              "rtt_ms": [
+                0.512,
+                0.392,
+                0.532,
+                0.529,
+                0.426,
+                0.382,
+                0.484,
+                0.537,
+                0.447,
+                0.361,
+                0.465,
+                0.382,
+                0.432,
+                0.448,
+                0.391,
+                0.398
+              ],
+              "median_rtt_ms": 0.4395,
+              "rtt_sample_sd_ms": 0.05942488255492532,
+              "icmp_transmitted": 16,
+              "icmp_received": 16,
+              "udp_reported_packets": 250,
+              "udp_lost": 0,
+              "udp_jitter_ms": 0.05475762378381365,
+              "tcp_receiver_mbps": 1248.3383568246265,
+              "tcp_receiver_seconds": 2.043665,
+              "raw": {
+                "ping": "raw/restored-apac-coord-1-eu-analytics-1-2-ping__apac-coord-1.json",
+                "tcp": "raw/restored-apac-coord-1-eu-analytics-1-2-tcp__apac-coord-1.json",
+                "udp": "raw/restored-apac-coord-1-eu-analytics-1-2-udp__apac-coord-1.json"
+              },
+              "start_utc": "2026-12-03T23:30:48.003897+00:00",
+              "end_utc": "2026-12-03T23:30:53.792049+00:00"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "verified_utc": "2026-12-03T23:30:59.158258+00:00",
+    "inventory_sha256": "a8884bd7722ee63bab4647423db96e1eb3ca12e899e00f97c0f5db16f0f122a9",
+    "same_routes": 24,
+    "same_qdisc_class_filter_host_snapshots": 10,
+    "listeners_and_rules_absent": true
+  }
+}

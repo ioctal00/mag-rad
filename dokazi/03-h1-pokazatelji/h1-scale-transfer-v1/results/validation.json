@@ -1,0 +1,18 @@
+{
+  "timestamp_utc": "2026-09-08T11:52:17.510489+00:00",
+  "contract_tests_passed": 9,
+  "source_traces_verified": 45,
+  "scalers_match_core_standardize_exactly": true,
+  "core_semantics_changed": false,
+  "new_sql_executions": 0,
+  "clean_directory_reproduction": "passed; python3 -I, standard library only, outside repositories",
+  "byte_identical_result_hashes": {
+    "comparisons.csv": "e2d7e0555f30cd72e56bb25f1fbd7914f968a5b4c9a3e31b7d9448e4eb4b99de",
+    "comparisons.json": "e278745056ebf1b5e139d028812cd0f98c9c491f06620441421977aac4d74b1b",
+    "scalers.json": "10d3874b42832f0d960491c073ff320f7fd7ce21bebc39aad4bd5b964e3abdbd",
+    "states.json": "b6d8faaee9ede7a85fb9c4f5dfe6d9e5a9436527762065fd8a8e5af934ce0e43",
+    "summary.json": "b7b9843b90637896504d4a6d633078168afad8e39695324073c3876e455af920"
+  },
+  "ruff_check": "passed",
+  "thesis_build": "make -C manuscript citracer-check passed; undefined citations=0, unresolved references=0; result table visually inspected"
+}

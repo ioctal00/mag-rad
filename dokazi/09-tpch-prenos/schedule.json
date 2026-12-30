@@ -1,0 +1,472 @@
+[
+  {
+    "id": "pilot-r1-q01",
+    "oracle_sha256": "874887072035e5807ab41cb46fbe08ec33b64775c6edc9d547732dfcb1b2cb71",
+    "phase": "pilot",
+    "q": 1,
+    "rep": 1,
+    "seed": 1973,
+    "sha256": "39062959f61815db0aac80383b67e8ab6cecfb70ab8fda3e063db2cbc7e2f06b",
+    "sql": "sql/pilot/global/q01.sql"
+  },
+  {
+    "id": "pilot-r1-q09",
+    "oracle_sha256": "0f3f9299ada0d749c911766d0a7cfe391dd15d696fd0ffb45e7d828dd68a1ceb",
+    "phase": "pilot",
+    "q": 9,
+    "rep": 1,
+    "seed": 1973,
+    "sha256": "af769a5446dd1f11a8681b5358e0efd1aeedbcc5b5357bfb0c66e44b939c4dd5",
+    "sql": "sql/pilot/global/q09.sql"
+  },
+  {
+    "id": "pilot-r1-q21",
+    "oracle_sha256": "1afec209d4f88fd3656418214d2457e15dae8dc14ba2d3bcc3bfe6fc12e2ee48",
+    "phase": "pilot",
+    "q": 21,
+    "rep": 1,
+    "seed": 1973,
+    "sha256": "e1331109b08bfceb4ae7ede6f8bbe765fd25d596cfe1750c118bbe2185db537a",
+    "sql": "sql/pilot/global/q21.sql"
+  },
+  {
+    "id": "main-r1-q05",
+    "oracle_sha256": "31a58b88563eb9d4b5a3885b440017aa72171aec8a21387be5b898c57cfc1839",
+    "phase": "main",
+    "q": 5,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "7870085cc54389d56639279062131b92548646fb19e4aef3dc4f5e52576840a2",
+    "sql": "sql/main/global/q05.sql"
+  },
+  {
+    "id": "main-r1-q19",
+    "oracle_sha256": "04c29b317994e9dcefab4e264ea9faf1b87c38d34d55efcd87cf4d31e8f2ee5d",
+    "phase": "main",
+    "q": 19,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "db6771bdef42c074429f2a6026c03c8a1ce2ed87e112ee0605ac0dab664e66d0",
+    "sql": "sql/main/global/q19.sql"
+  },
+  {
+    "id": "main-r1-q21",
+    "oracle_sha256": "b6927358121b4a62509caac33e70bc2d43293dddfadb3c4a3ed53e3b2c844374",
+    "phase": "main",
+    "q": 21,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "4424b1223403e884b29918e04521112a0ebf3ebd205caa4ef7a5cc14bf16614c",
+    "sql": "sql/main/global/q21.sql"
+  },
+  {
+    "id": "main-r1-q15",
+    "oracle_sha256": "b15a12f1793a4f972ad8e91e05cfb8564c2ae563fe646278b65a85cbc3403282",
+    "phase": "main",
+    "q": 15,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "3db33cfc8a5ec2b47ea68e6e2b7e879c60b7676ed5997db3f7348727db45509e",
+    "sql": "sql/main/global/q15.sql"
+  },
+  {
+    "id": "main-r1-q07",
+    "oracle_sha256": "e2cb5bd74bf60376909d411542f6a563b95a25df970c13fca521c7c0e18436d8",
+    "phase": "main",
+    "q": 7,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "66691d01eaad69dad5aa339a9d9180cb75d6012a5f49cca3d188e321f7e0c813",
+    "sql": "sql/main/global/q07.sql"
+  },
+  {
+    "id": "main-r1-q16",
+    "oracle_sha256": "249d00ea8fd021eddf0b376d7a7a8bff198265c361e9a3bc009f30192bb73a24",
+    "phase": "main",
+    "q": 16,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "3d887c7dc3c79b812aee6d1f7d80a539c190512a2f02b64ef0f4ccada4aa4f3e",
+    "sql": "sql/main/global/q16.sql"
+  },
+  {
+    "id": "main-r1-q09",
+    "oracle_sha256": "4644afebeaceac37e4b7dae57afdd9707e46cbc18a6e3637cf494bdf90e04ee4",
+    "phase": "main",
+    "q": 9,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "d2dcbd40c5f827bdde14f14bc23e9fab6a6a6b9ac9231a1bfb348be425838730",
+    "sql": "sql/main/global/q09.sql"
+  },
+  {
+    "id": "main-r1-q08",
+    "oracle_sha256": "f545d1fc40cb1fd977e0510a691c17923043c2b92b94483d206869b81a10dbb7",
+    "phase": "main",
+    "q": 8,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "94b1cd832c09db27b3a568c1f237aba2f1fa3fa1c5477f5050c083f0f976a135",
+    "sql": "sql/main/global/q08.sql"
+  },
+  {
+    "id": "main-r1-q18",
+    "oracle_sha256": "9b2e77a2c97384819ac31c48265d84082ac3c90355186e6a2dab332c81f69917",
+    "phase": "main",
+    "q": 18,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "5e652b99efd2006bd61aca61112f6eacd816ad4a19b7e1ff39af87fecdb58605",
+    "sql": "sql/main/global/q18.sql"
+  },
+  {
+    "id": "main-r1-q22",
+    "oracle_sha256": "aaf9b2f9b3e81c4bcc3211d299f2d13f748931d5f06a7e35c21849cef973de45",
+    "phase": "main",
+    "q": 22,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "92d0e3781ea77a86edb3553ac13dc3eb21b6989d6ad9506f23eeb750fda41cef",
+    "sql": "sql/main/global/q22.sql"
+  },
+  {
+    "id": "main-r1-q11",
+    "oracle_sha256": "0c0280e698b2456ed686bb9783b4dc4dc6830df652d242b88a9fe2c696239e8b",
+    "phase": "main",
+    "q": 11,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "319043748a6b9175412a0fb3dbded0c0b7b58432769809a309a729d3dd8b9c7e",
+    "sql": "sql/main/global/q11.sql"
+  },
+  {
+    "id": "main-r1-q04",
+    "oracle_sha256": "72f9dbbfaf06437885d5f3505612135ebbe098799497d36b8bf725f8a0ec1ae3",
+    "phase": "main",
+    "q": 4,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "18fd18d79f44024c9e0ce0accb11530a8df73e10fbb505e1fb2c322cdb0e477d",
+    "sql": "sql/main/global/q04.sql"
+  },
+  {
+    "id": "main-r1-q03",
+    "oracle_sha256": "b955107ecdf65226856af679114df6e2a52c645c355b1dbc2167a6512c8b9d15",
+    "phase": "main",
+    "q": 3,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "d31cdc0d59f1daf3f085024bb7c6d63eaa04f280fad2103cbae880002671faa7",
+    "sql": "sql/main/global/q03.sql"
+  },
+  {
+    "id": "main-r1-q17",
+    "oracle_sha256": "6f929db250f6674c13044ecb63dac0951c3d5e6299bec55f74861f16db667135",
+    "phase": "main",
+    "q": 17,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "c98fb608a9b4f1716482221f16650d789dd58a627dd8e7c5658e71badd36d17f",
+    "sql": "sql/main/global/q17.sql"
+  },
+  {
+    "id": "main-r1-q12",
+    "oracle_sha256": "6867db0e1eb4ea0bbd6c4f194237ea40fd905fed1a9fbeab9492007d7234839a",
+    "phase": "main",
+    "q": 12,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "ecf2368e30d75f048aea286b029036137eb24591dc9c550e31c7c262182412df",
+    "sql": "sql/main/global/q12.sql"
+  },
+  {
+    "id": "main-r1-q20",
+    "oracle_sha256": "9703f563e07effc38e599584934f7093c1f8b6e02ac3caa43e9165b831fe35d5",
+    "phase": "main",
+    "q": 20,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "935ce6b3b86a49bfdd892cd8b919eafac477e4dcc947b25d5251a8295424b311",
+    "sql": "sql/main/global/q20.sql"
+  },
+  {
+    "id": "main-r1-q13",
+    "oracle_sha256": "db7e827a3cc814572cd7fcc621353958c4928010fa53a3ad76d97d0d4224782e",
+    "phase": "main",
+    "q": 13,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "caa701b674691d08fbfa1e06f972f20c885785ec550708cb7f117963525e36be",
+    "sql": "sql/main/global/q13.sql"
+  },
+  {
+    "id": "main-r1-q02",
+    "oracle_sha256": "636be7afa8f67cc2b1a311fd667260f2ef448797ecf522f01cfe7baf11f04c6b",
+    "phase": "main",
+    "q": 2,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "0abf97dcbb6e26dc3e4f07311ad959d81cd43c75d0f3c3aee9100050099df68e",
+    "sql": "sql/main/global/q02.sql"
+  },
+  {
+    "id": "main-r1-q06",
+    "oracle_sha256": "2c63f31186c54261da15ddcd806c2a54a263663e7c1eb534e603bd7501bc9b4b",
+    "phase": "main",
+    "q": 6,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "73a845b27b5088c43cd106b4962733e5355991ba6841494cfaa88fc786100ed9",
+    "sql": "sql/main/global/q06.sql"
+  },
+  {
+    "id": "main-r1-q10",
+    "oracle_sha256": "5fb80985cd7f2e262976b4c5b0f9f820a12846069f730132ca095923514fdf19",
+    "phase": "main",
+    "q": 10,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "16974d5018fea5175754e631b83bd0789347489668fbec6945d64a3ccb5a5b4b",
+    "sql": "sql/main/global/q10.sql"
+  },
+  {
+    "id": "main-r1-q14",
+    "oracle_sha256": "e79d28d396bfca9393abeaec270936f2ce7909e474f297ac28b123168595698b",
+    "phase": "main",
+    "q": 14,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "b8b0b2d84fc545f2ea7e5c939a4ce94901674b0a290fe778bab1112ee511cd24",
+    "sql": "sql/main/global/q14.sql"
+  },
+  {
+    "id": "main-r1-q01",
+    "oracle_sha256": "1e0c95e87d4b3138180d9a7a4f0b29000b37ae2f0b15874dee19d3c862f7d8e7",
+    "phase": "main",
+    "q": 1,
+    "rep": 1,
+    "seed": 271828,
+    "sha256": "1ce2d9b1b0cd6468575f7294c9c69f6d02a4579a55c1a6341b47d7c7de410f81",
+    "sql": "sql/main/global/q01.sql"
+  },
+  {
+    "id": "main-r2-q06",
+    "oracle_sha256": "2c63f31186c54261da15ddcd806c2a54a263663e7c1eb534e603bd7501bc9b4b",
+    "phase": "main",
+    "q": 6,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "73a845b27b5088c43cd106b4962733e5355991ba6841494cfaa88fc786100ed9",
+    "sql": "sql/main/global/q06.sql"
+  },
+  {
+    "id": "main-r2-q18",
+    "oracle_sha256": "9b2e77a2c97384819ac31c48265d84082ac3c90355186e6a2dab332c81f69917",
+    "phase": "main",
+    "q": 18,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "5e652b99efd2006bd61aca61112f6eacd816ad4a19b7e1ff39af87fecdb58605",
+    "sql": "sql/main/global/q18.sql"
+  },
+  {
+    "id": "main-r2-q03",
+    "oracle_sha256": "b955107ecdf65226856af679114df6e2a52c645c355b1dbc2167a6512c8b9d15",
+    "phase": "main",
+    "q": 3,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "d31cdc0d59f1daf3f085024bb7c6d63eaa04f280fad2103cbae880002671faa7",
+    "sql": "sql/main/global/q03.sql"
+  },
+  {
+    "id": "main-r2-q22",
+    "oracle_sha256": "aaf9b2f9b3e81c4bcc3211d299f2d13f748931d5f06a7e35c21849cef973de45",
+    "phase": "main",
+    "q": 22,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "92d0e3781ea77a86edb3553ac13dc3eb21b6989d6ad9506f23eeb750fda41cef",
+    "sql": "sql/main/global/q22.sql"
+  },
+  {
+    "id": "main-r2-q09",
+    "oracle_sha256": "4644afebeaceac37e4b7dae57afdd9707e46cbc18a6e3637cf494bdf90e04ee4",
+    "phase": "main",
+    "q": 9,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "d2dcbd40c5f827bdde14f14bc23e9fab6a6a6b9ac9231a1bfb348be425838730",
+    "sql": "sql/main/global/q09.sql"
+  },
+  {
+    "id": "main-r2-q05",
+    "oracle_sha256": "31a58b88563eb9d4b5a3885b440017aa72171aec8a21387be5b898c57cfc1839",
+    "phase": "main",
+    "q": 5,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "7870085cc54389d56639279062131b92548646fb19e4aef3dc4f5e52576840a2",
+    "sql": "sql/main/global/q05.sql"
+  },
+  {
+    "id": "main-r2-q13",
+    "oracle_sha256": "db7e827a3cc814572cd7fcc621353958c4928010fa53a3ad76d97d0d4224782e",
+    "phase": "main",
+    "q": 13,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "caa701b674691d08fbfa1e06f972f20c885785ec550708cb7f117963525e36be",
+    "sql": "sql/main/global/q13.sql"
+  },
+  {
+    "id": "main-r2-q11",
+    "oracle_sha256": "0c0280e698b2456ed686bb9783b4dc4dc6830df652d242b88a9fe2c696239e8b",
+    "phase": "main",
+    "q": 11,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "319043748a6b9175412a0fb3dbded0c0b7b58432769809a309a729d3dd8b9c7e",
+    "sql": "sql/main/global/q11.sql"
+  },
+  {
+    "id": "main-r2-q10",
+    "oracle_sha256": "5fb80985cd7f2e262976b4c5b0f9f820a12846069f730132ca095923514fdf19",
+    "phase": "main",
+    "q": 10,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "16974d5018fea5175754e631b83bd0789347489668fbec6945d64a3ccb5a5b4b",
+    "sql": "sql/main/global/q10.sql"
+  },
+  {
+    "id": "main-r2-q16",
+    "oracle_sha256": "249d00ea8fd021eddf0b376d7a7a8bff198265c361e9a3bc009f30192bb73a24",
+    "phase": "main",
+    "q": 16,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "3d887c7dc3c79b812aee6d1f7d80a539c190512a2f02b64ef0f4ccada4aa4f3e",
+    "sql": "sql/main/global/q16.sql"
+  },
+  {
+    "id": "main-r2-q07",
+    "oracle_sha256": "e2cb5bd74bf60376909d411542f6a563b95a25df970c13fca521c7c0e18436d8",
+    "phase": "main",
+    "q": 7,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "66691d01eaad69dad5aa339a9d9180cb75d6012a5f49cca3d188e321f7e0c813",
+    "sql": "sql/main/global/q07.sql"
+  },
+  {
+    "id": "main-r2-q12",
+    "oracle_sha256": "6867db0e1eb4ea0bbd6c4f194237ea40fd905fed1a9fbeab9492007d7234839a",
+    "phase": "main",
+    "q": 12,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "ecf2368e30d75f048aea286b029036137eb24591dc9c550e31c7c262182412df",
+    "sql": "sql/main/global/q12.sql"
+  },
+  {
+    "id": "main-r2-q17",
+    "oracle_sha256": "6f929db250f6674c13044ecb63dac0951c3d5e6299bec55f74861f16db667135",
+    "phase": "main",
+    "q": 17,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "c98fb608a9b4f1716482221f16650d789dd58a627dd8e7c5658e71badd36d17f",
+    "sql": "sql/main/global/q17.sql"
+  },
+  {
+    "id": "main-r2-q04",
+    "oracle_sha256": "72f9dbbfaf06437885d5f3505612135ebbe098799497d36b8bf725f8a0ec1ae3",
+    "phase": "main",
+    "q": 4,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "18fd18d79f44024c9e0ce0accb11530a8df73e10fbb505e1fb2c322cdb0e477d",
+    "sql": "sql/main/global/q04.sql"
+  },
+  {
+    "id": "main-r2-q19",
+    "oracle_sha256": "04c29b317994e9dcefab4e264ea9faf1b87c38d34d55efcd87cf4d31e8f2ee5d",
+    "phase": "main",
+    "q": 19,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "db6771bdef42c074429f2a6026c03c8a1ce2ed87e112ee0605ac0dab664e66d0",
+    "sql": "sql/main/global/q19.sql"
+  },
+  {
+    "id": "main-r2-q15",
+    "oracle_sha256": "b15a12f1793a4f972ad8e91e05cfb8564c2ae563fe646278b65a85cbc3403282",
+    "phase": "main",
+    "q": 15,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "3db33cfc8a5ec2b47ea68e6e2b7e879c60b7676ed5997db3f7348727db45509e",
+    "sql": "sql/main/global/q15.sql"
+  },
+  {
+    "id": "main-r2-q08",
+    "oracle_sha256": "f545d1fc40cb1fd977e0510a691c17923043c2b92b94483d206869b81a10dbb7",
+    "phase": "main",
+    "q": 8,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "94b1cd832c09db27b3a568c1f237aba2f1fa3fa1c5477f5050c083f0f976a135",
+    "sql": "sql/main/global/q08.sql"
+  },
+  {
+    "id": "main-r2-q02",
+    "oracle_sha256": "636be7afa8f67cc2b1a311fd667260f2ef448797ecf522f01cfe7baf11f04c6b",
+    "phase": "main",
+    "q": 2,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "0abf97dcbb6e26dc3e4f07311ad959d81cd43c75d0f3c3aee9100050099df68e",
+    "sql": "sql/main/global/q02.sql"
+  },
+  {
+    "id": "main-r2-q01",
+    "oracle_sha256": "1e0c95e87d4b3138180d9a7a4f0b29000b37ae2f0b15874dee19d3c862f7d8e7",
+    "phase": "main",
+    "q": 1,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "1ce2d9b1b0cd6468575f7294c9c69f6d02a4579a55c1a6341b47d7c7de410f81",
+    "sql": "sql/main/global/q01.sql"
+  },
+  {
+    "id": "main-r2-q20",
+    "oracle_sha256": "9703f563e07effc38e599584934f7093c1f8b6e02ac3caa43e9165b831fe35d5",
+    "phase": "main",
+    "q": 20,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "935ce6b3b86a49bfdd892cd8b919eafac477e4dcc947b25d5251a8295424b311",
+    "sql": "sql/main/global/q20.sql"
+  },
+  {
+    "id": "main-r2-q14",
+    "oracle_sha256": "e79d28d396bfca9393abeaec270936f2ce7909e474f297ac28b123168595698b",
+    "phase": "main",
+    "q": 14,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "b8b0b2d84fc545f2ea7e5c939a4ce94901674b0a290fe778bab1112ee511cd24",
+    "sql": "sql/main/global/q14.sql"
+  },
+  {
+    "id": "main-r2-q21",
+    "oracle_sha256": "b6927358121b4a62509caac33e70bc2d43293dddfadb3c4a3ed53e3b2c844374",
+    "phase": "main",
+    "q": 21,
+    "rep": 2,
+    "seed": 271828,
+    "sha256": "4424b1223403e884b29918e04521112a0ebf3ebd205caa4ef7a5cc14bf16614c",
+    "sql": "sql/main/global/q21.sql"
+  }
+]

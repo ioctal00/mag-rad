@@ -1,0 +1,9 @@
+{
+  "blocks": 5,
+  "deadline_seconds": 7200,
+  "measured_per_block": 2,
+  "seed": 171026,
+  "timeout_seconds": 120,
+  "warmup_per_phase": 1,
+  "writer_swap_limit_kib": 102400
+}

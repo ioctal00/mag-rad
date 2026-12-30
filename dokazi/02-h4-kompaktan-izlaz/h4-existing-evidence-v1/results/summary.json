@@ -1,0 +1,39 @@
+{
+  "analysis_id": "h4-existing-evidence-v1",
+  "equal_boundary_pairs": 18,
+  "excluded_pairs": {
+    "output_exceeds_cutoff": 33
+  },
+  "included_pairs": {
+    "join": 5,
+    "placement": 13
+  },
+  "join_subplan_majority_pairs": 5,
+  "join_subplan_share": {
+    "mad": 0.002998184794611336,
+    "maximum": 0.9825274798439991,
+    "median": 0.9783706432763954,
+    "minimum": 0.9618419886704936,
+    "n": 10
+  },
+  "placement_isf_changed_pairs": 12,
+  "raw_traces_verified": 72,
+  "result_contract_passed_pairs": 18,
+  "sensitivity": [
+    {
+      "limit_bytes": 16384,
+      "pairs": 13
+    },
+    {
+      "limit_bytes": 65536,
+      "pairs": 18
+    },
+    {
+      "limit_bytes": 262144,
+      "pairs": 18
+    }
+  ],
+  "sensitivity_scope": "within selected <=64KiB pairs; not a new full-corpus prevalence estimate",
+  "sql_executions": 0,
+  "states": 36
+}

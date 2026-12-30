@@ -1,0 +1,23 @@
+pitanje,primarni,kandidati,prihvaceni,bez_aktivne,izostavljeni,mrezni,rok_mrezni_s,novi_parovi,kontrola_nakon_popravke_sf1
+Q1,potpun,3,3,0,0,potpun,120,,
+Q2,pad u prvom,,,,,izostavljen,,,nepotpun
+Q3,rok,,,,,potpun,600,9,
+Q4,potpun,6,6,0,0,potpun,120,,
+Q5,potpun,18,16,4,2,potpun,120,,
+Q6,potpun,3,3,0,0,potpun,120,,
+Q7,potpun,18,16,4,2,potpun,120,,
+Q8,potpun,24,22,10,2,potpun,120,,
+Q9,potpun,18,18,3,0,potpun,120,,
+Q10,potpun,12,12,3,0,potpun,120,,
+Q11,potpun,18,14,2,4,potpun,120,,
+Q12,potpun,6,6,0,0,potpun,120,,
+Q13,potpun,6,6,0,0,potpun,120,,
+Q14,potpun,6,6,0,0,potpun,120,,
+Q15,potpun,6,6,0,0,potpun,120,,
+Q16,pad u prvom,,,,,izostavljen,,,potpun
+Q17,rok,,,,,nepotpun,600,,
+Q18,potpun,12,12,0,0,potpun,120,,
+Q19,potpun,6,6,3,0,potpun,120,,
+Q20,pad u prvom,,,,,izostavljen,,,rok
+Q21,rok,,,,,rok,600,,
+Q22,potpun,9,9,0,0,potpun,120,,

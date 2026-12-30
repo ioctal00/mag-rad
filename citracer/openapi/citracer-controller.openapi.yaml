@@ -1,0 +1,335 @@
+openapi: 3.1.0
+info:
+  title: Citracer Controller API
+  version: 1.0.0
+  description: Submit a GAC SQL execution, fetch trace views, and compare completed runs.
+servers:
+  - url: http://127.0.0.1:8750
+security:
+  - bearerAuth: []
+paths:
+  /v1/health:
+    get:
+      operationId: controllerHealth
+      security: []
+      responses:
+        "200":
+          description: Controller process health
+          content:
+            application/json:
+              schema: {type: object}
+  /v1/examples:
+    get:
+      operationId: listTraceExamples
+      responses:
+        "200":
+          description: Curated trace examples, optional before/after grouping, and executable SQL
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  examples:
+                    type: array
+                    items:
+                      type: object
+                      required: [example_id, title, description, tags, facts, trace_size_bytes]
+                      properties:
+                        example_id: {type: string}
+                        title: {type: string}
+                        description: {type: string}
+                        tags: {type: array, items: {type: string}}
+                        facts: {type: object}
+                        sql: {type: [string, "null"]}
+                        trace_size_bytes: {type: integer}
+                        pair_id: {type: string}
+                        pair_title: {type: string}
+                        pair_role: {type: string, enum: [before, after]}
+  /v1/examples/{exampleId}:
+    parameters:
+      - in: path
+        name: exampleId
+        required: true
+        schema: {type: string, pattern: "^[a-z0-9][a-z0-9-]{0,63}$"}
+    get:
+      operationId: getTraceExample
+      responses:
+        "200":
+          description: Canonical trace document for the selected example
+          content:
+            application/json:
+              schema: {type: object}
+        "404": {description: Unknown trace example}
+  /v1/query-templates:
+    get:
+      operationId: listQueryTemplates
+      responses:
+        "200":
+          description: Curated read-only SQL templates for configured target roles
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  templates:
+                    type: array
+                    items: {type: object}
+  /v1/targets/{targetId}/schema:
+    parameters:
+      - in: path
+        name: targetId
+        required: true
+        schema: {type: string}
+    get:
+      operationId: getDatabaseSchema
+      responses:
+        "200":
+          description: PostgreSQL schemas, relations, and columns visible to the configured target session
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [schema_version, target_id, database, namespace]
+                properties:
+                  schema_version: {const: citracer-database-schema-catalog-v1}
+                  target_id: {type: string}
+                  database: {type: string}
+                  namespace: {type: object}
+        "404": {description: Unknown target}
+  /v1/system:
+    get:
+      operationId: controllerSystem
+      parameters:
+        - in: query
+          name: nodes
+          schema: {type: boolean, default: false}
+      responses:
+        "200":
+          description: Controller placement, node transport, activation modes, targets, and API links
+          content:
+            application/json:
+              schema: {type: object}
+  /v1/hardware:
+    get:
+      operationId: getHardwareInventory
+      responses:
+        "200":
+          description: Latest manually refreshed cluster hardware inventory
+          content:
+            application/json:
+              schema: {type: object}
+  /v1/hardware/refresh:
+    post:
+      operationId: refreshHardwareInventory
+      responses:
+        "200":
+          description: Hardware inventory collected from all configured node agents and retained
+          content:
+            application/json:
+              schema: {type: object}
+        "400": {description: A query is active or no node inventory could be collected}
+        "401": {description: Missing or invalid bearer token}
+  /v1/runs:
+    post:
+      operationId: submitRun
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: ../schemas/run-request.schema.json
+      responses:
+        "202":
+          description: Run accepted and queued
+          content:
+            application/json:
+              schema:
+                $ref: ../schemas/run-state.schema.json
+        "400": {description: Invalid request or full run queue}
+        "401": {description: Missing or invalid bearer token}
+    get:
+      operationId: listRuns
+      parameters:
+        - in: query
+          name: limit
+          schema: {type: integer, minimum: 1, maximum: 500, default: 100}
+      responses:
+        "200":
+          description: Newest runs first
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  runs:
+                    type: array
+                    items:
+                      $ref: ../schemas/run-state.schema.json
+  /v1/comparisons:
+    post:
+      operationId: compareCompletedRuns
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: ../schemas/comparison-request.schema.json
+      responses:
+        "201":
+          description: Typed before/after trace diff created and retained
+          content:
+            application/json:
+              schema:
+                $ref: ../schemas/trace-diff-result.schema.json
+        "400": {description: Invalid transition contract or run state}
+        "401": {description: Missing or invalid bearer token}
+        "404": {description: One of the runs is unknown}
+  /v1/runs/{runId}:
+    parameters:
+      - $ref: "#/components/parameters/runId"
+    get:
+      operationId: getRun
+      responses:
+        "200":
+          description: Current run state
+          content:
+            application/json:
+              schema:
+                $ref: ../schemas/run-state.schema.json
+        "404": {description: Unknown run}
+    delete:
+      operationId: deleteTerminalRun
+      responses:
+        "200":
+          description: Terminal run directory removed after explicit caller request
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [status, run_id, removed_size_bytes]
+                properties:
+                  status: {const: deleted}
+                  run_id: {type: string}
+                  removed_size_bytes: {type: integer, minimum: 0}
+        "409": {description: Run is queued or running and cannot be deleted}
+        "401": {description: Missing or invalid bearer token}
+        "404": {description: Unknown run}
+  /v1/runs/{runId}/resume-collection:
+    parameters:
+      - $ref: "#/components/parameters/runId"
+    post:
+      operationId: resumeRunCollection
+      summary: Resume node collection and reconstruction for an existing SQL result
+      responses:
+        "202":
+          description: Recovery queued or current run state
+          content:
+            application/json:
+              schema:
+                $ref: ../schemas/run-state.schema.json
+        "400": {description: Missing or inconsistent SQL or capture checkpoint}
+        "401": {description: Missing or invalid bearer token}
+        "404": {description: Unknown run}
+  /v1/runs/{runId}/wait:
+    parameters:
+      - $ref: "#/components/parameters/runId"
+      - in: query
+        name: after_revision
+        required: true
+        schema: {type: integer, minimum: 0}
+      - in: query
+        name: timeout_seconds
+        schema: {type: number, minimum: 0, maximum: 30, default: 20}
+    get:
+      operationId: waitForRunRevision
+      responses:
+        "200":
+          description: Returns after revision changes, run terminates, or timeout expires
+          content:
+            application/json:
+              schema:
+                $ref: ../schemas/run-state.schema.json
+  /v1/runs/{runId}/views/{viewName}:
+    parameters:
+      - $ref: "#/components/parameters/runId"
+      - in: path
+        name: viewName
+        required: true
+        schema:
+          enum:
+            - summary
+            - trace-document
+            - diagnosis
+            - operator-graph
+            - placement-graph
+            - timeline
+            - plan-templates
+            - distributed-stages
+            - intermediate-results
+            - canonical-snapshot
+            - context-snapshot
+            - evidence-ledger
+            - diagnostic-metrics
+            - metrics
+    get:
+      operationId: getRunView
+      responses:
+        "200":
+          description: Frontend-ready JSON projection
+          content:
+            application/json:
+              schema: {type: object}
+        "404": {description: View is not available or run is unknown}
+  /v1/runs/{runId}/artifacts:
+    parameters:
+      - $ref: "#/components/parameters/runId"
+    get:
+      operationId: listRunArtifacts
+      responses:
+        "200":
+          description: Files retained in the run directory
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  run_id: {type: string}
+                  artifacts:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        path: {type: string}
+                        size_bytes: {type: integer}
+                        media_type: {type: string}
+                        download_url: {type: string}
+  /v1/runs/{runId}/artifacts/{artifactPath}:
+    parameters:
+      - $ref: "#/components/parameters/runId"
+      - in: path
+        name: artifactPath
+        required: true
+        schema: {type: string, minLength: 1}
+        description: Relative path returned by the artifact index. Nested paths are supported.
+    get:
+      operationId: downloadRunArtifact
+      responses:
+        "200":
+          description: Retained run artifact
+          content:
+            application/octet-stream:
+              schema: {type: string, format: binary}
+        "404": {description: Artifact or run is unknown}
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+  parameters:
+    runId:
+      in: path
+      name: runId
+      required: true
+      schema:
+        type: string
+        pattern: "^[0-9]{8}T[0-9]{6}\\.[0-9]{6}Z--[a-z0-9][a-z0-9-]{0,47}(--[0-9]{2})?$"

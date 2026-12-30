@@ -1,0 +1,200 @@
+{
+  "package": "citracer-popravke-v1",
+  "date_utc": "2026-12-02",
+  "cluster_topology": "eu-us-apac-gac-vps (10x 1 vCPU / 2 GiB RAM, PostgreSQL 18.4, Citus 14.0.1)",
+  "deployed_extension_binary": {
+    "path": "/usr/lib/postgresql/18/lib/citracer_pg.so",
+    "sha256": "c07848fd37af4d8a7ef7e273213cdb82b933feba067c326dbb42640168329c1c",
+    "verified_on_nodes": 10,
+    "guc_defaults": {
+      "citracer.max_window_events": 16384,
+      "citracer.spool_max_files": 16384,
+      "citracer.max_window_bytes": 268435456
+    },
+    "executor_segment_cap": 65536
+  },
+  "code_fixes": [
+    {
+      "id": "F1",
+      "component": "citracer/extensions/citracer_pg/src/fdw_network.c",
+      "symptom_before": "Nepripisani TCP prijemni bajtovi pri parametrizovanom ReScanForeignScan zatvaranju udaljenog kursora (58.282 B na Q2, 733.056 B na Q17).",
+      "fix": "Uzorkovanje TCP_INFO oko citracer_rescan_foreign_scan na dijeljenim vezama kada postoji aktivan udaljeni kursor i mijenja se parametar ili je kursor vec dohvatao redove (0 sistemskih poziva na ekskluzivnim vezama i pri lokalnom ponovnom citanju memorijskog bafera).",
+      "verified_after": "0 B nepripisanih TCP bajtova na oba Q2 ponavljanja (29.870.276 B i 29.870.386 B) i na oba Q17 ponavljanja (229.143.111 B kroz 15.939 ponovnih skeniranja)."
+    },
+    {
+      "id": "F2",
+      "component": "citracer/src/citracer/{reconstruction/logical.py,analysis/boundary_accounting.py,analysis/coordinator_accounting.py,analysis/trace_ir.py,analysis/physical_trace_view.py,trace/coverage.py,agent/assemble.py}",
+      "symptom_before": "Korelisani Q2 s jednosesijskim ponovnim skeniranjem kursora odbijen 1-na-1 uparivanjem (1.273 validacijska problema, nepotpun trag).",
+      "fix": "Faza A u match_dispatches za jednosesijsko 1-prema-N spajanje po (region, remote_sql_hash, fdw_cursor_number) unutar istog backend_lineage_id (uz zadrzavanje strogog 1-na-1 za visesesijske ili dvosmislene slucajeve), bez dvostrukog brojanja FDW grane u obracunu, TIR-u i PTV-u.",
+      "verified_after": "Oba ziva Q2 izvrsenja potpuna i valjana (issue_count=0, 27/27 FDW grana, 1.294 regionalna izvrsenja, 1.654 worker zadatka, TIR 27/27, PTV 27/27, reconciliation=consistent, delta=0)."
+    },
+    {
+      "id": "F3",
+      "component": "citracer/extensions/citracer_pg/include/citracer_pg.h",
+      "symptom_before": "Fiksni strop od 4.096 finih izvrsnih segmenata odbacivao je 2.306 od 6.402 poziva na eu-coord-1 kod fdw_large.",
+      "fix": "Podignut strop CITRACER_MAX_EXECUTOR_SEGMENTS s 4.096 na 65.536 uz postojece lijeno udvostrucavanje od pocetnih 16 segmenata (0 dodatnih bajtova na standardnim upitima).",
+      "verified_after": "fdw_large biljezi svih 6.402 od 6.402 segmenata na eu-coord-1 (dropped_segment_count=0, complete=true, issue_count=0)."
+    },
+    {
+      "id": "F4",
+      "component": "citracer/extensions/citracer_pg/src/config.c",
+      "symptom_before": "Podrazumijevani strop prozora od 4.096 dogadjaja i 4.096 spool datoteka prerano je prekidao koordinatorske prozore na visefaznim upitima.",
+      "fix": "Podignute i uskladjene podrazumijevane GUC vrijednosti citracer.max_window_events i citracer.spool_max_files s 4.096 na 16.384.",
+      "verified_after": "Regionalni koordinatori na Q17 biljeze 0 aktivacija spool_guard i 0 odbacivanja po budzetu prozora; worker cvorovi i agent uredno primjenjuju memorijske i diskovne granice na 255.120 zadataka (~1,7 GB sirovog JSON-a na cvorovima od 2 GiB RAM-a)."
+    }
+  ],
+  "live_verification_runs": {
+    "fdw_large": {
+      "run_id": "20261202T035843.594008Z--fix-verify-fdw-large-20261202",
+      "status": "complete",
+      "duration_ms": 16069.44,
+      "returned_rows": 1,
+      "result_sha256": "3645317f6f911d5ad2c9297ded56b49bae53e7404949df1733df0a01a9279b2c",
+      "valid": true,
+      "complete": true,
+      "issue_count": 0,
+      "eu_coord_1_call_count": 6402,
+      "eu_coord_1_dropped_segment_count": 0,
+      "eu_coord_1_segments_complete": true,
+      "fdw_branch_bytes_received": 130514314,
+      "fdw_query_socket_total_bytes_received": 130514314,
+      "fdw_unattributed_bytes_received": 0,
+      "archive_sha256": "95fa4e6617388d59c4370d87c0c9f87e2d17266239c808645fb633415be664e4",
+      "trace_sha256": "2326ef2dfc25eafe0e380948e07c2e5811ae538f827b04249d4c72071d7eed6e"
+    },
+    "q02_r1": {
+      "run_id": "20261202T040434.411497Z--fix-verify-q02-r1-20261202",
+      "status": "complete",
+      "duration_ms": 10108.22,
+      "returned_rows": 100,
+      "result_sha256": "c5697178ffce22bcaebad9b6bd10be22178f4733c867bd0607fb6ebe558e8e8e",
+      "oracle_match": true,
+      "valid": true,
+      "complete": true,
+      "issue_count": 0,
+      "fdw_dispatches_matched": 27,
+      "fdw_dispatches_observed": 27,
+      "regional_executions_matched": 1294,
+      "worker_executions_matched": 1654,
+      "citus_tasks": 1654,
+      "fdw_branch_bytes_received": 29870276,
+      "fdw_unattributed_bytes_received": 0,
+      "dataflow_reconciliation_status": "consistent",
+      "tir_paths_attributed": 27,
+      "ptv_fdw_resolved": 27,
+      "archive_sha256": "26b54bcdc1ac1ee645eb1a833babd9d499fc7bba4c0d0fc03c997e7f540ed3ff",
+      "trace_sha256": "ab38f13c6f45b81068fe724ee7d9a41d771f21248ca4f5690e45b2ac6dfffe97"
+    },
+    "q02_r2": {
+      "run_id": "20261202T040537.693785Z--fix-verify-q02-r2-20261202",
+      "status": "complete",
+      "duration_ms": 9928.91,
+      "returned_rows": 100,
+      "result_sha256": "c5697178ffce22bcaebad9b6bd10be22178f4733c867bd0607fb6ebe558e8e8e",
+      "oracle_match": true,
+      "valid": true,
+      "complete": true,
+      "issue_count": 0,
+      "fdw_dispatches_matched": 27,
+      "fdw_dispatches_observed": 27,
+      "regional_executions_matched": 1294,
+      "worker_executions_matched": 1654,
+      "citus_tasks": 1654,
+      "fdw_branch_bytes_received": 29870386,
+      "fdw_unattributed_bytes_received": 0,
+      "dataflow_reconciliation_status": "consistent",
+      "tir_paths_attributed": 27,
+      "ptv_fdw_resolved": 27,
+      "archive_sha256": "41d767571283f561cd746f4c8f1d602a64ef7a2d2012999ebd01bb97efa500ba",
+      "trace_sha256": "970ad4fbf506eda78f90e6a15e234869dcbb51432362250fd2a3fbb1ef1dfe04"
+    },
+    "q16_r1": {
+      "run_id": "20261202T040641.575924Z--fix-verify-q16-r1-20261202",
+      "status": "complete",
+      "duration_ms": 2153.10,
+      "returned_rows": 18315,
+      "result_sha256": "d6a2d28b229b6dc40f70b91ad89710845a7e38287adcb707aefabec266c2d26c",
+      "oracle_match": true,
+      "valid": true,
+      "complete": true,
+      "issue_count": 0,
+      "fdw_dispatches_matched": 9,
+      "fdw_dispatches_observed": 9,
+      "regional_executions_matched": 9,
+      "worker_executions_matched": 144,
+      "citus_tasks": 144,
+      "fdw_branch_bytes_received": 21341997,
+      "fdw_unattributed_bytes_received": 0,
+      "dataflow_reconciliation_status": "consistent",
+      "tir_paths_attributed": 9,
+      "ptv_fdw_resolved": 9,
+      "archive_sha256": "db71a4001f45f344aa56f405cdd6d0a85b8e1799b5c4fe4b497787b54dbb7ce3",
+      "trace_sha256": "4d53d40bcaa49a6affc3e48c8b4814bdd3e1234ea8bcd427c4bf0c1a36cd542d"
+    },
+    "q17_r1_traced": {
+      "run_id": "20261202T040737.742277Z--fix-verify-q17-r1-20261202",
+      "duration_ms": 211451.81,
+      "returned_rows": 1,
+      "result_sha256": "109d1e6ac15431fa4e0972001935a0af993ccd871f0cb2fd45d5b708182f766f",
+      "oracle_match": true,
+      "gac_fdw_branch_count": 9,
+      "gac_total_rescans": 15939,
+      "gac_branch_bytes_received": 229143111,
+      "gac_unattributed_bytes_received": 0,
+      "worker_events_per_node": 85040,
+      "worker_persisted_events_per_node": 16384,
+      "worker_dropped_window_budget_per_node": 68656,
+      "cluster_worker_shard_tasks_total": 255120,
+      "archive_sha256": "39d176d53a3780e3cd161a3c06016287f3eba1febb25ce89aca5d3cd46a213ca"
+    },
+    "q17_r2_traced_after_spool_align": {
+      "run_id": "20261202T042138.066051Z--fix-verify-q17-r2-20261202",
+      "duration_ms": 215571.99,
+      "returned_rows": 1,
+      "result_sha256": "109d1e6ac15431fa4e0972001935a0af993ccd871f0cb2fd45d5b708182f766f",
+      "oracle_match": true,
+      "gac_branch_bytes_received": 229143111,
+      "gac_unattributed_bytes_received": 0,
+      "coordinator_spool_guard_trips": 0,
+      "coordinator_dropped_window_budget": 0,
+      "coordinator_agent_archive_limit_bytes": 67108864,
+      "worker_persisted_events_per_node": 16384,
+      "worker_dropped_window_budget_per_node": 68656,
+      "archive_sha256": "0c81d26ad5051bab46674c345f638bd0808aed54d862e6e25e3e1a4d5d059976"
+    }
+  },
+  "untraced_postgresql_controls": {
+    "citracer_enabled": "off",
+    "capture_window_active": false,
+    "q17": {
+      "status": "completed",
+      "elapsed_s": 176.706,
+      "output": "289021.148571428571",
+      "conclusion": "176,7 s trajanja izvorno potice od PostgreSQL postgres_fdw korelisanog podupita (15.939 ponovnih skeniranja x 16 shardova = 255.120 zadataka), a ne od Citracer kolekcije."
+    },
+    "q20": {
+      "explain_root_node": "Nested Loop Semi Join (cost=600.02..96262855960.61 rows=75 width=51)",
+      "explain_estimated_total_cost": 96262855960.61,
+      "statement_timeout_s": 120,
+      "status": "statement_timeout",
+      "elapsed_s": 120.175,
+      "conclusion": "Istek roka javlja se i uz potpuno iskljucen Citracer usljed plana Nested Loop Semi Join preko stranih particija."
+    },
+    "q21": {
+      "explain_inner_join_node": "Nested Loop (cost=174176.36..2565796.39 rows=1366839796 width=26)",
+      "explain_estimated_rows": 1366839796,
+      "statement_timeout_s": 120,
+      "status": "statement_timeout",
+      "elapsed_s": 121.039,
+      "conclusion": "Istek roka javlja se i uz potpuno iskljucen Citracer usljed ugnijezdenog spajanja procijenjenog na 1,37 milijardi redova preko stranih particija."
+    }
+  },
+  "cluster_restoration": {
+    "nodes_verified": 10,
+    "pg_crash_or_panic_log_hits": 0,
+    "leftover_tpch_schemas": 0,
+    "active_client_queries": 0,
+    "controller_status": "ok",
+    "eu_analytics_1_free_gib": 3.56
+  }
+}

@@ -1,0 +1,5 @@
+panel,ponavljanje,broj_FG_idle,broj_FG_full,TPS_idle,TPS_full,p95_idle,p95_full
+sql-panel,1,3,2,5096.560149,5041.003449,1.838,1.907
+sql-panel,2,3,2,4578.617434,4921.99718,2.202,1.98
+gac-pgbench-confirm,1,3,2,5309.995341,5274.797638,1.514,1.646
+gac-pgbench-confirm,2,3,2,5259.050429,5032.136774,1.53,1.956

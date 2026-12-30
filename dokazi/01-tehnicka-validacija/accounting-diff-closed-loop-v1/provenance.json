@@ -1,0 +1,73 @@
+{
+  "dataset_id": "628708c881808710965aa38484c03a903e4368ee099601b5ab786ef9a9d806c6",
+  "schema": "citracer-accounting-diff-evidence-provenance-v1",
+  "selection_id": "accounting-diff-closed-loop-v1",
+  "selection_sha256": "89fe4014b4d6d9ca50bf0a7094612abf3800234006dec1fa5a3d8a3a0cfd7ced",
+  "source_campaigns": [
+    {
+      "analysis_summary_sha256": "06b983b9e31cfb15c7bdf7cb01aa9448bf70c6dab01af21f200098034957583d",
+      "campaign_id": "shard-001"
+    },
+    {
+      "analysis_summary_sha256": "a0bdc1219e5778ba945d0237d368aa127cfb2b5c745401432041f374e98283a5",
+      "campaign_id": "shard-002"
+    },
+    {
+      "analysis_summary_sha256": "87cba08554aafe120d1bca07a6b66b07b9535eb690d8cbad62750887a851f0d4",
+      "campaign_id": "shard-003"
+    },
+    {
+      "analysis_summary_sha256": "866ff7bc3be6b9771061f8756f384e866faff8f60f1f50650f43dfa32dd74694",
+      "campaign_id": "shard-004"
+    },
+    {
+      "analysis_summary_sha256": "6890ca1853afa88f924666ba911a9809ebabe1487fe545d2d4f6ca65ef2fd22a",
+      "campaign_id": "shard-005"
+    },
+    {
+      "analysis_summary_sha256": "0e91729bcfd1d04eb56e047bc2427515da6d90664aa3d9544ddff0c91513695d",
+      "campaign_id": "shard-006"
+    },
+    {
+      "analysis_summary_sha256": "5f89eeb877d9f69f8a0105f03c0d0ad51f7a575bb94e7589d6087d9bfd08982b",
+      "campaign_id": "shard-007"
+    },
+    {
+      "analysis_summary_sha256": "9a00f3610bed4996a4bf0aa8b6026f39078a58a633c3cd4345dfaed098552693",
+      "campaign_id": "shard-008"
+    },
+    {
+      "analysis_summary_sha256": "a46defb7e4e69ea2e826d7727f1132fd81eabcf9b2bc5209af37f1d70b929f86",
+      "campaign_id": "shard-009"
+    },
+    {
+      "analysis_summary_sha256": "d931caed1a44b41cbd116fdd470393fc473c8364e7dfda1f8c91569363b9510e",
+      "campaign_id": "shard-010"
+    },
+    {
+      "analysis_summary_sha256": "c9b229e20495d4a102eaeead9e95594a4715f5b24048842799a6c53b85fc5906",
+      "campaign_id": "shard-011"
+    },
+    {
+      "analysis_summary_sha256": "417c880980c2ef2793a099730ec75ff5c43e98ea12501da4e1163044dab04439",
+      "campaign_id": "shard-012"
+    },
+    {
+      "analysis_summary_sha256": "a2baf726b031096a23fbb8761951f662514e3d5a1cd3982d5f588cc816f77eaa",
+      "campaign_id": "shard-013"
+    },
+    {
+      "analysis_summary_sha256": "f8ae46f48a60fdb30b86594266159de47b360fdb56484b3472cb7bf683eacaa2",
+      "campaign_id": "shard-014"
+    }
+  ],
+  "source_files": {
+    "corpus-account-measurements.csv": "9626b34cef9f2e5f6d002b6074c6ef38bbdcb3263e9253dc3ce6b54f98201a92",
+    "corpus-captures.csv": "94358fecfa7d57427f5f3ab93b3cfacde1ce4bba59501e4de45798a19b83e06b",
+    "corpus-cohort-diffs.jsonl": "bb3b2220c3ca1685559330c06e013b6029ab6623044be7f96ac8eb8ef840098e",
+    "corpus-state-eligibility.csv": "43ea439cc8cfb6a374f4ff1780bb3d664b2cfd2aab7b68887c3c055670132a26",
+    "corpus-state-summary.csv": "5dcc92d4996f2501627c0b2bfef56d11d4ddbb5c4cefd979f30922812c3c2741",
+    "corpus-summary.json": "32b6eeda55b7e3cea06708368dc436cd612606c40a375b90322c074a1e37057b",
+    "dataset-manifest.json": "8d1e5683ebc12d514e07b6101fe71f32d9f6ca08afd5d62cfa9bb2853b046240"
+  }
+}

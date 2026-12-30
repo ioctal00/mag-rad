@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://citracer.local/schemas/run-state.schema.json",
+  "title": "Citracer interactive run state",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run_id",
+    "trace_id",
+    "status",
+    "phase",
+    "progress",
+    "revision",
+    "created_at_unix",
+    "links"
+  ],
+  "properties": {
+    "schema_version": {"const": "citracer-run-state-v1"},
+    "run_id": {"type": "string"},
+    "trace_id": {"type": "string"},
+    "status": {"enum": ["queued", "running", "complete", "failed", "aborted"]},
+    "phase": {"type": "string"},
+    "progress": {"type": "number", "minimum": 0, "maximum": 1},
+    "revision": {"type": "integer", "minimum": 1},
+    "created_at_unix": {"type": "number"},
+    "started_at_unix": {"type": ["number", "null"]},
+    "finished_at_unix": {"type": ["number", "null"]},
+    "error": {"type": ["string", "null"]},
+    "warnings": {"type": "array", "items": {"type": "string"}},
+    "evidence_status": {"enum": ["complete", "partial"]},
+    "links": {"type": "object", "additionalProperties": {"type": "string"}}
+  }
+}

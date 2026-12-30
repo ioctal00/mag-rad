@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ioctal00.github.io/citracer/schemas/comparison-request-v1.json",
+  "title": "Citracer controller comparison request",
+  "type": "object",
+  "additionalProperties": false,
+  "oneOf": [
+    {
+      "required": ["before_run_id", "after_run_id"],
+      "not": {
+        "anyOf": [
+          {"required": ["before_example_id"]},
+          {"required": ["after_example_id"]}
+        ]
+      }
+    },
+    {
+      "required": ["before_example_id", "after_example_id"],
+      "not": {
+        "anyOf": [
+          {"required": ["before_run_id"]},
+          {"required": ["after_run_id"]}
+        ]
+      }
+    }
+  ],
+  "properties": {
+    "before_run_id": {"type": "string", "minLength": 1},
+    "after_run_id": {"type": "string", "minLength": 1},
+    "before_example_id": {"type": "string", "minLength": 1},
+    "after_example_id": {"type": "string", "minLength": 1},
+    "transition_id": {"type": "string", "minLength": 1},
+    "logical_question_id": {"type": "string", "minLength": 1},
+    "label": {"type": ["string", "null"]},
+    "description": {"type": ["string", "null"]},
+    "declared_at": {"type": ["string", "null"]},
+    "declared_action": {"type": ["object", "null"], "additionalProperties": true},
+    "external_refs": {"type": "array", "items": {}}
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "utc": "2026-12-08T22:26:16Z",
+  "label": "before",
+  "gac_free_mb_before": 4395,
+  "gac_free_mb_after": 4395,
+  "spool_before": {
+    "eu-analytics-1": {
+      "/var/lib/postgresql/citracer-events": 21068,
+      "/var/lib/citracer-agent": 11763838
+    },
+    "eu-coord-1": {
+      "/var/lib/postgresql/citracer-events": 447056,
+      "/var/lib/citracer-agent": 28804550
+    },
+    "eu-worker-1": {
+      "/var/lib/postgresql/citracer-events": 315985,
+      "/var/lib/citracer-agent": 28851008
+    },
+    "eu-worker-2": {
+      "/var/lib/postgresql/citracer-events": 356944,
+      "/var/lib/citracer-agent": 47395762
+    },
+    "us-coord-1": {
+      "/var/lib/postgresql/citracer-events": 459344,
+      "/var/lib/citracer-agent": 8092862
+    },
+    "us-worker-1": {
+      "/var/lib/postgresql/citracer-events": 160336,
+      "/var/lib/citracer-agent": 13778215
+    },
+    "us-worker-2": {
+      "/var/lib/postgresql/citracer-events": 164432,
+      "/var/lib/citracer-agent": 13810043
+    }
+  },
+  "spool_after": {
+    "eu-analytics-1": {
+      "/var/lib/postgresql/citracer-events": 21068,
+      "/var/lib/citracer-agent": 11763838
+    },
+    "eu-coord-1": {
+      "/var/lib/postgresql/citracer-events": 447056,
+      "/var/lib/citracer-agent": 28804550
+    },
+    "eu-worker-1": {
+      "/var/lib/postgresql/citracer-events": 315985,
+      "/var/lib/citracer-agent": 28851008
+    },
+    "eu-worker-2": {
+      "/var/lib/postgresql/citracer-events": 356944,
+      "/var/lib/citracer-agent": 47395762
+    },
+    "us-coord-1": {
+      "/var/lib/postgresql/citracer-events": 459344,
+      "/var/lib/citracer-agent": 8092862
+    },
+    "us-worker-1": {
+      "/var/lib/postgresql/citracer-events": 160336,
+      "/var/lib/citracer-agent": 13778215
+    },
+    "us-worker-2": {
+      "/var/lib/postgresql/citracer-events": 164432,
+      "/var/lib/citracer-agent": 13810043
+    }
+  },
+  "records": [
+    {
+      "label": "before",
+      "query": "q01_partial",
+      "rep": 1,
+      "run_id": "20261208T222428.800004Z--disk-before-q01-partial-r1",
+      "result_rows": 91,
+      "result_bytes": 1090,
+      "client_sql_ms": 317.3,
+      "e2e_ms": 1899.3,
+      "view_fetch_ms": 2828.4,
+      "phase_ms": {
+        "queued": 0.6,
+        "preparing_capture": 373.5,
+        "executing_sql": 386.8,
+        "collecting_nodes": 280.4,
+        "assembling_trace": 462.9,
+        "building_views": 11.9
+      },
+      "total_controller_bytes": 20990250,
+      "removed_size_bytes": 20990250,
+      "by_subdir_bytes": {
+        "(root)": 5192,
+        "capture": 1437981,
+        "execution": 2564,
+        "source": 1835988,
+        "trace": 5831425,
+        "views": 11877100
+      },
+      "artifact_count": 89,
+      "trace_raw_bytes": 5831425,
+      "trace_gz_bytes": 485342,
+      "amplification_vs_gz": 43.25
+    },
+    {
+      "label": "before",
+      "query": "q01_partial",
+      "rep": 2,
+      "run_id": "20261208T222436.323959Z--disk-before-q01-partial-r2",
+      "result_rows": 91,
+      "result_bytes": 1090,
+      "client_sql_ms": 344.0,
+      "e2e_ms": 1801.4,
+      "view_fetch_ms": 2754.3,
+      "phase_ms": {
+        "queued": 0.7,
+        "preparing_capture": 355.2,
+        "executing_sql": 398.4,
+        "collecting_nodes": 276.6,
+        "assembling_trace": 370.1,
+        "building_views": 11.3
+      },
+      "total_controller_bytes": 20982119,
+      "removed_size_bytes": 20982119,
+      "by_subdir_bytes": {
+        "(root)": 5194,
+        "capture": 1440036,
+        "execution": 2566,
+        "source": 1835857,
+        "trace": 5828174,
+        "views": 11870292
+      },
+      "artifact_count": 89,
+      "trace_raw_bytes": 5828174,
+      "trace_gz_bytes": 484161,
+      "amplification_vs_gz": 43.34
+    },
+    {
+      "label": "before",
+      "query": "q01_detail",
+      "rep": 1,
+      "run_id": "20261208T222443.737676Z--disk-before-q01-detail-r1",
+      "result_rows": 91,
+      "result_bytes": 1090,
+      "client_sql_ms": 519.4,
+      "e2e_ms": 2036.1,
+      "view_fetch_ms": 1439.1,
+      "phase_ms": {
+        "queued": 0.5,
+        "preparing_capture": 426.3,
+        "executing_sql": 572.3,
+        "collecting_nodes": 270.9,
+        "assembling_trace": 330.7,
+        "building_views": 10.0
+      },
+      "total_controller_bytes": 18977801,
+      "removed_size_bytes": 18977801,
+      "by_subdir_bytes": {
+        "(root)": 5175,
+        "capture": 1341640,
+        "execution": 2562,
+        "source": 1788914,
+        "trace": 5204122,
+        "views": 10635388
+      },
+      "artifact_count": 89,
+      "trace_raw_bytes": 5204122,
+      "trace_gz_bytes": 448564,
+      "amplification_vs_gz": 42.31
+    },
+    {
+      "label": "before",
+      "query": "q01_detail",
+      "rep": 2,
+      "run_id": "20261208T222449.650117Z--disk-before-q01-detail-r2",
+      "result_rows": 91,
+      "result_bytes": 1090,
+      "client_sql_ms": 503.6,
+      "e2e_ms": 2005.7,
+      "view_fetch_ms": 1676.1,
+      "phase_ms": {
+        "queued": 0.6,
+        "preparing_capture": 390.0,
+        "executing_sql": 552.7,
+        "collecting_nodes": 273.4,
+        "assembling_trace": 352.9,
+        "building_views": 10.0
+      },
+      "total_controller_bytes": 18968063,
+      "removed_size_bytes": 18968063,
+      "by_subdir_bytes": {
+        "(root)": 5176,
+        "capture": 1340240,
+        "execution": 2562,
+        "source": 1787266,
+        "trace": 5201881,
+        "views": 10630938
+      },
+      "artifact_count": 89,
+      "trace_raw_bytes": 5201881,
+      "trace_gz_bytes": 447548,
+      "amplification_vs_gz": 42.38
+    },
+    {
+      "label": "before",
+      "query": "q03_detail",
+      "rep": 1,
+      "run_id": "20261208T222456.118133Z--disk-before-q03-detail-r1",
+      "result_rows": 29,
+      "result_bytes": 230,
+      "client_sql_ms": 630.7,
+      "e2e_ms": 2206.1,
+      "view_fetch_ms": 2230.0,
+      "phase_ms": {
+        "queued": 0.6,
+        "preparing_capture": 378.7,
+        "executing_sql": 680.6,
+        "collecting_nodes": 270.5,
+        "assembling_trace": 446.2,
+        "building_views": 12.1
+      },
+      "total_controller_bytes": 25390896,
+      "removed_size_bytes": 25390896,
+      "by_subdir_bytes": {
+        "(root)": 5174,
+        "capture": 1455849,
+        "execution": 1699,
+        "source": 1893200,
+        "trace": 7206239,
+        "views": 14828735
+      },
+      "artifact_count": 89,
+      "trace_raw_bytes": 7206239,
+      "trace_gz_bytes": 577547,
+      "amplification_vs_gz": 43.96
+    },
+    {
+      "label": "before",
+      "query": "q03_detail",
+      "rep": 2,
+      "run_id": "20261208T222503.169300Z--disk-before-q03-detail-r2",
+      "result_rows": 29,
+      "result_bytes": 230,
+      "client_sql_ms": 817.7,
+      "e2e_ms": 2775.8,
+      "view_fetch_ms": 2015.3,
+      "phase_ms": {
+        "queued": 1.2,
+        "preparing_capture": 578.2,
+        "executing_sql": 903.0,
+        "collecting_nodes": 313.0,
+        "assembling_trace": 528.2,
+        "building_views": 17.1
+      },
+      "total_controller_bytes": 25403172,
+      "removed_size_bytes": 25403172,
+      "by_subdir_bytes": {
+        "(root)": 5177,
+        "capture": 1457685,
+        "execution": 1701,
+        "source": 1895729,
+        "trace": 7208797,
+        "views": 14834083
+      },
+      "artifact_count": 89,
+      "trace_raw_bytes": 7208797,
+      "trace_gz_bytes": 578623,
+      "amplification_vs_gz": 43.9
+    },
+    {
+      "label": "before",
+      "query": "q13_repart",
+      "rep": 1,
+      "run_id": "20261208T222510.177128Z--disk-before-q13-repart-r1",
+      "result_rows": 9,
+      "result_bytes": 125,
+      "client_sql_ms": 9891.3,
+      "e2e_ms": 13337.6,
+      "view_fetch_ms": 5031.2,
+      "phase_ms": {
+        "queued": 0.8,
+        "preparing_capture": 460.0,
+        "executing_sql": 9942.5,
+        "collecting_nodes": 388.9,
+        "assembling_trace": 2094.2,
+        "building_views": 45.6
+      },
+      "total_controller_bytes": 105042852,
+      "removed_size_bytes": 105042852,
+      "by_subdir_bytes": {
+        "(root)": 5384,
+        "capture": 8966686,
+        "execution": 1594,
+        "source": 7020027,
+        "trace": 31173543,
+        "views": 57875618
+      },
+      "artifact_count": 89,
+      "trace_raw_bytes": 31173543,
+      "trace_gz_bytes": 2920490,
+      "amplification_vs_gz": 35.97
+    },
+    {
+      "label": "before",
+      "query": "q13_repart",
+      "rep": 2,
+      "run_id": "20261208T222532.409079Z--disk-before-q13-repart-r2",
+      "result_rows": 9,
+      "result_bytes": 125,
+      "client_sql_ms": 9360.6,
+      "e2e_ms": 12355.6,
+      "view_fetch_ms": 4174.4,
+      "phase_ms": {
+        "queued": 0.5,
+        "preparing_capture": 325.7,
+        "executing_sql": 9425.8,
+        "collecting_nodes": 384.4,
+        "assembling_trace": 1849.3,
+        "building_views": 42.0
+      },
+      "total_controller_bytes": 105081910,
+      "removed_size_bytes": 105081910,
+      "by_subdir_bytes": {
+        "(root)": 5383,
+        "capture": 8996598,
+        "execution": 1593,
+        "source": 7021995,
+        "trace": 31175927,
+        "views": 57880414
+      },
+      "artifact_count": 89,
+      "trace_raw_bytes": 31175927,
+      "trace_gz_bytes": 2920917,
+      "amplification_vs_gz": 35.98
+    },
+    {
+      "label": "before",
+      "query": "large_result_csv",
+      "rep": 1,
+      "run_id": "20261208T222552.578909Z--disk-before-large-result-csv-r1",
+      "result_rows": 125000,
+      "result_bytes": 1057225,
+      "client_sql_ms": 537.4,
+      "e2e_ms": 2601.1,
+      "view_fetch_ms": 3303.7,
+      "phase_ms": {
+        "queued": 0.6,
+        "preparing_capture": 381.9,
+        "executing_sql": 1213.5,
+        "collecting_nodes": 264.0,
+        "assembling_trace": 329.7,
+        "building_views": 9.9
+      },
+      "total_controller_bytes": 19902755,
+      "removed_size_bytes": 19902755,
+      "by_subdir_bytes": {
+        "(root)": 5091,
+        "capture": 1345149,
+        "execution": 1058616,
+        "source": 1786027,
+        "trace": 5160416,
+        "views": 10547456
+      },
+      "artifact_count": 89,
+      "trace_raw_bytes": 5160416,
+      "trace_gz_bytes": 443720,
+      "amplification_vs_gz": 44.85
+    },
+    {
+      "label": "before",
+      "query": "large_result_csv",
+      "rep": 2,
+      "run_id": "20261208T222601.623767Z--disk-before-large-result-csv-r2",
+      "result_rows": 125000,
+      "result_bytes": 1057225,
+      "client_sql_ms": 536.9,
+      "e2e_ms": 2794.3,
+      "view_fetch_ms": 2541.7,
+      "phase_ms": {
+        "queued": 0.6,
+        "preparing_capture": 439.6,
+        "executing_sql": 1233.8,
+        "collecting_nodes": 295.1,
+        "assembling_trace": 333.8,
+        "building_views": 9.6
+      },
+      "total_controller_bytes": 19899416,
+      "removed_size_bytes": 19899416,
+      "by_subdir_bytes": {
+        "(root)": 5090,
+        "capture": 1345997,
+        "execution": 1058615,
+        "source": 1784452,
+        "trace": 5159450,
+        "views": 10545812
+      },
+      "artifact_count": 89,
+      "trace_raw_bytes": 5159450,
+      "trace_gz_bytes": 442899,
+      "amplification_vs_gz": 44.93
+    }
+  ]
+}

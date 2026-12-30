@@ -1,0 +1,19 @@
+{
+  "nodes": [
+    {
+      "node_id": "gac-1",
+      "base_url": "http://10.7.144.13:8743",
+      "token_env": "CITRACER_AGENT_TOKEN"
+    },
+    {
+      "node_id": "eu-coord-1",
+      "base_url": "http://10.7.144.6:8743",
+      "token_env": "CITRACER_AGENT_TOKEN"
+    },
+    {
+      "node_id": "eu-worker-1",
+      "base_url": "http://10.7.144.4:8743",
+      "token_env": "CITRACER_AGENT_TOKEN"
+    }
+  ]
+}

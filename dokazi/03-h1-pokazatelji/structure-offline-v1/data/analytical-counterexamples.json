@@ -1,0 +1,271 @@
+{
+  "exchange": {
+    "diffuse_destinations": {
+      "cells": [
+        {
+          "bytes": 0.125,
+          "source": 0,
+          "target": 0
+        },
+        {
+          "bytes": 0.041666666666666664,
+          "source": 0,
+          "target": 1
+        },
+        {
+          "bytes": 0.041666666666666664,
+          "source": 0,
+          "target": 2
+        },
+        {
+          "bytes": 0.041666666666666664,
+          "source": 0,
+          "target": 3
+        },
+        {
+          "bytes": 0.041666666666666664,
+          "source": 1,
+          "target": 0
+        },
+        {
+          "bytes": 0.125,
+          "source": 1,
+          "target": 1
+        },
+        {
+          "bytes": 0.041666666666666664,
+          "source": 1,
+          "target": 2
+        },
+        {
+          "bytes": 0.041666666666666664,
+          "source": 1,
+          "target": 3
+        },
+        {
+          "bytes": 0.041666666666666664,
+          "source": 2,
+          "target": 0
+        },
+        {
+          "bytes": 0.041666666666666664,
+          "source": 2,
+          "target": 1
+        },
+        {
+          "bytes": 0.125,
+          "source": 2,
+          "target": 2
+        },
+        {
+          "bytes": 0.041666666666666664,
+          "source": 2,
+          "target": 3
+        },
+        {
+          "bytes": 0.041666666666666664,
+          "source": 3,
+          "target": 0
+        },
+        {
+          "bytes": 0.041666666666666664,
+          "source": 3,
+          "target": 1
+        },
+        {
+          "bytes": 0.041666666666666664,
+          "source": 3,
+          "target": 2
+        },
+        {
+          "bytes": 0.125,
+          "source": 3,
+          "target": 3
+        }
+      ],
+      "remote_share": 0.5,
+      "source_effective_destinations": 2.9999999999999996,
+      "sources": 4,
+      "target_effective_count": 4.0,
+      "targets": 4,
+      "total_bytes": 1.0
+    },
+    "paired_destinations": {
+      "cells": [
+        {
+          "bytes": 0.125,
+          "source": 0,
+          "target": 0
+        },
+        {
+          "bytes": 0.125,
+          "source": 0,
+          "target": 1
+        },
+        {
+          "bytes": 0.0,
+          "source": 0,
+          "target": 2
+        },
+        {
+          "bytes": 0.0,
+          "source": 0,
+          "target": 3
+        },
+        {
+          "bytes": 0.125,
+          "source": 1,
+          "target": 0
+        },
+        {
+          "bytes": 0.125,
+          "source": 1,
+          "target": 1
+        },
+        {
+          "bytes": 0.0,
+          "source": 1,
+          "target": 2
+        },
+        {
+          "bytes": 0.0,
+          "source": 1,
+          "target": 3
+        },
+        {
+          "bytes": 0.0,
+          "source": 2,
+          "target": 0
+        },
+        {
+          "bytes": 0.0,
+          "source": 2,
+          "target": 1
+        },
+        {
+          "bytes": 0.125,
+          "source": 2,
+          "target": 2
+        },
+        {
+          "bytes": 0.125,
+          "source": 2,
+          "target": 3
+        },
+        {
+          "bytes": 0.0,
+          "source": 3,
+          "target": 0
+        },
+        {
+          "bytes": 0.0,
+          "source": 3,
+          "target": 1
+        },
+        {
+          "bytes": 0.125,
+          "source": 3,
+          "target": 2
+        },
+        {
+          "bytes": 0.125,
+          "source": 3,
+          "target": 3
+        }
+      ],
+      "remote_share": 0.5,
+      "source_effective_destinations": 2.0,
+      "sources": 4,
+      "target_effective_count": 4.0,
+      "targets": 4,
+      "total_bytes": 1.0
+    }
+  },
+  "hierarchy": {
+    "equal_counts_different_task_sizes": {
+      "between": 0.16000000000000003,
+      "task": {
+        "cv2": 0.15999999999999998,
+        "effective_count": 3.4482758620689657,
+        "effective_fraction": 0.8620689655172414,
+        "excess": 2.0,
+        "isf": 0.1333333333333333,
+        "max_share": 0.35,
+        "n": 4,
+        "total": 20.0
+      },
+      "tasks_per_worker": [
+        2,
+        2
+      ],
+      "within": 0.0,
+      "worker": {
+        "cv2": 0.15999999999999998,
+        "effective_count": 1.7241379310344829,
+        "effective_fraction": 0.8620689655172414,
+        "excess": 4.0,
+        "isf": 0.3999999999999999,
+        "max_share": 0.7,
+        "n": 2,
+        "total": 20.0
+      }
+    },
+    "same_tasks_different_placement": {
+      "between": 0.0,
+      "task": {
+        "cv2": 0.15999999999999998,
+        "effective_count": 3.4482758620689657,
+        "effective_fraction": 0.8620689655172414,
+        "excess": 2.0,
+        "isf": 0.1333333333333333,
+        "max_share": 0.35,
+        "n": 4,
+        "total": 20.0
+      },
+      "tasks_per_worker": [
+        2,
+        2
+      ],
+      "within": 0.16000000000000003,
+      "worker": {
+        "cv2": 0.0,
+        "effective_count": 2.0,
+        "effective_fraction": 1.0,
+        "excess": 0.0,
+        "isf": 0.0,
+        "max_share": 0.5,
+        "n": 2,
+        "total": 20.0
+      }
+    },
+    "unequal_task_counts_equal_sizes": {
+      "between": 0.0,
+      "task": {
+        "cv2": 0.0,
+        "effective_count": 9.999999999999998,
+        "effective_fraction": 0.9999999999999998,
+        "excess": 0.0,
+        "isf": 0.0,
+        "max_share": 0.1,
+        "n": 10,
+        "total": 10.0
+      },
+      "tasks_per_worker": [
+        3,
+        7
+      ],
+      "within": 0.0,
+      "worker": {
+        "cv2": 0.15999999999999998,
+        "effective_count": 1.7241379310344829,
+        "effective_fraction": 0.8620689655172414,
+        "excess": 2.0,
+        "isf": 0.3999999999999999,
+        "max_share": 0.7,
+        "n": 2,
+        "total": 10.0
+      }
+    }
+  },
+  "role": "analytical_counterexamples_not_SQL_executions"
+}

@@ -1,0 +1,20 @@
+{
+  "logistics": {
+    "eu-coord-1": 62500,
+    "us-coord-1": 62500
+  },
+  "tpch": {
+    "apac-coord-1": {
+      "lineitem": 2000557,
+      "orders": 500000
+    },
+    "eu-coord-1": {
+      "lineitem": 2000497,
+      "orders": 500000
+    },
+    "us-coord-1": {
+      "lineitem": 2000161,
+      "orders": 500000
+    }
+  }
+}

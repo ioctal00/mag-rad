@@ -1,0 +1,5 @@
+# CSV ulazi zadrzavaju izvorne bajtove, ukljucujuci CRLF zavrsetke redova.
+*.csv -text whitespace=cr-at-eol
+
+# Dva zavrsna razmaka u Markdownu oznacavaju prijelom reda.
+*.md whitespace=-blank-at-eol

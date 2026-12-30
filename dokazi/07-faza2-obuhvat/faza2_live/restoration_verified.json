@@ -1,0 +1,122 @@
+{
+  "restored_at_unix": 1795616370.1122413,
+  "guc_restored": {
+    "eu-coord-1": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "us-coord-1": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "apac-coord-1": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "eu-worker-1": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "eu-worker-2": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "us-worker-1": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "us-worker-2": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "apac-worker-1": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "apac-worker-2": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    }
+  },
+  "node_checks": {
+    "eu-analytics-1": {
+      "schemas_clean": true,
+      "work_mem": "4MB",
+      "citus_pool_size": "n/a",
+      "role_settings_match": true
+    },
+    "eu-coord-1": {
+      "schemas_clean": true,
+      "work_mem": "64kB",
+      "citus_pool_size": "16",
+      "role_settings_match": true
+    },
+    "us-coord-1": {
+      "schemas_clean": true,
+      "work_mem": "64kB",
+      "citus_pool_size": "16",
+      "role_settings_match": true
+    },
+    "apac-coord-1": {
+      "schemas_clean": true,
+      "work_mem": "64kB",
+      "citus_pool_size": "16",
+      "role_settings_match": true
+    },
+    "eu-worker-1": {
+      "schemas_clean": true,
+      "work_mem": "64kB",
+      "citus_pool_size": "16",
+      "role_settings_match": true
+    },
+    "eu-worker-2": {
+      "schemas_clean": true,
+      "work_mem": "64kB",
+      "citus_pool_size": "16",
+      "role_settings_match": true
+    },
+    "us-worker-1": {
+      "schemas_clean": true,
+      "work_mem": "64kB",
+      "citus_pool_size": "16",
+      "role_settings_match": true
+    },
+    "us-worker-2": {
+      "schemas_clean": true,
+      "work_mem": "64kB",
+      "citus_pool_size": "16",
+      "role_settings_match": true
+    },
+    "apac-worker-1": {
+      "schemas_clean": true,
+      "work_mem": "64kB",
+      "citus_pool_size": "16",
+      "role_settings_match": true
+    },
+    "apac-worker-2": {
+      "schemas_clean": true,
+      "work_mem": "64kB",
+      "citus_pool_size": "16",
+      "role_settings_match": true
+    }
+  },
+  "all_verified": true
+}

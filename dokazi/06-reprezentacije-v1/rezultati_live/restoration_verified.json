@@ -1,0 +1,126 @@
+{
+  "restored_at_unix": 1795584393.952641,
+  "wan_clear": {
+    "dev": "enp8s0",
+    "after_qdisc": [
+      "qdisc mq 0: root ",
+      " Sent 10787872 bytes 95322 pkt (dropped 0, overlimits 0 requeues 0) ",
+      " backlog 0b 0p requeues 0",
+      "qdisc fq 0: parent :1 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 quantum 2928b initial_quantum 14640b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop ",
+      " Sent 10787872 bytes 95322 pkt (dropped 0, overlimits 0 requeues 0) ",
+      " backlog 0b 0p requeues 0",
+      "  flows 389 (inactive 389 throttled 0)",
+      "  gc 0 highprio 0 throttled 0"
+    ]
+  },
+  "guc_restored": {
+    "eu-coord-1": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2"
+    },
+    "us-coord-1": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2"
+    },
+    "apac-coord-1": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2"
+    },
+    "eu-worker-1": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2"
+    },
+    "eu-worker-2": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2"
+    },
+    "us-worker-1": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2"
+    },
+    "us-worker-2": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2"
+    },
+    "apac-worker-1": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2"
+    },
+    "apac-worker-2": {
+      "work_mem": "64kB",
+      "max_parallel": "2",
+      "hash_mem_mult": "2"
+    }
+  },
+  "node_checks": {
+    "eu-analytics-1": {
+      "schemas_clean": true,
+      "work_mem_restored": "4MB",
+      "role_settings_match": true,
+      "no_netem": true
+    },
+    "eu-coord-1": {
+      "schemas_clean": true,
+      "work_mem_restored": "64kB",
+      "role_settings_match": true,
+      "no_netem": true
+    },
+    "us-coord-1": {
+      "schemas_clean": true,
+      "work_mem_restored": "64kB",
+      "role_settings_match": true,
+      "no_netem": true
+    },
+    "apac-coord-1": {
+      "schemas_clean": true,
+      "work_mem_restored": "64kB",
+      "role_settings_match": true,
+      "no_netem": true
+    },
+    "eu-worker-1": {
+      "schemas_clean": true,
+      "work_mem_restored": "64kB",
+      "role_settings_match": true,
+      "no_netem": true
+    },
+    "eu-worker-2": {
+      "schemas_clean": true,
+      "work_mem_restored": "64kB",
+      "role_settings_match": true,
+      "no_netem": true
+    },
+    "us-worker-1": {
+      "schemas_clean": true,
+      "work_mem_restored": "64kB",
+      "role_settings_match": true,
+      "no_netem": true
+    },
+    "us-worker-2": {
+      "schemas_clean": true,
+      "work_mem_restored": "64kB",
+      "role_settings_match": true,
+      "no_netem": true
+    },
+    "apac-worker-1": {
+      "schemas_clean": true,
+      "work_mem_restored": "64kB",
+      "role_settings_match": true,
+      "no_netem": true
+    },
+    "apac-worker-2": {
+      "schemas_clean": true,
+      "work_mem_restored": "64kB",
+      "role_settings_match": true,
+      "no_netem": true
+    }
+  },
+  "all_verified": true
+}

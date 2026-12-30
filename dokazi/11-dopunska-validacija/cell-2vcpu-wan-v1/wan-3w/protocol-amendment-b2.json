@@ -1,0 +1,16 @@
+{
+  "id": "wan-replikacija-eu-us-wan-2c-v1/amendment-B2",
+  "created_utc": "2026-12-07T05:00Z",
+  "status": "frozen_before_first_B2_run",
+  "reason": "Block B design failure, found in the analysis after the campaign: the long arm 'SELECT k, sum(v) FROM wanrep_us.q01_detail GROUP BY k' is a single-foreign-table aggregate, so postgres_fdw pushed the aggregate down to the US coordinator. Both arms therefore ran with K_f=1 and identical bytes (TCP_INFO 2328, nft payload 6406 in all 6 runs), and the long-minus-short contrast is 0/0. The runner checked K_f only for block A. The original block B records stay in records.jsonl and are reported as is.",
+  "change": "Same meter, same rules, same acceptance. The FDW scan is wrapped in a MATERIALIZED CTE (the form block A uses), which prevents aggregate pushdown. Arms: short = q01_partial (K_f ~1), long = q01_detail (K_f ~63), long500 = q01_detail_fs500 (K_f ~125, added to get three K_f levels). Every arm returns the same 91-row result as the original block B (same hash). K_f is now checked against the plan (+/-2) and a mismatch stops the block.",
+  "sql_template": "WITH incoming AS MATERIALIZED (SELECT k, v FROM wanrep_us.<table>) SELECT k, sum(v) AS total FROM incoming GROUP BY k ORDER BY k;",
+  "warmups": 1,
+  "repetitions": 3,
+  "order": "one idle window, then per repetition the three arms shuffled with seed 20261207+2",
+  "predictions": [
+    "nft_payload - TCP_INFO is the same constant in every run, independent of K_f (connection setup and TLS handshake outside the measured window)",
+    "the K_f contrasts long-short and long500-short agree within 0.1% between nftables payload and TCP_INFO",
+    "no packets from the US coordinator port 5432 arrive outside wg0"
+  ]
+}

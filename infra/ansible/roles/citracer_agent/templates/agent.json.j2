@@ -1,0 +1,43 @@
+{
+  "node_id": {{ inventory_hostname | to_json }},
+  "logical_region": {{ (logical_region | default('global')) | to_json }},
+  "node_role": {{ (citracer_agent_node_role if citracer_agent_node_role | length > 0 else ('gac' if 'analytics_clients' in group_names else ('coordinator' if 'coordinators' in group_names else 'worker'))) | to_json }},
+  "database_endpoint": {{ (private_ip | default(ansible_host)) | to_json }},
+  "bind_host": {{ (private_ip | default('127.0.0.1')) | to_json }},
+  "port": {{ citracer_agent_port }},
+  "auth_required": true,
+  "spool_dir": {{ citracer_agent_spool_dir | to_json }},
+  "allowed_databases": {{ (citracer_agent_allowed_databases if citracer_agent_allowed_databases | length > 0 else (['analytics'] if 'analytics_clients' in group_names else ['app'])) | to_json }},
+  "enabled_collectors": [
+    "clock",
+    "postgres_activity",
+{% if citracer_agent_enable_auto_explain_collector | bool %}
+    "postgres_auto_explain",
+{% endif %}
+{% if citracer_agent_enable_hook_collector | bool %}
+    "postgres_hook_events",
+{% endif %}
+    "postgres_metadata"
+  ],
+  "postgres_command": [
+    "psql",
+    "-h",
+    "127.0.0.1",
+    "-U",
+    {{ citracer_agent_database_role | to_json }}
+  ],
+{% if citracer_agent_enable_auto_explain_collector | bool %}
+  "postgres_log_sources": {
+    "postgres": {{ citracer_agent_log_path | to_json }}
+  },
+{% else %}
+  "postgres_log_sources": {},
+{% endif %}
+{% if citracer_agent_enable_hook_collector | bool %}
+  "postgres_hook_spool_dir": {{ citracer_agent_hook_spool_dir | to_json }},
+{% endif %}
+  "max_capture_seconds": {{ citracer_agent_max_capture_seconds }},
+  "allow_broad_capture_windows": {{ citracer_agent_allow_broad_capture_windows | bool | to_json }},
+  "max_broad_capture_seconds": {{ citracer_agent_max_broad_capture_seconds }},
+  "max_archive_bytes": {{ citracer_agent_max_archive_bytes }}
+}

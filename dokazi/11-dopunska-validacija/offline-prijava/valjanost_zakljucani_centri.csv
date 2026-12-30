@@ -1,0 +1,13 @@
+K,algoritam,izvor_centara,sjeme,silhouette,calinski_harabasz,davies_bouldin,najmanji_klaster,prazni_klasteri,FPC,FPC_normalizovan,PE,PE_normalizovana,Xie_Beni,J_m,min_kv_razmak_centara,max_pripadnost_medijan,udio_max_pripadnost_ispod_0_5
+2,K-means,"model_freeze_v1_1_zscore.json P_core_8D (zakljucano, bez ponovnog ucenja)",104,0.530218,493.154027,1.147253,239,0,0.784344,0.568689,0.350036,0.504995,0.261139,4503.869507,14.616136,0.944676,0.000000
+2,FCM (m=2),"model_freeze_v1_1_zscore.json P_core_8D (zakljucano, bez ponovnog ucenja)",102,0.530060,435.340334,1.404469,304,0,0.789688,0.579376,0.325172,0.469125,0.388181,4220.401456,9.213782,0.952444,0.000000
+4,K-means,"model_freeze_v1_1_zscore.json P_core_8D (zakljucano, bez ponovnog ucenja)",104,0.664464,947.647914,0.690954,80,0,0.779095,0.705460,0.451379,0.325601,0.075160,1605.796660,18.105862,0.960213,0.083898
+4,FCM (m=2),"model_freeze_v1_1_zscore.json P_core_8D (zakljucano, bez ponovnog ucenja)",105,0.649742,899.368939,0.661518,83,0,0.797529,0.730038,0.407902,0.294239,0.080866,1525.445696,15.986352,0.968591,0.130508
+6,K-means,"model_freeze_v1_1_zscore.json P_core_8D (zakljucano, bez ponovnog ucenja)",106,0.686347,1156.692260,0.552913,70,0,0.786728,0.744074,0.495863,0.276746,0.089363,822.547473,7.800446,0.939970,0.099153
+6,FCM (m=2),"model_freeze_v1_1_zscore.json P_core_8D (zakljucano, bez ponovnog ucenja)",104,0.686558,1154.885606,0.546412,70,0,0.803578,0.764293,0.453550,0.253131,0.107681,767.757070,6.042279,0.961043,0.119492
+8,K-means,"model_freeze_v1_1_zscore.json P_core_8D (zakljucano, bez ponovnog ucenja)",103,0.691685,1158.875716,0.616601,32,0,0.764683,0.731066,0.578876,0.278381,0.114127,574.388762,4.265146,0.928677,0.081356
+8,FCM (m=2),"model_freeze_v1_1_zscore.json P_core_8D (zakljucano, bez ponovnog ucenja)",105,0.684837,1137.995464,0.544315,18,0,0.780485,0.749125,0.538728,0.259073,0.141103,527.587747,3.168658,0.951730,0.101695
+12,K-means,"model_freeze_v1_1_zscore.json P_core_8D (zakljucano, bez ponovnog ucenja)",101,0.714636,1313.926023,0.573442,12,0,0.761544,0.739867,0.635729,0.255836,0.118479,326.160767,2.332967,0.918987,0.068644
+12,FCM (m=2),"model_freeze_v1_1_zscore.json P_core_8D (zakljucano, bez ponovnog ucenja)",110,0.573095,1251.891109,0.710320,16,0,0.702555,0.675514,0.722159,0.290618,0.612759,287.989005,0.398294,0.883077,0.105085
+16,K-means,"model_freeze_v1_1_zscore.json P_core_8D (zakljucano, bez ponovnog ucenja)",106,0.726450,1551.854845,0.569899,4,0,0.741727,0.724509,0.718733,0.259228,0.156052,229.263934,1.245045,0.909681,0.054237
+16,FCM (m=2),"model_freeze_v1_1_zscore.json P_core_8D (zakljucano, bez ponovnog ucenja)",108,0.479559,1280.865991,0.772230,14,0,0.669580,0.647552,0.802585,0.289471,1.773974,190.720725,0.091111,0.848622,0.140678

@@ -1,0 +1,27 @@
+{
+  "states": 21,
+  "traces": 105,
+  "comparisons": 18,
+  "outcomes": {
+    "changed_component": 12,
+    "preserved_selected_profile": 4,
+    "undecidable_full_profile": 2
+  },
+  "structure": {
+    "equal": 18
+  },
+  "temp_locations": {
+    "equal": 18
+  },
+  "provenance": {
+    "source": "/home/mirna/eldin/master-regimes-infra/generated/final-evidence/h3-controlled-panel-v2",
+    "source_sha256": {
+      "TRACE_INDEX.csv": "a450d9e9c1cfa1100a6916afb2c56fe3931f9225cd7407de635d8725229e59f9",
+      "protocol.json": "d18907a4386cb49c6ad48591e935b3955f3f872a05ff810c00f59daae1cd9780",
+      "main-results/state-results.csv": "443519981f9120aabd90076b11ac3b617a92cc7f86498efab5b9846487e3a555"
+    },
+    "analysis_sha256": "a16200bd1d7bf407d7c1b624f672f2a69984fc287a342c8e2f1b4d696e63b77b",
+    "tir_module_sha256": "779dd26fd13773e3f685d4cbc0e2bce9c7d6a7b95b87f382faaec145c7c1a5c0",
+    "method_sha256": "25ff4b43fe64c9143ff64a5862cbbd000da79b22ef211f1646e3c11990660500"
+  }
+}

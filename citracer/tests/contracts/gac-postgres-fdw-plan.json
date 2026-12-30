@@ -1,0 +1,30 @@
+[
+  {
+    "Plan": {
+      "Actual Loops": 1,
+      "Actual Rows": 193617.0,
+      "Alias": "e_1",
+      "Async Capable": false,
+      "Citracer Branch ID": "fdw-branch-1",
+      "Citracer Cursor Number": 1,
+      "Node Type": "Foreign Scan",
+      "Operation": "Select",
+      "Output": [
+        "'eu'::text",
+        "e_1.tenant_id",
+        "e_1.user_id",
+        "e_1.value"
+      ],
+      "Parent Relationship": "Member",
+      "Plan Rows": 569,
+      "Plan Width": 56,
+      "Relation Name": "events",
+      "Remote SQL": "SELECT tenant_id, user_id, value FROM public.events WHERE ((created_at >= '2026-06-01 00:00:00+00'))",
+      "Schema": "fdw_eu",
+      "Shared Hit Blocks": 0,
+      "Shared Read Blocks": 0,
+      "Temp Read Blocks": 0,
+      "Temp Written Blocks": 0
+    }
+  }
+]

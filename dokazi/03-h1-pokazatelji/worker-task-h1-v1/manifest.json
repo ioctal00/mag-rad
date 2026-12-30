@@ -1,0 +1,38 @@
+{
+  "schema": "worker-task-h1-v1",
+  "sources": "tables/IZVORI.csv",
+  "outputs": [
+    {
+      "path": "data/results.json",
+      "sha256": "f12b4feb83b02dda32e5ec5dc2878a078ef3afaf6991ca7b296c3d0eaecaf344"
+    },
+    {
+      "path": "tables/ATRIBUCIJA.csv",
+      "sha256": "fd2389543ffd4244ef3467ca5f29e0335f379e145f425983e74606f7263355d9"
+    },
+    {
+      "path": "tables/IZVORI.csv",
+      "sha256": "2fce675130a032945cdcb17d387aa5459452ed9bdd26f5aaf3b6ddd7d3916324"
+    },
+    {
+      "path": "tables/OPERANDI.csv",
+      "sha256": "cf7e6a54a79731163130f337a43b15eb9a9a77eaf6a7d64897e73a3dda13b281"
+    },
+    {
+      "path": "tables/PAROVI.csv",
+      "sha256": "d85e14a28245483e7b8a5d55ed85d6b3e43ef2ac082222ce90a8de3e0a506b74"
+    },
+    {
+      "path": "tables/SNIMCI.csv",
+      "sha256": "d7f60435ebd6b7a09afd4442c0fbe8b69c6a8ac7da23c2f5de8a43264ece4d90"
+    },
+    {
+      "path": "tables/STANJA.csv",
+      "sha256": "21bd566b89aca50178ea021eb2993b3e317419d04046b1140349166d96f9c130"
+    },
+    {
+      "path": "tables/WORKERI.csv",
+      "sha256": "82ba98c39a20f6a8dfab9c41d1a51d12ae04211c1b1ea5611116b0a200511b13"
+    }
+  ]
+}

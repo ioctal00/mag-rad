@@ -1,0 +1,1029 @@
+{
+  "created_at_unix": 1795615645.6751769,
+  "region_info": {
+    "eu": {
+      "s1_counts": {
+        "customer": 3750,
+        "orders": 30000,
+        "lineitem": 120000,
+        "lineitem_noindex": 120000,
+        "lineitem_skew": 120000
+      },
+      "s2_counts": {
+        "customer": 15000,
+        "orders": 120000,
+        "lineitem": 480000,
+        "lineitem_noindex": 480000,
+        "lineitem_skew": 480000
+      },
+      "s1_shard_placement_unif": {
+        "10.7.144.4": {
+          "shards": 8,
+          "bytes": 43139072
+        },
+        "10.7.144.5": {
+          "shards": 8,
+          "bytes": 43220992
+        }
+      },
+      "s2_shard_placement_unif": {
+        "10.7.144.4": {
+          "shards": 8,
+          "bytes": 164528128
+        },
+        "10.7.144.5": {
+          "shards": 8,
+          "bytes": 165535744
+        }
+      },
+      "s2_shard_placement_skew": {
+        "10.7.144.4": {
+          "shards": 8,
+          "bytes": 276807680
+        },
+        "10.7.144.5": {
+          "shards": 8,
+          "bytes": 26312704
+        }
+      },
+      "s1_skew_key1_share": 0.8,
+      "s2_skew_key1_share": 0.8,
+      "s2_lineitem_size_mb": 291.2,
+      "s2_lineitem_toast_mb": 23.6,
+      "s2_noindex_total_mb": 289.0
+    },
+    "us": {
+      "s1_counts": {
+        "customer": 3750,
+        "orders": 30000,
+        "lineitem": 120000,
+        "lineitem_noindex": 120000,
+        "lineitem_skew": 120000
+      },
+      "s2_counts": {
+        "customer": 15000,
+        "orders": 120000,
+        "lineitem": 480000,
+        "lineitem_noindex": 480000,
+        "lineitem_skew": 480000
+      },
+      "s1_shard_placement_unif": {
+        "10.7.144.8": {
+          "shards": 8,
+          "bytes": 42909696
+        },
+        "10.7.144.7": {
+          "shards": 8,
+          "bytes": 43679744
+        }
+      },
+      "s2_shard_placement_unif": {
+        "10.7.144.8": {
+          "shards": 8,
+          "bytes": 165822464
+        },
+        "10.7.144.7": {
+          "shards": 8,
+          "bytes": 163348480
+        }
+      },
+      "s2_shard_placement_skew": {
+        "10.7.144.8": {
+          "shards": 8,
+          "bytes": 26312704
+        },
+        "10.7.144.7": {
+          "shards": 8,
+          "bytes": 276807680
+        }
+      },
+      "s1_skew_key1_share": 0.8,
+      "s2_skew_key1_share": 0.8,
+      "s2_lineitem_size_mb": 290.4,
+      "s2_lineitem_toast_mb": 23.5,
+      "s2_noindex_total_mb": 289.0
+    },
+    "apac": {
+      "s1_counts": {
+        "customer": 3750,
+        "orders": 30000,
+        "lineitem": 120000,
+        "lineitem_noindex": 120000,
+        "lineitem_skew": 120000
+      },
+      "s2_counts": {
+        "customer": 15000,
+        "orders": 120000,
+        "lineitem": 480000,
+        "lineitem_noindex": 480000,
+        "lineitem_skew": 480000
+      },
+      "s1_shard_placement_unif": {
+        "10.7.144.11": {
+          "shards": 8,
+          "bytes": 43261952
+        },
+        "10.7.144.10": {
+          "shards": 8,
+          "bytes": 43008000
+        }
+      },
+      "s2_shard_placement_unif": {
+        "10.7.144.11": {
+          "shards": 8,
+          "bytes": 164585472
+        },
+        "10.7.144.10": {
+          "shards": 8,
+          "bytes": 165167104
+        }
+      },
+      "s2_shard_placement_skew": {
+        "10.7.144.11": {
+          "shards": 8,
+          "bytes": 26312704
+        },
+        "10.7.144.10": {
+          "shards": 8,
+          "bytes": 276807680
+        }
+      },
+      "s1_skew_key1_share": 0.8,
+      "s2_skew_key1_share": 0.8,
+      "s2_lineitem_size_mb": 290.9,
+      "s2_lineitem_toast_mb": 23.6,
+      "s2_noindex_total_mb": 289.0
+    }
+  },
+  "guc_applied": {
+    "eu-coord-1": {
+      "work_mem": "64MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "4"
+    },
+    "us-coord-1": {
+      "work_mem": "64MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "4"
+    },
+    "apac-coord-1": {
+      "work_mem": "64MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "4"
+    },
+    "eu-worker-1": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "eu-worker-2": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "us-worker-1": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "us-worker-2": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "apac-worker-1": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    },
+    "apac-worker-2": {
+      "work_mem": "32MB",
+      "max_parallel": "0",
+      "hash_mem_mult": "2",
+      "citus_pool": "16"
+    }
+  },
+  "worker_date_correlations": [],
+  "equivalence_28_pairs": {
+    "A1_q6_shipdate_S1": {
+      "rows": 21,
+      "result_sha256": "008fefb3fc377540c71f2c37e174a2e2bdb3bde64c6515107f1d6211728d3c5e",
+      "exact_match": true
+    },
+    "A1_q6_shipdate_S2": {
+      "rows": 21,
+      "result_sha256": "64d849c734fb8ab798ff531c673917661cf4c4bbaaaf5bb069dab25c1db7f9fb",
+      "exact_match": true
+    },
+    "A2_q12_receipt_S1": {
+      "rows": 3,
+      "result_sha256": "f0e87c64ebdaaf772e6abb341894288c5eb2e9a8ca1829ac95f081e2488a3441",
+      "exact_match": true
+    },
+    "A2_q12_receipt_S2": {
+      "rows": 3,
+      "result_sha256": "dade9c15a61eb83226156e725d85470dcd0e9e81190250435c181c07331c5cf5",
+      "exact_match": true
+    },
+    "A3_q14_part_S1": {
+      "rows": 10,
+      "result_sha256": "4e52112358ef8edc78849f90e94ce68b98aba6893320cf5cc79ea6031e9e237a",
+      "exact_match": true
+    },
+    "A3_q14_part_S2": {
+      "rows": 10,
+      "result_sha256": "3569152ba590f67e9c1398489a23ac1f4389273181d91b1664ca437c7e2b48da",
+      "exact_match": true
+    },
+    "B1_q3_col_S1": {
+      "rows": 7,
+      "result_sha256": "f4a17308ec3fbd27212539ee6fd4d4ebc0c7063996ef3291c3c74e9dad694cd4",
+      "exact_match": true
+    },
+    "B1_q3_col_S2": {
+      "rows": 7,
+      "result_sha256": "7c4a660cdc8484c63ef4683a409ae30681c230c1989094b2ef30668307731840",
+      "exact_match": true
+    },
+    "B2_q5_supp_S1": {
+      "rows": 60,
+      "result_sha256": "5c93e5c511180a252f2e6ced4673defca4c1411ab7a69a2d30986c42843c9032",
+      "exact_match": true
+    },
+    "B2_q5_supp_S2": {
+      "rows": 60,
+      "result_sha256": "2f7008f50f888b2dd64c2686bf09c2ca55ae1b1f546f44a68a57f45eaeba576c",
+      "exact_match": true
+    },
+    "B3_q10_part_S1": {
+      "rows": 4,
+      "result_sha256": "b6f626c621a3a670dd29adef36c927a65b2f9ee2825cdf8ba7e08196a89d7259",
+      "exact_match": true
+    },
+    "B3_q10_part_S2": {
+      "rows": 4,
+      "result_sha256": "d55df42f140b84d4a01070aa931d31c519550cf5b9577614681eb651784379c8",
+      "exact_match": true
+    },
+    "C1_q1_agg_S1": {
+      "rows": 6,
+      "result_sha256": "6b47dcf6fdd46b5fafba124acc99d058a0647b9c8f34d14a06e647b86b169c06",
+      "exact_match": true
+    },
+    "C1_q1_agg_S2": {
+      "rows": 6,
+      "result_sha256": "3c264da3e14e188b2ab478dbd49bde005f83298d521f4f42733e97c29c131559",
+      "exact_match": true
+    },
+    "C2_q3_join_S1": {
+      "rows": 15,
+      "result_sha256": "88b00a35dc260a396cb0822650e9b66462bc4d191d878617a9221b3ea89f3e79",
+      "exact_match": true
+    },
+    "C2_q3_join_S2": {
+      "rows": 15,
+      "result_sha256": "9f513cc098bdefcce71044efadf7b181ff953ffca106d5cbe36a599df728a438",
+      "exact_match": true
+    },
+    "C3_q6_detail_S1": {
+      "rows": 21,
+      "result_sha256": "d23e979aef41799f45428958dabcfab058237be617047e77629eaa29c31ab303",
+      "exact_match": true
+    },
+    "C3_q6_detail_S2": {
+      "rows": 21,
+      "result_sha256": "15a2586f3198a8b359cd614b610bb79699ab3b7d51cf565ef5f176f5ccb20345",
+      "exact_match": true
+    },
+    "D1_q1_proj_S1": {
+      "rows": 6,
+      "result_sha256": "ba48828dd16a2787218c026293d2700dc540df3db5bdc09d946f888e7c0345cb",
+      "exact_match": true
+    },
+    "D1_q1_proj_S2": {
+      "rows": 6,
+      "result_sha256": "c11ef6c48a86121e1f69a8fafef7b4dbad5515be8f245e625301e8959d05126d",
+      "exact_match": true
+    },
+    "D2_q6_proj_S1": {
+      "rows": 7,
+      "result_sha256": "98d5a386df461d1847580d480c77265a9ab363094815b15fb54d5ebefb59496c",
+      "exact_match": true
+    },
+    "D2_q6_proj_S2": {
+      "rows": 7,
+      "result_sha256": "df5f3e0b58db8f1b146255a657b0051f526ed8d21d40a370d7f1a99839c50707",
+      "exact_match": true
+    },
+    "D3_q12_proj_S1": {
+      "rows": 1,
+      "result_sha256": "39cac35b6017c226443fb096e9bd9f9bde07e6e9faae49a1962a4785ecd91325",
+      "exact_match": true
+    },
+    "D3_q12_proj_S2": {
+      "rows": 1,
+      "result_sha256": "bd66e407c18dff1ad0893673dd3067a3e0a9b1394f2fc063f64da8f5b0e8364c",
+      "exact_match": true
+    },
+    "DF1_late_filter_S1": {
+      "rows": 21,
+      "result_sha256": "5561af619761bb338031b88c18a3cb9fbbb09e58eb329992d60c356be8d3c57b",
+      "exact_match": true
+    },
+    "DF1_late_filter_S2": {
+      "rows": 21,
+      "result_sha256": "8e9842b7ca1d3f079ec3ea9ca782593a1fd728c383286aa00a3dc79c26b9b5d8",
+      "exact_match": true
+    },
+    "DF2_fetch_size_S1": {
+      "rows": 420,
+      "result_sha256": "5b34bf5b4c8f2862210e81fc3ff05e13f6aec14c3585aa46ad85c4476e05d659",
+      "exact_match": true
+    },
+    "DF2_fetch_size_S2": {
+      "rows": 420,
+      "result_sha256": "5bc3647388017ac1862b5ca526b5a9cb8e7b4469139193d053a558193a9c24cf",
+      "exact_match": true
+    }
+  },
+  "remote_sql_verbose_audit": {
+    "D1_q1_proj_A_early_proj_S1": [
+      {
+        "schema": "faza2_s1_apac",
+        "relation": "v_d1_narrow",
+        "output": [
+          "v_d1_narrow_2.k",
+          "v_d1_narrow_2.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s1.v_d1_narrow",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_us",
+        "relation": "v_d1_narrow",
+        "output": [
+          "v_d1_narrow_1.k",
+          "v_d1_narrow_1.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s1.v_d1_narrow",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_eu",
+        "relation": "v_d1_narrow",
+        "output": [
+          "v_d1_narrow.k",
+          "v_d1_narrow.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s1.v_d1_narrow",
+        "filter": null
+      }
+    ],
+    "D1_q1_proj_B_early_proj_S2": [
+      {
+        "schema": "faza2_s2_apac",
+        "relation": "v_d1_narrow",
+        "output": [
+          "v_d1_narrow_2.k",
+          "v_d1_narrow_2.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s2.v_d1_narrow",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_us",
+        "relation": "v_d1_narrow",
+        "output": [
+          "v_d1_narrow_1.k",
+          "v_d1_narrow_1.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s2.v_d1_narrow",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_eu",
+        "relation": "v_d1_narrow",
+        "output": [
+          "v_d1_narrow.k",
+          "v_d1_narrow.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s2.v_d1_narrow",
+        "filter": null
+      }
+    ],
+    "D1_q1_proj_C_late_proj_S1": [
+      {
+        "schema": "faza2_s1_apac",
+        "relation": "v_d1_wide",
+        "output": [
+          "v_d1_wide_2.k",
+          "v_d1_wide_2.payload",
+          "v_d1_wide_2.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s1.v_d1_wide",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_us",
+        "relation": "v_d1_wide",
+        "output": [
+          "v_d1_wide_1.k",
+          "v_d1_wide_1.payload",
+          "v_d1_wide_1.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s1.v_d1_wide",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_eu",
+        "relation": "v_d1_wide",
+        "output": [
+          "v_d1_wide.k",
+          "v_d1_wide.payload",
+          "v_d1_wide.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s1.v_d1_wide",
+        "filter": null
+      }
+    ],
+    "D1_q1_proj_D_late_proj_S2": [
+      {
+        "schema": "faza2_s2_apac",
+        "relation": "v_d1_wide",
+        "output": [
+          "v_d1_wide_2.k",
+          "v_d1_wide_2.payload",
+          "v_d1_wide_2.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s2.v_d1_wide",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_us",
+        "relation": "v_d1_wide",
+        "output": [
+          "v_d1_wide_1.k",
+          "v_d1_wide_1.payload",
+          "v_d1_wide_1.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s2.v_d1_wide",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_eu",
+        "relation": "v_d1_wide",
+        "output": [
+          "v_d1_wide.k",
+          "v_d1_wide.payload",
+          "v_d1_wide.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s2.v_d1_wide",
+        "filter": null
+      }
+    ],
+    "D2_q6_proj_A_early_proj_S1": [
+      {
+        "schema": "faza2_s1_apac",
+        "relation": "v_d2_narrow",
+        "output": [
+          "v_d2_narrow_2.k",
+          "v_d2_narrow_2.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s1.v_d2_narrow",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_us",
+        "relation": "v_d2_narrow",
+        "output": [
+          "v_d2_narrow_1.k",
+          "v_d2_narrow_1.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s1.v_d2_narrow",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_eu",
+        "relation": "v_d2_narrow",
+        "output": [
+          "v_d2_narrow.k",
+          "v_d2_narrow.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s1.v_d2_narrow",
+        "filter": null
+      }
+    ],
+    "D2_q6_proj_B_early_proj_S2": [
+      {
+        "schema": "faza2_s2_apac",
+        "relation": "v_d2_narrow",
+        "output": [
+          "v_d2_narrow_2.k",
+          "v_d2_narrow_2.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s2.v_d2_narrow",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_us",
+        "relation": "v_d2_narrow",
+        "output": [
+          "v_d2_narrow_1.k",
+          "v_d2_narrow_1.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s2.v_d2_narrow",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_eu",
+        "relation": "v_d2_narrow",
+        "output": [
+          "v_d2_narrow.k",
+          "v_d2_narrow.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s2.v_d2_narrow",
+        "filter": null
+      }
+    ],
+    "D2_q6_proj_C_late_proj_S1": [
+      {
+        "schema": "faza2_s1_apac",
+        "relation": "v_d2_wide",
+        "output": [
+          "v_d2_wide_2.k",
+          "v_d2_wide_2.payload",
+          "v_d2_wide_2.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s1.v_d2_wide",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_us",
+        "relation": "v_d2_wide",
+        "output": [
+          "v_d2_wide_1.k",
+          "v_d2_wide_1.payload",
+          "v_d2_wide_1.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s1.v_d2_wide",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_eu",
+        "relation": "v_d2_wide",
+        "output": [
+          "v_d2_wide.k",
+          "v_d2_wide.payload",
+          "v_d2_wide.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s1.v_d2_wide",
+        "filter": null
+      }
+    ],
+    "D2_q6_proj_D_late_proj_S2": [
+      {
+        "schema": "faza2_s2_apac",
+        "relation": "v_d2_wide",
+        "output": [
+          "v_d2_wide_2.k",
+          "v_d2_wide_2.payload",
+          "v_d2_wide_2.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s2.v_d2_wide",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_us",
+        "relation": "v_d2_wide",
+        "output": [
+          "v_d2_wide_1.k",
+          "v_d2_wide_1.payload",
+          "v_d2_wide_1.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s2.v_d2_wide",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_eu",
+        "relation": "v_d2_wide",
+        "output": [
+          "v_d2_wide.k",
+          "v_d2_wide.payload",
+          "v_d2_wide.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s2.v_d2_wide",
+        "filter": null
+      }
+    ],
+    "D3_q12_proj_A_early_proj_S1": [
+      {
+        "schema": "faza2_s1_apac",
+        "relation": "v_d3_narrow",
+        "output": [
+          "v_d3_narrow_2.k",
+          "v_d3_narrow_2.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s1.v_d3_narrow",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_us",
+        "relation": "v_d3_narrow",
+        "output": [
+          "v_d3_narrow_1.k",
+          "v_d3_narrow_1.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s1.v_d3_narrow",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_eu",
+        "relation": "v_d3_narrow",
+        "output": [
+          "v_d3_narrow.k",
+          "v_d3_narrow.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s1.v_d3_narrow",
+        "filter": null
+      }
+    ],
+    "D3_q12_proj_B_early_proj_S2": [
+      {
+        "schema": "faza2_s2_apac",
+        "relation": "v_d3_narrow",
+        "output": [
+          "v_d3_narrow_2.k",
+          "v_d3_narrow_2.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s2.v_d3_narrow",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_us",
+        "relation": "v_d3_narrow",
+        "output": [
+          "v_d3_narrow_1.k",
+          "v_d3_narrow_1.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s2.v_d3_narrow",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_eu",
+        "relation": "v_d3_narrow",
+        "output": [
+          "v_d3_narrow.k",
+          "v_d3_narrow.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s2.v_d3_narrow",
+        "filter": null
+      }
+    ],
+    "D3_q12_proj_C_late_proj_S1": [
+      {
+        "schema": "faza2_s1_apac",
+        "relation": "v_d3_wide",
+        "output": [
+          "v_d3_wide_2.k",
+          "v_d3_wide_2.payload",
+          "v_d3_wide_2.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s1.v_d3_wide",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_us",
+        "relation": "v_d3_wide",
+        "output": [
+          "v_d3_wide_1.k",
+          "v_d3_wide_1.payload",
+          "v_d3_wide_1.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s1.v_d3_wide",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_eu",
+        "relation": "v_d3_wide",
+        "output": [
+          "v_d3_wide.k",
+          "v_d3_wide.payload",
+          "v_d3_wide.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s1.v_d3_wide",
+        "filter": null
+      }
+    ],
+    "D3_q12_proj_D_late_proj_S2": [
+      {
+        "schema": "faza2_s2_apac",
+        "relation": "v_d3_wide",
+        "output": [
+          "v_d3_wide_2.k",
+          "v_d3_wide_2.payload",
+          "v_d3_wide_2.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s2.v_d3_wide",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_us",
+        "relation": "v_d3_wide",
+        "output": [
+          "v_d3_wide_1.k",
+          "v_d3_wide_1.payload",
+          "v_d3_wide_1.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s2.v_d3_wide",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_eu",
+        "relation": "v_d3_wide",
+        "output": [
+          "v_d3_wide.k",
+          "v_d3_wide.payload",
+          "v_d3_wide.v"
+        ],
+        "remote_sql": "SELECT k, v, payload FROM faza2_s2.v_d3_wide",
+        "filter": null
+      }
+    ],
+    "DF1_late_filter_A_remote_filt_S1": [
+      {
+        "schema": "faza2_s1_apac",
+        "relation": "v_df_rem",
+        "output": [
+          "v_df_rem_2.k",
+          "v_df_rem_2.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s1.v_df_rem",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_us",
+        "relation": "v_df_rem",
+        "output": [
+          "v_df_rem_1.k",
+          "v_df_rem_1.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s1.v_df_rem",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_eu",
+        "relation": "v_df_rem",
+        "output": [
+          "v_df_rem.k",
+          "v_df_rem.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s1.v_df_rem",
+        "filter": null
+      }
+    ],
+    "DF1_late_filter_B_remote_filt_S2": [
+      {
+        "schema": "faza2_s2_apac",
+        "relation": "v_df_rem",
+        "output": [
+          "v_df_rem_2.k",
+          "v_df_rem_2.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s2.v_df_rem",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_us",
+        "relation": "v_df_rem",
+        "output": [
+          "v_df_rem_1.k",
+          "v_df_rem_1.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s2.v_df_rem",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_eu",
+        "relation": "v_df_rem",
+        "output": [
+          "v_df_rem.k",
+          "v_df_rem.v"
+        ],
+        "remote_sql": "SELECT k, v FROM faza2_s2.v_df_rem",
+        "filter": null
+      }
+    ],
+    "DF1_late_filter_C_local_filt_S1": [
+      {
+        "schema": "faza2_s1_apac",
+        "relation": "v_df_all",
+        "output": [
+          "v_df_all_2.k",
+          "v_df_all_2.v"
+        ],
+        "remote_sql": "SELECT k, v, disc FROM faza2_s1.v_df_all",
+        "filter": "(v_df_all_2.disc = (5 + ((clock_timestamp() IS NULL))::integer))"
+      },
+      {
+        "schema": "faza2_s1_us",
+        "relation": "v_df_all",
+        "output": [
+          "v_df_all_1.k",
+          "v_df_all_1.v"
+        ],
+        "remote_sql": "SELECT k, v, disc FROM faza2_s1.v_df_all",
+        "filter": "(v_df_all_1.disc = (5 + ((clock_timestamp() IS NULL))::integer))"
+      },
+      {
+        "schema": "faza2_s1_eu",
+        "relation": "v_df_all",
+        "output": [
+          "v_df_all.k",
+          "v_df_all.v"
+        ],
+        "remote_sql": "SELECT k, v, disc FROM faza2_s1.v_df_all",
+        "filter": "(v_df_all.disc = (5 + ((clock_timestamp() IS NULL))::integer))"
+      }
+    ],
+    "DF1_late_filter_D_local_filt_S2": [
+      {
+        "schema": "faza2_s2_apac",
+        "relation": "v_df_all",
+        "output": [
+          "v_df_all_2.k",
+          "v_df_all_2.v"
+        ],
+        "remote_sql": "SELECT k, v, disc FROM faza2_s2.v_df_all",
+        "filter": "(v_df_all_2.disc = (5 + ((clock_timestamp() IS NULL))::integer))"
+      },
+      {
+        "schema": "faza2_s2_us",
+        "relation": "v_df_all",
+        "output": [
+          "v_df_all_1.k",
+          "v_df_all_1.v"
+        ],
+        "remote_sql": "SELECT k, v, disc FROM faza2_s2.v_df_all",
+        "filter": "(v_df_all_1.disc = (5 + ((clock_timestamp() IS NULL))::integer))"
+      },
+      {
+        "schema": "faza2_s2_eu",
+        "relation": "v_df_all",
+        "output": [
+          "v_df_all.k",
+          "v_df_all.v"
+        ],
+        "remote_sql": "SELECT k, v, disc FROM faza2_s2.v_df_all",
+        "filter": "(v_df_all.disc = (5 + ((clock_timestamp() IS NULL))::integer))"
+      }
+    ],
+    "DF2_fetch_size_A_fs_10000_S1": [
+      {
+        "schema": "faza2_s1_apac",
+        "relation": "v_dfetch_fs10k",
+        "output": [
+          "v_dfetch_fs10k_2.k",
+          "v_dfetch_fs10k_2.cnt",
+          "v_dfetch_fs10k_2.v"
+        ],
+        "remote_sql": "SELECT k, cnt, v FROM faza2_s1.v_dfetch",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_us",
+        "relation": "v_dfetch_fs10k",
+        "output": [
+          "v_dfetch_fs10k_1.k",
+          "v_dfetch_fs10k_1.cnt",
+          "v_dfetch_fs10k_1.v"
+        ],
+        "remote_sql": "SELECT k, cnt, v FROM faza2_s1.v_dfetch",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_eu",
+        "relation": "v_dfetch_fs10k",
+        "output": [
+          "v_dfetch_fs10k.k",
+          "v_dfetch_fs10k.cnt",
+          "v_dfetch_fs10k.v"
+        ],
+        "remote_sql": "SELECT k, cnt, v FROM faza2_s1.v_dfetch",
+        "filter": null
+      }
+    ],
+    "DF2_fetch_size_B_fs_10000_S2": [
+      {
+        "schema": "faza2_s2_apac",
+        "relation": "v_dfetch_fs10k",
+        "output": [
+          "v_dfetch_fs10k_2.k",
+          "v_dfetch_fs10k_2.cnt",
+          "v_dfetch_fs10k_2.v"
+        ],
+        "remote_sql": "SELECT k, cnt, v FROM faza2_s2.v_dfetch",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_us",
+        "relation": "v_dfetch_fs10k",
+        "output": [
+          "v_dfetch_fs10k_1.k",
+          "v_dfetch_fs10k_1.cnt",
+          "v_dfetch_fs10k_1.v"
+        ],
+        "remote_sql": "SELECT k, cnt, v FROM faza2_s2.v_dfetch",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_eu",
+        "relation": "v_dfetch_fs10k",
+        "output": [
+          "v_dfetch_fs10k.k",
+          "v_dfetch_fs10k.cnt",
+          "v_dfetch_fs10k.v"
+        ],
+        "remote_sql": "SELECT k, cnt, v FROM faza2_s2.v_dfetch",
+        "filter": null
+      }
+    ],
+    "DF2_fetch_size_C_fs_50_S1": [
+      {
+        "schema": "faza2_s1_apac",
+        "relation": "v_dfetch_fs50",
+        "output": [
+          "v_dfetch_fs50_2.k",
+          "v_dfetch_fs50_2.cnt",
+          "v_dfetch_fs50_2.v"
+        ],
+        "remote_sql": "SELECT k, cnt, v FROM faza2_s1.v_dfetch",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_us",
+        "relation": "v_dfetch_fs50",
+        "output": [
+          "v_dfetch_fs50_1.k",
+          "v_dfetch_fs50_1.cnt",
+          "v_dfetch_fs50_1.v"
+        ],
+        "remote_sql": "SELECT k, cnt, v FROM faza2_s1.v_dfetch",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s1_eu",
+        "relation": "v_dfetch_fs50",
+        "output": [
+          "v_dfetch_fs50.k",
+          "v_dfetch_fs50.cnt",
+          "v_dfetch_fs50.v"
+        ],
+        "remote_sql": "SELECT k, cnt, v FROM faza2_s1.v_dfetch",
+        "filter": null
+      }
+    ],
+    "DF2_fetch_size_D_fs_50_S2": [
+      {
+        "schema": "faza2_s2_apac",
+        "relation": "v_dfetch_fs50",
+        "output": [
+          "v_dfetch_fs50_2.k",
+          "v_dfetch_fs50_2.cnt",
+          "v_dfetch_fs50_2.v"
+        ],
+        "remote_sql": "SELECT k, cnt, v FROM faza2_s2.v_dfetch",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_us",
+        "relation": "v_dfetch_fs50",
+        "output": [
+          "v_dfetch_fs50_1.k",
+          "v_dfetch_fs50_1.cnt",
+          "v_dfetch_fs50_1.v"
+        ],
+        "remote_sql": "SELECT k, cnt, v FROM faza2_s2.v_dfetch",
+        "filter": null
+      },
+      {
+        "schema": "faza2_s2_eu",
+        "relation": "v_dfetch_fs50",
+        "output": [
+          "v_dfetch_fs50.k",
+          "v_dfetch_fs50.cnt",
+          "v_dfetch_fs50.v"
+        ],
+        "remote_sql": "SELECT k, cnt, v FROM faza2_s2.v_dfetch",
+        "filter": null
+      }
+    ]
+  }
+}
